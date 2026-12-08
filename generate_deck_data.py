@@ -151,62 +151,65 @@ def generate_all_decks():
             ]
         },
 
-        # 3. LIGHTSWORN EDISON (40 Main + 2 Extra)
+        # 3. LIGHTSWORN EDISON (40 Main + 4 Extra + 7 Side)
         {
             "id": "lightsworn_edison_2010",
             "name": "Mazo LIGHTSWORN (Formato EDISON)",
             "short_name": "Lightsworn Edison",
-            "subtitle": "Mazo Lightsworn Edison Corregido (40 Main Deck + 2 Extra Deck): 100% legal en Edison y verificado en inventario",
+            "subtitle": "Mazo Lightsworn Edison Competitivo (40 Main Deck + 4 Extra Deck + 7 Side Deck): 100% legal en Edison y verificado en inventario",
             "format": "Edison (Abril 2010)",
             "tag": "Lightsworn / Edison Retro",
             "tag_color": "amber",
-            "description": "Mazo Lightsworn optimizado y 100% legal para el formato Edison 2010 (Abril 2010). Sin conflictos con HÉROE y Dark World. Molienda turbo, control de campo con Judgment Dragon, Honest y Jinzo, y acceso en el Extra Deck a Stardust Dragon y Brionac, Dragon of the Ice Barrier.",
+            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck de 7 cartas.",
             "cards_spec": [
-                # MONSTRUOS (22)
-                {"name": "Judgment Dragon", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Jefe supremo de 3000 ATK (Semi-Limitada a 2)"},
-                {"name": "Celestia, Lightsworn Angel", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Tributo Lightsworn que destruye 2 cartas"},
-                {"name": "Gragonith, Lightsworn Dragon", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Daño de penetración y ATK por Lightsworn en GY"},
-                {"name": "Lumina, Lightsworn Summoner", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Resucitadora de Lightsworn (Limitada a 1 en Edison)"},
-                {"name": "Lyla, Lightsworn Sorceress", "count": 2, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Destructora de Mágicas/Trampas y molienda (2 copias)"},
-                {"name": "Ryko, Lightsworn Hunter", "count": 2, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Destrucción Flip y molienda (2 copias)"},
-                {"name": "Jain, Lightsworn Paladin", "count": 2, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Atacante de 2100 ATK y molienda (2 copias)"},
-                {"name": "Wulf, Lightsworn Beast", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Invocación especial inmediata al cementerio"},
-                {"name": "Garoth, Lightsworn Warrior", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Robo y aceleración de molienda"},
-                {"name": "Ehren, Lightsworn Monk", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Devuelve monstruos en defensa al mazo sin activar Flip"},
-                {"name": "Aurkus, Lightsworn Druid", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Protege a los Lightsworn contra efectos que seleccionan"},
-                {"name": "Shire, Lightsworn Spirit", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Gana 300 ATK por cada Lightsworn con nombre diferente en GY"},
-                {"name": "Honest", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Handtrap de combate para monstruos LUZ (Semi-Limitada a 2)"},
-                {"name": "Necro Gardna", "count": 1, "section": "monsters", "note": "Decks y Cajas (SD Realm of Light) — Anula un ataque desde el cementerio (Limitada a 1 en Edison)"},
-                {"name": "Cyber Dragon", "count": 2, "section": "monsters", "note": "Set de Principiante 2 Jugadores — Atacante de 2100 ATK e invocación gratis (Semi-Limitada a 2)"},
-                {"name": "D.D. Crow", "count": 1, "section": "monsters", "note": "Set de Principiante 2 Jugadores — Handtrap que destierra carta clave del cementerio rival"},
-                {"name": "Jinzo", "count": 1, "section": "monsters", "note": "Decks y Cajas — Anula y previene todas las cartas de trampa"},
-                {"name": "Mobius the Frost Monarch", "count": 1, "section": "monsters", "note": "Set de Principiante 2 Jugadores — Al ser invocado por tributo destruye hasta 2 Mágicas/Trampas"},
+                # MONSTRUOS (23)
+                {"name": "Judgment Dragon", "count": 2, "section": "monsters", "note": "Decks y Cajas + Adquisición — Jefe supremo de 3000 ATK (Semi-Limitada a 2)"},
+                {"name": "Lyla, Lightsworn Sorceress", "count": 3, "section": "monsters", "note": "Decks y Cajas + Adquisición — Destructora de Mágicas/Trampas y molienda (3 copias)"},
+                {"name": "Ryko, Lightsworn Hunter", "count": 3, "section": "monsters", "note": "Decks y Cajas + Adquisición — Destrucción Flip y molienda (3 copias)"},
+                {"name": "Honest", "count": 2, "section": "monsters", "note": "Decks y Cajas + Adquisición — Handtrap de combate para monstruos LUZ (Semi-Limitada a 2)"},
+                {"name": "Lumina, Lightsworn Summoner", "count": 1, "section": "monsters", "note": "Decks y Cajas — Resucitadora de Lightsworn (Limitada a 1 en Edison)"},
+                {"name": "Celestia, Lightsworn Angel", "count": 1, "section": "monsters", "note": "Decks y Cajas — Tributo Lightsworn que destruye 2 cartas"},
+                {"name": "Wulf, Lightsworn Beast", "count": 1, "section": "monsters", "note": "Decks y Cajas — Invocación especial inmediata al cementerio"},
+                {"name": "Ehren, Lightsworn Monk", "count": 1, "section": "monsters", "note": "Decks y Cajas — Devuelve monstruos en defensa al mazo sin activar Flip"},
+                {"name": "Jain, Lightsworn Paladin", "count": 1, "section": "monsters", "note": "Decks y Cajas — Atacante de 2100 ATK y molienda"},
+                {"name": "Garoth, Lightsworn Warrior", "count": 1, "section": "monsters", "note": "Decks y Cajas — Robo y aceleración de molienda"},
+                {"name": "Aurkus, Lightsworn Druid", "count": 1, "section": "monsters", "note": "Decks y Cajas — Protege a los Lightsworn contra efectos que seleccionan"},
+                {"name": "Shire, Lightsworn Spirit", "count": 1, "section": "monsters", "note": "Decks y Cajas — Gana 300 ATK por cada Lightsworn diferente en GY"},
+                {"name": "Card Trooper", "count": 1, "section": "monsters", "note": "Set de Principiante 2 Jugadores — Muele hasta 3 cartas y roba al destruirse (Limitada a 1 en Edison)"},
+                {"name": "Necro Gardna", "count": 1, "section": "monsters", "note": "Decks y Cajas — Anula un ataque desde el cementerio (Limitada a 1 en Edison)"},
+                {"name": "Tragoedia", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Handtrap defensiva que escala ATK y controla monstruos (Limitada a 1 en Edison)"},
+                {"name": "Super-Nimble Mega Hamster", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Efecto Flip: invoca a Ryko boca abajo desde el mazo"},
+                {"name": "Plaguespreader Zombie", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Cantante Nv. 2 que revive desde el GY para Sincronías (Limitada a 1 en Edison)"},
 
-                # MAGIAS (10)
-                {"name": "Charge of the Light Brigade", "count": 1, "section": "spells", "note": "Decks y Cajas (SD Realm of Light) — Muele 3 cartas y busca cualquier Lightsworn nivel 4- (Limitada a 1 en Edison)"},
-                {"name": "Solar Recharge", "count": 1, "section": "spells", "note": "Decks y Cajas (SD Realm of Light) — Descarta 1 Lightsworn, roba 2 y muele 2"},
-                {"name": "Monster Reincarnation", "count": 1, "section": "spells", "note": "Decks y Cajas (SD Realm of Light) — Descarta 1 carta y recupera cualquier monstruo del cementerio"},
-                {"name": "Foolish Burial", "count": 1, "section": "spells", "note": "Decks y Cajas (SD Realm of Light) — Envía a Wulf o Necro Gardna directo al GY (Limitada a 1 en Edison)"},
-                {"name": "Realm of Light", "count": 1, "section": "spells", "note": "Decks y Cajas (SD Realm of Light) — Magia de campo: acumula contadores de brillo y otorga ATK masivo"},
-                {"name": "Heavy Storm", "count": 1, "section": "spells", "note": "Midterm Paradox — Destruye todas las Mágicas y Trampas del campo (Limitada a 1 en Edison)"},
-                {"name": "Mystical Space Typhoon", "count": 1, "section": "spells", "note": "Decks y Cajas / Set Principiante — Destruye una magia o trampa boca arriba o boca abajo (Limitada a 1 en Edison)"},
-                {"name": "Book of Moon", "count": 1, "section": "spells", "note": "Set de Principiante 2 Jugadores — Voltea un monstruo boca abajo para cortar ataques o efectos"},
-                {"name": "Swords of Revealing Light", "count": 1, "section": "spells", "note": "Decks y Cajas / Set Principiante — Detiene todos los ataques rivales por 3 turnos (Limitada a 1 en Edison)"},
-                {"name": "Pot of Avarice", "count": 1, "section": "spells", "note": "Decks y Cajas — Recicla 5 monstruos del cementerio al mazo y roba 2 cartas"},
+                # MAGIAS (11)
+                {"name": "Solar Recharge", "count": 3, "section": "spells", "note": "Decks y Cajas + Adquisición — Descarta 1 Lightsworn, roba 2 y muele 2 (3 copias)"},
+                {"name": "Gold Sarcophagus", "count": 2, "section": "spells", "note": "Adquisición Nueva — Busca a Judgment Dragon o cartas clave en 2 turnos (Semi-Limitada a 2)"},
+                {"name": "Monster Reincarnation", "count": 2, "section": "spells", "note": "Decks y Cajas — Descarta 1 carta y recupera a Judgment Dragon u Honest del GY (2 copias)"},
+                {"name": "Charge of the Light Brigade", "count": 1, "section": "spells", "note": "Decks y Cajas — Muele 3 cartas y busca cualquier Lightsworn Nv. 4- (Limitada a 1 en Edison)"},
+                {"name": "Foolish Burial", "count": 1, "section": "spells", "note": "Decks y Cajas — Envía a Wulf, Plaguespreader o Necro Gardna directo al GY (Limitada a 1 en Edison)"},
+                {"name": "Reinforcement of the Army", "count": 1, "section": "spells", "note": "Adquisición Nueva — Busca a Ehren, Jain o Garoth desde el mazo (Limitada a 1 en Edison)"},
+                {"name": "Mystical Space Typhoon", "count": 1, "section": "spells", "note": "Decks y Cajas / Set Principiante — Destruye una magia o trampa (Limitada a 1)"},
 
-                # TRAMPAS (8)
-                {"name": "Beckoning Light", "count": 1, "section": "traps", "note": "Decks y Cajas (SD Realm of Light) — Descarta la mano y recupera monstruos LUZ (JD, Honest, Lumina)"},
-                {"name": "Vanquishing Light", "count": 1, "section": "traps", "note": "Decks y Cajas (SD Realm of Light) — Tributa un Lightsworn y niega la invocación de un monstruo rival"},
-                {"name": "Glorious Illusion", "count": 1, "section": "traps", "note": "Decks y Cajas (SD Realm of Light) — Revive un Lightsworn del cementerio y muele 2 cartas en la End Phase"},
-                {"name": "Solemn Judgment", "count": 1, "section": "traps", "note": "Midterm Paradox — Paga la mitad de tus LP y niega cualquier invocación, magia o trampa (Limitada a 1 en Edison)"},
-                {"name": "Bottomless Trap Hole", "count": 1, "section": "traps", "note": "Decks y Cajas — Destruye y destierra monstruos con 1500+ ATK al ser invocados (Semi-Limitada a 2)"},
+                # TRAMPAS (6)
+                {"name": "Beckoning Light", "count": 2, "section": "traps", "note": "Decks y Cajas + Adquisición — Descarta la mano y recupera monstruos LUZ (2 copias)"},
+                {"name": "Bottomless Trap Hole", "count": 1, "section": "traps", "note": "Decks y Cajas — Destruye y destierra monstruos con 1500+ ATK al ser invocados"},
+                {"name": "Torrential Tribute", "count": 1, "section": "traps", "note": "Decks y Cajas — Limpia todos los monstruos del campo tras una invocación (Limitada a 1 en Edison)"},
                 {"name": "Compulsory Evacuation Device", "count": 1, "section": "traps", "note": "Decks y Cajas — Regresa cualquier monstruo del campo a la mano"},
-                {"name": "Mirror Force", "count": 1, "section": "traps", "note": "Decks y Cajas / Midterm Paradox — Destruye todos los monstruos en modo de ataque del oponente (Limitada a 1 en Edison)"},
-                {"name": "Call of the Haunted", "count": 1, "section": "traps", "note": "Midterm Paradox / Set Principiante — Revive un monstruo de tu cementerio en modo de ataque (Limitada a 1 en Edison)"},
+                {"name": "Mirror Force", "count": 1, "section": "traps", "note": "Decks y Cajas / Midterm Paradox — Destruye monstruos en posición de ataque rivales (Limitada a 1)"},
 
-                # EXTRA DECK (2)
-                {"name": "Stardust Dragon", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Sincronía 8: anula destrucción de cartas tributándose y revive en la End Phase"},
-                {"name": "Brionac, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Cartas Sueltas / Decks — Sincronía 6: descarta cartas de tu mano para devolver cartas del campo a la mano (Limitada a 1 en Edison)"}
+                # EXTRA DECK (4)
+                {"name": "Ally of Justice Catastor", "count": 1, "section": "extra", "note": "Adquisición Nueva — Sincronía Nv. 5: destruye monstruos no-OSCURIDAD al batallar"},
+                {"name": "Goyo Guardian", "count": 1, "section": "extra", "note": "Adquisición Nueva — Sincronía Nv. 6: roba monstruos destruidos en batalla (Limitada a 1)"},
+                {"name": "Brionac, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas — Sincronía Nv. 6: descarta para devolver cartas del campo a la mano (Limitada a 1)"},
+                {"name": "Black Rose Dragon", "count": 1, "section": "extra", "note": "Adquisición Nueva — Sincronía Nv. 7: limpia todo el campo al ser invocada"},
+
+                # SIDE DECK (7)
+                {"name": "Cyber Dragon", "count": 2, "section": "side", "note": "Set de Principiante 2 Jugadores — Invocación especial de 2100 ATK contra campos rivales (Semi-Limitada a 2)"},
+                {"name": "Mobius the Frost Monarch", "count": 1, "section": "side", "note": "Set de Principiante 2 Jugadores — Destruye hasta 2 Mágicas/Trampas al ser invocado por tributo"},
+                {"name": "D.D. Crow", "count": 1, "section": "side", "note": "Set de Principiante 2 Jugadores — Handtrap que destierra carta clave del cementerio rival"},
+                {"name": "Fissure", "count": 1, "section": "side", "note": "Set de Principiante 2 Jugadores — Destruye el monstruo boca arriba con menor ATK del rival"},
+                {"name": "Pot of Avarice", "count": 1, "section": "side", "note": "Decks y Cajas — Recicla 5 monstruos del GY al mazo y roba 2 cartas"},
+                {"name": "Call of the Haunted", "count": 1, "section": "side", "note": "Midterm Paradox / Set Principiante — Revive un monstruo del cementerio (Limitada a 1)"}
             ]
         }
     ]
@@ -217,6 +220,7 @@ def generate_all_decks():
         processed_cards = []
         main_count = 0
         extra_count = 0
+        side_count = 0
 
         cards_list = d.get('cards_spec', [])
         if 'extra_spec' in d:
@@ -243,6 +247,8 @@ def generate_all_decks():
 
             if section == 'extra':
                 extra_count += count
+            elif section == 'side':
+                side_count += count
             else:
                 main_count += count
 
@@ -297,17 +303,19 @@ def generate_all_decks():
             "stats": {
                 "main_total": main_count,
                 "extra_total": extra_count,
+                "side_total": side_count,
                 "monsters": count_monsters,
                 "spells": count_spells,
                 "traps": count_traps,
-                "owned_count": main_count + extra_count,
+                "owned_count": main_count + extra_count + side_count,
                 "total_cost": round(total_cost, 2)
             },
             "cards": processed_cards
         }
 
         all_processed_decks.append(deck_obj)
-        print(f"Deck '{deck_obj['name']}': Main {main_count}, Extra {extra_count}, En posesión {deck_obj['stats']['owned_count']}/{main_count + extra_count} (100%!) | Costo: ${deck_obj['stats']['total_cost']}")
+        total_cards_deck = main_count + extra_count + side_count
+        print(f"Deck '{deck_obj['name']}': Main {main_count}, Extra {extra_count}, Side {side_count}, En posesión {deck_obj['stats']['owned_count']}/{total_cards_deck} (100%!) | Costo: ${deck_obj['stats']['total_cost']}")
 
     # Guardar en decks.json
     with open('d:/S I S T E M A S/TCG/decks.json', 'w', encoding='utf-8') as f:

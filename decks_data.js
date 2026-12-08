@@ -11,11 +11,12 @@ var TCG_DECKS_DATA = [
     "stats": {
       "main_total": 40,
       "extra_total": 8,
+      "side_total": 0,
       "monsters": 13,
       "spells": 18,
       "traps": 9,
       "owned_count": 48,
-      "total_cost": 10.99
+      "total_cost": 10.33
     },
     "cards": [
       {
@@ -45,7 +46,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27780618.jpg",
         "prices": {
           "tcgplayer": "0.28",
-          "cardmarket": "0.24"
+          "cardmarket": "0.22"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vision%20HERO%20Vyon"
       },
@@ -75,8 +76,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/16605586.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16605586.jpg",
         "prices": {
-          "tcgplayer": "0.25",
-          "cardmarket": "0.14"
+          "tcgplayer": "0.22",
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Destiny%20HERO%20-%20Denier"
       },
@@ -87,8 +88,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Carta Suelta / Midterm Paradox — Busca Polymerization",
         "owned": true,
-        "sheet_id": "524",
-        "sheet_category": "Carta Suelta",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -106,8 +107,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/63060238.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/63060238.jpg",
         "prices": {
-          "tcgplayer": "0.59",
-          "cardmarket": "0.22"
+          "tcgplayer": "0.65",
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Blazeman"
       },
@@ -118,8 +119,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Midterm Paradox — Inmune a trampas",
         "owned": true,
-        "sheet_id": "525",
-        "sheet_category": "Midterm Paradox",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -138,7 +139,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86188410.jpg",
         "prices": {
           "tcgplayer": "0.11",
-          "cardmarket": "0.10"
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Wildheart"
       },
@@ -168,8 +169,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/89943723.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/89943723.jpg",
         "prices": {
-          "tcgplayer": "0.17",
-          "cardmarket": "0.12"
+          "tcgplayer": "0.18",
+          "cardmarket": "0.17"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Neos"
       },
@@ -199,8 +200,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/69884162.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/69884162.jpg",
         "prices": {
-          "tcgplayer": "0.22",
-          "cardmarket": "0.10"
+          "tcgplayer": "0.21",
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Neos%20Alius"
       },
@@ -230,8 +231,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86282581.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86282581.jpg",
         "prices": {
-          "tcgplayer": "0.20",
-          "cardmarket": "0.08"
+          "tcgplayer": "0.14",
+          "cardmarket": "0.22"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Darkest%20Knight"
       },
@@ -242,8 +243,8 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Cartas Sueltas — 2 copias: Héroe Malvado Garras Cruentas",
         "owned": true,
-        "sheet_id": "527",
-        "sheet_category": "Cartas Sueltas",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -261,7 +262,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/35095329.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/35095329.jpg",
         "prices": {
-          "tcgplayer": "0.20",
+          "tcgplayer": "0.15",
           "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Vicious%20Claws"
@@ -292,8 +293,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/57116033.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/57116033.jpg",
         "prices": {
-          "tcgplayer": "0.18",
-          "cardmarket": "0.08"
+          "tcgplayer": "0.16",
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Winged%20Kuriboh"
       },
@@ -323,7 +324,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97268402.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97268402.jpg",
         "prices": {
-          "tcgplayer": "0.31",
+          "tcgplayer": "0.28",
           "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Effect%20Veiler"
@@ -355,7 +356,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/79979666.jpg",
         "prices": {
           "tcgplayer": "0.21",
-          "cardmarket": "0.05"
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Bubbleman"
       },
@@ -385,8 +386,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/8949584.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/8949584.jpg",
         "prices": {
-          "tcgplayer": "0.10",
-          "cardmarket": "0.08"
+          "tcgplayer": "0.11",
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=A%20Hero%20Lives"
       },
@@ -447,8 +448,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3519195.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3519195.jpg",
         "prices": {
-          "tcgplayer": "0.89",
-          "cardmarket": "0.81"
+          "tcgplayer": "0.76",
+          "cardmarket": "1.39"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20Assault"
       },
@@ -509,8 +510,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/47596607.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/47596607.jpg",
         "prices": {
-          "tcgplayer": "0.15",
-          "cardmarket": "0.21"
+          "tcgplayer": "0.17",
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Skyscraper%202%20-%20Hero%20City"
       },
@@ -541,7 +542,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/55428811.jpg",
         "prices": {
           "tcgplayer": "0.18",
-          "cardmarket": "0.09"
+          "cardmarket": "0.31"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fifth%20Hope"
       },
@@ -552,8 +553,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Midterm Paradox — Otorga +500 ATK y daño de penetración",
         "owned": true,
-        "sheet_id": "528",
-        "sheet_category": "Midterm Paradox",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
@@ -572,7 +573,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/74825788.jpg",
         "prices": {
           "tcgplayer": "0.07",
-          "cardmarket": "0.07"
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=H%20-%20Heated%20Heart"
       },
@@ -583,8 +584,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Midterm Paradox — Destruye magias y trampas rivales",
         "owned": true,
-        "sheet_id": "529",
-        "sheet_category": "Midterm Paradox",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
@@ -633,8 +634,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/191749.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/191749.jpg",
         "prices": {
-          "tcgplayer": "0.05",
-          "cardmarket": "0.10"
+          "tcgplayer": "0.08",
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Flash%21%21"
       },
@@ -664,8 +665,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/52098461.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/52098461.jpg",
         "prices": {
-          "tcgplayer": "0.27",
-          "cardmarket": "0.25"
+          "tcgplayer": "0.24",
+          "cardmarket": "0.22"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wrath%20of%20Neos"
       },
@@ -695,8 +696,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12580477.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12580477.jpg",
         "prices": {
-          "tcgplayer": "0.27",
-          "cardmarket": "0.24"
+          "tcgplayer": "0.21",
+          "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Raigeki"
       },
@@ -726,7 +727,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/53129443.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/53129443.jpg",
         "prices": {
-          "tcgplayer": "0.23",
+          "tcgplayer": "0.24",
           "cardmarket": "0.02"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Hole"
@@ -757,8 +758,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/18144507.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/18144507.jpg",
         "prices": {
-          "tcgplayer": "1.10",
-          "cardmarket": "0.56"
+          "tcgplayer": "0.80",
+          "cardmarket": "0.47"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Harpie%27s%20Feather%20Duster"
       },
@@ -789,7 +790,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43898403.jpg",
         "prices": {
           "tcgplayer": "0.14",
-          "cardmarket": "0.06"
+          "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Twin%20Twisters"
       },
@@ -806,7 +807,7 @@ var TCG_DECKS_DATA = [
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
         "frameType": "spell",
-        "desc": "Negate the effects of all face-up monsters your opponent currently controls, until the end of this turn, also, for the rest of this turn after this card resolves, your opponent takes no damage. Neither player can activate monster effects in response to this card's activation.",
+        "desc": "Negate the effects of face-up monsters your opponent currently controls, until the end of this turn, also for the rest of this turn after this card resolves, your opponent takes no damage. Neither player can activate monster effects in response to this card's activation.",
         "race": "Normal",
         "archetype": "",
         "atk": null,
@@ -819,7 +820,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/54693926.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/54693926.jpg",
         "prices": {
-          "tcgplayer": "0.26",
+          "tcgplayer": "0.27",
           "cardmarket": "0.12"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Ruler%20No%20More"
@@ -851,7 +852,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14087893.jpg",
         "prices": {
           "tcgplayer": "0.10",
-          "cardmarket": "0.02"
+          "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Book%20of%20Moon"
       },
@@ -882,7 +883,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/22020907.jpg",
         "prices": {
           "tcgplayer": "0.10",
-          "cardmarket": "0.04"
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Signal"
       },
@@ -893,8 +894,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Midterm Paradox — Invoca un HÉROE al azar de la mano al ser atacado",
         "owned": true,
-        "sheet_id": "530",
-        "sheet_category": "Midterm Paradox",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
@@ -912,8 +913,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/19024706.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/19024706.jpg",
         "prices": {
-          "tcgplayer": "0.12",
-          "cardmarket": "0.07"
+          "tcgplayer": "0.11",
+          "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Counterattack"
       },
@@ -944,7 +945,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/36975314.jpg",
         "prices": {
           "tcgplayer": "0.13",
-          "cardmarket": "0.04"
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crackdown"
       },
@@ -975,7 +976,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/84749824.jpg",
         "prices": {
           "tcgplayer": "0.34",
-          "cardmarket": "0.17"
+          "cardmarket": "0.12"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solemn%20Warning"
       },
@@ -1005,8 +1006,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/83326048.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/83326048.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "cardmarket": "0.05"
+          "tcgplayer": "0.13",
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dimensional%20Barrier"
       },
@@ -1037,7 +1038,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/47475363.jpg",
         "prices": {
           "tcgplayer": "0.19",
-          "cardmarket": "0.19"
+          "cardmarket": "0.24"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Drowning%20Mirror%20Force"
       },
@@ -1067,8 +1068,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/50078509.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/50078509.jpg",
         "prices": {
-          "tcgplayer": "0.21",
-          "cardmarket": "0.17"
+          "tcgplayer": "0.22",
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fiendish%20Chain"
       },
@@ -1098,8 +1099,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/23924608.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/23924608.jpg",
         "prices": {
-          "tcgplayer": "0.15",
-          "cardmarket": "0.21"
+          "tcgplayer": "0.18",
+          "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Heavy%20Storm%20Duster"
       },
@@ -1129,8 +1130,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/69389481.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/69389481.jpg",
         "prices": {
-          "tcgplayer": "0.21",
-          "cardmarket": "0.08"
+          "tcgplayer": "0.17",
+          "cardmarket": "0.03"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Soul%20Union"
       },
@@ -1160,8 +1161,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/58004362.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58004362.jpg",
         "prices": {
-          "tcgplayer": "0.15",
-          "cardmarket": "0.13"
+          "tcgplayer": "0.19",
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Xtra%20HERO%20Cross%20Crusader"
       },
@@ -1192,7 +1193,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/46759931.jpg",
         "prices": {
           "tcgplayer": "0.25",
-          "cardmarket": "0.14"
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vision%20HERO%20Trinity"
       },
@@ -1222,8 +1223,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/63813056.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/63813056.jpg",
         "prices": {
-          "tcgplayer": "0.24",
-          "cardmarket": "0.38"
+          "tcgplayer": "0.31",
+          "cardmarket": "0.23"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Xtra%20HERO%20Dread%20Decimator"
       },
@@ -1234,8 +1235,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Cartas Sueltas / Midterm Paradox — Fusión Blazeman + HÉROE",
         "owned": true,
-        "sheet_id": "531",
-        "sheet_category": "Cartas Sueltas",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Fusion Monster",
         "humanReadableCardType": "Fusion Effect Monster",
@@ -1253,8 +1254,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/1945387.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/1945387.jpg",
         "prices": {
-          "tcgplayer": "0.23",
-          "cardmarket": "0.14"
+          "tcgplayer": "0.20",
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Nova%20Master"
       },
@@ -1284,8 +1285,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33574806.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33574806.jpg",
         "prices": {
-          "tcgplayer": "0.27",
-          "cardmarket": "0.16"
+          "tcgplayer": "0.30",
+          "cardmarket": "0.22"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Escuridao"
       },
@@ -1315,8 +1316,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/72926163.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/72926163.jpg",
         "prices": {
-          "tcgplayer": "0.31",
-          "cardmarket": "0.21"
+          "tcgplayer": "0.26",
+          "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Neos%20Knight"
       },
@@ -1346,8 +1347,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86282581.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86282581.jpg",
         "prices": {
-          "tcgplayer": "0.20",
-          "cardmarket": "0.08"
+          "tcgplayer": "0.14",
+          "cardmarket": "0.22"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Darkest%20Knight"
       }
@@ -1365,11 +1366,12 @@ var TCG_DECKS_DATA = [
     "stats": {
       "main_total": 40,
       "extra_total": 1,
+      "side_total": 0,
       "monsters": 22,
       "spells": 10,
       "traps": 8,
       "owned_count": 41,
-      "total_cost": 8.32
+      "total_cost": 7.67
     },
     "cards": [
       {
@@ -1398,8 +1400,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/41406613.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/41406613.jpg",
         "prices": {
-          "tcgplayer": "0.52",
-          "cardmarket": "0.29"
+          "tcgplayer": "0.48",
+          "cardmarket": "0.17"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Reign-Beaux%2C%20Overking%20of%20Dark%20World"
       },
@@ -1410,8 +1412,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Monstruo jefe clásico de Dark World",
         "owned": true,
-        "sheet_id": "532",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -1429,8 +1431,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/99458769.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/99458769.jpg",
         "prices": {
-          "tcgplayer": "0.12",
-          "cardmarket": "0.10"
+          "tcgplayer": "0.13",
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Reign-Beaux%2C%20Overlord%20of%20Dark%20World"
       },
@@ -1460,7 +1462,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/34230233.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/34230233.jpg",
         "prices": {
-          "tcgplayer": "0.23",
+          "tcgplayer": "0.19",
           "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Grapha%2C%20Dragon%20Lord%20of%20Dark%20World"
@@ -1472,8 +1474,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Buscadora universal de cualquier carta Dark World",
         "owned": true,
-        "sheet_id": "131",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -1491,8 +1493,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/60228941.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/60228941.jpg",
         "prices": {
-          "tcgplayer": "0.33",
-          "cardmarket": "0.28"
+          "tcgplayer": "0.27",
+          "cardmarket": "0.27"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Snoww%2C%20Unlight%20of%20Dark%20World"
       },
@@ -1522,8 +1524,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/77895328.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/77895328.jpg",
         "prices": {
-          "tcgplayer": "0.29",
-          "cardmarket": "0.50"
+          "tcgplayer": "0.30",
+          "cardmarket": "0.41"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Genta%2C%20Gateman%20of%20Dark%20World"
       },
@@ -1554,7 +1556,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3289027.jpg",
         "prices": {
           "tcgplayer": "0.19",
-          "cardmarket": "0.15"
+          "cardmarket": "0.17"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Parl%2C%20Hermit%20of%20Dark%20World"
       },
@@ -1584,7 +1586,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/34968834.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/34968834.jpg",
         "prices": {
-          "tcgplayer": "0.22",
+          "tcgplayer": "0.17",
           "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lucent%2C%20Netherlord%20of%20Dark%20World"
@@ -1615,8 +1617,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15667446.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15667446.jpg",
         "prices": {
-          "tcgplayer": "0.14",
-          "cardmarket": "0.08"
+          "tcgplayer": "0.13",
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Latinum%2C%20Exarch%20of%20Dark%20World"
       },
@@ -1647,7 +1649,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78004197.jpg",
         "prices": {
           "tcgplayer": "0.14",
-          "cardmarket": "0.06"
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Goldd%2C%20Wu-Lord%20of%20Dark%20World"
       },
@@ -1658,8 +1660,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Invocación especial y descarte al rival",
         "owned": true,
-        "sheet_id": "129",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -1708,7 +1710,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/6214884.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/6214884.jpg",
         "prices": {
-          "tcgplayer": "0.09",
+          "tcgplayer": "0.06",
           "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Brron%2C%20Mad%20King%20of%20Dark%20World"
@@ -1720,8 +1722,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Invocación especial inmediata al descartarse",
         "owned": true,
-        "sheet_id": "7",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -1739,8 +1741,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33731070.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33731070.jpg",
         "prices": {
-          "tcgplayer": "0.16",
-          "cardmarket": "0.10"
+          "tcgplayer": "0.14",
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beiige%2C%20Vanguard%20of%20Dark%20World"
       },
@@ -1751,8 +1753,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Motor de robo constante al ser descartado",
         "owned": true,
-        "sheet_id": "533",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -1770,8 +1772,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/79126789.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/79126789.jpg",
         "prices": {
-          "tcgplayer": "0.36",
-          "cardmarket": "0.31"
+          "tcgplayer": "0.33",
+          "cardmarket": "0.20"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Broww%2C%20Huntsman%20of%20Dark%20World"
       },
@@ -1801,7 +1803,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7623640.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7623640.jpg",
         "prices": {
-          "tcgplayer": "0.22",
+          "tcgplayer": "0.18",
           "cardmarket": "0.16"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ceruli%2C%20Guru%20of%20Dark%20World"
@@ -1833,7 +1835,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/51232472.jpg",
         "prices": {
           "tcgplayer": "0.10",
-          "cardmarket": "0.03"
+          "cardmarket": "0.09"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gren%2C%20Tactician%20of%20Dark%20World"
       },
@@ -1864,7 +1866,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43316238.jpg",
         "prices": {
           "tcgplayer": "0.12",
-          "cardmarket": "0.06"
+          "cardmarket": "0.02"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Danger%21%20Bigfoot%21"
       },
@@ -1894,7 +1896,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90807199.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90807199.jpg",
         "prices": {
-          "tcgplayer": "0.17",
+          "tcgplayer": "0.16",
           "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Danger%21%20Thunderbird%21"
@@ -1925,7 +1927,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/52350806.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/52350806.jpg",
         "prices": {
-          "tcgplayer": "0.35",
+          "tcgplayer": "0.34",
           "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Danger%21%20Mothman%21"
@@ -1956,8 +1958,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/99745551.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/99745551.jpg",
         "prices": {
-          "tcgplayer": "0.17",
-          "cardmarket": "0.07"
+          "tcgplayer": "0.18",
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Danger%21%3F%20Tsuchinoko%3F"
       },
@@ -1988,7 +1990,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/23898021.jpg",
         "prices": {
           "tcgplayer": "0.15",
-          "cardmarket": "0.12"
+          "cardmarket": "0.17"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lilith%2C%20Lady%20of%20Lament"
       },
@@ -2019,7 +2021,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/47217354.jpg",
         "prices": {
           "tcgplayer": "0.10",
-          "cardmarket": "0.07"
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fabled%20Raven"
       },
@@ -2030,8 +2032,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Reorganiza tope del mazo y activa trampas desde GY",
         "owned": true,
-        "sheet_id": "123",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -2049,8 +2051,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/60990740.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/60990740.jpg",
         "prices": {
-          "tcgplayer": "0.10",
-          "cardmarket": "0.05"
+          "tcgplayer": "0.11",
+          "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Absolute%20King%20Back%20Jack"
       },
@@ -2080,7 +2082,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33017655.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33017655.jpg",
         "prices": {
-          "tcgplayer": "0.27",
+          "tcgplayer": "0.25",
           "cardmarket": "0.21"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Gates%20of%20Dark%20World"
@@ -2111,8 +2113,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/30284022.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30284022.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "cardmarket": "0.15"
+          "tcgplayer": "0.18",
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Puppetry"
       },
@@ -2142,7 +2144,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/76672730.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/76672730.jpg",
         "prices": {
-          "tcgplayer": "0.23",
+          "tcgplayer": "0.21",
           "cardmarket": "0.17"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Archives"
@@ -2173,8 +2175,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/74117290.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/74117290.jpg",
         "prices": {
-          "tcgplayer": "0.44",
-          "cardmarket": "0.13"
+          "tcgplayer": "0.31",
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Dealings"
       },
@@ -2205,7 +2207,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/85325774.jpg",
         "prices": {
           "tcgplayer": "0.07",
-          "cardmarket": "0.02"
+          "cardmarket": "0.03"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Charge%20Into%20a%20Dark%20World"
       },
@@ -2266,8 +2268,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/93554166.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/93554166.jpg",
         "prices": {
-          "tcgplayer": "0.09",
-          "cardmarket": "0.09"
+          "tcgplayer": "0.12",
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Lightning"
       },
@@ -2297,7 +2299,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/16435215.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16435215.jpg",
         "prices": {
-          "tcgplayer": "0.20",
+          "tcgplayer": "0.17",
           "cardmarket": "0.02"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragged%20Down%20into%20the%20Grave"
@@ -2328,8 +2330,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/72892473.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/72892473.jpg",
         "prices": {
-          "tcgplayer": "0.29",
-          "cardmarket": "0.09"
+          "tcgplayer": "0.25",
+          "cardmarket": "0.04"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Card%20Destruction"
       },
@@ -2340,8 +2342,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Fusión rápida de Dark World",
         "owned": true,
-        "sheet_id": "534",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Spell Card",
         "humanReadableCardType": "Quick-Play Spell",
@@ -2359,8 +2361,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65956182.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65956182.jpg",
         "prices": {
-          "tcgplayer": "0.25",
-          "cardmarket": "0.35"
+          "tcgplayer": "0.19",
+          "cardmarket": "0.09"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Accession"
       },
@@ -2390,8 +2392,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3167439.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3167439.jpg",
         "prices": {
-          "tcgplayer": "0.20",
-          "cardmarket": "0.14"
+          "tcgplayer": "0.21",
+          "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Punishment"
       },
@@ -2421,8 +2423,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29826127.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29826127.jpg",
         "prices": {
-          "tcgplayer": "0.08",
-          "cardmarket": "0.03"
+          "tcgplayer": "0.09",
+          "cardmarket": "0.02"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Forces%20of%20Darkness"
       },
@@ -2433,8 +2435,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Convierte efecto rival en un descarte para ti",
         "owned": true,
-        "sheet_id": "535",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Trap Card",
         "humanReadableCardType": "Continuous Trap",
@@ -2452,7 +2454,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10131855.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10131855.jpg",
         "prices": {
-          "tcgplayer": "0.14",
+          "tcgplayer": "0.11",
           "cardmarket": "0.03"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Brainwashing"
@@ -2464,8 +2466,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Destierra carta de cementerio rival y descarta demonio",
         "owned": true,
-        "sheet_id": "536",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Trap Card",
         "humanReadableCardType": "Continuous Trap",
@@ -2483,7 +2485,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/41930553.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/41930553.jpg",
         "prices": {
-          "tcgplayer": "0.11",
+          "tcgplayer": "0.10",
           "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Smog"
@@ -2514,8 +2516,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15800838.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15800838.jpg",
         "prices": {
-          "tcgplayer": "0.30",
-          "cardmarket": "0.17"
+          "tcgplayer": "0.31",
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mind%20Crush"
       },
@@ -2526,8 +2528,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Destruye monstruos de 1500- ATK del rival",
         "owned": true,
-        "sheet_id": "537",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
@@ -2546,7 +2548,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/35027493.jpg",
         "prices": {
           "tcgplayer": "0.19",
-          "cardmarket": "0.04"
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Deck%20Devastation%20Virus"
       },
@@ -2557,8 +2559,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Destierra cualquier carta boca arriba del campo",
         "owned": true,
-        "sheet_id": "538",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
@@ -2576,7 +2578,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/38761908.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/38761908.jpg",
         "prices": {
-          "tcgplayer": "0.18",
+          "tcgplayer": "0.23",
           "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Paleozoic%20Dinomischus"
@@ -2588,8 +2590,8 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (SD Dark World) — Anula efectos de monstruos boca arriba en el campo",
         "owned": true,
-        "sheet_id": "539",
-        "sheet_category": "Decks y Cajas (SD Dark World)",
+        "sheet_id": "",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Trap Card",
         "humanReadableCardType": "Continuous Trap",
@@ -2607,8 +2609,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/82732705.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82732705.jpg",
         "prices": {
-          "tcgplayer": "0.27",
-          "cardmarket": "0.15"
+          "tcgplayer": "0.23",
+          "cardmarket": "0.12"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Skill%20Drain"
       },
@@ -2638,8 +2640,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/39552584.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/39552584.jpg",
         "prices": {
-          "tcgplayer": "0.32",
-          "cardmarket": "0.42"
+          "tcgplayer": "0.25",
+          "cardmarket": "0.44"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Grapha%2C%20Dragon%20Overlord%20of%20Dark%20World"
       }
@@ -2649,30 +2651,31 @@ var TCG_DECKS_DATA = [
     "id": "lightsworn_edison_2010",
     "name": "Mazo LIGHTSWORN (Formato EDISON)",
     "short_name": "Lightsworn Edison",
-    "subtitle": "Mazo Lightsworn Edison Corregido (40 Main Deck + 2 Extra Deck): 100% legal en Edison y verificado en inventario",
+    "subtitle": "Mazo Lightsworn Edison Competitivo (40 Main Deck + 4 Extra Deck + 7 Side Deck): 100% legal en Edison y verificado en inventario",
     "format": "Edison (Abril 2010)",
     "tag": "Lightsworn / Edison Retro",
     "tag_color": "amber",
-    "description": "Mazo Lightsworn optimizado y 100% legal para el formato Edison 2010 (Abril 2010). Sin conflictos con HÉROE y Dark World. Molienda turbo, control de campo con Judgment Dragon, Honest y Jinzo, y acceso en el Extra Deck a Stardust Dragon y Brionac, Dragon of the Ice Barrier.",
+    "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck de 7 cartas.",
     "stats": {
       "main_total": 40,
-      "extra_total": 2,
-      "monsters": 22,
-      "spells": 10,
-      "traps": 8,
-      "owned_count": 42,
-      "total_cost": 16.81
+      "extra_total": 4,
+      "side_total": 7,
+      "monsters": 23,
+      "spells": 11,
+      "traps": 6,
+      "owned_count": 51,
+      "total_cost": 27.04
     },
     "cards": [
       {
         "name": "Judgment Dragon",
         "original_name": "Judgment Dragon",
         "section": "monsters",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Jefe supremo de 3000 ATK (Semi-Limitada a 2)",
+        "count": 2,
+        "note": "Decks y Cajas + Adquisición — Jefe supremo de 3000 ATK (Semi-Limitada a 2)",
         "owned": true,
-        "sheet_id": "84",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "542",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -2691,81 +2694,112 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/57774843.jpg",
         "prices": {
           "tcgplayer": "0.47",
-          "cardmarket": "0.48"
+          "cardmarket": "0.45"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Judgment%20Dragon"
       },
       {
-        "name": "Celestia, Lightsworn Angel",
-        "original_name": "Celestia, Lightsworn Angel",
+        "name": "Lyla, Lightsworn Sorceress",
+        "original_name": "Lyla, Lightsworn Sorceress",
         "section": "monsters",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Tributo Lightsworn que destruye 2 cartas",
+        "count": 3,
+        "note": "Decks y Cajas + Adquisición — Destructora de Mágicas/Trampas y molienda (3 copias)",
         "owned": true,
-        "sheet_id": "19",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "543",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
-        "desc": "When you Tribute Summon this card by Tributing a \"Lightsworn\" monster: You can send the top 4 cards of your Deck to the GY, then target up to 2 cards your opponent controls; destroy those targets.",
-        "race": "Fairy",
+        "desc": "You can target 1 Spell/Trap your opponent controls; this card's battle position cannot be changed until the end of your next turn, also change this card you control from face-up Attack Position to face-up Defense Position, and if you do, destroy that target. Once per turn, during your End Phase: Send the top 3 cards of your Deck to the GY.",
+        "race": "Spellcaster",
         "archetype": "Lightsworn",
-        "atk": 2300,
+        "atk": 1700,
         "def": 200,
-        "level": 5,
+        "level": 4,
         "attribute": "LIGHT",
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/94381039.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/94381039.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94381039.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/22624373.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/22624373.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/22624373.jpg",
         "prices": {
-          "tcgplayer": "0.34",
-          "cardmarket": "0.19"
+          "tcgplayer": "0.30",
+          "cardmarket": "0.21"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Celestia%2C%20Lightsworn%20Angel"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lyla%2C%20Lightsworn%20Sorceress"
       },
       {
-        "name": "Gragonith, Lightsworn Dragon",
-        "original_name": "Gragonith, Lightsworn Dragon",
+        "name": "Ryko, Lightsworn Hunter",
+        "original_name": "Ryko, Lightsworn Hunter",
         "section": "monsters",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Daño de penetración y ATK por Lightsworn en GY",
+        "count": 3,
+        "note": "Decks y Cajas + Adquisición — Destrucción Flip y molienda (3 copias)",
         "owned": true,
-        "sheet_id": "70",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "544",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Colección Física",
+        "type": "Flip Effect Monster",
+        "humanReadableCardType": "Flip Effect Monster",
+        "frameType": "effect",
+        "desc": "FLIP: Apply these effects (simultaneously).\r\n● You can destroy 1 card on the field.\r\n● Send the top 3 cards of your Deck to the GY.",
+        "race": "Beast",
+        "archetype": "Lightsworn",
+        "atk": 200,
+        "def": 100,
+        "level": 2,
+        "attribute": "LIGHT",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/21502796.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/21502796.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/21502796.jpg",
+        "prices": {
+          "tcgplayer": "0.23",
+          "cardmarket": "0.20"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ryko%2C%20Lightsworn%20Hunter"
+      },
+      {
+        "name": "Honest",
+        "original_name": "Honest",
+        "section": "monsters",
+        "count": 2,
+        "note": "Decks y Cajas + Adquisición — Handtrap de combate para monstruos LUZ (Semi-Limitada a 2)",
+        "owned": true,
+        "sheet_id": "541",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
-        "desc": "This card gains 300 ATK and DEF for each \"Lightsworn\" monster with a different name in your Graveyard. If this card attacks a Defense Position monster, inflict piercing battle damage to your opponent. During each of your End Phases: Send the top 3 cards of your Deck to the Graveyard.",
-        "race": "Dragon",
-        "archetype": "Lightsworn",
-        "atk": 2000,
-        "def": 1600,
-        "level": 6,
+        "desc": "During your Main Phase: You can return this face-up card from the field to the hand. During the Damage Step, when a LIGHT monster you control battles (Quick Effect): You can send this card from your hand to the GY; that monster gains ATK equal to the ATK of the opponent's monster it is battling, until the end of this turn.",
+        "race": "Fairy",
+        "archetype": "",
+        "atk": 1100,
+        "def": 1900,
+        "level": 4,
         "attribute": "LIGHT",
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/21785144.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/21785144.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/21785144.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/37742478.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/37742478.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/37742478.jpg",
         "prices": {
-          "tcgplayer": "0.13",
-          "cardmarket": "0.09"
+          "tcgplayer": "0.12",
+          "cardmarket": "0.12"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gragonith%2C%20Lightsworn%20Dragon"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Honest"
       },
       {
         "name": "Lumina, Lightsworn Summoner",
         "original_name": "Lumina, Lightsworn Summoner",
         "section": "monsters",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Resucitadora de Lightsworn (Limitada a 1 en Edison)",
+        "note": "Decks y Cajas — Resucitadora de Lightsworn (Limitada a 1 en Edison)",
         "owned": true,
-        "sheet_id": "513",
-        "sheet_category": "Decks y Cajas (SD Realm of Light)",
+        "sheet_id": "524",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -2789,104 +2823,42 @@ var TCG_DECKS_DATA = [
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lumina%2C%20Lightsworn%20Summoner"
       },
       {
-        "name": "Lyla, Lightsworn Sorceress",
-        "original_name": "Lyla, Lightsworn Sorceress",
+        "name": "Celestia, Lightsworn Angel",
+        "original_name": "Celestia, Lightsworn Angel",
         "section": "monsters",
-        "count": 2,
-        "note": "Decks y Cajas (SD Realm of Light) — Destructora de Mágicas/Trampas y molienda (2 copias)",
+        "count": 1,
+        "note": "Decks y Cajas — Tributo Lightsworn que destruye 2 cartas",
         "owned": true,
-        "sheet_id": "514",
-        "sheet_category": "Decks y Cajas (SD Realm of Light)",
+        "sheet_id": "19",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
-        "desc": "You can target 1 Spell/Trap your opponent controls; this card's battle position cannot be changed until the end of your next turn, also change this card you control from face-up Attack Position to face-up Defense Position, and if you do, destroy that target. Once per turn, during your End Phase: Send the top 3 cards of your Deck to the GY.",
-        "race": "Spellcaster",
+        "desc": "When you Tribute Summon this card by Tributing a \"Lightsworn\" monster: You can send the top 4 cards of your Deck to the GY, then target up to 2 cards your opponent controls; destroy those targets.",
+        "race": "Fairy",
         "archetype": "Lightsworn",
-        "atk": 1700,
+        "atk": 2300,
         "def": 200,
-        "level": 4,
+        "level": 5,
         "attribute": "LIGHT",
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/22624373.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/22624373.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/22624373.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/94381039.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/94381039.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94381039.jpg",
         "prices": {
-          "tcgplayer": "0.30",
-          "cardmarket": "0.35"
+          "tcgplayer": "0.34",
+          "cardmarket": "0.23"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lyla%2C%20Lightsworn%20Sorceress"
-      },
-      {
-        "name": "Ryko, Lightsworn Hunter",
-        "original_name": "Ryko, Lightsworn Hunter",
-        "section": "monsters",
-        "count": 2,
-        "note": "Decks y Cajas (SD Realm of Light) — Destrucción Flip y molienda (2 copias)",
-        "owned": true,
-        "sheet_id": "515",
-        "sheet_category": "Decks y Cajas (SD Realm of Light)",
-        "box_location": "Colección Física",
-        "type": "Flip Effect Monster",
-        "humanReadableCardType": "Flip Effect Monster",
-        "frameType": "effect",
-        "desc": "FLIP: Apply these effects (simultaneously).\r\n● You can destroy 1 card on the field.\r\n● Send the top 3 cards of your Deck to the GY.",
-        "race": "Beast",
-        "archetype": "Lightsworn",
-        "atk": 200,
-        "def": 100,
-        "level": 2,
-        "attribute": "LIGHT",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/21502796.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/21502796.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/21502796.jpg",
-        "prices": {
-          "tcgplayer": "0.23",
-          "cardmarket": "0.14"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ryko%2C%20Lightsworn%20Hunter"
-      },
-      {
-        "name": "Jain, Lightsworn Paladin",
-        "original_name": "Jain, Lightsworn Paladin",
-        "section": "monsters",
-        "count": 2,
-        "note": "Decks y Cajas (SD Realm of Light) — Atacante de 2100 ATK y molienda (2 copias)",
-        "owned": true,
-        "sheet_id": "214",
-        "sheet_category": "Carta Suelta",
-        "box_location": "Colección Física",
-        "type": "Effect Monster",
-        "humanReadableCardType": "Effect Monster",
-        "frameType": "effect",
-        "desc": "If this card attacks an opponent's monster, it gains 300 ATK during the Damage Step only. Once per turn, during your End Phase: Send the top 2 cards of your Deck to the Graveyard.",
-        "race": "Warrior",
-        "archetype": "Lightsworn",
-        "atk": 1800,
-        "def": 1200,
-        "level": 4,
-        "attribute": "LIGHT",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/96235275.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/96235275.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96235275.jpg",
-        "prices": {
-          "tcgplayer": "0.01",
-          "cardmarket": "0.14"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jain%2C%20Lightsworn%20Paladin"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Celestia%2C%20Lightsworn%20Angel"
       },
       {
         "name": "Wulf, Lightsworn Beast",
         "original_name": "Wulf, Lightsworn Beast",
         "section": "monsters",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Invocación especial inmediata al cementerio",
+        "note": "Decks y Cajas — Invocación especial inmediata al cementerio",
         "owned": true,
         "sheet_id": "154",
         "sheet_category": "Decks y Cajas",
@@ -2907,48 +2879,17 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/58996430.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58996430.jpg",
         "prices": {
-          "tcgplayer": "1.11",
-          "cardmarket": "1.48"
+          "tcgplayer": "1.14",
+          "cardmarket": "1.56"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wulf%2C%20Lightsworn%20Beast"
-      },
-      {
-        "name": "Garoth, Lightsworn Warrior",
-        "original_name": "Garoth, Lightsworn Warrior",
-        "section": "monsters",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Robo y aceleración de molienda",
-        "owned": true,
-        "sheet_id": "62",
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Colección Física",
-        "type": "Effect Monster",
-        "humanReadableCardType": "Effect Monster",
-        "frameType": "effect",
-        "desc": "Each time a card(s) is sent from your Deck to the GY by the effect of a \"Lightsworn\" monster you control, except \"Garoth, Lightsworn Warrior\": Send the top 2 cards of your Deck to the GY, then draw 1 card for each \"Lightsworn\" monster sent to the GY by this effect.",
-        "race": "Warrior",
-        "archetype": "Lightsworn",
-        "atk": 1850,
-        "def": 1300,
-        "level": 4,
-        "attribute": "LIGHT",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/59019082.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/59019082.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/59019082.jpg",
-        "prices": {
-          "tcgplayer": "0.13",
-          "cardmarket": "0.10"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Garoth%2C%20Lightsworn%20Warrior"
       },
       {
         "name": "Ehren, Lightsworn Monk",
         "original_name": "Ehren, Lightsworn Monk",
         "section": "monsters",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Devuelve monstruos en defensa al mazo sin activar Flip",
+        "note": "Decks y Cajas — Devuelve monstruos en defensa al mazo sin activar Flip",
         "owned": true,
         "sheet_id": "48",
         "sheet_category": "Decks y Cajas",
@@ -2969,20 +2910,82 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44178886.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44178886.jpg",
         "prices": {
-          "tcgplayer": "0.62",
-          "cardmarket": "0.34"
+          "tcgplayer": "0.59",
+          "cardmarket": "0.31"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ehren%2C%20Lightsworn%20Monk"
+      },
+      {
+        "name": "Jain, Lightsworn Paladin",
+        "original_name": "Jain, Lightsworn Paladin",
+        "section": "monsters",
+        "count": 1,
+        "note": "Decks y Cajas — Atacante de 2100 ATK y molienda",
+        "owned": true,
+        "sheet_id": "522",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Colección Física",
+        "type": "Effect Monster",
+        "humanReadableCardType": "Effect Monster",
+        "frameType": "effect",
+        "desc": "If this card attacks an opponent's monster, it gains 300 ATK during the Damage Step only. Once per turn, during your End Phase: Send the top 2 cards of your Deck to the Graveyard.",
+        "race": "Warrior",
+        "archetype": "Lightsworn",
+        "atk": 1800,
+        "def": 1200,
+        "level": 4,
+        "attribute": "LIGHT",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/96235275.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/96235275.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96235275.jpg",
+        "prices": {
+          "tcgplayer": "0.01",
+          "cardmarket": "0.09"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jain%2C%20Lightsworn%20Paladin"
+      },
+      {
+        "name": "Garoth, Lightsworn Warrior",
+        "original_name": "Garoth, Lightsworn Warrior",
+        "section": "monsters",
+        "count": 1,
+        "note": "Decks y Cajas — Robo y aceleración de molienda",
+        "owned": true,
+        "sheet_id": "62",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Colección Física",
+        "type": "Effect Monster",
+        "humanReadableCardType": "Effect Monster",
+        "frameType": "effect",
+        "desc": "Each time a card(s) is sent from your Deck to the GY by the effect of a \"Lightsworn\" monster you control, except \"Garoth, Lightsworn Warrior\": Send the top 2 cards of your Deck to the GY, then draw 1 card for each \"Lightsworn\" monster sent to the GY by this effect.",
+        "race": "Warrior",
+        "archetype": "Lightsworn",
+        "atk": 1850,
+        "def": 1300,
+        "level": 4,
+        "attribute": "LIGHT",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/59019082.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/59019082.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/59019082.jpg",
+        "prices": {
+          "tcgplayer": "0.11",
+          "cardmarket": "0.05"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Garoth%2C%20Lightsworn%20Warrior"
       },
       {
         "name": "Aurkus, Lightsworn Druid",
         "original_name": "Aurkus, Lightsworn Druid",
         "section": "monsters",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Protege a los Lightsworn contra efectos que seleccionan",
+        "note": "Decks y Cajas — Protege a los Lightsworn contra efectos que seleccionan",
         "owned": true,
-        "sheet_id": "516",
-        "sheet_category": "Decks y Cajas (SD Realm of Light)",
+        "sheet_id": "526",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -3000,8 +3003,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7183277.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7183277.jpg",
         "prices": {
-          "tcgplayer": "0.65",
-          "cardmarket": "0.30"
+          "tcgplayer": "0.63",
+          "cardmarket": "0.52"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Aurkus%2C%20Lightsworn%20Druid"
       },
@@ -3010,10 +3013,10 @@ var TCG_DECKS_DATA = [
         "original_name": "Shire, Lightsworn Spirit",
         "section": "monsters",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Gana 300 ATK por cada Lightsworn con nombre diferente en GY",
+        "note": "Decks y Cajas — Gana 300 ATK por cada Lightsworn diferente en GY",
         "owned": true,
-        "sheet_id": "517",
-        "sheet_category": "Decks y Cajas (SD Realm of Light)",
+        "sheet_id": "527",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -3031,51 +3034,51 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2420921.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2420921.jpg",
         "prices": {
-          "tcgplayer": "0.30",
-          "cardmarket": "0.20"
+          "tcgplayer": "0.33",
+          "cardmarket": "0.23"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shire%2C%20Lightsworn%20Spirit"
       },
       {
-        "name": "Honest",
-        "original_name": "Honest",
+        "name": "Card Trooper",
+        "original_name": "Card Trooper",
         "section": "monsters",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Handtrap de combate para monstruos LUZ (Semi-Limitada a 2)",
+        "note": "Set de Principiante 2 Jugadores — Muele hasta 3 cartas y roba al destruirse (Limitada a 1 en Edison)",
         "owned": true,
-        "sheet_id": "81",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "359",
+        "sheet_category": "Set de Principiante 2 Jugadores",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
-        "desc": "During your Main Phase: You can return this face-up card from the field to the hand. During the Damage Step, when a LIGHT monster you control battles (Quick Effect): You can send this card from your hand to the GY; that monster gains ATK equal to the ATK of the opponent's monster it is battling, until the end of this turn.",
-        "race": "Fairy",
+        "desc": "Once per turn: You can choose a number from 1 to 3, then send that many cards from the top of your Deck to the GY; this card gains 500 ATK for each card sent to the GY this way, until the end of this turn. If this card you control is destroyed and sent to your GY: Draw 1 card.",
+        "race": "Machine",
         "archetype": "",
-        "atk": 1100,
-        "def": 1900,
-        "level": 4,
-        "attribute": "LIGHT",
+        "atk": 400,
+        "def": 400,
+        "level": 3,
+        "attribute": "EARTH",
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/37742478.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/37742478.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/37742478.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/85087012.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/85087012.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/85087012.jpg",
         "prices": {
-          "tcgplayer": "0.12",
-          "cardmarket": "0.16"
+          "tcgplayer": "0.09",
+          "cardmarket": "0.06"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Honest"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Card%20Trooper"
       },
       {
         "name": "Necro Gardna",
         "original_name": "Necro Gardna",
         "section": "monsters",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Anula un ataque desde el cementerio (Limitada a 1 en Edison)",
+        "note": "Decks y Cajas — Anula un ataque desde el cementerio (Limitada a 1 en Edison)",
         "owned": true,
-        "sheet_id": "425",
-        "sheet_category": "Midterm Paradox",
+        "sheet_id": "532",
+        "sheet_category": "Decks y Cajas",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -3093,175 +3096,113 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/4906301.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/4906301.jpg",
         "prices": {
-          "tcgplayer": "0.35",
-          "cardmarket": "0.36"
+          "tcgplayer": "0.43",
+          "cardmarket": "0.34"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Necro%20Gardna"
       },
       {
-        "name": "Cyber Dragon",
-        "original_name": "Cyber Dragon",
-        "section": "monsters",
-        "count": 2,
-        "note": "Set de Principiante 2 Jugadores — Atacante de 2100 ATK e invocación gratis (Semi-Limitada a 2)",
-        "owned": true,
-        "sheet_id": "389",
-        "sheet_category": "Set de Principiante 2 Jugadores",
-        "box_location": "Colección Física",
-        "type": "Effect Monster",
-        "humanReadableCardType": "Effect Monster",
-        "frameType": "effect",
-        "desc": "If only your opponent controls a monster, you can Special Summon this card (from your hand).",
-        "race": "Machine",
-        "archetype": "Cyber Dragon",
-        "atk": 2100,
-        "def": 1600,
-        "level": 5,
-        "attribute": "LIGHT",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/70095154.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70095154.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70095154.jpg",
-        "prices": {
-          "tcgplayer": "0.20",
-          "cardmarket": "0.02"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cyber%20Dragon"
-      },
-      {
-        "name": "D.D. Crow",
-        "original_name": "D.D. Crow",
+        "name": "Tragoedia",
+        "original_name": "Tragoedia",
         "section": "monsters",
         "count": 1,
-        "note": "Set de Principiante 2 Jugadores — Handtrap que destierra carta clave del cementerio rival",
+        "note": "Adquisición Nueva — Handtrap defensiva que escala ATK y controla monstruos (Limitada a 1 en Edison)",
         "owned": true,
-        "sheet_id": "346",
-        "sheet_category": "Set de Principiante 2 Jugadores",
+        "sheet_id": "552",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
-        "desc": "(Quick Effect): You can discard this card to the GY, then target 1 card in your opponent's GY; banish that target.",
-        "race": "Winged Beast",
-        "archetype": "D.D.",
-        "atk": 100,
-        "def": 100,
-        "level": 1,
+        "desc": "When you take battle damage: You can Special Summon this card from your hand. Gains 600 ATK/DEF for each card in your hand. Once per turn: You can send 1 monster from your hand to the GY, then target 1 face-up monster your opponent controls with the same Level the sent monster had in the hand; take control of that face-up monster. Once per turn: You can target 1 monster in your GY; this card's Level becomes the same as that target's, until the end of this turn.",
+        "race": "Fiend",
+        "archetype": "",
+        "atk": -1,
+        "def": -1,
+        "level": 10,
         "attribute": "DARK",
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/24508238.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24508238.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24508238.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/98777036.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98777036.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98777036.jpg",
         "prices": {
-          "tcgplayer": "0.41",
-          "cardmarket": "0.02"
+          "tcgplayer": "0.21",
+          "cardmarket": "0.14"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=D.D.%20Crow"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tragoedia"
       },
       {
-        "name": "Jinzo",
-        "original_name": "Jinzo",
+        "name": "Super-Nimble Mega Hamster",
+        "original_name": "Super-Nimble Mega Hamster",
         "section": "monsters",
         "count": 1,
-        "note": "Decks y Cajas — Anula y previene todas las cartas de trampa",
+        "note": "Adquisición Nueva — Efecto Flip: invoca a Ryko boca abajo desde el mazo",
         "owned": true,
-        "sheet_id": "83",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "553",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
-        "type": "Effect Monster",
-        "humanReadableCardType": "Effect Monster",
+        "type": "Flip Effect Monster",
+        "humanReadableCardType": "Flip Effect Monster",
         "frameType": "effect",
-        "desc": "Trap Cards, and their effects on the field, cannot be activated. Negate all Trap effects on the field.",
-        "race": "Machine",
-        "archetype": "Jinzo",
-        "atk": 2400,
-        "def": 1500,
-        "level": 6,
+        "desc": "FLIP: You can Special Summon 1 Level 3 or lower Beast-Type monster from your Deck in face-down Defense Position.",
+        "race": "Beast",
+        "archetype": "Nimble",
+        "atk": 1100,
+        "def": 1800,
+        "level": 4,
+        "attribute": "EARTH",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/5220687.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/5220687.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/5220687.jpg",
+        "prices": {
+          "tcgplayer": "0.21",
+          "cardmarket": "0.23"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super-Nimble%20Mega%20Hamster"
+      },
+      {
+        "name": "Plaguespreader Zombie",
+        "original_name": "Plaguespreader Zombie",
+        "section": "monsters",
+        "count": 1,
+        "note": "Adquisición Nueva — Cantante Nv. 2 que revive desde el GY para Sincronías (Limitada a 1 en Edison)",
+        "owned": true,
+        "sheet_id": "548",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Colección Física",
+        "type": "Tuner Monster",
+        "humanReadableCardType": "Tuner Effect Monster",
+        "frameType": "effect",
+        "desc": "If this card is in your GY: You can place 1 card from your hand on the top of the Deck; Special Summon this card, but banish it when it leaves the field.",
+        "race": "Zombie",
+        "archetype": "",
+        "atk": 400,
+        "def": 200,
+        "level": 2,
         "attribute": "DARK",
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/77585513.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/77585513.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/77585513.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/33420078.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33420078.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33420078.jpg",
         "prices": {
-          "tcgplayer": "0.26",
-          "cardmarket": "0.21"
+          "tcgplayer": "2.94",
+          "cardmarket": "1.32"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jinzo"
-      },
-      {
-        "name": "Mobius the Frost Monarch",
-        "original_name": "Mobius the Frost Monarch",
-        "section": "monsters",
-        "count": 1,
-        "note": "Set de Principiante 2 Jugadores — Al ser invocado por tributo destruye hasta 2 Mágicas/Trampas",
-        "owned": true,
-        "sheet_id": "358",
-        "sheet_category": "Set de Principiante 2 Jugadores",
-        "box_location": "Colección Física",
-        "type": "Effect Monster",
-        "humanReadableCardType": "Effect Monster",
-        "frameType": "effect",
-        "desc": "When this card is Tribute Summoned: You can target up to 2 Spell/Trap Cards on the field; destroy those targets.",
-        "race": "Aqua",
-        "archetype": "Monarch",
-        "atk": 2400,
-        "def": 1000,
-        "level": 6,
-        "attribute": "WATER",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/4929256.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/4929256.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/4929256.jpg",
-        "prices": {
-          "tcgplayer": "0.35",
-          "cardmarket": "0.36"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mobius%20the%20Frost%20Monarch"
-      },
-      {
-        "name": "Charge of the Light Brigade",
-        "original_name": "Charge of the Light Brigade",
-        "section": "spells",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Muele 3 cartas y busca cualquier Lightsworn nivel 4- (Limitada a 1 en Edison)",
-        "owned": true,
-        "sheet_id": "22",
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Colección Física",
-        "type": "Spell Card",
-        "humanReadableCardType": "Normal Spell",
-        "frameType": "spell",
-        "desc": "Send the top 3 cards of your Deck to the Graveyard; add 1 Level 4 or lower \"Lightsworn\" monster from your Deck to your hand.",
-        "race": "Normal",
-        "archetype": "Lightsworn",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/94886282.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/94886282.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94886282.jpg",
-        "prices": {
-          "tcgplayer": "0.16",
-          "cardmarket": "0.18"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Charge%20of%20the%20Light%20Brigade"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Plaguespreader%20Zombie"
       },
       {
         "name": "Solar Recharge",
         "original_name": "Solar Recharge",
         "section": "spells",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Descarta 1 Lightsworn, roba 2 y muele 2",
+        "count": 3,
+        "note": "Decks y Cajas + Adquisición — Descarta 1 Lightsworn, roba 2 y muele 2 (3 copias)",
         "owned": true,
-        "sheet_id": "132",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "546",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
@@ -3279,17 +3220,48 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/691925.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/691925.jpg",
         "prices": {
-          "tcgplayer": "2.25",
-          "cardmarket": "1.31"
+          "tcgplayer": "2.14",
+          "cardmarket": "1.61"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solar%20Recharge"
+      },
+      {
+        "name": "Gold Sarcophagus",
+        "original_name": "Gold Sarcophagus",
+        "section": "spells",
+        "count": 2,
+        "note": "Adquisición Nueva — Busca a Judgment Dragon o cartas clave en 2 turnos (Semi-Limitada a 2)",
+        "owned": true,
+        "sheet_id": "550",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Colección Física",
+        "type": "Spell Card",
+        "humanReadableCardType": "Normal Spell",
+        "frameType": "spell",
+        "desc": "Banish 1 card from your Deck, face-up. During your second Standby Phase after this card's activation, add that card to the hand.",
+        "race": "Normal",
+        "archetype": "",
+        "atk": null,
+        "def": null,
+        "level": null,
+        "attribute": null,
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/75500286.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/75500286.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/75500286.jpg",
+        "prices": {
+          "tcgplayer": "0.15",
+          "cardmarket": "0.04"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gold%20Sarcophagus"
       },
       {
         "name": "Monster Reincarnation",
         "original_name": "Monster Reincarnation",
         "section": "spells",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Descarta 1 carta y recupera cualquier monstruo del cementerio",
+        "count": 2,
+        "note": "Decks y Cajas — Descarta 1 carta y recupera a Judgment Dragon u Honest del GY (2 copias)",
         "owned": true,
         "sheet_id": "494",
         "sheet_category": "Midterm Paradox",
@@ -3311,16 +3283,47 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/74848038.jpg",
         "prices": {
           "tcgplayer": "0.13",
-          "cardmarket": "0.10"
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Monster%20Reincarnation"
+      },
+      {
+        "name": "Charge of the Light Brigade",
+        "original_name": "Charge of the Light Brigade",
+        "section": "spells",
+        "count": 1,
+        "note": "Decks y Cajas — Muele 3 cartas y busca cualquier Lightsworn Nv. 4- (Limitada a 1 en Edison)",
+        "owned": true,
+        "sheet_id": "22",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Colección Física",
+        "type": "Spell Card",
+        "humanReadableCardType": "Normal Spell",
+        "frameType": "spell",
+        "desc": "Send the top 3 cards of your Deck to the Graveyard; add 1 Level 4 or lower \"Lightsworn\" monster from your Deck to your hand.",
+        "race": "Normal",
+        "archetype": "Lightsworn",
+        "atk": null,
+        "def": null,
+        "level": null,
+        "attribute": null,
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/94886282.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/94886282.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94886282.jpg",
+        "prices": {
+          "tcgplayer": "0.16",
+          "cardmarket": "0.13"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Charge%20of%20the%20Light%20Brigade"
       },
       {
         "name": "Foolish Burial",
         "original_name": "Foolish Burial",
         "section": "spells",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Envía a Wulf o Necro Gardna directo al GY (Limitada a 1 en Edison)",
+        "note": "Decks y Cajas — Envía a Wulf, Plaguespreader o Necro Gardna directo al GY (Limitada a 1 en Edison)",
         "owned": true,
         "sheet_id": "59",
         "sheet_category": "Decks y Cajas",
@@ -3341,56 +3344,25 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81439173.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81439173.jpg",
         "prices": {
-          "tcgplayer": "0.12",
-          "cardmarket": "0.07"
+          "tcgplayer": "0.16",
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Foolish%20Burial"
       },
       {
-        "name": "Realm of Light",
-        "original_name": "Realm of Light",
+        "name": "Reinforcement of the Army",
+        "original_name": "Reinforcement of the Army",
         "section": "spells",
         "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Magia de campo: acumula contadores de brillo y otorga ATK masivo",
+        "note": "Adquisición Nueva — Busca a Ehren, Jain o Garoth desde el mazo (Limitada a 1 en Edison)",
         "owned": true,
-        "sheet_id": "520",
-        "sheet_category": "Decks y Cajas (SD Realm of Light)",
-        "box_location": "Colección Física",
-        "type": "Spell Card",
-        "humanReadableCardType": "Field Spell",
-        "frameType": "spell",
-        "desc": "Each time a card(s) is sent from your Deck to the Graveyard, place 1 Shine Counter on this card. All \"Lightsworn\" monsters gain 100 ATK for each Shine Counter on this card. If this card would be destroyed by a card effect, remove 2 Shine Counters from this card instead.",
-        "race": "Field",
-        "archetype": "Lightsworn",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/36099620.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/36099620.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/36099620.jpg",
-        "prices": {
-          "tcgplayer": "0.14",
-          "cardmarket": "0.07"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Realm%20of%20Light"
-      },
-      {
-        "name": "Heavy Storm",
-        "original_name": "Heavy Storm",
-        "section": "spells",
-        "count": 1,
-        "note": "Midterm Paradox — Destruye todas las Mágicas y Trampas del campo (Limitada a 1 en Edison)",
-        "owned": true,
-        "sheet_id": "497",
-        "sheet_category": "Midterm Paradox",
+        "sheet_id": "551",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
         "frameType": "spell",
-        "desc": "Destroy all Spell and Trap Cards on the field.",
+        "desc": "Add 1 Level 4 or lower Warrior monster from your Deck to your hand.",
         "race": "Normal",
         "archetype": "",
         "atk": null,
@@ -3399,21 +3371,21 @@ var TCG_DECKS_DATA = [
         "attribute": null,
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/19613556.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/19613556.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/19613556.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/32807846.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/32807846.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/32807846.jpg",
         "prices": {
-          "tcgplayer": "1.86",
-          "cardmarket": "0.10"
+          "tcgplayer": "0.16",
+          "cardmarket": "0.08"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Heavy%20Storm"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Reinforcement%20of%20the%20Army"
       },
       {
         "name": "Mystical Space Typhoon",
         "original_name": "Mystical Space Typhoon",
         "section": "spells",
         "count": 1,
-        "note": "Decks y Cajas / Set Principiante — Destruye una magia o trampa boca arriba o boca abajo (Limitada a 1 en Edison)",
+        "note": "Decks y Cajas / Set Principiante — Destruye una magia o trampa (Limitada a 1)",
         "owned": true,
         "sheet_id": "498",
         "sheet_category": "Midterm Paradox",
@@ -3435,112 +3407,19 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/5318639.jpg",
         "prices": {
           "tcgplayer": "0.24",
-          "cardmarket": "0.09"
+          "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mystical%20Space%20Typhoon"
-      },
-      {
-        "name": "Book of Moon",
-        "original_name": "Book of Moon",
-        "section": "spells",
-        "count": 1,
-        "note": "Set de Principiante 2 Jugadores — Voltea un monstruo boca abajo para cortar ataques o efectos",
-        "owned": true,
-        "sheet_id": "399",
-        "sheet_category": "Set de Principiante 2 Jugadores",
-        "box_location": "Colección Física",
-        "type": "Spell Card",
-        "humanReadableCardType": "Quick-Play Spell",
-        "frameType": "spell",
-        "desc": "Target 1 face-up monster on the field; change that target to face-down Defense Position.",
-        "race": "Quick-Play",
-        "archetype": "Book of",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/14087893.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14087893.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14087893.jpg",
-        "prices": {
-          "tcgplayer": "0.10",
-          "cardmarket": "0.02"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Book%20of%20Moon"
-      },
-      {
-        "name": "Swords of Revealing Light",
-        "original_name": "Swords of Revealing Light",
-        "section": "spells",
-        "count": 1,
-        "note": "Decks y Cajas / Set Principiante — Detiene todos los ataques rivales por 3 turnos (Limitada a 1 en Edison)",
-        "owned": true,
-        "sheet_id": "337",
-        "sheet_category": "Set de Principiante 2 Jugadores",
-        "box_location": "Colección Física",
-        "type": "Spell Card",
-        "humanReadableCardType": "Normal Spell",
-        "frameType": "spell",
-        "desc": "After this card's activation, it remains on the field, but you must destroy it during the End Phase of your opponent's 3rd turn. When this card is activated: If your opponent controls a face-down monster, flip all monsters they control face-up. While this card is face-up on the field, your opponent's monsters cannot declare an attack.",
-        "race": "Normal",
-        "archetype": "",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/72302403.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/72302403.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/72302403.jpg",
-        "prices": {
-          "tcgplayer": "0.14",
-          "cardmarket": "0.03"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Swords%20of%20Revealing%20Light"
-      },
-      {
-        "name": "Pot of Avarice",
-        "original_name": "Pot of Avarice",
-        "section": "spells",
-        "count": 1,
-        "note": "Decks y Cajas — Recicla 5 monstruos del cementerio al mazo y roba 2 cartas",
-        "owned": true,
-        "sheet_id": "113",
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Colección Física",
-        "type": "Spell Card",
-        "humanReadableCardType": "Normal Spell",
-        "frameType": "spell",
-        "desc": "Target 5 monsters in your GY; shuffle all 5 into the Deck, then draw 2 cards.",
-        "race": "Normal",
-        "archetype": "Greed",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/67169062.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/67169062.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/67169062.jpg",
-        "prices": {
-          "tcgplayer": "0.61",
-          "cardmarket": "0.49"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pot%20of%20Avarice"
       },
       {
         "name": "Beckoning Light",
         "original_name": "Beckoning Light",
         "section": "traps",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Descarta la mano y recupera monstruos LUZ (JD, Honest, Lumina)",
+        "count": 2,
+        "note": "Decks y Cajas + Adquisición — Descarta la mano y recupera monstruos LUZ (2 copias)",
         "owned": true,
-        "sheet_id": "6",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "540",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
@@ -3559,109 +3438,16 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16255442.jpg",
         "prices": {
           "tcgplayer": "0.19",
-          "cardmarket": "0.17"
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beckoning%20Light"
-      },
-      {
-        "name": "Vanquishing Light",
-        "original_name": "Vanquishing Light",
-        "section": "traps",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Tributa un Lightsworn y niega la invocación de un monstruo rival",
-        "owned": true,
-        "sheet_id": "151",
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Colección Física",
-        "type": "Trap Card",
-        "humanReadableCardType": "Counter Trap",
-        "frameType": "trap",
-        "desc": "When a monster(s) would be Summoned: Tribute 1 \"Lightsworn\" monster; negate the Summon, and if you do, destroy that monster(s).",
-        "race": "Counter",
-        "archetype": "Lightsworn",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/32233746.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/32233746.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/32233746.jpg",
-        "prices": {
-          "tcgplayer": "0.09",
-          "cardmarket": "0.02"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vanquishing%20Light"
-      },
-      {
-        "name": "Glorious Illusion",
-        "original_name": "Glorious Illusion",
-        "section": "traps",
-        "count": 1,
-        "note": "Decks y Cajas (SD Realm of Light) — Revive un Lightsworn del cementerio y muele 2 cartas en la End Phase",
-        "owned": true,
-        "sheet_id": "521",
-        "sheet_category": "Decks y Cajas (SD Realm of Light)",
-        "box_location": "Colección Física",
-        "type": "Trap Card",
-        "humanReadableCardType": "Continuous Trap",
-        "frameType": "trap",
-        "desc": "Activate this card by targeting 1 \"Lightsworn\" monster in your Graveyard; Special Summon that target in face-up Attack Position. During each of your End Phases: Send the top 2 cards of your Deck to the Graveyard. When this card leaves the field, destroy that monster. When that monster leaves the field, destroy this card.",
-        "race": "Continuous",
-        "archetype": "Lightsworn",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/61962135.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/61962135.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/61962135.jpg",
-        "prices": {
-          "tcgplayer": "0.15",
-          "cardmarket": "0.22"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Glorious%20Illusion"
-      },
-      {
-        "name": "Solemn Judgment",
-        "original_name": "Solemn Judgment",
-        "section": "traps",
-        "count": 1,
-        "note": "Midterm Paradox — Paga la mitad de tus LP y niega cualquier invocación, magia o trampa (Limitada a 1 en Edison)",
-        "owned": true,
-        "sheet_id": "488",
-        "sheet_category": "Midterm Paradox",
-        "box_location": "Colección Física",
-        "type": "Trap Card",
-        "humanReadableCardType": "Counter Trap",
-        "frameType": "trap",
-        "desc": "When a monster(s) would be Summoned, OR a Spell/Trap Card is activated: Pay half your LP; negate the Summon or activation, and if you do, destroy that card.",
-        "race": "Counter",
-        "archetype": "Solemn",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/41420027.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/41420027.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/41420027.jpg",
-        "prices": {
-          "tcgplayer": "0.95",
-          "cardmarket": "0.42"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solemn%20Judgment"
       },
       {
         "name": "Bottomless Trap Hole",
         "original_name": "Bottomless Trap Hole",
         "section": "traps",
         "count": 1,
-        "note": "Decks y Cajas — Destruye y destierra monstruos con 1500+ ATK al ser invocados (Semi-Limitada a 2)",
+        "note": "Decks y Cajas — Destruye y destierra monstruos con 1500+ ATK al ser invocados",
         "owned": true,
         "sheet_id": "12",
         "sheet_category": "Decks y Cajas",
@@ -3682,10 +3468,41 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29401950.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29401950.jpg",
         "prices": {
-          "tcgplayer": "0.20",
-          "cardmarket": "0.20"
+          "tcgplayer": "0.26",
+          "cardmarket": "0.17"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Bottomless%20Trap%20Hole"
+      },
+      {
+        "name": "Torrential Tribute",
+        "original_name": "Torrential Tribute",
+        "section": "traps",
+        "count": 1,
+        "note": "Decks y Cajas — Limpia todos los monstruos del campo tras una invocación (Limitada a 1 en Edison)",
+        "owned": true,
+        "sheet_id": "547",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Colección Física",
+        "type": "Trap Card",
+        "humanReadableCardType": "Normal Trap",
+        "frameType": "trap",
+        "desc": "When a monster(s) is Summoned: Destroy all monsters on the field.",
+        "race": "Normal",
+        "archetype": "",
+        "atk": null,
+        "def": null,
+        "level": null,
+        "attribute": null,
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/53582587.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/53582587.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/53582587.jpg",
+        "prices": {
+          "tcgplayer": "0.18",
+          "cardmarket": "0.11"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Torrential%20Tribute"
       },
       {
         "name": "Compulsory Evacuation Device",
@@ -3714,7 +3531,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94192409.jpg",
         "prices": {
           "tcgplayer": "0.12",
-          "cardmarket": "0.08"
+          "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Compulsory%20Evacuation%20Device"
       },
@@ -3723,7 +3540,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Mirror Force",
         "section": "traps",
         "count": 1,
-        "note": "Decks y Cajas / Midterm Paradox — Destruye todos los monstruos en modo de ataque del oponente (Limitada a 1 en Edison)",
+        "note": "Decks y Cajas / Midterm Paradox — Destruye monstruos en posición de ataque rivales (Limitada a 1)",
         "owned": true,
         "sheet_id": "499",
         "sheet_category": "Midterm Paradox",
@@ -3750,73 +3567,73 @@ var TCG_DECKS_DATA = [
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mirror%20Force"
       },
       {
-        "name": "Call of the Haunted",
-        "original_name": "Call of the Haunted",
-        "section": "traps",
-        "count": 1,
-        "note": "Midterm Paradox / Set Principiante — Revive un monstruo de tu cementerio en modo de ataque (Limitada a 1 en Edison)",
-        "owned": true,
-        "sheet_id": "500",
-        "sheet_category": "Midterm Paradox",
-        "box_location": "Colección Física",
-        "type": "Trap Card",
-        "humanReadableCardType": "Continuous Trap",
-        "frameType": "trap",
-        "desc": "Activate this card by targeting 1 monster in your GY; Special Summon that target in Attack Position. When this card leaves the field, destroy that monster. When that monster is destroyed, destroy this card.",
-        "race": "Continuous",
-        "archetype": "Call of the Haunted",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/97077563.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97077563.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97077563.jpg",
-        "prices": {
-          "tcgplayer": "0.10",
-          "cardmarket": "0.03"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Call%20of%20the%20Haunted"
-      },
-      {
-        "name": "Stardust Dragon",
-        "original_name": "Stardust Dragon",
+        "name": "Ally of Justice Catastor",
+        "original_name": "Ally of Justice Catastor",
         "section": "extra",
         "count": 1,
-        "note": "Set de Principiante 2 Jugadores — Sincronía 8: anula destrucción de cartas tributándose y revive en la End Phase",
+        "note": "Adquisición Nueva — Sincronía Nv. 5: destruye monstruos no-OSCURIDAD al batallar",
         "owned": true,
-        "sheet_id": "137",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "554",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Synchro Monster",
         "humanReadableCardType": "Synchro Effect Monster",
         "frameType": "synchro",
-        "desc": "1 Tuner + 1+ non-Tuner monsters\r\nWhen a card or effect is activated that would destroy a card(s) on the field (Quick Effect): You can Tribute this card; negate the activation, and if you do, destroy it. During the End Phase, if this effect was activated this turn (and was not negated): You can Special Summon this card from your GY.",
-        "race": "Dragon",
-        "archetype": "Stardust",
-        "atk": 2500,
-        "def": 2000,
-        "level": 8,
-        "attribute": "WIND",
+        "desc": "1 Tuner + 1+ non-Tuner monsters\nAt the start of the Damage Step, if this card battles a face-up non-DARK monster: Destroy that monster.",
+        "race": "Machine",
+        "archetype": "Ally of Justice",
+        "atk": 2200,
+        "def": 1200,
+        "level": 5,
+        "attribute": "DARK",
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/44508094.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44508094.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44508094.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/26593852.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/26593852.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/26593852.jpg",
         "prices": {
-          "tcgplayer": "0.75",
-          "cardmarket": "0.71"
+          "tcgplayer": "1.99",
+          "cardmarket": "0.98"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Stardust%20Dragon"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ally%20of%20Justice%20Catastor"
+      },
+      {
+        "name": "Goyo Guardian",
+        "original_name": "Goyo Guardian",
+        "section": "extra",
+        "count": 1,
+        "note": "Adquisición Nueva — Sincronía Nv. 6: roba monstruos destruidos en batalla (Limitada a 1)",
+        "owned": true,
+        "sheet_id": "556",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Colección Física",
+        "type": "Synchro Monster",
+        "humanReadableCardType": "Synchro Effect Monster",
+        "frameType": "synchro",
+        "desc": "1 EARTH Tuner + 1 or more non-Tuner monsters\nWhen this card destroys an opponent's monster by battle and sends it to the Graveyard: You can Special Summon that monster to your field in Defense Position.",
+        "race": "Warrior",
+        "archetype": "Guardian",
+        "atk": 2800,
+        "def": 2000,
+        "level": 6,
+        "attribute": "EARTH",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/7391448.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7391448.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7391448.jpg",
+        "prices": {
+          "tcgplayer": "2.61",
+          "cardmarket": "2.04"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Goyo%20Guardian"
       },
       {
         "name": "Brionac, Dragon of the Ice Barrier",
         "original_name": "Brionac, Dragon of the Ice Barrier",
         "section": "extra",
         "count": 1,
-        "note": "Cartas Sueltas / Decks — Sincronía 6: descarta cartas de tu mano para devolver cartas del campo a la mano (Limitada a 1 en Edison)",
+        "note": "Decks y Cajas — Sincronía Nv. 6: descarta para devolver cartas del campo a la mano (Limitada a 1)",
         "owned": true,
         "sheet_id": "14",
         "sheet_category": "Decks y Cajas",
@@ -3837,10 +3654,227 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/50321796.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/50321796.jpg",
         "prices": {
-          "tcgplayer": "1.00",
-          "cardmarket": "0.96"
+          "tcgplayer": "1.03",
+          "cardmarket": "0.74"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Brionac%2C%20Dragon%20of%20the%20Ice%20Barrier"
+      },
+      {
+        "name": "Black Rose Dragon",
+        "original_name": "Black Rose Dragon",
+        "section": "extra",
+        "count": 1,
+        "note": "Adquisición Nueva — Sincronía Nv. 7: limpia todo el campo al ser invocada",
+        "owned": true,
+        "sheet_id": "555",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Colección Física",
+        "type": "Synchro Monster",
+        "humanReadableCardType": "Synchro Effect Monster",
+        "frameType": "synchro",
+        "desc": "1 Tuner + 1+ non-Tuner monsters\r\nWhen this card is Synchro Summoned: You can destroy all cards on the field. Once per turn: You can banish 1 Plant monster from your GY, then target 1 Defense Position monster your opponent controls; change that target to face-up Attack Position, and if you do, its ATK becomes 0 until the end of this turn.",
+        "race": "Dragon",
+        "archetype": "Rose Dragon",
+        "atk": 2400,
+        "def": 1800,
+        "level": 7,
+        "attribute": "FIRE",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/73580471.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/73580471.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/73580471.jpg",
+        "prices": {
+          "tcgplayer": "0.12",
+          "cardmarket": "0.13"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Black%20Rose%20Dragon"
+      },
+      {
+        "name": "Cyber Dragon",
+        "original_name": "Cyber Dragon",
+        "section": "side",
+        "count": 2,
+        "note": "Set de Principiante 2 Jugadores — Invocación especial de 2100 ATK contra campos rivales (Semi-Limitada a 2)",
+        "owned": true,
+        "sheet_id": "389",
+        "sheet_category": "Set de Principiante 2 Jugadores",
+        "box_location": "Colección Física",
+        "type": "Effect Monster",
+        "humanReadableCardType": "Effect Monster",
+        "frameType": "effect",
+        "desc": "If only your opponent controls a monster, you can Special Summon this card (from your hand).",
+        "race": "Machine",
+        "archetype": "Cyber Dragon",
+        "atk": 2100,
+        "def": 1600,
+        "level": 5,
+        "attribute": "LIGHT",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/70095154.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70095154.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70095154.jpg",
+        "prices": {
+          "tcgplayer": "0.20",
+          "cardmarket": "0.07"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cyber%20Dragon"
+      },
+      {
+        "name": "Mobius the Frost Monarch",
+        "original_name": "Mobius the Frost Monarch",
+        "section": "side",
+        "count": 1,
+        "note": "Set de Principiante 2 Jugadores — Destruye hasta 2 Mágicas/Trampas al ser invocado por tributo",
+        "owned": true,
+        "sheet_id": "358",
+        "sheet_category": "Set de Principiante 2 Jugadores",
+        "box_location": "Colección Física",
+        "type": "Effect Monster",
+        "humanReadableCardType": "Effect Monster",
+        "frameType": "effect",
+        "desc": "When this card is Tribute Summoned: You can target up to 2 Spell/Trap Cards on the field; destroy those targets.",
+        "race": "Aqua",
+        "archetype": "Monarch",
+        "atk": 2400,
+        "def": 1000,
+        "level": 6,
+        "attribute": "WATER",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/4929256.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/4929256.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/4929256.jpg",
+        "prices": {
+          "tcgplayer": "0.37",
+          "cardmarket": "0.39"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mobius%20the%20Frost%20Monarch"
+      },
+      {
+        "name": "D.D. Crow",
+        "original_name": "D.D. Crow",
+        "section": "side",
+        "count": 1,
+        "note": "Set de Principiante 2 Jugadores — Handtrap que destierra carta clave del cementerio rival",
+        "owned": true,
+        "sheet_id": "346",
+        "sheet_category": "Set de Principiante 2 Jugadores",
+        "box_location": "Colección Física",
+        "type": "Effect Monster",
+        "humanReadableCardType": "Effect Monster",
+        "frameType": "effect",
+        "desc": "(Quick Effect): You can discard this card to the GY, then target 1 card in your opponent's GY; banish that target.",
+        "race": "Winged Beast",
+        "archetype": "D.D.",
+        "atk": 100,
+        "def": 100,
+        "level": 1,
+        "attribute": "DARK",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/24508238.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24508238.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24508238.jpg",
+        "prices": {
+          "tcgplayer": "0.41",
+          "cardmarket": "0.02"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=D.D.%20Crow"
+      },
+      {
+        "name": "Fissure",
+        "original_name": "Fissure",
+        "section": "side",
+        "count": 1,
+        "note": "Set de Principiante 2 Jugadores — Destruye el monstruo boca arriba con menor ATK del rival",
+        "owned": true,
+        "sheet_id": "351",
+        "sheet_category": "Set de Principiante 2 Jugadores",
+        "box_location": "Colección Física",
+        "type": "Spell Card",
+        "humanReadableCardType": "Normal Spell",
+        "frameType": "spell",
+        "desc": "Destroy the 1 face-up monster your opponent controls that has the lowest ATK (your choice, if tied).",
+        "race": "Normal",
+        "archetype": "",
+        "atk": null,
+        "def": null,
+        "level": null,
+        "attribute": null,
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/66788016.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/66788016.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/66788016.jpg",
+        "prices": {
+          "tcgplayer": "0.16",
+          "cardmarket": "0.02"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fissure"
+      },
+      {
+        "name": "Pot of Avarice",
+        "original_name": "Pot of Avarice",
+        "section": "side",
+        "count": 1,
+        "note": "Decks y Cajas — Recicla 5 monstruos del GY al mazo y roba 2 cartas",
+        "owned": true,
+        "sheet_id": "113",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Colección Física",
+        "type": "Spell Card",
+        "humanReadableCardType": "Normal Spell",
+        "frameType": "spell",
+        "desc": "Target 5 monsters in your GY; shuffle all 5 into the Deck, then draw 2 cards.",
+        "race": "Normal",
+        "archetype": "Greed",
+        "atk": null,
+        "def": null,
+        "level": null,
+        "attribute": null,
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/67169062.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/67169062.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/67169062.jpg",
+        "prices": {
+          "tcgplayer": "0.61",
+          "cardmarket": "0.47"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pot%20of%20Avarice"
+      },
+      {
+        "name": "Call of the Haunted",
+        "original_name": "Call of the Haunted",
+        "section": "side",
+        "count": 1,
+        "note": "Midterm Paradox / Set Principiante — Revive un monstruo del cementerio (Limitada a 1)",
+        "owned": true,
+        "sheet_id": "500",
+        "sheet_category": "Midterm Paradox",
+        "box_location": "Colección Física",
+        "type": "Trap Card",
+        "humanReadableCardType": "Continuous Trap",
+        "frameType": "trap",
+        "desc": "Activate this card by targeting 1 monster in your GY; Special Summon that target in Attack Position. When this card leaves the field, destroy that monster. When that monster is destroyed, destroy this card.",
+        "race": "Continuous",
+        "archetype": "Call of the Haunted",
+        "atk": null,
+        "def": null,
+        "level": null,
+        "attribute": null,
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/97077563.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97077563.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97077563.jpg",
+        "prices": {
+          "tcgplayer": "0.11",
+          "cardmarket": "0.03"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Call%20of%20the%20Haunted"
       }
     ]
   }

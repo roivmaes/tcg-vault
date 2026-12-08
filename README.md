@@ -23,11 +23,12 @@ Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configur
 * **Extra Deck (1):** *Grapha, Dragon Overlord of Dark World*.
 * **Estado:** **41/41 Completo (100% en Colección)**.
 
-### 3. 🟡 Mazo LIGHTSWORN (Formato EDISON) — *(Edison 2010 Corregido & Verificado)*
-* **Composición:** **40 Main Deck** (22 Monstruos, 10 Mágicas, 8 Trampas) + **2 Extra Deck**.
-* **Estrategia:** Diseñado y 100% legal para el formato retro competitivo Edison (Abril 2010). Sin conflictos de cartas con HÉROE y Dark World. Molienda turbo con *Judgment Dragon* (Semi-Limitada), *Lumina* (Limitada), 2x *Lyla*, 2x *Ryko*, 2x *Jain*, *Honest*, *Necro Gardna*, 2x *Cyber Dragon*, *D.D. Crow*, *Jinzo*, *Mobius the Frost Monarch*, *Charge of the Light Brigade*, *Heavy Storm*, *Solemn Judgment* y *Mirror Force*. En el Extra Deck cuenta con *Stardust Dragon* y *Brionac, Dragon of the Ice Barrier*.
-* **Extra Deck (2):** *Stardust Dragon*, *Brionac, Dragon of the Ice Barrier*.
-* **Estado:** **42/42 Completo (100% en Colección)**.
+### 3. 🟡 Mazo LIGHTSWORN (Formato EDISON) — *(Edison 2010 Competitivo + Side Deck)*
+* **Composición:** **40 Main Deck** (23 Monstruos, 11 Mágicas, 6 Trampas) + **4 Extra Deck** + **7 Side Deck**.
+* **Estrategia:** Diseñado y 100% legal para el formato retro competitivo Edison (Abril 2010), sin conflictos con HÉROE y Dark World. Potenciado con nuevas adquisiciones: 2x *Judgment Dragon*, 3x *Lyla*, 3x *Ryko*, 2x *Honest*, *Lumina*, *Card Trooper*, *Tragoedia*, *Super-Nimble Mega Hamster*, *Plaguespreader Zombie*, 3x *Solar Recharge*, 2x *Gold Sarcophagus*, 2x *Monster Reincarnation*, *Charge of the Light Brigade*, *Foolish Burial*, *Reinforcement of the Army* y 2x *Beckoning Light*.
+* **Extra Deck (4):** *Ally of Justice Catastor*, *Goyo Guardian*, *Brionac, Dragon of the Ice Barrier*, *Black Rose Dragon*.
+* **Side Deck (7):** 2x *Cyber Dragon*, *Mobius the Frost Monarch*, *D.D. Crow*, *Fissure*, *Pot of Avarice*, *Call of the Haunted*.
+* **Estado:** **51/51 Completo (100% en Colección)**.
 
 ---
 

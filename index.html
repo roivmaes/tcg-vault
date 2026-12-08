@@ -633,6 +633,10 @@
             <span>⬛ Extra Deck</span>
             <span id="qj-extra-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
           </button>
+          <button id="qj-side-btn" onclick="scrollToDeckSection('deck-sec-side')" class="hidden flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 text-xs font-bold whitespace-nowrap transition">
+            <span>🟦 Side Deck</span>
+            <span id="qj-side-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
+          </button>
         </div>
 
         <!-- Buscador Interno + Densidad de Vista -->
@@ -721,6 +725,18 @@
           <span class="text-xs text-gray-400 hidden sm:inline">Fusiones, Sincronías y Enlaces (Links)</span>
         </div>
         <div id="deck-extra-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+      </section>
+
+      <section id="deck-sec-side" class="hidden space-y-4 pt-5 scroll-mt-36">
+        <div class="flex items-center justify-between border-b border-cyan-500/30 pb-2.5">
+          <div class="flex items-center gap-2.5">
+            <span class="w-3.5 h-3.5 rounded-full bg-cyan-400 shadow-glow-cyan"></span>
+            <h3 class="text-xl font-bold font-display text-cyan-300">Side Deck</h3>
+            <span id="deck-side-count-pill" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">0 Cartas</span>
+          </div>
+          <span class="text-xs text-gray-400 hidden sm:inline">Cartas de intercambio táctico entre duelos</span>
+        </div>
+        <div id="deck-side-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"></div>
       </section>
 
     </div>
@@ -1670,6 +1686,8 @@
         document.getElementById('deck-spells-grid').innerHTML = "";
         document.getElementById('deck-traps-grid').innerHTML = "";
         document.getElementById('deck-extra-grid').innerHTML = "";
+        const sideGridClear = document.getElementById('deck-side-grid');
+        if (sideGridClear) sideGridClear.innerHTML = "";
       } else {
         activeDeckIndex = 0;
         activeDeck = allDecks[0];
@@ -1758,7 +1776,8 @@
       const delBtn = document.getElementById('hero-btn-delete-deck');
       if (delBtn) delBtn.classList.remove('hidden');
 
-      const totalExpected = activeDeck.stats.main_total + activeDeck.stats.extra_total;
+      const sideTotal = activeDeck.stats.side_total || 0;
+      const totalExpected = activeDeck.stats.main_total + activeDeck.stats.extra_total + sideTotal;
       const completionPct = totalExpected > 0 ? Math.round((activeDeck.stats.owned_count / totalExpected) * 100) : 100;
       document.getElementById('deck-completion-pill').innerText = `${activeDeck.stats.owned_count}/${totalExpected} Completo (${completionPct}% Listo para Duelo)`;
 
@@ -1770,12 +1789,20 @@
       document.getElementById('deck-stat-monsters').innerText = activeDeck.stats.monsters;
       document.getElementById('deck-stat-spells').innerText = activeDeck.stats.spells;
       document.getElementById('deck-stat-traps').innerText = activeDeck.stats.traps;
-      document.getElementById('deck-stat-extra').innerText = `${activeDeck.stats.extra_total} cartas`;
+      document.getElementById('deck-stat-extra').innerText = sideTotal > 0
+        ? `${activeDeck.stats.extra_total} + ${sideTotal} Side`
+        : `${activeDeck.stats.extra_total} cartas`;
 
       document.getElementById('qj-monsters-count').innerText = activeDeck.stats.monsters;
       document.getElementById('qj-spells-count').innerText = activeDeck.stats.spells;
       document.getElementById('qj-traps-count').innerText = activeDeck.stats.traps;
       document.getElementById('qj-extra-count').innerText = activeDeck.stats.extra_total;
+      const qjSideBtn = document.getElementById('qj-side-btn');
+      const qjSideCount = document.getElementById('qj-side-count');
+      if (qjSideBtn && qjSideCount) {
+        qjSideCount.innerText = sideTotal;
+        qjSideBtn.classList.toggle('hidden', sideTotal === 0);
+      }
 
       const monstersAll = activeDeck.cards.filter(c => c.section === 'monsters');
       let low = 0, mid = 0, high = 0;
@@ -1810,17 +1837,21 @@
       const spellsAll = activeDeck.cards.filter(c => c.section === 'spells');
       const trapsAll = activeDeck.cards.filter(c => c.section === 'traps');
       const extraAll = activeDeck.cards.filter(c => c.section === 'extra');
+      const sideAll = activeDeck.cards.filter(c => c.section === 'side');
 
       const monsters = monstersAll.filter(matchesQuery);
       const spells = spellsAll.filter(matchesQuery);
       const traps = trapsAll.filter(matchesQuery);
       const extra = extraAll.filter(matchesQuery);
+      const side = sideAll.filter(matchesQuery);
 
       const sumCount = (arr) => arr.reduce((acc, c) => acc + (c.count || 1), 0);
       document.getElementById('deck-monsters-count-pill').innerText = `${sumCount(monsters)} Cartas`;
       document.getElementById('deck-spells-count-pill').innerText = `${sumCount(spells)} Cartas`;
       document.getElementById('deck-traps-count-pill').innerText = `${sumCount(traps)} Cartas`;
       document.getElementById('deck-extra-count-pill').innerText = `${sumCount(extra)} Cartas`;
+      const sidePill = document.getElementById('deck-side-count-pill');
+      if (sidePill) sidePill.innerText = `${sumCount(side)} Cartas`;
 
       const toggleSec = (secId, list) => {
         const sec = document.getElementById(secId);
@@ -1830,8 +1861,9 @@
       toggleSec('deck-sec-spells', spells);
       toggleSec('deck-sec-traps', traps);
       toggleSec('deck-sec-extra', extra);
+      toggleSec('deck-sec-side', side);
 
-      const totalMatched = monsters.length + spells.length + traps.length + extra.length;
+      const totalMatched = monsters.length + spells.length + traps.length + extra.length + side.length;
       const emptyBanner = document.getElementById('deck-search-empty');
       if (emptyBanner) emptyBanner.classList.toggle('hidden', totalMatched > 0 || !query);
 
@@ -1839,6 +1871,7 @@
       renderDeckGrid('deck-spells-grid', spells, 'lg:grid-cols-5');
       renderDeckGrid('deck-traps-grid', traps, 'lg:grid-cols-6');
       renderDeckGrid('deck-extra-grid', extra, 'lg:grid-cols-5');
+      renderDeckGrid('deck-side-grid', side, 'lg:grid-cols-6');
 
       lucide.createIcons();
     }
@@ -2436,8 +2469,9 @@
       if (!activeDeck) return;
       let ydkContent = `#created by TCG Vault - ${activeDeck.name}\n#main\n`;
       
-      const main = activeDeck.cards.filter(c => c.section !== 'extra');
+      const main = activeDeck.cards.filter(c => c.section !== 'extra' && c.section !== 'side');
       const extra = activeDeck.cards.filter(c => c.section === 'extra');
+      const side = activeDeck.cards.filter(c => c.section === 'side');
 
       main.forEach(c => {
         const id = getCardYdkId(c.name);
@@ -2451,6 +2485,10 @@
       });
 
       ydkContent += "!side\n";
+      side.forEach(c => {
+        const id = getCardYdkId(c.name);
+        for (let i = 0; i < c.count; i++) ydkContent += `${id}\n`;
+      });
 
       const safeName = activeDeck.id || "deck";
       const blob = new Blob([ydkContent], { type: 'text/plain' });
@@ -2669,9 +2707,10 @@
 
       document.getElementById('sim-deck-name').innerText = `Mazo: ${activeDeck.name} (${activeDeck.stats?.main_total || activeDeck.cards.length} cartas)`;
       
-      // Construir baraja principal plana considerando copias (x1, x2, x3) excluyendo Extra Deck
+      // Construir baraja principal plana considerando copias (x1, x2, x3) excluyendo Extra Deck y Side Deck
       simulatedDeckCards = [];
       activeDeck.cards.forEach(entry => {
+        if (entry.section === 'side' || entry.section === 'extra') return;
         const fullCard = allCards.find(c => c.name.toLowerCase() === entry.name.toLowerCase()) || entry;
         const frame = (fullCard.frameType || entry.frameType || '').toLowerCase();
         const type = (fullCard.type || entry.type || '').toLowerCase();
