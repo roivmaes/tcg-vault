@@ -13,6 +13,20 @@ MANUAL_ALIASES = {
     "melody of awakening dragon": "the melody of awakening dragon",
     "rasenryu": "awakening of the possessed - rasenryu",
     "furious sea king": "the furious sea king",
+    "red-eyes b. dragon": "red-eyes black dragon",
+    "evil hero drakes knight": "evil hero darkest knight",
+    "flash h.e.r.o.": "hero flash!!",
+    "triple-headed behemoth": "twin-headed behemoth",
+    "hellish punisher": "infernal punisher",
+    "magic broker": "magical broker",
+    "fairy tail - bella": "fairy tail - rella",
+    "blizzard defender of the ice barrier": "blizzed, defender of the ice barrier",
+    "dark catapult": "dark catapulter",
+    "suijin of the ice barrier": "suijin",
+    "kuribon": "kuriboh",
+    "kuribon the fairy spirit": "kuriboh",
+    "hero's rule i: five freedoms": "hero's rule 1: five freedoms",
+    "gizmek makami, the furious fanged fortress": "gizmek makami, the ferocious fanged fortress",
 }
 
 def normalize_name(name):
