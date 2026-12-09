@@ -98,11 +98,11 @@ def generate_all_decks():
             "id": "ice_barrier_water",
             "name": "Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno)",
             "short_name": "Mazo Ice Barrier",
-            "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 7 Extra Deck): Control de hielo, motor Ice Doll y 7 Sincronías",
+            "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 6 Extra Deck): Control de hielo, motor Ice Doll y Extra Deck legal de Sincronías y Xyz",
             "format": "Avanzado / Moderno",
             "tag": "Ice Barrier / Sincronía & Control AGUA",
             "tag_color": "cyan",
-            "description": "Mazo de control y Sincronías de atributo AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con el motor moderno de 3x Ice Doll, 2x Ice Doll Mirror, Moulinglacia, Genex Undine + Controller, Fishborg Launcher y Ranitas (Ronintoadin + Dupe Frog). Extra Deck letal con Trishula, Trishula Zero, Gungnir, Dewloren, 2x Coral Dragon y Clausolas.",
+            "description": "Mazo de control y Sincronías de atributo AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con el motor moderno de 3x Ice Doll, 2x Ice Doll Mirror, Moulinglacia, Genex Undine + Controller, Fishborg Launcher y Ranitas (Zuijin + Dupe Frog). Extra Deck con Trishula Zero, Gungnir, Dewloren, 2x Coral Dragon y Gagagigo the Risen (Xyz Rango 4).",
             "cards_spec": [
                 # MONSTRUOS (25)
                 {"name": "Revealer of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Descarta 1 carta para invocar un Cantante Ice Barrier del mazo"},
@@ -126,7 +126,7 @@ def generate_all_decks():
                 {"name": "Fishborg Launcher", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Cantante Nv. 1 que se revive desde el GY si solo tienes AGUA"},
                 {"name": "Silent Angler", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Extender Nv. 4 que se invoca especial gratis si controlas un AGUA"},
                 {"name": "Aqua Spirit", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Se invoca desterrando 1 AGUA del GY para ajustar Moulinglacia y hacer Sincronía"},
-                {"name": "Ronintoadin", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Se revive desterrando una Rana del GY para material de Sincronía"},
+                {"name": "Zuijin of the Ice Barrier", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Se tributa para invocar de la mano un Ice Barrier Nv.5+ (Wayne, Raiho, Gantala, Medium) y se revive del GY"},
                 {"name": "Dupe Frog", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Protege a tus otros monstruos de ataques y alimenta el GY de AGUA"},
 
                 # MAGIAS (11)
@@ -137,7 +137,6 @@ def generate_all_decks():
                 {"name": "Twin Pillars of Ice", "count": 1, "section": "spells", "note": "Cartas Sueltas — Soporte rápido de invocación y control AGUA"},
                 {"name": "Salvage", "count": 1, "section": "spells", "note": "Decks y Cajas — Recupera 2 monstruos AGUA con 1500 o menos ATK del cementerio a la mano"},
                 {"name": "Surface", "count": 1, "section": "spells", "note": "Decks y Cajas — Revive un monstruo Pez, Serpiente Marina o Aqua Nv. 3- en defensa"},
-                {"name": "Heavy Storm", "count": 1, "section": "spells", "note": "Midterm Paradox — Limpia todas las Mágicas y Trampas del campo"},
                 {"name": "Mystical Space Typhoon", "count": 2, "section": "spells", "note": "Set Principiante 2 Jugadores / Midterm Paradox — 2 copias: destrucción rápida de backrow"},
 
                 # TRAMPAS (4)
@@ -145,14 +144,14 @@ def generate_all_decks():
                 {"name": "Storming Mirror Force", "count": 1, "section": "traps", "note": "Set de Principiante 2 Jugadores — Devuelve a la mano todos los monstruos en ataque rivales"},
                 {"name": "Call of the Haunted", "count": 1, "section": "traps", "note": "Midterm Paradox — Revive cualquier monstruo clave o Sincronía del cementerio"},
                 {"name": "Back to the Front", "count": 1, "section": "traps", "note": "Set de Principiante 2 Jugadores — Revive un monstruo en Defensa sin depender de permanecer en campo"},
+                {"name": "Heavy Storm Duster", "count": 1, "section": "traps", "note": "Decks y Cajas — Destruye hasta 2 Mágicas/Trampas del campo (no puedes pasar a la Battle Phase ese turno)"},
 
                 # EXTRA DECK (7)
-                {"name": "Trishula, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 9: destierra 1 carta de mano, campo y GY rival sin seleccionar"},
                 {"name": "Trishula, Zero Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 11: destierra hasta 3 cartas rivales y flota en Trishula"},
                 {"name": "Gungnir, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 7: descarta hasta 2 cartas para destruir hasta 2 cartas rivales"},
                 {"name": "Dewloren, Tiger King of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 6: rebota cartas continuas para ganar ATK masivo"},
                 {"name": "Coral Dragon", "count": 2, "section": "extra", "note": "Decks y Cajas / Set Principiante 2 Jugadores — 2 copias: Sincronía Cantante Nv. 6 que destruye y roba 1 carta"},
-                {"name": "Ally of Justice Clausolas", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Sincronía 3 puente: baja ATK rival a 0 y niega efectos"}
+                {"name": "Gagagigo the Risen", "count": 1, "section": "extra", "note": "Decks y Cajas — Xyz Rango 4 AGUA: 3 monstruos Nv.4 (Revealer, Speaker, Strategist, Dance Princess, Spellbreaker, Silent Angler, Aqua Spirit)"}
             ]
         },
 
@@ -188,7 +187,7 @@ def generate_all_decks():
 
                 # MAGIAS (11)
                 {"name": "Solar Recharge", "count": 3, "section": "spells", "note": "Decks y Cajas + Adquisición — Descarta 1 Lightsworn, roba 2 y muele 2 (3 copias)"},
-                {"name": "Gold Sarcophagus", "count": 2, "section": "spells", "note": "Adquisición Nueva — Busca a Judgment Dragon o cartas clave en 2 turnos (Semi-Limitada a 2)"},
+                {"name": "Gold Sarcophagus", "count": 2, "section": "spells", "note": "Adquisición Nueva — Busca a Judgment Dragon o cartas clave en 2 turnos (verifica el límite de copias en tu lista Edison)"},
                 {"name": "Monster Reincarnation", "count": 2, "section": "spells", "note": "Decks y Cajas — Descarta 1 carta y recupera a Judgment Dragon u Honest del GY (2 copias)"},
                 {"name": "Charge of the Light Brigade", "count": 1, "section": "spells", "note": "Decks y Cajas — Muele 3 cartas y busca cualquier Lightsworn Nv. 4- (Limitada a 1 en Edison)"},
                 {"name": "Foolish Burial", "count": 1, "section": "spells", "note": "Decks y Cajas — Envía a Wulf, Plaguespreader o Necro Gardna directo al GY (Limitada a 1 en Edison)"},

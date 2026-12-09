@@ -1622,9 +1622,11 @@
           ? 'bg-cyan-950/70 text-rose-200 border-cyan-400/40'
           : (deck.tag_color === 'purple' 
             ? 'bg-purple-900/60 text-purple-200 border-purple-500/40' 
-            : 'bg-amber-900/60 text-amber-200 border-amber-500/40');
+            : (deck.tag_color === 'cyan'
+              ? 'bg-sky-900/60 text-sky-200 border-sky-400/40'
+              : 'bg-amber-900/60 text-amber-200 border-amber-500/40'));
 
-        const deckIcon = deck.tag_color === 'red' ? 'flame' : (deck.tag_color === 'purple' ? 'zap' : 'shield');
+        const deckIcon = deck.tag_color === 'red' ? 'flame' : (deck.tag_color === 'purple' ? 'zap' : (deck.tag_color === 'cyan' ? 'snowflake' : 'shield'));
         const deckCost = deck.stats?.total_cost || 0;
 
         return `

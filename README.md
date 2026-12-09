@@ -18,10 +18,10 @@ Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configur
 * **Estado:** **53/53 Completo (100% en Colección)**.
 
 ### 2. ❄️ Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno) — *(Sincronía & Control AGUA)*
-* **Composición:** **40 Main Deck** (25 Monstruos, 11 Mágicas, 4 Trampas) + **7 Extra Deck**.
-* **Estrategia:** Baraja de control y Sincronías de atributo AGUA basada en *Freezing Chains* (*Revealer*, *Speaker*, *Hexa Spirit*, *General Wayne*, *Raiho*, *Gantala*, *Medium*, *Spellbreaker*) potenciada con 3x *Ice Doll*, 2x *Ice Doll Mirror*, *Moulinglacia*, *Genex Undine + Controller*, *Fishborg Launcher*, *Silent Angler*, *Aqua Spirit*, *Ronintoadin* y *Dupe Frog*.
-* **Extra Deck (7):** *Trishula, Dragon of the Ice Barrier*, *Trishula, Zero Dragon of the Ice Barrier*, *Gungnir, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, 2x *Coral Dragon*, *Ally of Justice Clausolas*.
-* **Estado:** **47/47 Completo (100% en Colección)**.
+* **Composición:** **40 Main Deck** (25 Monstruos, 10 Mágicas, 5 Trampas) + **6 Extra Deck**.
+* **Estrategia:** Baraja de control y Sincronías de atributo AGUA basada en *Freezing Chains* (*Revealer*, *Speaker*, *Hexa Spirit*, *General Wayne*, *Raiho*, *Gantala*, *Medium*, *Spellbreaker*) potenciada con 3x *Ice Doll*, 2x *Ice Doll Mirror*, *Moulinglacia*, *Genex Undine + Controller*, *Fishborg Launcher*, *Silent Angler*, *Aqua Spirit*, *Zuijin of the Ice Barrier* y *Dupe Frog*.
+* **Extra Deck (6):** *Trishula, Zero Dragon of the Ice Barrier*, *Gungnir, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, 2x *Coral Dragon*, *Gagagigo the Risen* (Xyz Rango 4).
+* **Estado:** **46/46 Completo (100% en Colección)**.
 
 ### 3. 🟡 Mazo LIGHTSWORN (Formato EDISON) — *(Edison 2010 Competitivo + Side Deck)*
 * **Composición:** **40 Main Deck** (23 Monstruos, 11 Mágicas, 6 Trampas) + **4 Extra Deck** + **7 Side Deck**.
