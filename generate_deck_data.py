@@ -102,7 +102,7 @@ def generate_all_decks():
             "format": "Avanzado / Moderno",
             "tag": "Ice Barrier / Sincronía & Control AGUA",
             "tag_color": "cyan",
-            "description": "Mazo de control y Sincronías de atributo AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con el motor moderno de 3x Ice Doll, 2x Ice Doll Mirror, Moulinglacia, Genex Undine + Controller, Fishborg Launcher y Ranitas (Zuijin + Dupe Frog). Extra Deck con Trishula Zero, Gungnir, Dewloren, 2x Coral Dragon y Gagagigo the Risen (Xyz Rango 4).",
+            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Pilgrim, Secret Guards y Blizzed. Extra Deck legal con Trishula Zero, Gungnir, Dewloren, 2x Coral Dragon y Gagagigo the Risen (Xyz Rango 4).",
             "cards_spec": [
                 # MONSTRUOS (25)
                 {"name": "Revealer of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Descarta 1 carta para invocar un Cantante Ice Barrier del mazo"},
@@ -121,19 +121,20 @@ def generate_all_decks():
                 {"name": "Warlock of the Ice Barrier", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Obliga a colocar las Mágicas antes de activarlas"},
                 {"name": "Ice Doll", "count": 3, "section": "monsters", "note": "Cartas Sueltas — 3 copias: motor de búsqueda e invocación especial de AGUA"},
                 {"name": "Moulinglacia the Elemental Lord", "count": 1, "section": "monsters", "note": "Decks y Cajas — Jefe de 2800 ATK con 5 AGUA en GY: descarta 2 cartas al azar de la mano rival"},
-                {"name": "Genex Undine", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Envía un AGUA al GY para buscar a Genex Controller"},
-                {"name": "Genex Controller", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Cantante Nv. 3 buscable por Genex Undine"},
+                {"name": "Pilgrim of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Nv.4 AGUA: no puede ser destruido en batalla por monstruos de 1900+ ATK"},
+                {"name": "Secret Guards of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Nv.2 AGUA: protege a tus Ice Barrier contra efectos de monstruos que seleccionan"},
                 {"name": "Fishborg Launcher", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Cantante Nv. 1 que se revive desde el GY si solo tienes AGUA"},
                 {"name": "Silent Angler", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Extender Nv. 4 que se invoca especial gratis si controlas un AGUA"},
                 {"name": "Aqua Spirit", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Se invoca desterrando 1 AGUA del GY para ajustar Moulinglacia y hacer Sincronía"},
                 {"name": "Zuijin of the Ice Barrier", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Se tributa para invocar de la mano un Ice Barrier Nv.5+ (Wayne, Raiho, Gantala, Medium) y se revive del GY"},
-                {"name": "Dupe Frog", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Protege a tus otros monstruos de ataques y alimenta el GY de AGUA"},
+                {"name": "Blizzed, Defender of the Ice Barrier", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Nv.1 AGUA Aqua: roba 1 carta al ser destruido en batalla"},
 
                 # MAGIAS (11)
                 {"name": "Medallion of the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Busca cualquier monstruo Ice Barrier del mazo"},
                 {"name": "Freezing Chains of the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Revive un Ice Barrier Nv. 4- y protege contra efectos del Extra Deck"},
                 {"name": "Winds Over the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Tributa Ice Barriers para invocar otros directo del mazo"},
-                {"name": "Ice Doll Mirror", "count": 2, "section": "spells", "note": "Cartas Sueltas — 2 copias: invoca copias de monstruos AGUA desde el mazo"},
+                {"name": "Ice Doll Mirror", "count": 1, "section": "spells", "note": "Cartas Sueltas — Invoca otra copia de Ice Doll del mazo o recupérala desterrando del GY"},
+                {"name": "Swords of Revealing Light", "count": 1, "section": "spells", "note": "Decks y Cajas — Detiene los ataques rivales por 3 turnos mientras montas tus bloqueos Ice Barrier"},
                 {"name": "Twin Pillars of Ice", "count": 1, "section": "spells", "note": "Cartas Sueltas — Soporte rápido de invocación y control AGUA"},
                 {"name": "Salvage", "count": 1, "section": "spells", "note": "Decks y Cajas — Recupera 2 monstruos AGUA con 1500 o menos ATK del cementerio a la mano"},
                 {"name": "Surface", "count": 1, "section": "spells", "note": "Decks y Cajas — Revive un monstruo Pez, Serpiente Marina o Aqua Nv. 3- en defensa"},

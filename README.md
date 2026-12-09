@@ -19,7 +19,7 @@ Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configur
 
 ### 2. ❄️ Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno) — *(Sincronía & Control AGUA)*
 * **Composición:** **40 Main Deck** (25 Monstruos, 10 Mágicas, 5 Trampas) + **6 Extra Deck**.
-* **Estrategia:** Baraja de control y Sincronías de atributo AGUA basada en *Freezing Chains* (*Revealer*, *Speaker*, *Hexa Spirit*, *General Wayne*, *Raiho*, *Gantala*, *Medium*, *Spellbreaker*) potenciada con 3x *Ice Doll*, 2x *Ice Doll Mirror*, *Moulinglacia*, *Genex Undine + Controller*, *Fishborg Launcher*, *Silent Angler*, *Aqua Spirit*, *Zuijin of the Ice Barrier* y *Dupe Frog*.
+* **Estrategia:** Baraja de control y Sincronías 100% AGUA basada en *Freezing Chains* (*Revealer*, *Speaker*, *Hexa Spirit*, *General Wayne*, *Raiho*, *Gantala*, *Medium*, *Spellbreaker*, *Pilgrim*, *Secret Guards*, *Blizzed*) potenciada con 3x *Ice Doll*, *Ice Doll Mirror*, *Moulinglacia*, *Fishborg Launcher*, *Silent Angler*, *Aqua Spirit*, *Zuijin of the Ice Barrier* y *Swords of Revealing Light*.
 * **Extra Deck (6):** *Trishula, Zero Dragon of the Ice Barrier*, *Gungnir, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, 2x *Coral Dragon*, *Gagagigo the Risen* (Xyz Rango 4).
 * **Estado:** **46/46 Completo (100% en Colección)**.
 
