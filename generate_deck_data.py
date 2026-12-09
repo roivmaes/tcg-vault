@@ -34,9 +34,9 @@ def generate_all_decks():
             "format": "Avanzado / Moderno",
             "tag": "HÉROE / Agresivo & Fusión",
             "tag_color": "red",
-            "description": "Baraja HÉROE revisada y 100% física: motor de Fusión (2x Polymerization, Fusion Reserve, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Swing of Memories y The Warrior Returning Alive, Blue Flame Swordsman, 2x Evil HERO Vicious Claws, Sangan, Effect Veiler, Forbidden Chalice, Forbidden Lance, Galaxy Cyclone y Breakthrough Skill. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
+            "description": "Baraja HÉROE optimizada y 100% física: motor de Fusión (2x Polymerization, Fusion Substitute, Fusion Reserve, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Unexpected Dai, Swing of Memories y The Warrior Returning Alive, Blue Flame Swordsman, 2x Evil HERO Vicious Claws, Sangan, Effect Veiler, Forbidden Chalice, Forbidden Lance, Galaxy Cyclone, Breakthrough Skill y Dragon's Mind. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
             "cards_spec": [
-                # MONSTRUOS (17)
+                # MONSTRUOS (15)
                 {"name": "Vision HERO Vyon", "count": 1, "section": "monsters", "note": "Carta Suelta — Envía a Denier al cementerio y busca Polymerization"},
                 {"name": "Destiny HERO - Denier", "count": 1, "section": "monsters", "note": "Carta Suelta — Se invoca solo desde el cementerio"},
                 {"name": "Elemental HERO Blazeman", "count": 1, "section": "monsters", "note": "Carta Suelta / Midterm Paradox — Busca Polymerization"},
@@ -52,7 +52,7 @@ def generate_all_decks():
                 {"name": "Sangan", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Busca a Vyon, Blazeman, Denier o Hand Traps"},
                 {"name": "Effect Veiler", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que niega efectos de monstruos rivales"},
 
-                # MAGIAS (15)
+                # MAGIAS (18)
                 {"name": "A Hero Lives", "count": 2, "section": "spells", "note": "Carta Suelta / Cartas Sueltas — 2 copias: invoca un Elemental HERO Nv.4- del mazo (Blazeman, Wildheart, Alius, Bubbleman, Sparkman, Avian, Burstinatrix) sin monstruos boca arriba"},
                 {"name": "Polymerization", "count": 2, "section": "spells", "note": "Decks y Cajas / Midterm Paradox — 2 copias: magia de fusión principal"},
                 {"name": "Swing of Memories", "count": 1, "section": "spells", "note": "Set de Principiante 2 Jugadores — Revive un Elemental HERO Normal (Neos Alius, Sparkman, Avian, Burstinatrix) del GY para Xyz, Link o Fusión"},
@@ -60,7 +60,8 @@ def generate_all_decks():
                 {"name": "The Warrior Returning Alive", "count": 1, "section": "spells", "note": "Set de Principiante 2 Jugadores — Recupera a Vyon, Blazeman, Denier o cualquier Elemental HERO Guerrero del GY"},
                 {"name": "Galaxy Cyclone", "count": 1, "section": "spells", "note": "Set de Principiante 2 Jugadores — Destruye 1 Mágica/Trampa colocada y se destierra del GY para destruir 1 boca arriba"},
                 {"name": "Monster Reborn", "count": 1, "section": "spells", "note": "Decks y Cajas / Cartas Sueltas — Resurrección universal"},
-                {"name": "Skyscraper 2 - Hero City", "count": 1, "section": "spells", "note": "Midterm Paradox — Revive héroes caídos en batalla"},
+                {"name": "Fusion Substitute", "count": 1, "section": "spells", "note": "Adquisición Nueva — Cuenta como Polymerization (3ª copia legal): fusiona monstruos en campo y se destierra del GY para reciclar Fusión y robar 1"},
+                {"name": "Unexpected Dai", "count": 1, "section": "spells", "note": "Adquisición Nueva — Sin monstruos en campo: invoca gratis a Sparkman, Avian o Burstinatrix del Mazo para Link, Xyz o Fusión"},
                 {"name": "Raigeki", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye todos los monstruos del rival"},
                 {"name": "Dark Hole", "count": 1, "section": "spells", "note": "Decks y Cajas / Set Principiante — Limpieza total de monstruos"},
                 {"name": "Harpie's Feather Duster", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye todas las magias y trampas rivales"},
@@ -69,14 +70,13 @@ def generate_all_decks():
                 {"name": "Forbidden Chalice", "count": 1, "section": "spells", "note": "Adquisición Nueva — Magia rápida: niega los efectos de un monstruo en campo o da +400 ATK en Damage Step"},
                 {"name": "Forbidden Lance", "count": 1, "section": "spells", "note": "Adquisición Nueva — Magia rápida: protege a Trinity/Nova Master de Magias/Trampas o baja 800 ATK al rival"},
 
-                # TRAMPAS (8)
-                {"name": "Hero Signal", "count": 1, "section": "traps", "note": "Midterm Paradox — Invoca un Elemental HERO del mazo si destruyen un monstruo"},
+                # TRAMPAS (7)
+                {"name": "Dragon's Mind", "count": 1, "section": "traps", "note": "Adquisición Nueva / Carta Suelta — Contraefecto omninegación gratis controlando un monstruo de 2500 ATK/DEF (Trinity, Escuridao, Neos Knight, Dread Decimator, Vicious Claws); se re-coloca del GY pagando 2500 LP"},
                 {"name": "Soul Union", "count": 1, "section": "traps", "note": "Cartas Sueltas — Trampa: Invoca por Fusión un Elemental HERO desterrando materiales del GY"},
                 {"name": "Breakthrough Skill", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega los efectos de un monstruo rival en campo y una segunda vez desterrándola del GY"},
                 {"name": "Fusion Reserve", "count": 1, "section": "traps", "note": "Adquisición Nueva — Revela Tempest en Extra Deck para buscar a Bubbleman, Sparkman o Avian y recuperar Polymerization del GY"},
                 {"name": "Solemn Warning", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega invocaciones pagando 2000 LP"},
                 {"name": "Crackdown", "count": 1, "section": "traps", "note": "Decks y Cajas — Roba el control permanente de un monstruo rival"},
-                {"name": "Drowning Mirror Force", "count": 1, "section": "traps", "note": "Decks y Cajas — Baraja todos los monstruos atacantes rivales al mazo"},
                 {"name": "Fiendish Chain", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega efectos e impide atacar a un monstruo rival"},
 
                 # EXTRA DECK (13)
@@ -104,9 +104,9 @@ def generate_all_decks():
             "format": "Avanzado / Moderno",
             "tag": "Ice Barrier / Sincronía & Control AGUA",
             "tag_color": "cyan",
-            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Magic Triangle of the Ice Barrier, Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Penguin Soldier y Blizzed. Extra Deck legal 100% AGUA con Trishula Zero, Gungnir, Dewloren y Coral Dragon.",
+            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Spellbook of Knowledge (10 Spellcasters), Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Penguin Soldier y Blizzed. Extra Deck legal 100% AGUA con Trishula Zero, Gungnir, Dewloren y Coral Dragon.",
             "cards_spec": [
-                # MONSTRUOS (25)
+                # MONSTRUOS (24)
                 {"name": "Revealer of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Descarta 1 carta para invocar un Cantante Ice Barrier del mazo"},
                 {"name": "Speaker for the Ice Barriers", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Invocación especial gratis y genera Fichas de Barrera de Hielo"},
                 {"name": "Hexa Spirit of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Cantante que ajusta niveles enviando Ice Barrier al GY"},
@@ -134,7 +134,7 @@ def generate_all_decks():
                 {"name": "Medallion of the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Busca cualquier monstruo Ice Barrier del mazo"},
                 {"name": "Freezing Chains of the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Revive un Ice Barrier Nv. 4- y protege contra efectos del Extra Deck"},
                 {"name": "Winds Over the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Tributa Ice Barriers para invocar otros directo del mazo"},
-                {"name": "Magic Triangle of the Ice Barrier", "count": 1, "section": "spells", "note": "Adquisición Nueva — Buscable por Wayne: destruye 1 carta rival e invoca un Ice Barrier de la mano"},
+                {"name": "Spellbook of Knowledge", "count": 1, "section": "spells", "note": "Adquisición Nueva — Envía 1 de tus 10 Spellcasters en campo al GY (disparando a Ice Doll!) y roba 2 cartas"},
                 {"name": "Ice Doll Mirror", "count": 1, "section": "spells", "note": "Cartas Sueltas — Invoca otra copia de Ice Doll del mazo o recupérala desterrando del GY"},
                 {"name": "Swords of Revealing Light", "count": 1, "section": "spells", "note": "Decks y Cajas — Detiene los ataques rivales por 3 turnos mientras montas tus bloqueos Ice Barrier"},
                 {"name": "Twin Pillars of Ice", "count": 1, "section": "spells", "note": "Cartas Sueltas — Soporte rápido de invocación y control AGUA"},
@@ -142,14 +142,14 @@ def generate_all_decks():
                 {"name": "Surface", "count": 1, "section": "spells", "note": "Decks y Cajas — Revive un monstruo Pez, Serpiente Marina o Aqua Nv. 3- en defensa"},
                 {"name": "Mystical Space Typhoon", "count": 2, "section": "spells", "note": "Set Principiante 2 Jugadores / Midterm Paradox — 2 copias: destrucción rápida de backrow"},
 
-                # TRAMPAS (4)
+                # TRAMPAS (5)
                 {"name": "Torrential Tribute", "count": 1, "section": "traps", "note": "Adquisición Nueva — Destruye todos los monstruos del campo al ser invocado un monstruo"},
                 {"name": "Storming Mirror Force", "count": 1, "section": "traps", "note": "Set de Principiante 2 Jugadores — Devuelve a la mano todos los monstruos en ataque rivales"},
                 {"name": "Call of the Haunted", "count": 1, "section": "traps", "note": "Midterm Paradox — Revive cualquier monstruo clave o Sincronía del cementerio"},
                 {"name": "Back to the Front", "count": 1, "section": "traps", "note": "Set de Principiante 2 Jugadores — Revive un monstruo en Defensa sin depender de permanecer en campo"},
                 {"name": "Heavy Storm Duster", "count": 1, "section": "traps", "note": "Decks y Cajas — Destruye hasta 2 Mágicas/Trampas del campo (no puedes pasar a la Battle Phase ese turno)"},
 
-                # EXTRA DECK (7)
+                # EXTRA DECK (4)
                 {"name": "Trishula, Zero Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 11: destierra hasta 3 cartas rivales y flota en Trishula"},
                 {"name": "Gungnir, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 7: descarta hasta 2 cartas para destruir hasta 2 cartas rivales"},
                 {"name": "Dewloren, Tiger King of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 6: rebota cartas continuas para ganar ATK masivo"},
