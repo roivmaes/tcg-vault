@@ -17,11 +17,11 @@ Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configur
 * **Extra Deck (13):** *Vision HERO Trinity*, *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Evil HERO Darkest Knight*, *Xtra HERO Cross Crusader* (x2), *Xtra HERO Dread Decimator*, *Dharc the Dark Charmer, Gloomy*, *Castel, the Skyblaster Musketeer*, *Daigusto Emeral*, *Heroic Champion - Magnum Excalibur*, *Divine Arsenal AA-ZEUS - Sky Thunder*.
 * **Estado:** **53/53 Completo (100% en Colección)**.
 
-### 2. 🟣 Mazo DARK WORLD (Formato Avanzado / Moderno) — *(Control / Descarte)*
-* **Composición:** **40 Main Deck** (22 Monstruos, 10 Mágicas, 8 Trampas) + **1 Extra Deck**.
-* **Estrategia:** Construido exclusivamente con las cartas confirmadas en la fotografía de tu caja física de *Structure Deck: Dark World*. La clásica y temida estrategia de descarte masivo, robo incesante y control de recursos, coronada por la presencia de *Grapha, Dragon Overlord of Dark World* en el Extra Deck.
-* **Extra Deck (1):** *Grapha, Dragon Overlord of Dark World*.
-* **Estado:** **41/41 Completo (100% en Colección)**.
+### 2. ❄️ Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno) — *(Sincronía & Control AGUA)*
+* **Composición:** **40 Main Deck** (25 Monstruos, 11 Mágicas, 4 Trampas) + **7 Extra Deck**.
+* **Estrategia:** Baraja de control y Sincronías de atributo AGUA basada en *Freezing Chains* (*Revealer*, *Speaker*, *Hexa Spirit*, *General Wayne*, *Raiho*, *Gantala*, *Medium*, *Spellbreaker*) potenciada con 3x *Ice Doll*, 2x *Ice Doll Mirror*, *Moulinglacia*, *Genex Undine + Controller*, *Fishborg Launcher*, *Silent Angler*, *Aqua Spirit*, *Ronintoadin* y *Dupe Frog*.
+* **Extra Deck (7):** *Trishula, Dragon of the Ice Barrier*, *Trishula, Zero Dragon of the Ice Barrier*, *Gungnir, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, 2x *Coral Dragon*, *Ally of Justice Clausolas*.
+* **Estado:** **47/47 Completo (100% en Colección)**.
 
 ### 3. 🟡 Mazo LIGHTSWORN (Formato EDISON) — *(Edison 2010 Competitivo + Side Deck)*
 * **Composición:** **40 Main Deck** (23 Monstruos, 11 Mágicas, 6 Trampas) + **4 Extra Deck** + **7 Side Deck**.
