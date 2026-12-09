@@ -34,7 +34,7 @@ def generate_all_decks():
             "format": "Avanzado / Moderno",
             "tag": "HÉROE / Agresivo & Fusión",
             "tag_color": "red",
-            "description": "Baraja HÉROE revisada y 100% física: motor de Fusión (2x Polymerization, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Swing of Memories y The Warrior Returning Alive, Evil HERO Vicious Claws/Malicious Edge, Sangan, Hand Traps (Veiler, Droll, Ghost Mourner), Galaxy Cyclone y Breakthrough Skill. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
+            "description": "Baraja HÉROE revisada y 100% física: motor de Fusión (2x Polymerization, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Swing of Memories y The Warrior Returning Alive, Evil HERO Vicious Claws/Malicious Edge, Sangan, Hand Traps (Veiler, Droll), Forbidden Chalice, Galaxy Cyclone y Breakthrough Skill. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
             "cards_spec": [
                 # MONSTRUOS (17)
                 {"name": "Vision HERO Vyon", "count": 1, "section": "monsters", "note": "Carta Suelta — Envía a Denier al cementerio y busca Polymerization"},
@@ -52,7 +52,6 @@ def generate_all_decks():
                 {"name": "Sangan", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Busca a Vyon, Blazeman, Denier o Hand Traps"},
                 {"name": "Effect Veiler", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que niega efectos de monstruos rivales"},
                 {"name": "Droll & Lock Bird", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que detiene búsquedas del oponente"},
-                {"name": "Ghost Mourner & Moonlit Chill", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que niega efectos de monstruos invocados de modo especial"},
 
                 # MAGIAS (15)
                 {"name": "A Hero Lives", "count": 2, "section": "spells", "note": "Carta Suelta / Cartas Sueltas — 2 copias: invoca un Elemental HERO Nv.4- del mazo (Blazeman, Wildheart, Alius, Bubbleman, Sparkman, Avian, Burstinatrix) sin monstruos boca arriba"},
@@ -68,6 +67,7 @@ def generate_all_decks():
                 {"name": "Harpie's Feather Duster", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye todas las magias y trampas rivales"},
                 {"name": "Twin Twisters", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye hasta 2 magias/trampas descartando 1 carta"},
                 {"name": "Dark Ruler No More", "count": 1, "section": "spells", "note": "Decks y Cajas — Apaga todos los monstruos rivales sin que puedan responder"},
+                {"name": "Forbidden Chalice", "count": 1, "section": "spells", "note": "Adquisición Nueva — Magia rápida: niega los efectos de un monstruo en campo o da +400 ATK en Damage Step"},
 
                 # TRAMPAS (8)
                 {"name": "Hero Signal", "count": 1, "section": "traps", "note": "Midterm Paradox — Invoca un Elemental HERO del mazo si destruyen un monstruo"},
@@ -103,7 +103,7 @@ def generate_all_decks():
             "format": "Avanzado / Moderno",
             "tag": "Ice Barrier / Sincronía & Control AGUA",
             "tag_color": "cyan",
-            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Pilgrim, Secret Guards y Blizzed. Extra Deck legal 100% AGUA con Trishula Zero, Gungnir, Dewloren y 2x Coral Dragon.",
+            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Magic Triangle of the Ice Barrier, Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Penguin Soldier y Blizzed. Extra Deck legal 100% AGUA con Trishula Zero, Gungnir, Dewloren y 2x Coral Dragon.",
             "cards_spec": [
                 # MONSTRUOS (25)
                 {"name": "Revealer of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Descarta 1 carta para invocar un Cantante Ice Barrier del mazo"},
@@ -122,8 +122,7 @@ def generate_all_decks():
                 {"name": "Warlock of the Ice Barrier", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Obliga a colocar las Mágicas antes de activarlas"},
                 {"name": "Ice Doll", "count": 3, "section": "monsters", "note": "Cartas Sueltas — 3 copias: motor de búsqueda e invocación especial de AGUA"},
                 {"name": "Moulinglacia the Elemental Lord", "count": 1, "section": "monsters", "note": "Decks y Cajas — Jefe de 2800 ATK con 5 AGUA en GY: descarta 2 cartas al azar de la mano rival"},
-                {"name": "Pilgrim of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Nv.4 AGUA: no puede ser destruido en batalla por monstruos de 1900+ ATK"},
-                {"name": "Secret Guards of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Nv.2 AGUA: protege a tus Ice Barrier contra efectos de monstruos que seleccionan"},
+                {"name": "Penguin Soldier", "count": 1, "section": "monsters", "note": "Set de Principiante 2 Jugadores — Nv.2 AGUA Aqua Flip: devuelve hasta 2 monstruos del campo a la mano"},
                 {"name": "Fishborg Launcher", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Cantante Nv. 1 que se revive desde el GY si solo tienes AGUA"},
                 {"name": "Silent Angler", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Extender Nv. 4 que se invoca especial gratis si controlas un AGUA"},
                 {"name": "Aqua Spirit", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Se invoca desterrando 1 AGUA del GY para ajustar Moulinglacia y hacer Sincronía"},
@@ -134,6 +133,7 @@ def generate_all_decks():
                 {"name": "Medallion of the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Busca cualquier monstruo Ice Barrier del mazo"},
                 {"name": "Freezing Chains of the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Revive un Ice Barrier Nv. 4- y protege contra efectos del Extra Deck"},
                 {"name": "Winds Over the Ice Barrier", "count": 1, "section": "spells", "note": "Decks y Cajas (Freezing Chains) — Tributa Ice Barriers para invocar otros directo del mazo"},
+                {"name": "Magic Triangle of the Ice Barrier", "count": 1, "section": "spells", "note": "Adquisición Nueva — Buscable por Wayne: destruye 1 carta rival e invoca un Ice Barrier de la mano"},
                 {"name": "Ice Doll Mirror", "count": 1, "section": "spells", "note": "Cartas Sueltas — Invoca otra copia de Ice Doll del mazo o recupérala desterrando del GY"},
                 {"name": "Swords of Revealing Light", "count": 1, "section": "spells", "note": "Decks y Cajas — Detiene los ataques rivales por 3 turnos mientras montas tus bloqueos Ice Barrier"},
                 {"name": "Twin Pillars of Ice", "count": 1, "section": "spells", "note": "Cartas Sueltas — Soporte rápido de invocación y control AGUA"},
