@@ -12,9 +12,9 @@ Plataforma interactiva para la gestión de cartas físicas, análisis de mazos c
 Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configurados con **100% de cartas físicas** en tu inventario, sin compartir cartas entre ellos.
 
 ### 1. 🔴 Mazo HÉROE (Formato Avanzado / Moderno) — *(Agresivo / Fusión / Xyz & Links)*
-* **Composición:** **40 Main Deck** (17 Monstruos, 15 Mágicas, 8 Trampas) + **13 Extra Deck**.
-* **Estrategia:** Baraja principal HÉROE renovada con motor rápido de fusiones y control: *King of the Swamp*, *Sangan*, *Dogoran*, *Miracle Fusion*, 2x *The Warrior Returning Alive*, 2x *Evil HERO Malicious Edge*, *Dark Supremacy*, *Solemn Judgment* y Hand Traps (*Effect Veiler*, *Droll & Lock Bird*, *Ghost Mourner & Moonlit Chill*).
-* **Extra Deck (13):** *Vision HERO Trinity*, *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Evil HERO Darkest Knight*, *Xtra HERO Cross Crusader* (x2), *Xtra HERO Dread Decimator*, *Dharc the Dark Charmer, Gloomy*, *Castel, the Skyblaster Musketeer*, *Daigusto Emeral*, *Heroic Champion - Magnum Excalibur*, *Divine Arsenal AA-ZEUS - Sky Thunder*.
+* **Composición:** **40 Main Deck** (18 Monstruos, 15 Mágicas, 7 Trampas) + **13 Extra Deck**.
+* **Estrategia:** Baraja HÉROE revisada y depurada: motor de Fusión (2x *Polymerization*, *Miracle Fusion*, *Soul Union*, *King of the Swamp*, *Blazeman*, *Vyon*), Elemental HERO Normales (*Sparkman*, *Avian*, *Burstinatrix*) para *Tempest*, *Nova Master* y *Soul Union*, 2x *Evil HERO Vicious Claws*, 2x *Evil HERO Malicious Edge*, *Sangan*, Hand Traps (*Effect Veiler*, *Droll & Lock Bird*, *Ghost Mourner & Moonlit Chill*), *Book of Moon* y *Solemn Judgment*.
+* **Extra Deck (13):** *Vision HERO Trinity*, *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Elemental HERO Tempest*, *Xtra HERO Cross Crusader* (x2), *Xtra HERO Dread Decimator*, *Dharc the Dark Charmer, Gloomy*, *Castel, the Skyblaster Musketeer*, *Daigusto Emeral*, *Heroic Champion - Magnum Excalibur*, *Divine Arsenal AA-ZEUS - Sky Thunder*.
 * **Estado:** **53/53 Completo (100% en Colección)**.
 
 ### 2. ❄️ Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno) — *(Sincronía & Control AGUA)*
