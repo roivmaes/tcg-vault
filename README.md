@@ -11,11 +11,11 @@ Plataforma interactiva para la gestión de cartas físicas, análisis de mazos c
 
 Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configurados con **100% de cartas físicas** en tu inventario, sin compartir cartas entre ellos.
 
-### 1. 🔴 Mazo HÉROE (Formato Avanzado / Moderno) — *(Agresivo / Fusión)*
-* **Composición:** **40 Main Deck** (13 Monstruos, 18 Mágicas, 9 Trampas) + **8 Extra Deck**.
-* **Estrategia:** Tu baraja principal optimizada con *Elemental HERO Bubbleman* y *Soul Union*, sin cartas fantasma. Diseñada para invocar fusiones y enlaces con alta velocidad, combinando el poder ofensivo de *Vision HERO Trinity* (5000 ATK, 3 ataques), *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Evil HERO Darkest Knight* y doble *Xtra HERO Cross Crusader*.
-* **Extra Deck (8):** *Xtra HERO Cross Crusader* (x2), *Vision HERO Trinity*, *Xtra HERO Dread Decimator*, *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Evil HERO Darkest Knight*.
-* **Estado:** **48/48 Completo (100% en Colección)**.
+### 1. 🔴 Mazo HÉROE (Formato Avanzado / Moderno) — *(Agresivo / Fusión / Xyz & Links)*
+* **Composición:** **40 Main Deck** (17 Monstruos, 15 Mágicas, 8 Trampas) + **13 Extra Deck**.
+* **Estrategia:** Baraja principal HÉROE renovada con motor rápido de fusiones y control: *King of the Swamp*, *Sangan*, *Dogoran*, *Miracle Fusion*, 2x *The Warrior Returning Alive*, 2x *Evil HERO Malicious Edge*, *Dark Supremacy*, *Solemn Judgment* y Hand Traps (*Effect Veiler*, *Droll & Lock Bird*, *Ghost Mourner & Moonlit Chill*).
+* **Extra Deck (13):** *Vision HERO Trinity*, *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Evil HERO Darkest Knight*, *Xtra HERO Cross Crusader* (x2), *Xtra HERO Dread Decimator*, *Dharc the Dark Charmer, Gloomy*, *Castel, the Skyblaster Musketeer*, *Daigusto Emeral*, *Heroic Champion - Magnum Excalibur*, *Divine Arsenal AA-ZEUS - Sky Thunder*.
+* **Estado:** **53/53 Completo (100% en Colección)**.
 
 ### 2. 🟣 Mazo DARK WORLD (Formato Avanzado / Moderno) — *(Control / Descarte)*
 * **Composición:** **40 Main Deck** (22 Monstruos, 10 Mágicas, 8 Trampas) + **1 Extra Deck**.

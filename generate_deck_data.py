@@ -25,67 +25,71 @@ def generate_all_decks():
 
     # DEFINICIÓN DE LOS 3 DECKS ACTUALIZADOS (100% LEGALES Y EN COLECCIÓN)
     decks_definitions = [
-        # 1. HÉROE (40 Main + 8 Extra — Agresivo / Fusión)
+        # 1. HÉROE (40 Main + 13 Extra — Agresivo / Fusión / Xyz & Links)
         {
             "id": "hero_deck",
             "name": "Mazo HÉROE (Formato Avanzado / Moderno)",
             "short_name": "Mazo HÉROE",
-            "subtitle": "Mazo HÉROE (40 Cartas — Agresivo / Fusión): Optimizado con Bubbleman y Soul Union, sin cartas fantasma",
+            "subtitle": "Mazo HÉROE Optimizado (40 Main Deck + 13 Extra Deck): Fusiones, Enlaces, Xyz Rango 4, Zeus y Hand Traps",
             "format": "Avanzado / Moderno",
             "tag": "HÉROE / Agresivo & Fusión",
             "tag_color": "red",
-            "description": "Tu baraja principal HÉROE optimizada con Bubbleman y Soul Union. Diseñada para invocar fusiones y monstruos Link con alta velocidad, combinando el poder ofensivo de Trinity, Escuridao, Nova Master y Darkest Knight.",
+            "description": "Tu baraja principal HÉROE renovada y acelerada con King of the Swamp, Sangan, Dogoran, Miracle Fusion, The Warrior Returning Alive, Evil HERO Malicious Edge, Dark Supremacy, Solemn Judgment y Hand Traps (Veiler, Droll, Ghost Mourner). Extra Deck completo de 13 cartas con Fusiones, Enlaces (Cross Crusader, Dread Decimator, Dharc) y Xyz (Castel, Emeral, Magnum Excalibur y AA-ZEUS).",
             "cards_spec": [
-                # MONSTRUOS (13)
+                # MONSTRUOS (17)
                 {"name": "Vision HERO Vyon", "count": 1, "section": "monsters", "note": "Carta Suelta — Envía a Denier al cementerio y busca Polymerization"},
                 {"name": "Destiny HERO - Denier", "count": 1, "section": "monsters", "note": "Carta Suelta — Se invoca solo desde el cementerio"},
                 {"name": "Elemental HERO Blazeman", "count": 1, "section": "monsters", "note": "Carta Suelta / Midterm Paradox — Busca Polymerization"},
                 {"name": "Elemental HERO Wildheart", "count": 1, "section": "monsters", "note": "Midterm Paradox — Inmune a trampas"},
-                {"name": "Elemental HERO Neos", "count": 1, "section": "monsters", "note": "Carta Suelta — Guerrero clásico de 2500 ATK"},
                 {"name": "Elemental HERO Neos Alius", "count": 1, "section": "monsters", "note": "Carta Suelta — Atacante de 1900 ATK y atributo LUZ"},
-                {"name": "Evil HERO Darkest Knight", "count": 1, "section": "monsters", "note": "Cartas Sueltas — Evil HERO Drakes Knight"},
-                {"name": "Evil HERO Vicious Claws", "count": 2, "section": "monsters", "note": "Cartas Sueltas — 2 copias: Héroe Malvado Garras Cruentas"},
-                {"name": "Winged Kuriboh", "count": 2, "section": "monsters", "note": "Carta Suelta / Cartas Sueltas — 2 copias: reduce daño a cero"},
-                {"name": "Effect Veiler", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap de interrupción"},
                 {"name": "Elemental HERO Bubbleman", "count": 1, "section": "monsters", "note": "Midterm Paradox — Invocación especial y robo cuando tu mano está vacía"},
+                {"name": "Evil HERO Darkest Knight", "count": 1, "section": "monsters", "note": "Cartas Sueltas — Soporte Evil HERO"},
+                {"name": "Evil HERO Vicious Claws", "count": 2, "section": "monsters", "note": "Cartas Sueltas — 2 copias: Héroe Malvado Garras Cruentas"},
+                {"name": "Evil HERO Malicious Edge", "count": 2, "section": "monsters", "note": "Cartas Sueltas — 2 copias: 2600 ATK con daño de penetración (1 tributo)"},
+                {"name": "King of the Swamp", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Busca Polymerization o sustituye cualquier material de fusión (ej. Neos)"},
+                {"name": "Sangan", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Busca a Vyon, Blazeman, Denier o Hand Traps"},
+                {"name": "Dogoran, the Mad Flame Kaiju", "count": 1, "section": "monsters", "note": "Midterm Paradox — Tributa jefes rivales y es atributo FUEGO para Nova Master"},
+                {"name": "Effect Veiler", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que niega efectos de monstruos rivales"},
+                {"name": "Droll & Lock Bird", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que detiene búsquedas del oponente"},
+                {"name": "Ghost Mourner & Moonlit Chill", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que niega efectos de monstruos invocados de modo especial"},
 
-                # MAGIAS (18)
+                # MAGIAS (15)
                 {"name": "A Hero Lives", "count": 2, "section": "spells", "note": "Carta Suelta / Cartas Sueltas — 2 copias: invoca a Vyon o Blazeman directo del mazo"},
                 {"name": "Polymerization", "count": 2, "section": "spells", "note": "Decks y Cajas / Midterm Paradox — 2 copias: magia de fusión principal"},
+                {"name": "Miracle Fusion", "count": 1, "section": "spells", "note": "Midterm Paradox — Fusión Elemental HERO desterrando materiales del campo o GY"},
                 {"name": "Evil Assault", "count": 1, "section": "spells", "note": "Carta Suelta — Busca o invoca HÉROE Malvado del mazo"},
+                {"name": "The Warrior Returning Alive", "count": 2, "section": "spells", "note": "Set de Principiante 2 Jugadores — 2 copias: recupera a Vyon, Blazeman o Denier del GY"},
                 {"name": "Monster Reborn", "count": 1, "section": "spells", "note": "Decks y Cajas / Cartas Sueltas — Resurrección universal"},
                 {"name": "Skyscraper 2 - Hero City", "count": 1, "section": "spells", "note": "Midterm Paradox — Revive héroes caídos en batalla"},
-                {"name": "Fifth Hope", "count": 1, "section": "spells", "note": "Midterm Paradox — Recicla 5 cartas al mazo y roba"},
-                {"name": "H - Heated Heart", "count": 1, "section": "spells", "note": "Midterm Paradox — Otorga +500 ATK y daño de penetración"},
-                {"name": "R - Righteous Justice", "count": 1, "section": "spells", "note": "Midterm Paradox — Destruye magias y trampas rivales"},
-                {"name": "Hero Flash!!", "count": 1, "section": "spells", "note": "Carta Suelta (Hero Flash!!) — Flash H.E.R.O."},
-                {"name": "Wrath of Neos", "count": 1, "section": "spells", "note": "Carta Suelta — Limpieza total de campo regresando a Neos al mazo"},
-                {"name": "Raigeki", "count": 1, "section": "spells", "note": "Decks y Cajas — Limpiador de monstruos"},
-                {"name": "Dark Hole", "count": 1, "section": "spells", "note": "Decks y Cajas / Set Principiante — Destrucción de campo"},
-                {"name": "Harpie's Feather Duster", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye todas las magias/trampas rivales"},
-                {"name": "Twin Twisters", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye 2 magias/trampas"},
-                {"name": "Dark Ruler No More", "count": 1, "section": "spells", "note": "Decks y Cajas — Niega efectos de monstruos rivales"},
-                {"name": "Book of Moon", "count": 1, "section": "spells", "note": "Decks y Cajas / Set Principiante — Interrupción rápida boca abajo"},
+                {"name": "Raigeki", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye todos los monstruos del rival"},
+                {"name": "Dark Hole", "count": 1, "section": "spells", "note": "Decks y Cajas / Set Principiante — Limpieza total de monstruos"},
+                {"name": "Harpie's Feather Duster", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye todas las magias y trampas rivales"},
+                {"name": "Twin Twisters", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye hasta 2 magias/trampas descartando 1 carta"},
+                {"name": "Dark Ruler No More", "count": 1, "section": "spells", "note": "Decks y Cajas — Apaga todos los monstruos rivales sin que puedan responder"},
 
-                # TRAMPAS (9)
-                {"name": "Hero Signal", "count": 1, "section": "traps", "note": "Midterm Paradox — Invoca un HÉROE cuando destruyen un monstruo"},
-                {"name": "Hero Counterattack", "count": 1, "section": "traps", "note": "Midterm Paradox — Invoca un HÉROE al azar de la mano al ser atacado"},
-                {"name": "Crackdown", "count": 1, "section": "traps", "note": "Decks y Cajas — Toma el control permanente de un monstruo rival"},
-                {"name": "Solemn Warning", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega una invocación"},
+                # TRAMPAS (8)
+                {"name": "Hero Signal", "count": 1, "section": "traps", "note": "Midterm Paradox — Invoca un Elemental HERO del mazo si destruyen un monstruo"},
+                {"name": "Dark Supremacy", "count": 1, "section": "traps", "note": "Cartas Sueltas — Niega cartas boca arriba y recicla tus Evil HERO"},
+                {"name": "Solemn Judgment", "count": 1, "section": "traps", "note": "Midterm Paradox — Niega cualquier invocación, magia o trampa pagando mitad de LP"},
+                {"name": "Solemn Warning", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega invocaciones pagando 2000 LP"},
+                {"name": "Crackdown", "count": 1, "section": "traps", "note": "Decks y Cajas — Roba el control permanente de un monstruo rival"},
                 {"name": "Dimensional Barrier", "count": 1, "section": "traps", "note": "Decks y Cajas — Bloquea invocaciones del Extra Deck"},
-                {"name": "Drowning Mirror Force", "count": 1, "section": "traps", "note": "Decks y Cajas — Baraja monstruos atacantes al mazo"},
-                {"name": "Fiendish Chain", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega efectos y bloquea ataque"},
-                {"name": "Heavy Storm Duster", "count": 1, "section": "traps", "note": "Decks y Cajas — Destruye hasta 2 magias/trampas"},
-                {"name": "Soul Union", "count": 1, "section": "traps", "note": "Cartas Sueltas — Potenciador de ATK de HÉROE durante el cálculo de daño"},
+                {"name": "Drowning Mirror Force", "count": 1, "section": "traps", "note": "Decks y Cajas — Baraja todos los monstruos atacantes rivales al mazo"},
+                {"name": "Fiendish Chain", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega efectos e impide atacar a un monstruo rival"},
 
-                # EXTRA DECK (8)
-                {"name": "Xtra HERO Cross Crusader", "count": 2, "section": "extra", "note": "Cartas Sueltas — 2 copias: Link-2 buscador de HÉROES"},
+                # EXTRA DECK (13)
                 {"name": "Vision HERO Trinity", "count": 1, "section": "extra", "note": "Carta Suelta — Fusión devastadora de 5000 ATK y 3 ataques"},
-                {"name": "Xtra HERO Dread Decimator", "count": 1, "section": "extra", "note": "Carta Suelta — Link-3 con daño de penetración para tus HÉROES"},
-                {"name": "Elemental HERO Nova Master", "count": 1, "section": "extra", "note": "Cartas Sueltas / Midterm Paradox — Fusión Blazeman + HÉROE"},
+                {"name": "Elemental HERO Nova Master", "count": 1, "section": "extra", "note": "Cartas Sueltas / Midterm Paradox — Fusión Blazeman/Dogoran + Elemental HERO"},
                 {"name": "Elemental HERO Escuridao", "count": 1, "section": "extra", "note": "Carta Suelta — Fusión con monstruo Oscuridad (Vyon/Denier)"},
-                {"name": "Elemental HERO Neos Knight", "count": 1, "section": "extra", "note": "Carta Suelta — Fusión Neos + Guerrero: doble ataque"},
-                {"name": "Evil HERO Darkest Knight", "count": 1, "section": "extra", "note": "Carta Suelta / Cartas Sueltas — Fusión HÉROE Malvado"}
+                {"name": "Elemental HERO Neos Knight", "count": 1, "section": "extra", "note": "Carta Suelta — Fusión con King of the Swamp + Guerrero: doble ataque"},
+                {"name": "Evil HERO Darkest Knight", "count": 1, "section": "extra", "note": "Carta Suelta / Cartas Sueltas — Fusión HÉROE Malvado"},
+                {"name": "Xtra HERO Cross Crusader", "count": 2, "section": "extra", "note": "Cartas Sueltas — 2 copias: Link-2 buscador y revividor de HÉROES"},
+                {"name": "Xtra HERO Dread Decimator", "count": 1, "section": "extra", "note": "Carta Suelta — Link-3 con daño de penetración y boost de ATK"},
+                {"name": "Dharc the Dark Charmer, Gloomy", "count": 1, "section": "extra", "note": "Cartas Sueltas — Link-2: revive un monstruo OSCURIDAD del cementerio rival"},
+                {"name": "Castel, the Skyblaster Musketeer", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Xyz Rango 4: baraja cualquier carta boca arriba al mazo"},
+                {"name": "Daigusto Emeral", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Xyz Rango 4: recicla 3 monstruos del GY y roba 1 carta"},
+                {"name": "Heroic Champion - Magnum Excalibur", "count": 1, "section": "extra", "note": "Carta Suelta — Xyz Rango 4 Guerrero: sube a 4000 ATK para rematar"},
+                {"name": "Divine Arsenal AA-ZEUS - Sky Thunder", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Xyz Rango 12: sobre cualquier Xyz tras batallar para limpiar el campo"}
             ]
         },
 
