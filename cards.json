@@ -18355,33 +18355,6 @@
   },
   {
     "sheet_id": "683",
-    "name": "Scapegoat",
-    "original_name": "Scapegoat",
-    "category": "Adquisición Nueva",
-    "deck_assigned": "Libre",
-    "type": "Spell Card",
-    "humanReadableCardType": "Quick-Play Spell",
-    "frameType": "spell",
-    "desc": "Special Summon 4 \"Sheep Tokens\" (Beast/EARTH/Level 1/ATK 0/DEF 0) in Defense Position. They cannot be Tributed for a Tribute Summon. You cannot Summon other monsters the turn you activate this card (but you can Normal Set).",
-    "race": "Quick-Play",
-    "archetype": "",
-    "atk": null,
-    "def": null,
-    "level": null,
-    "attribute": null,
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/73915051.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/73915051.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/73915051.jpg",
-    "prices": {
-      "tcgplayer": "0.15",
-      "cardmarket": "0.02"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Scapegoat"
-  },
-  {
-    "sheet_id": "684",
     "name": "Twister",
     "original_name": "Twister",
     "category": "Adquisición Nueva",
@@ -18408,7 +18381,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Twister"
   },
   {
-    "sheet_id": "685",
+    "sheet_id": "684",
     "name": "Shield Crush",
     "original_name": "Shield Crush",
     "category": "Adquisición Nueva",
@@ -18435,7 +18408,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shield%20Crush"
   },
   {
-    "sheet_id": "686",
+    "sheet_id": "685",
     "name": "Double Summon",
     "original_name": "Double Summon",
     "category": "Adquisición Nueva",
@@ -18462,7 +18435,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Double%20Summon"
   },
   {
-    "sheet_id": "687",
+    "sheet_id": "686",
     "name": "Mirror of the Ice Barrier",
     "original_name": "Mirror of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -18489,7 +18462,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mirror%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "688",
+    "sheet_id": "687",
     "name": "Unexpected Dai",
     "original_name": "Unexpected Dai",
     "category": "Adquisición Nueva",
@@ -18516,7 +18489,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Unexpected%20Dai"
   },
   {
-    "sheet_id": "689",
+    "sheet_id": "688",
     "name": "Fusion Substitute",
     "original_name": "Fusion Substitute",
     "category": "Adquisición Nueva",
@@ -18543,7 +18516,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fusion%20Substitute"
   },
   {
-    "sheet_id": "690",
+    "sheet_id": "689",
     "name": "Magical Dimension",
     "original_name": "Magical Dimension",
     "category": "Adquisición Nueva",
@@ -18570,7 +18543,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magical%20Dimension"
   },
   {
-    "sheet_id": "691",
+    "sheet_id": "690",
     "name": "Tricky Spell 4",
     "original_name": "Tricky Spell 4",
     "category": "Adquisición Nueva",
@@ -18597,7 +18570,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tricky%20Spell%204"
   },
   {
-    "sheet_id": "692",
+    "sheet_id": "691",
     "name": "Magicians Unite",
     "original_name": "Magicians Unite",
     "category": "Adquisición Nueva",
@@ -18624,7 +18597,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magicians%20Unite"
   },
   {
-    "sheet_id": "693",
+    "sheet_id": "692",
     "name": "Pot of Dichotomy",
     "original_name": "Pot of Dichotomy",
     "category": "Adquisición Nueva",
@@ -18651,7 +18624,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pot%20of%20Dichotomy"
   },
   {
-    "sheet_id": "694",
+    "sheet_id": "693",
     "name": "Where Arf Thou?",
     "original_name": "Where Arf Thou?",
     "category": "Adquisición Nueva",
@@ -18678,7 +18651,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Where%20Arf%20Thou%3F"
   },
   {
-    "sheet_id": "695",
+    "sheet_id": "694",
     "name": "Ancient Rules",
     "original_name": "Ancient Rules",
     "category": "Adquisición Nueva",
@@ -18705,7 +18678,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ancient%20Rules"
   },
   {
-    "sheet_id": "696",
+    "sheet_id": "695",
     "name": "Silent Doom",
     "original_name": "Silent Doom",
     "category": "Adquisición Nueva",
@@ -18732,7 +18705,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Silent%20Doom"
   },
   {
-    "sheet_id": "697",
+    "sheet_id": "696",
     "name": "Shrink",
     "original_name": "Shrink",
     "category": "Adquisición Nueva",
@@ -18759,7 +18732,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shrink"
   },
   {
-    "sheet_id": "698",
+    "sheet_id": "697",
     "name": "Enemy Controller",
     "original_name": "Enemy Controller",
     "category": "Adquisición Nueva",
@@ -18786,7 +18759,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Enemy%20Controller"
   },
   {
-    "sheet_id": "699",
+    "sheet_id": "698",
     "name": "Mausoleum of White",
     "original_name": "Mausoleum of White",
     "category": "Adquisición Nueva",
@@ -18813,7 +18786,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mausoleum%20of%20White"
   },
   {
-    "sheet_id": "700",
+    "sheet_id": "699",
     "name": "Beacon of White",
     "original_name": "Beacon of White",
     "category": "Adquisición Nueva",
@@ -18840,7 +18813,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beacon%20of%20White"
   },
   {
-    "sheet_id": "701",
+    "sheet_id": "700",
     "name": "Symbols of Duty",
     "original_name": "Symbols of Duty",
     "category": "Adquisición Nueva",
@@ -18867,7 +18840,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Symbols%20of%20Duty"
   },
   {
-    "sheet_id": "702",
+    "sheet_id": "701",
     "name": "Supervise",
     "original_name": "Supervise",
     "category": "Adquisición Nueva",
@@ -18894,7 +18867,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Supervise"
   },
   {
-    "sheet_id": "703",
+    "sheet_id": "702",
     "name": "Roulette Spider",
     "original_name": "Roulette Spider",
     "category": "Adquisición Nueva",
@@ -18921,7 +18894,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Roulette%20Spider"
   },
   {
-    "sheet_id": "704",
+    "sheet_id": "703",
     "name": "Salamandra",
     "original_name": "Salamandra",
     "category": "Adquisición Nueva",
@@ -18948,7 +18921,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Salamandra"
   },
   {
-    "sheet_id": "705",
+    "sheet_id": "704",
     "name": "Cards of the Red Stone",
     "original_name": "Cards of the Red Stone",
     "category": "Adquisición Nueva",
@@ -18975,7 +18948,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cards%20of%20the%20Red%20Stone"
   },
   {
-    "sheet_id": "706",
+    "sheet_id": "705",
     "name": "Red-Eyes Fusion",
     "original_name": "Red-Eyes Fusion",
     "category": "Adquisición Nueva",
@@ -19002,7 +18975,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Fusion"
   },
   {
-    "sheet_id": "707",
+    "sheet_id": "706",
     "name": "Inferno Fire Blast",
     "original_name": "Inferno Fire Blast",
     "category": "Adquisición Nueva",
@@ -19029,7 +19002,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Inferno%20Fire%20Blast"
   },
   {
-    "sheet_id": "708",
+    "sheet_id": "707",
     "name": "Ties of the Brethren",
     "original_name": "Ties of the Brethren",
     "category": "Adquisición Nueva",
@@ -19056,7 +19029,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ties%20of%20the%20Brethren"
   },
   {
-    "sheet_id": "709",
+    "sheet_id": "708",
     "name": "Pot of Duality",
     "original_name": "Pot of Duality",
     "category": "Adquisición Nueva",
@@ -19083,7 +19056,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pot%20of%20Duality"
   },
   {
-    "sheet_id": "710",
+    "sheet_id": "709",
     "name": "Messenger of Peace",
     "original_name": "Messenger of Peace",
     "category": "Adquisición Nueva",
@@ -19110,7 +19083,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Messenger%20of%20Peace"
   },
   {
-    "sheet_id": "711",
+    "sheet_id": "710",
     "name": "Contract with Exodia",
     "original_name": "Contract with Exodia",
     "category": "Adquisición Nueva",
@@ -19137,7 +19110,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Contract%20with%20Exodia"
   },
   {
-    "sheet_id": "712",
+    "sheet_id": "711",
     "name": "Dark Magic Attack",
     "original_name": "Dark Magic Attack",
     "category": "Adquisición Nueva",
@@ -19164,7 +19137,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Magic%20Attack"
   },
   {
-    "sheet_id": "713",
+    "sheet_id": "712",
     "name": "Where Arf Thou?",
     "original_name": "Where Arf Thou?",
     "category": "Adquisición Nueva",
@@ -19191,7 +19164,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Where%20Arf%20Thou%3F"
   },
   {
-    "sheet_id": "714",
+    "sheet_id": "713",
     "name": "Magic Triangle of the Ice Barrier",
     "original_name": "Magic Triangle of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -19218,7 +19191,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magic%20Triangle%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "715",
+    "sheet_id": "714",
     "name": "Living Fossil",
     "original_name": "Living Fossil",
     "category": "Adquisición Nueva",
@@ -19245,7 +19218,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Living%20Fossil"
   },
   {
-    "sheet_id": "716",
+    "sheet_id": "715",
     "name": "A Legendary Ocean",
     "original_name": "A Legendary Ocean",
     "category": "Adquisición Nueva",
@@ -19272,7 +19245,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=A%20Legendary%20Ocean"
   },
   {
-    "sheet_id": "717",
+    "sheet_id": "716",
     "name": "Scroll of Bewitchment",
     "original_name": "Scroll of Bewitchment",
     "category": "Adquisición Nueva",
@@ -19299,7 +19272,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Scroll%20of%20Bewitchment"
   },
   {
-    "sheet_id": "718",
+    "sheet_id": "717",
     "name": "Riryoku",
     "original_name": "Riryoku",
     "category": "Adquisición Nueva",
@@ -19326,7 +19299,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Riryoku"
   },
   {
-    "sheet_id": "719",
+    "sheet_id": "718",
     "name": "Divine Evolution",
     "original_name": "Divine Evolution",
     "category": "Adquisición Nueva",
@@ -19353,7 +19326,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Divine%20Evolution"
   },
   {
-    "sheet_id": "720",
+    "sheet_id": "719",
     "name": "Double Summon",
     "original_name": "Double Summon",
     "category": "Adquisición Nueva",
@@ -19380,7 +19353,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Double%20Summon"
   },
   {
-    "sheet_id": "721",
+    "sheet_id": "720",
     "name": "Forbidden Lance",
     "original_name": "Forbidden Lance",
     "category": "Adquisición Nueva",
@@ -19407,7 +19380,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Lance"
   },
   {
-    "sheet_id": "722",
+    "sheet_id": "721",
     "name": "Forbidden Dress",
     "original_name": "Forbidden Dress",
     "category": "Adquisición Nueva",
@@ -19434,7 +19407,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Dress"
   },
   {
-    "sheet_id": "723",
+    "sheet_id": "722",
     "name": "Forbidden Chalice",
     "original_name": "Forbidden Chalice",
     "category": "Adquisición Nueva",
@@ -19461,7 +19434,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Chalice"
   },
   {
-    "sheet_id": "724",
+    "sheet_id": "723",
     "name": "The Monarchs Stormforth",
     "original_name": "The Monarchs Stormforth",
     "category": "Adquisición Nueva",
@@ -19488,7 +19461,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Monarchs%20Stormforth"
   },
   {
-    "sheet_id": "725",
+    "sheet_id": "724",
     "name": "Different Dimension Capsule",
     "original_name": "Different Dimension Capsule",
     "category": "Adquisición Nueva",
@@ -19515,7 +19488,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Different%20Dimension%20Capsule"
   },
   {
-    "sheet_id": "726",
+    "sheet_id": "725",
     "name": "Disposable Learner Device",
     "original_name": "Disposable Learner Device",
     "category": "Adquisición Nueva",
@@ -19542,7 +19515,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Disposable%20Learner%20Device"
   },
   {
-    "sheet_id": "727",
+    "sheet_id": "726",
     "name": "Terraforming",
     "original_name": "Terraforming",
     "category": "Adquisición Nueva",
@@ -19569,34 +19542,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Terraforming"
   },
   {
-    "sheet_id": "728",
-    "name": "Sleepy Scapegoats",
-    "original_name": "Sleepy Scapegoats",
-    "category": "Adquisición Nueva",
-    "deck_assigned": "Libre",
-    "type": "Spell Card",
-    "humanReadableCardType": "Quick-Play Spell",
-    "frameType": "spell",
-    "desc": "Special Summon up to 4 \"Sacrificial Sheep Tokens\" (Beast/EARTH/Level 1/ATK 0/DEF 0) in Defense Position (they cannot be Tributed for a Tribute Summon this turn), then if your opponent controls a monster, you can Special Summon 1 \"Swiftwind Panther Warrior\" from your Deck, also for the rest of this turn, you cannot Special Summon from the Extra Deck, except Fusion Monsters. If a card(s) you control that mentions \"Dark Time Wizard\" would be destroyed by battle or card effect, you can destroy 1 Token you control that was Special Summoned by this effect instead.",
-    "race": "Quick-Play",
-    "archetype": "Dark Time Wizard",
-    "atk": null,
-    "def": null,
-    "level": null,
-    "attribute": null,
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/3129527.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3129527.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3129527.jpg",
-    "prices": {
-      "tcgplayer": "0.15",
-      "cardmarket": "0.13"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Sleepy%20Scapegoats"
-  },
-  {
-    "sheet_id": "729",
+    "sheet_id": "727",
     "name": "The Warrior Returning Alive",
     "original_name": "The Warrior Returning Alive",
     "category": "Set de Principiante 2 Jugadores",
@@ -19623,7 +19569,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Warrior%20Returning%20Alive"
   },
   {
-    "sheet_id": "730",
+    "sheet_id": "728",
     "name": "Vanquishing Light",
     "original_name": "Vanquishing Light",
     "category": "Adquisición Nueva",
@@ -19650,7 +19596,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vanquishing%20Light"
   },
   {
-    "sheet_id": "731",
+    "sheet_id": "729",
     "name": "Glorious Illusion",
     "original_name": "Glorious Illusion",
     "category": "Adquisición Nueva",
@@ -19677,7 +19623,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Glorious%20Illusion"
   },
   {
-    "sheet_id": "732",
+    "sheet_id": "730",
     "name": "Terror of Trishula",
     "original_name": "Terror of Trishula",
     "category": "Adquisición Nueva",
@@ -19704,7 +19650,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Terror%20of%20Trishula"
   },
   {
-    "sheet_id": "733",
+    "sheet_id": "731",
     "name": "Eisbahn",
     "original_name": "Eisbahn",
     "category": "Adquisición Nueva",
@@ -19731,7 +19677,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eisbahn"
   },
   {
-    "sheet_id": "734",
+    "sheet_id": "732",
     "name": "Spiritual Earth Art - Kurogane",
     "original_name": "Spiritual Earth Art - Kurogane",
     "category": "Adquisición Nueva",
@@ -19758,7 +19704,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spiritual%20Earth%20Art%20-%20Kurogane"
   },
   {
-    "sheet_id": "735",
+    "sheet_id": "733",
     "name": "Spiritual Water Art - Aoi",
     "original_name": "Spiritual Water Art - Aoi",
     "category": "Adquisición Nueva",
@@ -19785,7 +19731,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spiritual%20Water%20Art%20-%20Aoi"
   },
   {
-    "sheet_id": "736",
+    "sheet_id": "734",
     "name": "Spiritual Fire Art - Kurenai",
     "original_name": "Spiritual Fire Art - Kurenai",
     "category": "Adquisición Nueva",
@@ -19812,7 +19758,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spiritual%20Fire%20Art%20-%20Kurenai"
   },
   {
-    "sheet_id": "737",
+    "sheet_id": "735",
     "name": "Spiritual Wind Art - Miyabi",
     "original_name": "Spiritual Wind Art - Miyabi",
     "category": "Adquisición Nueva",
@@ -19839,7 +19785,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spiritual%20Wind%20Art%20-%20Miyabi"
   },
   {
-    "sheet_id": "738",
+    "sheet_id": "736",
     "name": "Metaverse",
     "original_name": "Metaverse",
     "category": "Adquisición Nueva",
@@ -19866,7 +19812,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Metaverse"
   },
   {
-    "sheet_id": "739",
+    "sheet_id": "737",
     "name": "Pikeru's Circle of Enchantment",
     "original_name": "Pikeru's Circle of Enchantment",
     "category": "Adquisición Nueva",
@@ -19893,7 +19839,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pikeru%27s%20Circle%20of%20Enchantment"
   },
   {
-    "sheet_id": "740",
+    "sheet_id": "738",
     "name": "Cloning",
     "original_name": "Cloning",
     "category": "Adquisición Nueva",
@@ -19920,7 +19866,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cloning"
   },
   {
-    "sheet_id": "741",
+    "sheet_id": "739",
     "name": "Cursed Seal of the Forbidden Spell",
     "original_name": "Cursed Seal of the Forbidden Spell",
     "category": "Adquisición Nueva",
@@ -19947,7 +19893,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cursed%20Seal%20of%20the%20Forbidden%20Spell"
   },
   {
-    "sheet_id": "742",
+    "sheet_id": "740",
     "name": "Dragon's Mind",
     "original_name": "Dragon's Mind",
     "category": "Adquisición Nueva",
@@ -19974,7 +19920,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragon%27s%20Mind"
   },
   {
-    "sheet_id": "743",
+    "sheet_id": "741",
     "name": "Magical Hats",
     "original_name": "Magical Hats",
     "category": "Adquisición Nueva",
@@ -20001,7 +19947,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magical%20Hats"
   },
   {
-    "sheet_id": "744",
+    "sheet_id": "742",
     "name": "Magician's Circle",
     "original_name": "Magician's Circle",
     "category": "Adquisición Nueva",
@@ -20028,7 +19974,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magician%27s%20Circle"
   },
   {
-    "sheet_id": "745",
+    "sheet_id": "743",
     "name": "Backup Soldier",
     "original_name": "Backup Soldier",
     "category": "Adquisición Nueva",
@@ -20055,7 +20001,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Backup%20Soldier"
   },
   {
-    "sheet_id": "746",
+    "sheet_id": "744",
     "name": "Gravity Bind",
     "original_name": "Gravity Bind",
     "category": "Adquisición Nueva",
@@ -20082,7 +20028,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gravity%20Bind"
   },
   {
-    "sheet_id": "747",
+    "sheet_id": "745",
     "name": "Red-Eyes Spirit",
     "original_name": "Red-Eyes Spirit",
     "category": "Adquisición Nueva",
@@ -20109,7 +20055,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Spirit"
   },
   {
-    "sheet_id": "748",
+    "sheet_id": "746",
     "name": "Obliterate!!!",
     "original_name": "Obliterate!!!",
     "category": "Adquisición Nueva",
@@ -20136,7 +20082,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Obliterate%21%21%21"
   },
   {
-    "sheet_id": "749",
+    "sheet_id": "747",
     "name": "Burst Breath",
     "original_name": "Burst Breath",
     "category": "Adquisición Nueva",
@@ -20163,7 +20109,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Burst%20Breath"
   },
   {
-    "sheet_id": "750",
+    "sheet_id": "748",
     "name": "Return of the Red-Eyes",
     "original_name": "Return of the Red-Eyes",
     "category": "Adquisición Nueva",
@@ -20190,7 +20136,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Return%20of%20the%20Red-Eyes"
   },
   {
-    "sheet_id": "751",
+    "sheet_id": "749",
     "name": "Curse of Anubis",
     "original_name": "Curse of Anubis",
     "category": "Adquisición Nueva",
@@ -20217,7 +20163,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Curse%20of%20Anubis"
   },
   {
-    "sheet_id": "752",
+    "sheet_id": "750",
     "name": "Negate Attack",
     "original_name": "Negate Attack",
     "category": "Adquisición Nueva",
@@ -20244,7 +20190,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Negate%20Attack"
   },
   {
-    "sheet_id": "753",
+    "sheet_id": "751",
     "name": "Final Attack Orders",
     "original_name": "Final Attack Orders",
     "category": "Adquisición Nueva",
@@ -20271,7 +20217,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Final%20Attack%20Orders"
   },
   {
-    "sheet_id": "754",
+    "sheet_id": "752",
     "name": "Shadow Spell",
     "original_name": "Shadow Spell",
     "category": "Adquisición Nueva",
@@ -20298,7 +20244,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shadow%20Spell"
   },
   {
-    "sheet_id": "755",
+    "sheet_id": "753",
     "name": "Cloning",
     "original_name": "Cloning",
     "category": "Adquisición Nueva",
@@ -20325,7 +20271,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cloning"
   },
   {
-    "sheet_id": "756",
+    "sheet_id": "754",
     "name": "Fusion Reserve",
     "original_name": "Fusion Reserve",
     "category": "Adquisición Nueva",
@@ -20352,7 +20298,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fusion%20Reserve"
   },
   {
-    "sheet_id": "757",
+    "sheet_id": "755",
     "name": "Jar of Avarice",
     "original_name": "Jar of Avarice",
     "category": "Adquisición Nueva",
@@ -20379,7 +20325,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jar%20of%20Avarice"
   },
   {
-    "sheet_id": "758",
+    "sheet_id": "756",
     "name": "Level Resist Wall",
     "original_name": "Level Resist Wall",
     "category": "Adquisición Nueva",
@@ -20406,7 +20352,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Level%20Resist%20Wall"
   },
   {
-    "sheet_id": "759",
+    "sheet_id": "757",
     "name": "Eternal Soul",
     "original_name": "Eternal Soul",
     "category": "Adquisición Nueva",
@@ -20433,7 +20379,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eternal%20Soul"
   },
   {
-    "sheet_id": "760",
+    "sheet_id": "758",
     "name": "Wonder Garage",
     "original_name": "Wonder Garage",
     "category": "Adquisición Nueva",
@@ -20460,7 +20406,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wonder%20Garage"
   },
   {
-    "sheet_id": "761",
+    "sheet_id": "759",
     "name": "Judgment of Anubis",
     "original_name": "Judgment of Anubis",
     "category": "Adquisición Nueva",
@@ -20487,7 +20433,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Judgment%20of%20Anubis"
   },
   {
-    "sheet_id": "762",
+    "sheet_id": "760",
     "name": "Labyrinth of Nightmare",
     "original_name": "Labyrinth of Nightmare",
     "category": "Adquisición Nueva",
@@ -20514,7 +20460,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Labyrinth%20of%20Nightmare"
   },
   {
-    "sheet_id": "763",
+    "sheet_id": "761",
     "name": "Magic Cylinder",
     "original_name": "Magic Cylinder",
     "category": "Adquisición Nueva",
@@ -20541,7 +20487,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magic%20Cylinder"
   },
   {
-    "sheet_id": "764",
+    "sheet_id": "762",
     "name": "No Entry!!",
     "original_name": "No Entry!!",
     "category": "Adquisición Nueva",
