@@ -94,16 +94,16 @@ def generate_all_decks():
             ]
         },
 
-        # 2. ICE BARRIER / AGUA (40 Main + 7 Extra — Sincronía & Control AGUA)
+        # 2. ICE BARRIER / AGUA (40 Main + 5 Extra — Sincronía & Control AGUA)
         {
             "id": "ice_barrier_water",
             "name": "Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno)",
             "short_name": "Mazo Ice Barrier",
-            "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 6 Extra Deck): Control de hielo, motor Ice Doll y Extra Deck legal de Sincronías y Xyz",
+            "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 5 Extra Deck): Control de hielo, motor Ice Doll y 5 Sincronías AGUA",
             "format": "Avanzado / Moderno",
             "tag": "Ice Barrier / Sincronía & Control AGUA",
             "tag_color": "cyan",
-            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Pilgrim, Secret Guards y Blizzed. Extra Deck legal con Trishula Zero, Gungnir, Dewloren, 2x Coral Dragon y Gagagigo the Risen (Xyz Rango 4).",
+            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Pilgrim, Secret Guards y Blizzed. Extra Deck legal 100% AGUA con Trishula Zero, Gungnir, Dewloren y 2x Coral Dragon.",
             "cards_spec": [
                 # MONSTRUOS (25)
                 {"name": "Revealer of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Descarta 1 carta para invocar un Cantante Ice Barrier del mazo"},
@@ -152,8 +152,7 @@ def generate_all_decks():
                 {"name": "Trishula, Zero Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 11: destierra hasta 3 cartas rivales y flota en Trishula"},
                 {"name": "Gungnir, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 7: descarta hasta 2 cartas para destruir hasta 2 cartas rivales"},
                 {"name": "Dewloren, Tiger King of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 6: rebota cartas continuas para ganar ATK masivo"},
-                {"name": "Coral Dragon", "count": 2, "section": "extra", "note": "Decks y Cajas / Set Principiante 2 Jugadores — 2 copias: Sincronía Cantante Nv. 6 que destruye y roba 1 carta"},
-                {"name": "Gagagigo the Risen", "count": 1, "section": "extra", "note": "Decks y Cajas — Xyz Rango 4 AGUA: 3 monstruos Nv.4 (Revealer, Speaker, Strategist, Dance Princess, Spellbreaker, Silent Angler, Aqua Spirit)"}
+                {"name": "Coral Dragon", "count": 2, "section": "extra", "note": "Decks y Cajas / Set Principiante 2 Jugadores — 2 copias: Sincronía Cantante Nv. 6 que destruye y roba 1 carta"}
             ]
         },
 
