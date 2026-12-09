@@ -16,7 +16,7 @@ var TCG_DECKS_DATA = [
       "spells": 18,
       "traps": 7,
       "owned_count": 63,
-      "total_cost": 13.99
+      "total_cost": 14.07
     },
     "cards": [
       {
@@ -45,8 +45,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27780618.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27780618.jpg",
         "prices": {
-          "tcgplayer": "0.28",
-          "cardmarket": "0.22"
+          "tcgplayer": "0.29",
+          "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vision%20HERO%20Vyon"
       },
@@ -76,8 +76,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/16605586.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16605586.jpg",
         "prices": {
-          "tcgplayer": "0.22",
-          "cardmarket": "0.17"
+          "tcgplayer": "0.20",
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Destiny%20HERO%20-%20Denier"
       },
@@ -139,7 +139,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86188410.jpg",
         "prices": {
           "tcgplayer": "0.11",
-          "cardmarket": "0.12"
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Wildheart"
       },
@@ -324,8 +324,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/35095329.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/35095329.jpg",
         "prices": {
-          "tcgplayer": "0.14",
-          "cardmarket": "0.15"
+          "tcgplayer": "0.16",
+          "cardmarket": "0.16"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Vicious%20Claws"
       },
@@ -336,7 +336,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Guerrero Nv.4 FUEGO: material de Nova Master, Xyz Rango 4/Cross Crusader y da +600 ATK a otro Guerrero",
         "owned": true,
-        "sheet_id": "612",
+        "sheet_id": "611",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -367,7 +367,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Busca Polymerization o sustituye cualquier material de fusión (ej. Neos)",
         "owned": true,
-        "sheet_id": "640",
+        "sheet_id": "639",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -386,8 +386,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/79109599.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/79109599.jpg",
         "prices": {
-          "tcgplayer": "0.20",
-          "cardmarket": "0.16"
+          "tcgplayer": "0.19",
+          "cardmarket": "0.12"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=King%20of%20the%20Swamp"
       },
@@ -398,7 +398,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Busca a Vyon, Blazeman, Denier o Hand Traps",
         "owned": true,
-        "sheet_id": "556",
+        "sheet_id": "555",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -449,7 +449,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97268402.jpg",
         "prices": {
           "tcgplayer": "0.31",
-          "cardmarket": "0.18"
+          "cardmarket": "0.17"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Effect%20Veiler"
       },
@@ -584,7 +584,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Set de Principiante 2 Jugadores — Recupera a Vyon, Blazeman, Denier o cualquier Elemental HERO Guerrero del GY",
         "owned": true,
-        "sheet_id": "727",
+        "sheet_id": "726",
         "sheet_category": "Set de Principiante 2 Jugadores",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -635,7 +635,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/5133471.jpg",
         "prices": {
           "tcgplayer": "0.19",
-          "cardmarket": "0.16"
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Galaxy%20Cyclone"
       },
@@ -677,7 +677,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Cuenta como Polymerization (3ª copia legal): fusiona monstruos en campo y se destierra del GY para reciclar Fusión y robar 1",
         "owned": true,
-        "sheet_id": "688",
+        "sheet_id": "687",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -697,7 +697,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/74335036.jpg",
         "prices": {
           "tcgplayer": "0.16",
-          "cardmarket": "0.09"
+          "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fusion%20Substitute"
       },
@@ -708,7 +708,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Sin monstruos en campo: invoca gratis a Sparkman, Avian o Burstinatrix del Mazo para Link, Xyz o Fusión",
         "owned": true,
-        "sheet_id": "687",
+        "sheet_id": "686",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -758,8 +758,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12580477.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12580477.jpg",
         "prices": {
-          "tcgplayer": "0.22",
-          "cardmarket": "0.20"
+          "tcgplayer": "0.24",
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Raigeki"
       },
@@ -790,7 +790,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/53129443.jpg",
         "prices": {
           "tcgplayer": "0.24",
-          "cardmarket": "0.04"
+          "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Hole"
       },
@@ -820,8 +820,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/18144507.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/18144507.jpg",
         "prices": {
-          "tcgplayer": "0.79",
-          "cardmarket": "0.51"
+          "tcgplayer": "0.83",
+          "cardmarket": "0.54"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Harpie%27s%20Feather%20Duster"
       },
@@ -894,7 +894,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Magia rápida: niega los efectos de un monstruo en campo o da +400 ATK en Damage Step",
         "owned": true,
-        "sheet_id": "722",
+        "sheet_id": "721",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -925,7 +925,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Magia rápida: protege a Trinity/Nova Master de Magias/Trampas o baja 800 ATK al rival",
         "owned": true,
-        "sheet_id": "720",
+        "sheet_id": "719",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -944,7 +944,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27243130.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27243130.jpg",
         "prices": {
-          "tcgplayer": "0.22",
+          "tcgplayer": "0.23",
           "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Lance"
@@ -956,7 +956,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva / Carta Suelta — Contraefecto omninegación gratis controlando un monstruo de 2500 ATK/DEF (Trinity, Escuridao, Neos Knight, Dread Decimator, Vicious Claws); se re-coloca del GY pagando 2500 LP",
         "owned": true,
-        "sheet_id": "740",
+        "sheet_id": "739",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -976,7 +976,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/85442146.jpg",
         "prices": {
           "tcgplayer": "0.16",
-          "cardmarket": "0.15"
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragon%27s%20Mind"
       },
@@ -1049,7 +1049,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Revela Tempest en Extra Deck para buscar a Bubbleman, Sparkman o Avian y recuperar Polymerization del GY",
         "owned": true,
-        "sheet_id": "754",
+        "sheet_id": "753",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -1100,7 +1100,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/84749824.jpg",
         "prices": {
           "tcgplayer": "0.35",
-          "cardmarket": "0.12"
+          "cardmarket": "0.23"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solemn%20Warning"
       },
@@ -1162,7 +1162,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/50078509.jpg",
         "prices": {
           "tcgplayer": "0.22",
-          "cardmarket": "0.11"
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fiendish%20Chain"
       },
@@ -1192,7 +1192,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/46759931.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/46759931.jpg",
         "prices": {
-          "tcgplayer": "0.25",
+          "tcgplayer": "0.26",
           "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vision%20HERO%20Trinity"
@@ -1224,7 +1224,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/1945387.jpg",
         "prices": {
           "tcgplayer": "0.20",
-          "cardmarket": "0.12"
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Nova%20Master"
       },
@@ -1254,7 +1254,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33574806.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33574806.jpg",
         "prices": {
-          "tcgplayer": "0.29",
+          "tcgplayer": "0.28",
           "cardmarket": "0.22"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Escuridao"
@@ -1286,7 +1286,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/72926163.jpg",
         "prices": {
           "tcgplayer": "0.26",
-          "cardmarket": "0.19"
+          "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Neos%20Knight"
       },
@@ -1317,7 +1317,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/83121692.jpg",
         "prices": {
           "tcgplayer": "0.24",
-          "cardmarket": "0.21"
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Tempest"
       },
@@ -1328,7 +1328,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — 2 Monstruos Normales (Sparkman/Avian/Burstinatrix): inmune a efectos de monstruos",
         "owned": true,
-        "sheet_id": "637",
+        "sheet_id": "636",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Fusion Monster",
@@ -1378,7 +1378,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10515412.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10515412.jpg",
         "prices": {
-          "tcgplayer": "0.34",
+          "tcgplayer": "0.33",
           "cardmarket": "0.25"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lightstorm%20Dragon"
@@ -1441,7 +1441,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/63813056.jpg",
         "prices": {
           "tcgplayer": "0.32",
-          "cardmarket": "0.24"
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Xtra%20HERO%20Dread%20Decimator"
       },
@@ -1503,7 +1503,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82633039.jpg",
         "prices": {
           "tcgplayer": "0.15",
-          "cardmarket": "0.07"
+          "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Castel%2C%20the%20Skyblaster%20Musketeer"
       },
@@ -1534,7 +1534,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/581014.jpg",
         "prices": {
           "tcgplayer": "0.30",
-          "cardmarket": "0.42"
+          "cardmarket": "0.41"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Daigusto%20Emeral"
       },
@@ -1564,7 +1564,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14301396.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14301396.jpg",
         "prices": {
-          "tcgplayer": "0.15",
+          "tcgplayer": "0.17",
           "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Heroic%20Champion%20-%20Magnum%20Excalibur"
@@ -1595,7 +1595,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90448279.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90448279.jpg",
         "prices": {
-          "tcgplayer": "0.40",
+          "tcgplayer": "0.36",
           "cardmarket": "0.36"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Divine%20Arsenal%20AA-ZEUS%20-%20Sky%20Thunder"
@@ -1626,8 +1626,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/93332803.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/93332803.jpg",
         "prices": {
-          "tcgplayer": "0.20",
-          "cardmarket": "0.15"
+          "tcgplayer": "0.21",
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dogoran%2C%20the%20Mad%20Flame%20Kaiju"
       },
@@ -1638,7 +1638,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Bloquea por completo las Mágicas/Trampas colocadas del rival yendo 2.º",
         "owned": true,
-        "sheet_id": "673",
+        "sheet_id": "672",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -1700,7 +1700,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Respuesta rápida contra floodgates boca arriba",
         "owned": true,
-        "sheet_id": "683",
+        "sheet_id": "682",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -1731,7 +1731,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Voltea boca abajo todo el campo rival en Spell Speed 2",
         "owned": true,
-        "sheet_id": "676",
+        "sheet_id": "675",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -1781,8 +1781,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33995387.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33995387.jpg",
         "prices": {
-          "tcgplayer": "0.15",
-          "cardmarket": "0.14"
+          "tcgplayer": "0.16",
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%27s%20Rule%201%3A%20Five%20Freedoms"
       },
@@ -1813,7 +1813,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/47475363.jpg",
         "prices": {
           "tcgplayer": "0.19",
-          "cardmarket": "0.22"
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Drowning%20Mirror%20Force"
       },
@@ -1867,7 +1867,7 @@ var TCG_DECKS_DATA = [
       "spells": 11,
       "traps": 5,
       "owned_count": 52,
-      "total_cost": 14.42
+      "total_cost": 14.13
     },
     "cards": [
       {
@@ -1927,7 +1927,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44308317.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44308317.jpg",
         "prices": {
-          "tcgplayer": "1.04",
+          "tcgplayer": "1.00",
           "cardmarket": "1.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Speaker%20for%20the%20Ice%20Barriers"
@@ -1939,7 +1939,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (Freezing Chains) — Cantante que ajusta niveles enviando Ice Barrier al GY",
         "owned": true,
-        "sheet_id": "586",
+        "sheet_id": "585",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Tuner Monster",
@@ -1958,7 +1958,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70703416.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70703416.jpg",
         "prices": {
-          "tcgplayer": "0.16",
+          "tcgplayer": "0.15",
           "cardmarket": "0.12"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hexa%20Spirit%20of%20the%20Ice%20Barrier"
@@ -1990,7 +1990,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81825063.jpg",
         "prices": {
           "tcgplayer": "0.19",
-          "cardmarket": "0.08"
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=General%20Wayne%20of%20the%20Ice%20Barrier"
       },
@@ -2082,7 +2082,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/82498947.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82498947.jpg",
         "prices": {
-          "tcgplayer": "0.13",
+          "tcgplayer": "0.12",
           "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Defender%20of%20the%20Ice%20Barrier"
@@ -2094,7 +2094,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (Freezing Chains) — Cantante Nv. 2 que bloquea ataques de monstruos Nv. 4+",
         "owned": true,
-        "sheet_id": "601",
+        "sheet_id": "600",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Tuner Monster",
@@ -2125,7 +2125,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Decks y Cajas (Freezing Chains) — Revela Ice Barriers para devolver Magias/Trampas colocadas a la mano",
         "owned": true,
-        "sheet_id": "598",
+        "sheet_id": "597",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2156,7 +2156,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Obliga al rival a descartar para resolver efectos de monstruos en campo",
         "owned": true,
-        "sheet_id": "596",
+        "sheet_id": "595",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2187,7 +2187,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Revive un Ice Barrier del cementerio en cada End Phase",
         "owned": true,
-        "sheet_id": "594",
+        "sheet_id": "593",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2218,7 +2218,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Limita al rival a activar solo 1 Magia/Trampa por turno",
         "owned": true,
-        "sheet_id": "595",
+        "sheet_id": "594",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2238,7 +2238,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/88494899.jpg",
         "prices": {
           "tcgplayer": "0.10",
-          "cardmarket": "0.15"
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Medium%20of%20the%20Ice%20Barrier"
       },
@@ -2249,7 +2249,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Bloquea activación de Cartas Mágicas durante 2 turnos",
         "owned": true,
-        "sheet_id": "599",
+        "sheet_id": "598",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2269,7 +2269,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/73061465.jpg",
         "prices": {
           "tcgplayer": "0.14",
-          "cardmarket": "0.05"
+          "cardmarket": "0.04"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spellbreaker%20of%20the%20Ice%20Barrier"
       },
@@ -2280,7 +2280,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Obliga a colocar las Mágicas antes de activarlas",
         "owned": true,
-        "sheet_id": "600",
+        "sheet_id": "599",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2331,7 +2331,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97476032.jpg",
         "prices": {
           "tcgplayer": "0.17",
-          "cardmarket": "0.04"
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ice%20Doll"
       },
@@ -2404,7 +2404,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Cantante Nv. 1 que se revive desde el GY si solo tienes AGUA",
         "owned": true,
-        "sheet_id": "602",
+        "sheet_id": "601",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Tuner Monster",
@@ -2435,7 +2435,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Extender Nv. 4 que se invoca especial gratis si controlas un AGUA",
         "owned": true,
-        "sheet_id": "636",
+        "sheet_id": "635",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2466,7 +2466,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Se invoca desterrando 1 AGUA del GY para ajustar Moulinglacia y hacer Sincronía",
         "owned": true,
-        "sheet_id": "590",
+        "sheet_id": "589",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2497,7 +2497,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Se tributa para invocar de la mano un Ice Barrier Nv.5+ (Wayne, Raiho, Gantala, Medium) y se revive del GY",
         "owned": true,
-        "sheet_id": "643",
+        "sheet_id": "642",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2528,7 +2528,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Nv.1 AGUA Aqua: roba 1 carta al ser destruido en batalla",
         "owned": true,
-        "sheet_id": "587",
+        "sheet_id": "586",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -2548,7 +2548,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/60161788.jpg",
         "prices": {
           "tcgplayer": "0.08",
-          "cardmarket": "0.04"
+          "cardmarket": "0.05"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blizzed%2C%20Defender%20of%20the%20Ice%20Barrier"
       },
@@ -2578,8 +2578,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/84206435.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/84206435.jpg",
         "prices": {
-          "tcgplayer": "0.13",
-          "cardmarket": "0.13"
+          "tcgplayer": "0.12",
+          "cardmarket": "0.12"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Medallion%20of%20the%20Ice%20Barrier"
       },
@@ -2609,7 +2609,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43582229.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43582229.jpg",
         "prices": {
-          "tcgplayer": "0.28",
+          "tcgplayer": "0.26",
           "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Freezing%20Chains%20of%20the%20Ice%20Barrier"
@@ -2652,7 +2652,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Envía 1 de tus 10 Spellcasters en campo al GY (disparando a Ice Doll!) y roba 2 cartas",
         "owned": true,
-        "sheet_id": "675",
+        "sheet_id": "674",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -2672,7 +2672,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/23314220.jpg",
         "prices": {
           "tcgplayer": "0.19",
-          "cardmarket": "0.15"
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spellbook%20of%20Knowledge"
       },
@@ -2764,7 +2764,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/88477149.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/88477149.jpg",
         "prices": {
-          "tcgplayer": "0.19",
+          "tcgplayer": "0.18",
           "cardmarket": "0.03"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Twin%20Pillars%20of%20Ice"
@@ -2795,7 +2795,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/96947648.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96947648.jpg",
         "prices": {
-          "tcgplayer": "0.28",
+          "tcgplayer": "0.27",
           "cardmarket": "0.16"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Salvage"
@@ -2888,8 +2888,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/53582587.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/53582587.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "cardmarket": "0.11"
+          "tcgplayer": "0.20",
+          "cardmarket": "0.09"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Torrential%20Tribute"
       },
@@ -2919,7 +2919,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/5650082.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/5650082.jpg",
         "prices": {
-          "tcgplayer": "0.23",
+          "tcgplayer": "0.22",
           "cardmarket": "0.26"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Storming%20Mirror%20Force"
@@ -2931,7 +2931,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Midterm Paradox — Revive cualquier monstruo clave o Sincronía del cementerio",
         "owned": true,
-        "sheet_id": "538",
+        "sheet_id": "537",
         "sheet_category": "Midterm Paradox",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -3043,8 +3043,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70980824.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70980824.jpg",
         "prices": {
-          "tcgplayer": "3.03",
-          "cardmarket": "1.48"
+          "tcgplayer": "2.84",
+          "cardmarket": "1.42"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trishula%2C%20Zero%20Dragon%20of%20the%20Ice%20Barrier"
       },
@@ -3074,8 +3074,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65749035.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65749035.jpg",
         "prices": {
-          "tcgplayer": "0.17",
-          "cardmarket": "0.22"
+          "tcgplayer": "0.19",
+          "cardmarket": "0.23"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gungnir%2C%20Dragon%20of%20the%20Ice%20Barrier"
       },
@@ -3105,7 +3105,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70583986.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70583986.jpg",
         "prices": {
-          "tcgplayer": "0.23",
+          "tcgplayer": "0.26",
           "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dewloren%2C%20Tiger%20King%20of%20the%20Ice%20Barrier"
@@ -3136,8 +3136,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/42566602.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/42566602.jpg",
         "prices": {
-          "tcgplayer": "0.12",
-          "cardmarket": "0.11"
+          "tcgplayer": "0.11",
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Coral%20Dragon"
       },
@@ -3148,7 +3148,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Tributa 1 AGUA para mirar la mano rival y descartarle 1 carta (brutal yendo 1.º)",
         "owned": true,
-        "sheet_id": "733",
+        "sheet_id": "732",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -3168,7 +3168,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/6540606.jpg",
         "prices": {
           "tcgplayer": "1.31",
-          "cardmarket": "0.60"
+          "cardmarket": "0.54"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spiritual%20Water%20Art%20-%20Aoi"
       },
@@ -3179,7 +3179,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Castiga efectos que destierren tus cartas desde mano, campo o GY",
         "owned": true,
-        "sheet_id": "686",
+        "sheet_id": "685",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -3210,7 +3210,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Cambia a Defensa a cualquier monstruo no-AGUA invocado",
         "owned": true,
-        "sheet_id": "731",
+        "sheet_id": "730",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -3241,7 +3241,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Trampa de arquetipo con negación/destierro junto a Sincronías Ice Barrier",
         "owned": true,
-        "sheet_id": "730",
+        "sheet_id": "729",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -3260,7 +3260,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/6075533.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/6075533.jpg",
         "prices": {
-          "tcgplayer": "0.22",
+          "tcgplayer": "0.17",
           "cardmarket": "0.03"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Terror%20of%20Trishula"
@@ -3292,7 +3292,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82732705.jpg",
         "prices": {
           "tcgplayer": "0.23",
-          "cardmarket": "0.12"
+          "cardmarket": "0.09"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Skill%20Drain"
       },
@@ -3322,8 +3322,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15800838.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15800838.jpg",
         "prices": {
-          "tcgplayer": "0.31",
-          "cardmarket": "0.16"
+          "tcgplayer": "0.33",
+          "cardmarket": "0.17"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mind%20Crush"
       },
@@ -3365,7 +3365,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Cambia posición o tributa para robar un monstruo rival para Sincronía",
         "owned": true,
-        "sheet_id": "697",
+        "sheet_id": "696",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -3399,7 +3399,7 @@ var TCG_DECKS_DATA = [
     "format": "Edison (Abril 2010)",
     "tag": "Lightsworn / Edison Retro",
     "tag_color": "amber",
-    "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Heavy Storm, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
+    "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Shrink, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
     "stats": {
       "main_total": 40,
       "extra_total": 4,
@@ -3408,7 +3408,7 @@ var TCG_DECKS_DATA = [
       "spells": 11,
       "traps": 6,
       "owned_count": 59,
-      "total_cost": 28.7
+      "total_cost": 29.02
     },
     "cards": [
       {
@@ -3593,7 +3593,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94381039.jpg",
         "prices": {
           "tcgplayer": "0.34",
-          "cardmarket": "0.24"
+          "cardmarket": "0.26"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Celestia%2C%20Lightsworn%20Angel"
       },
@@ -3624,7 +3624,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58996430.jpg",
         "prices": {
           "tcgplayer": "1.14",
-          "cardmarket": "1.58"
+          "cardmarket": "1.60"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wulf%2C%20Lightsworn%20Beast"
       },
@@ -3686,7 +3686,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96235275.jpg",
         "prices": {
           "tcgplayer": "0.01",
-          "cardmarket": "0.12"
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jain%2C%20Lightsworn%20Paladin"
       },
@@ -3748,7 +3748,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7183277.jpg",
         "prices": {
           "tcgplayer": "0.63",
-          "cardmarket": "0.56"
+          "cardmarket": "0.53"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Aurkus%2C%20Lightsworn%20Druid"
       },
@@ -3790,7 +3790,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Set de Principiante 2 Jugadores — Muele hasta 3 cartas y roba al destruirse (Limitada a 1 en Edison)",
         "owned": true,
-        "sheet_id": "551",
+        "sheet_id": "550",
         "sheet_category": "Adquisición Nueva (Carta Extra)",
         "box_location": "Colección Física",
         "type": "Effect Monster",
@@ -3841,7 +3841,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/4906301.jpg",
         "prices": {
           "tcgplayer": "0.43",
-          "cardmarket": "0.32"
+          "cardmarket": "0.29"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Necro%20Gardna"
       },
@@ -3872,7 +3872,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98777036.jpg",
         "prices": {
           "tcgplayer": "0.20",
-          "cardmarket": "0.13"
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tragoedia"
       },
@@ -3903,7 +3903,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/5220687.jpg",
         "prices": {
           "tcgplayer": "0.22",
-          "cardmarket": "0.23"
+          "cardmarket": "0.21"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super-Nimble%20Mega%20Hamster"
       },
@@ -4058,7 +4058,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94886282.jpg",
         "prices": {
           "tcgplayer": "0.16",
-          "cardmarket": "0.10"
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Charge%20of%20the%20Light%20Brigade"
       },
@@ -4089,7 +4089,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81439173.jpg",
         "prices": {
           "tcgplayer": "0.14",
-          "cardmarket": "0.11"
+          "cardmarket": "0.12"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Foolish%20Burial"
       },
@@ -4243,8 +4243,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/53582587.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/53582587.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "cardmarket": "0.11"
+          "tcgplayer": "0.20",
+          "cardmarket": "0.09"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Torrential%20Tribute"
       },
@@ -4275,7 +4275,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94192409.jpg",
         "prices": {
           "tcgplayer": "0.12",
-          "cardmarket": "0.06"
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Compulsory%20Evacuation%20Device"
       },
@@ -4337,7 +4337,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/26593852.jpg",
         "prices": {
           "tcgplayer": "2.05",
-          "cardmarket": "1.16"
+          "cardmarket": "1.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ally%20of%20Justice%20Catastor"
       },
@@ -4367,8 +4367,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7391448.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7391448.jpg",
         "prices": {
-          "tcgplayer": "2.54",
-          "cardmarket": "1.95"
+          "tcgplayer": "2.73",
+          "cardmarket": "2.01"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Goyo%20Guardian"
       },
@@ -4398,8 +4398,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/50321796.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/50321796.jpg",
         "prices": {
-          "tcgplayer": "1.00",
-          "cardmarket": "0.55"
+          "tcgplayer": "1.04",
+          "cardmarket": "0.49"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Brionac%2C%20Dragon%20of%20the%20Ice%20Barrier"
       },
@@ -4429,7 +4429,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/73580471.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/73580471.jpg",
         "prices": {
-          "tcgplayer": "0.13",
+          "tcgplayer": "0.14",
           "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Black%20Rose%20Dragon"
@@ -4553,7 +4553,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/66788016.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/66788016.jpg",
         "prices": {
-          "tcgplayer": "0.16",
+          "tcgplayer": "0.15",
           "cardmarket": "0.02"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fissure"
@@ -4584,7 +4584,7 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/67169062.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/67169062.jpg",
         "prices": {
-          "tcgplayer": "0.62",
+          "tcgplayer": "0.65",
           "cardmarket": "0.37"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pot%20of%20Avarice"
@@ -4596,7 +4596,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Midterm Paradox / Set Principiante — Revive un monstruo del cementerio (Limitada a 1)",
         "owned": true,
-        "sheet_id": "538",
+        "sheet_id": "537",
         "sheet_category": "Midterm Paradox",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -4621,20 +4621,20 @@ var TCG_DECKS_DATA = [
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Call%20of%20the%20Haunted"
       },
       {
-        "name": "Heavy Storm",
-        "original_name": "Heavy Storm",
+        "name": "Shrink",
+        "original_name": "Shrink",
         "section": "side",
         "count": 1,
-        "note": "Midterm Paradox — Limpia todas las Mágicas y Trampas (Limitada a 1 en Edison)",
+        "note": "Adquisición Nueva — Magia rápida legal en Edison: parte a la mitad el ATK original para proteger a Lyla/Lumina o robar con Goyo",
         "owned": true,
-        "sheet_id": "537",
-        "sheet_category": "Midterm Paradox",
+        "sheet_id": "695",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
-        "humanReadableCardType": "Normal Spell",
+        "humanReadableCardType": "Quick-Play Spell",
         "frameType": "spell",
-        "desc": "Destroy all Spell and Trap Cards on the field.",
-        "race": "Normal",
+        "desc": "Target 1 face-up monster on the field; its original ATK becomes halved until the end of this turn.",
+        "race": "Quick-Play",
         "archetype": "",
         "atk": null,
         "def": null,
@@ -4642,14 +4642,14 @@ var TCG_DECKS_DATA = [
         "attribute": null,
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/19613556.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/19613556.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/19613556.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/55713623.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/55713623.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/55713623.jpg",
         "prices": {
-          "tcgplayer": "0.10",
+          "tcgplayer": "0.15",
           "cardmarket": "0.10"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Heavy%20Storm"
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shrink"
       },
       {
         "name": "Brain Control",
@@ -4658,7 +4658,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Paga 800 LP y roba un monstruo rival para Sincronía o Tributo (Limitada a 1 en Edison)",
         "owned": true,
-        "sheet_id": "674",
+        "sheet_id": "673",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -4720,7 +4720,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Contraefecto Lightsworn: tributa 1 Lightsworn para negar una Invocación",
         "owned": true,
-        "sheet_id": "728",
+        "sheet_id": "727",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -4751,7 +4751,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Revive un Lightsworn del GY para mantener presión o romper backrow",
         "owned": true,
-        "sheet_id": "729",
+        "sheet_id": "728",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",
@@ -4802,7 +4802,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/38411870.jpg",
         "prices": {
           "tcgplayer": "0.65",
-          "cardmarket": "0.36"
+          "cardmarket": "0.35"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Needle%20Ceiling"
       },
@@ -4813,7 +4813,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Destruye monstruos colocados en Defensa (Spy, Ryko, Hamster)",
         "owned": true,
-        "sheet_id": "684",
+        "sheet_id": "683",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Spell Card",
@@ -4833,7 +4833,7 @@ var TCG_DECKS_DATA = [
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30683373.jpg",
         "prices": {
           "tcgplayer": "0.12",
-          "cardmarket": "0.03"
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shield%20Crush"
       },
@@ -4844,7 +4844,7 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Adquisición Nueva — Niega una Mágica clave y bloquea copias con ese nombre todo el duelo",
         "owned": true,
-        "sheet_id": "739",
+        "sheet_id": "738",
         "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Trap Card",

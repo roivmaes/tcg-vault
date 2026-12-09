@@ -188,7 +188,7 @@ def generate_all_decks():
             "format": "Edison (Abril 2010)",
             "tag": "Lightsworn / Edison Retro",
             "tag_color": "amber",
-            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Heavy Storm, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
+            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Shrink, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
             "cards_spec": [
                 # MONSTRUOS (23)
                 {"name": "Judgment Dragon", "count": 2, "section": "monsters", "note": "Decks y Cajas + Adquisición — Jefe supremo de 3000 ATK (Semi-Limitada a 2)"},
@@ -238,7 +238,7 @@ def generate_all_decks():
                 {"name": "Fissure", "count": 1, "section": "side", "note": "Set de Principiante 2 Jugadores — Destruye el monstruo boca arriba con menor ATK del rival"},
                 {"name": "Pot of Avarice", "count": 1, "section": "side", "note": "Decks y Cajas — Recicla 5 monstruos del GY al mazo y roba 2 cartas"},
                 {"name": "Call of the Haunted", "count": 1, "section": "side", "note": "Midterm Paradox / Set Principiante — Revive un monstruo del cementerio (Limitada a 1)"},
-                {"name": "Heavy Storm", "count": 1, "section": "side", "note": "Midterm Paradox — Limpia todas las Mágicas y Trampas (Limitada a 1 en Edison)"},
+                {"name": "Shrink", "count": 1, "section": "side", "note": "Adquisición Nueva — Magia rápida legal en Edison: parte a la mitad el ATK original para proteger a Lyla/Lumina o robar con Goyo"},
                 {"name": "Brain Control", "count": 1, "section": "side", "note": "Adquisición Nueva — Paga 800 LP y roba un monstruo rival para Sincronía o Tributo (Limitada a 1 en Edison)"},
                 {"name": "Jinzo", "count": 1, "section": "side", "note": "Decks y Cajas — Apaga todas las Trampas del oponente en campo"},
                 {"name": "Vanquishing Light", "count": 1, "section": "side", "note": "Adquisición Nueva — Contraefecto Lightsworn: tributa 1 Lightsworn para negar una Invocación"},
