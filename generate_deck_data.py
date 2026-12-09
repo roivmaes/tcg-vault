@@ -184,11 +184,11 @@ def generate_all_decks():
             "id": "lightsworn_edison_2010",
             "name": "Mazo LIGHTSWORN (Formato EDISON)",
             "short_name": "Lightsworn Edison",
-            "subtitle": "Mazo Lightsworn Edison Competitivo (40 Main Deck + 4 Extra Deck + 7 Side Deck): 100% legal en Edison y verificado en inventario",
+            "subtitle": "Mazo Lightsworn Edison Competitivo (40 Main Deck + 4 Extra Deck + 15 Side Deck): 100% legal en Edison y verificado en inventario",
             "format": "Edison (Abril 2010)",
             "tag": "Lightsworn / Edison Retro",
             "tag_color": "amber",
-            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck de 7 cartas.",
+            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Heavy Storm, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
             "cards_spec": [
                 # MONSTRUOS (23)
                 {"name": "Judgment Dragon", "count": 2, "section": "monsters", "note": "Decks y Cajas + Adquisición — Jefe supremo de 3000 ATK (Semi-Limitada a 2)"},
@@ -231,13 +231,21 @@ def generate_all_decks():
                 {"name": "Brionac, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas — Sincronía Nv. 6: descarta para devolver cartas del campo a la mano (Limitada a 1)"},
                 {"name": "Black Rose Dragon", "count": 1, "section": "extra", "note": "Adquisición Nueva — Sincronía Nv. 7: limpia todo el campo al ser invocada"},
 
-                # SIDE DECK (7)
+                # SIDE DECK (15)
                 {"name": "Cyber Dragon", "count": 2, "section": "side", "note": "Set de Principiante 2 Jugadores — Invocación especial de 2100 ATK contra campos rivales (Semi-Limitada a 2)"},
                 {"name": "Mobius the Frost Monarch", "count": 1, "section": "side", "note": "Set de Principiante 2 Jugadores — Destruye hasta 2 Mágicas/Trampas al ser invocado por tributo"},
                 {"name": "D.D. Crow", "count": 1, "section": "side", "note": "Set de Principiante 2 Jugadores — Handtrap que destierra carta clave del cementerio rival"},
                 {"name": "Fissure", "count": 1, "section": "side", "note": "Set de Principiante 2 Jugadores — Destruye el monstruo boca arriba con menor ATK del rival"},
                 {"name": "Pot of Avarice", "count": 1, "section": "side", "note": "Decks y Cajas — Recicla 5 monstruos del GY al mazo y roba 2 cartas"},
-                {"name": "Call of the Haunted", "count": 1, "section": "side", "note": "Midterm Paradox / Set Principiante — Revive un monstruo del cementerio (Limitada a 1)"}
+                {"name": "Call of the Haunted", "count": 1, "section": "side", "note": "Midterm Paradox / Set Principiante — Revive un monstruo del cementerio (Limitada a 1)"},
+                {"name": "Heavy Storm", "count": 1, "section": "side", "note": "Midterm Paradox — Limpia todas las Mágicas y Trampas (Limitada a 1 en Edison)"},
+                {"name": "Brain Control", "count": 1, "section": "side", "note": "Adquisición Nueva — Paga 800 LP y roba un monstruo rival para Sincronía o Tributo (Limitada a 1 en Edison)"},
+                {"name": "Jinzo", "count": 1, "section": "side", "note": "Decks y Cajas — Apaga todas las Trampas del oponente en campo"},
+                {"name": "Vanquishing Light", "count": 1, "section": "side", "note": "Adquisición Nueva — Contraefecto Lightsworn: tributa 1 Lightsworn para negar una Invocación"},
+                {"name": "Glorious Illusion", "count": 1, "section": "side", "note": "Adquisición Nueva — Revive un Lightsworn del GY para mantener presión o romper backrow"},
+                {"name": "Needle Ceiling", "count": 1, "section": "side", "note": "Cartas Sueltas — Limpia el campo cuando hay 4+ monstruos boca arriba"},
+                {"name": "Shield Crush", "count": 1, "section": "side", "note": "Adquisición Nueva — Destruye monstruos colocados en Defensa (Spy, Ryko, Hamster)"},
+                {"name": "Cursed Seal of the Forbidden Spell", "count": 1, "section": "side", "note": "Adquisición Nueva — Niega una Mágica clave y bloquea copias con ese nombre todo el duelo"}
             ]
         }
     ]
