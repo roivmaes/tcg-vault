@@ -12910,7 +12910,7 @@
     "name": "Fifth Hope",
     "original_name": "Fifth Hope",
     "category": "Midterm Paradox",
-    "deck_assigned": "HÉROE (Main)",
+    "deck_assigned": "Libre",
     "type": "Spell Card",
     "humanReadableCardType": "Normal Spell",
     "frameType": "spell",
@@ -19810,5 +19810,32 @@
       "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Sleepy%20Scapegoats"
+  },
+  {
+    "sheet_id": "737",
+    "name": "The Warrior Returning Alive",
+    "original_name": "The Warrior Returning Alive",
+    "category": "Set de Principiante 2 Jugadores",
+    "deck_assigned": "HÉROE (Main)",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "Target 1 Warrior-Type monster in your Graveyard; add that target to your hand.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/95281259.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/95281259.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/95281259.jpg",
+    "prices": {
+      "tcgplayer": "0.08",
+      "cardmarket": "0.03"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Warrior%20Returning%20Alive"
   }
 ]
