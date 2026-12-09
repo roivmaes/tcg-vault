@@ -1,6 +1,9 @@
 [
   {
     "id": "hero_deck",
+    "slug": "heroe",
+    "cover_card": "Vision HERO Trinity",
+    "cover_image": "https://images.ygoprodeck.com/images/cards_cropped/46759931.jpg",
     "name": "Mazo HÉROE (Formato Avanzado / Moderno)",
     "short_name": "Mazo HÉROE",
     "subtitle": "Mazo HÉROE Optimizado (40 Main Deck + 15 Extra Deck + 8 Side Deck): Fusiones, Enlaces, Xyz Rango 4, Zeus y Hand Traps",
@@ -1852,6 +1855,9 @@
   },
   {
     "id": "ice_barrier_water",
+    "slug": "ice-barrier",
+    "cover_card": "Trishula, Zero Dragon of the Ice Barrier",
+    "cover_image": "https://images.ygoprodeck.com/images/cards_cropped/70980824.jpg",
     "name": "Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno)",
     "short_name": "Mazo Ice Barrier",
     "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 4 Extra Deck + 8 Side Deck): Control de hielo, motor Ice Doll y 4 Sincronías AGUA",
@@ -3393,6 +3399,9 @@
   },
   {
     "id": "lightsworn_edison_2010",
+    "slug": "lightsworn",
+    "cover_card": "Judgment Dragon",
+    "cover_image": "https://images.ygoprodeck.com/images/cards_cropped/57774843.jpg",
     "name": "Mazo LIGHTSWORN (Formato EDISON)",
     "short_name": "Lightsworn Edison",
     "subtitle": "Mazo Lightsworn Edison Competitivo (40 Main Deck + 4 Extra Deck + 15 Side Deck): 100% legal en Edison y verificado en inventario",

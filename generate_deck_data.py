@@ -30,6 +30,8 @@ def generate_all_decks():
             "id": "hero_deck",
             "name": "Mazo HÉROE (Formato Avanzado / Moderno)",
             "short_name": "Mazo HÉROE",
+            "slug": "heroe",
+            "cover_card": "Vision HERO Trinity",
             "subtitle": "Mazo HÉROE Optimizado (40 Main Deck + 15 Extra Deck + 8 Side Deck): Fusiones, Enlaces, Xyz Rango 4, Zeus y Hand Traps",
             "format": "Avanzado / Moderno",
             "tag": "HÉROE / Agresivo & Fusión",
@@ -112,6 +114,8 @@ def generate_all_decks():
             "id": "ice_barrier_water",
             "name": "Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno)",
             "short_name": "Mazo Ice Barrier",
+            "slug": "ice-barrier",
+            "cover_card": "Trishula, Zero Dragon of the Ice Barrier",
             "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 4 Extra Deck + 8 Side Deck): Control de hielo, motor Ice Doll y 4 Sincronías AGUA",
             "format": "Avanzado / Moderno",
             "tag": "Ice Barrier / Sincronía & Control AGUA",
@@ -184,6 +188,8 @@ def generate_all_decks():
             "id": "lightsworn_edison_2010",
             "name": "Mazo LIGHTSWORN (Formato EDISON)",
             "short_name": "Lightsworn Edison",
+            "slug": "lightsworn",
+            "cover_card": "Judgment Dragon",
             "subtitle": "Mazo Lightsworn Edison Competitivo (40 Main Deck + 4 Extra Deck + 15 Side Deck): 100% legal en Edison y verificado en inventario",
             "format": "Edison (Abril 2010)",
             "tag": "Lightsworn / Edison Retro",
@@ -326,8 +332,18 @@ def generate_all_decks():
         count_traps = sum(c['count'] for c in processed_cards if c['section'] == 'traps')
         total_cost = sum(float(c['prices'].get('tcgplayer', 0) or 0) * c['count'] for c in processed_cards)
 
+        cover_name = (d.get('cover_card') or '').lower()
+        cover_image = ''
+        for pc in processed_cards:
+            if pc['name'].lower() == cover_name:
+                cover_image = pc.get('image_url_cropped') or pc.get('image_url_small') or ''
+                break
+
         deck_obj = {
             "id": d['id'],
+            "slug": d.get('slug', ''),
+            "cover_card": d.get('cover_card', ''),
+            "cover_image": cover_image,
             "name": d['name'],
             "short_name": d['short_name'],
             "subtitle": d['subtitle'],

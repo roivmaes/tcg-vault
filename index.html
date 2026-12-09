@@ -159,6 +159,21 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #06b6d4;
     }
+    /* ===== NAVEGACIÓN DE DECKS: GALERÍA, PÍLDORAS ACTIVAS, TOASTS ===== */
+    :focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+    .deck-gallery-card { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, border-color .35s ease; }
+    .deck-gallery-card:hover { transform: translateY(-6px); box-shadow: 0 30px 55px -18px rgba(0,0,0,.95), 0 0 32px -6px rgba(6,182,212,.35); }
+    .deck-gallery-card .cover-img { transition: transform .9s cubic-bezier(.2,.8,.2,1), opacity .4s ease; }
+    .deck-gallery-card:hover .cover-img { transform: scale(1.08); opacity: .95; }
+    .hero-cover-mask { -webkit-mask-image: linear-gradient(to left, #000 30%, transparent 100%); mask-image: linear-gradient(to left, #000 30%, transparent 100%); }
+    .qj-pill { transition: all .2s ease; }
+    .qj-pill.deck-pill-active { background: rgba(6,182,212,.25) !important; color: #fff !important; border-color: rgba(103,232,249,.9) !important; box-shadow: 0 0 0 1px rgba(103,232,249,.45), 0 0 22px -4px rgba(6,182,212,.7); }
+    .vault-toast { animation: toast-in .28s cubic-bezier(.2,.8,.2,1); transition: opacity .3s ease, transform .3s ease; }
+    @keyframes toast-in { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    #deck-selector-buttons::-webkit-scrollbar, #deck-quick-toolbar ::-webkit-scrollbar { height: 4px; }
+    @media (prefers-reduced-motion: reduce) {
+      .deck-gallery-card, .deck-gallery-card .cover-img, .vault-toast, .qj-pill { transition: none; animation: none; }
+    }
   </style>
 </head>
 <body class="text-gray-100 min-h-screen flex flex-col font-sans selection:bg-cyan-500 selection:text-black">
@@ -196,35 +211,51 @@
                   PRO
                 </span>
               </div>
-              <p class="text-[10.5px] text-gray-400/80 tracking-normal hidden sm:block font-medium leading-none mt-1">Bóveda de Cartas, Decks & Cotizaciones en Vivo</p>
+              <p class="text-[10.5px] text-gray-400/80 tracking-normal hidden xl:block font-medium leading-none mt-1">Bóveda de Cartas, Decks & Cotizaciones en Vivo</p>
             </div>
           </div>
         </div>
 
-        <!-- NAVEGACIÓN PRINCIPAL: PESTAÑAS ESTILO CONSOLA -->
-        <nav class="hidden md:flex items-center p-1.5 bg-[#0a111d]/90 rounded-2xl border border-white/[0.08] shadow-inner flex-shrink-0">
-          <button id="tab-btn-inventory" onclick="switchMainTab('inventory')" class="nav-tab-active flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap">
+        <!-- NAVEGACIÓN PRINCIPAL: ENLACES DIRECTOS A CADA VISTA -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center p-1.5 bg-[#0a111d]/90 rounded-2xl border border-white/[0.08] shadow-inner flex-shrink-0">
+          <a id="tab-btn-inventory" href="#/coleccion" class="nav-tab-active flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap">
             <i data-lucide="archive" class="w-4 h-4"></i>
             <span>Colección</span>
             <span id="header-collection-badge" class="px-1.5 py-0.2 rounded-full bg-black/60 text-gray-300 text-[10px] font-mono">0</span>
-          </button>
-          <button id="tab-btn-decks" onclick="switchMainTab('decks')" class="flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap">
-            <i data-lucide="swords" class="w-4 h-4 text-cyan-400"></i>
-            <span>Decks Listos</span>
-            <span id="header-deck-count-badge" class="px-1.5 py-0.2 rounded-full bg-cyan-500/20 text-cyan-300 text-[10px] font-bold">3</span>
-          </button>
-          <button id="tab-btn-builder" onclick="switchMainTab('builder')" class="flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap">
+          </a>
+
+          <div class="relative group" id="deck-menu-wrap">
+            <a id="tab-btn-decks" href="#/decks" aria-haspopup="true" class="flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap">
+              <i data-lucide="swords" class="w-4 h-4 text-cyan-400"></i>
+              <span>Decks Listos</span>
+              <span id="header-deck-count-badge" class="px-1.5 py-0.2 rounded-full bg-cyan-500/20 text-cyan-300 text-[10px] font-bold">3</span>
+              <i data-lucide="chevron-down" class="w-3 h-3 text-gray-500 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"></i>
+            </a>
+            <!-- Menú rápido: un enlace directo por mazo -->
+            <div class="absolute left-0 top-full pt-3 w-[22rem] hidden group-hover:block group-focus-within:block z-[60]">
+              <div class="rounded-2xl border border-cyan-500/30 bg-[#09111d] shadow-[0_25px_60px_-15px_rgba(0,0,0,0.95)] p-2">
+                <div class="px-3 pt-2 pb-1.5 text-[10px] uppercase font-bold tracking-widest text-gray-500">Ir directo a un mazo</div>
+                <div id="deck-menu-list" class="space-y-0.5"></div>
+                <a href="#/decks" class="mt-1 flex items-center justify-between px-3 py-2.5 rounded-xl text-[11px] font-bold text-cyan-300 hover:bg-cyan-500/10 border-t border-white/[0.06] transition">
+                  <span>Ver todos los decks</span>
+                  <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a id="tab-btn-builder" href="#/builder" class="flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap">
             <i data-lucide="hammer" class="w-4 h-4 text-cyan-400"></i>
             <span>Deck Builder</span>
             <span class="px-1.5 py-0.2 rounded-full bg-cyan-500/20 text-cyan-300 text-[9px] font-black uppercase tracking-wider">PRO</span>
-          </button>
+          </a>
         </nav>
 
         <!-- WIDGET LATERAL DERECHO: VALOR EN VIVO Y ACCIONES -->
-        <div class="flex items-center gap-2.5 flex-shrink-0">
+        <div class="flex items-center gap-2 flex-shrink-0">
           
           <!-- Mini Widget de Cartera en el Header -->
-          <div class="hidden lg:flex items-center gap-3 px-3 py-1.5 rounded-xl bg-[#09121f] border border-white/[0.08] shadow-inner">
+          <div class="hidden 2xl:flex items-center gap-3 px-3 py-1.5 rounded-xl bg-[#09121f] border border-white/[0.08] shadow-inner">
             <div class="flex items-center gap-1.5 text-xs whitespace-nowrap">
               <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
               <span class="text-gray-400 text-[10px] uppercase font-bold tracking-wider">Cartera:</span>
@@ -234,34 +265,34 @@
 
           <!-- Switcher móvil de tabs -->
           <div class="flex md:hidden items-center p-1 bg-[#09121f] rounded-xl border border-white/10 text-xs">
-            <button onclick="switchMainTab('inventory')" id="mob-tab-inv" class="px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold">Cartas</button>
-            <button onclick="switchMainTab('decks')" id="mob-tab-decks" class="px-2.5 py-1 rounded-lg text-gray-400 font-bold">Decks</button>
-            <button onclick="switchMainTab('builder')" id="mob-tab-builder" class="px-2.5 py-1 rounded-lg text-gray-400 font-bold">Builder</button>
+            <a href="#/coleccion" id="mob-tab-inv" class="px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold">Cartas</a>
+            <a href="#/decks" id="mob-tab-decks" class="px-2.5 py-1 rounded-lg text-gray-400 font-bold">Decks</a>
+            <a href="#/builder" id="mob-tab-builder" class="px-2.5 py-1 rounded-lg text-gray-400 font-bold">Builder</a>
           </div>
 
           <!-- Botón Compartir Catálogo Público -->
-          <button onclick="openShareModal()" class="flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-cyan-500/30 transition shadow-md whitespace-nowrap group" title="Compartir enlace de tu bóveda para compradores">
+          <button onclick="openShareModal()" class="flex items-center gap-1.5 px-2.5 2xl:px-3 py-2 text-xs font-semibold rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-cyan-500/30 transition shadow-md whitespace-nowrap group" title="Compartir enlace de tu bóveda o mazo actual">
             <i data-lucide="share-2" class="w-3.5 h-3.5 group-hover:scale-110 transition-transform"></i>
-            <span class="hidden sm:inline">Compartir</span>
+            <span class="hidden 2xl:inline">Compartir</span>
           </button>
 
           <!-- Botón Importar CSV -->
-          <label class="flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-xl bg-[#0c1829] hover:bg-[#122238] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/50 transition shadow-md cursor-pointer whitespace-nowrap" title="Importar colección desde un archivo CSV propio">
+          <label class="flex items-center gap-1.5 px-2.5 2xl:px-3 py-2 text-xs font-semibold rounded-xl bg-[#0c1829] hover:bg-[#122238] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/50 transition shadow-md cursor-pointer whitespace-nowrap" title="Importar colección desde un archivo CSV propio">
             <i data-lucide="upload" class="w-3.5 h-3.5 text-cyan-400"></i>
-            <span class="hidden sm:inline">Importar CSV</span>
+            <span class="hidden 2xl:inline">Importar CSV</span>
             <input type="file" id="csv-file-input" accept=".csv,.txt" class="hidden" onchange="handleCsvUpload(event)">
           </label>
 
           <!-- Botón de Sincronizar -->
-          <button id="btn-sync" onclick="syncWithGoogleSheet()" class="flex items-center gap-2 px-3 py-2 text-xs font-semibold rounded-xl bg-[#0c1829] hover:bg-[#122238] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/50 transition-all shadow-md group whitespace-nowrap" title="Sincronizar cambios desde el Google Sheet">
+          <button id="btn-sync" onclick="syncWithGoogleSheet()" class="flex items-center gap-2 px-2.5 2xl:px-3 py-2 text-xs font-semibold rounded-xl bg-[#0c1829] hover:bg-[#122238] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/50 transition-all shadow-md group whitespace-nowrap" title="Sincronizar cambios desde el Google Sheet">
             <i data-lucide="refresh-cw" id="sync-icon" class="w-3.5 h-3.5 text-cyan-300 group-hover:rotate-180 transition-transform duration-500"></i>
-            <span class="hidden sm:inline">Sincronizar</span>
+            <span class="hidden 2xl:inline">Sincronizar</span>
           </button>
 
           <!-- Enlace al Google Sheet Original -->
-          <a href="https://docs.google.com/spreadsheets/d/1KXhGXwg2Ab5pvTjSDBGrOR9-4KYmvnEceJsUCBaY9NA/edit?gid=0#gid=0" target="_blank" rel="noopener" class="flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-xl bg-cyan-950/40 text-cyan-200 border border-cyan-800/60 hover:bg-cyan-900/50 transition shadow-md whitespace-nowrap">
+          <a href="https://docs.google.com/spreadsheets/d/1KXhGXwg2Ab5pvTjSDBGrOR9-4KYmvnEceJsUCBaY9NA/edit?gid=0#gid=0" target="_blank" rel="noopener" class="flex items-center gap-1.5 px-2.5 2xl:px-3 py-2 text-xs font-semibold rounded-xl bg-cyan-950/40 text-cyan-200 border border-cyan-800/60 hover:bg-cyan-900/50 transition shadow-md whitespace-nowrap" title="Abrir Google Sheet Original">
             <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i>
-            <span class="hidden xl:inline">Google Sheet</span>
+            <span class="hidden 2xl:inline">Google Sheet</span>
           </a>
         </div>
 
@@ -498,18 +529,40 @@
   <div id="section-decks" class="hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full space-y-7">
       
-      <!-- SELECTOR DE DECK -->
-      <div class="flex items-center justify-between flex-wrap gap-4 glass-panel p-4 rounded-3xl shadow-xl">
-        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gray-400 px-2">
-          <i data-lucide="folder-kanban" class="w-4 h-4 text-cyan-400"></i>
-          <span>Selecciona tu Mazo:</span>
+      <!-- MIGAS DE PAN + ACCIONES DE ENLACE -->
+      <div id="deck-nav-bar" class="flex items-center justify-between flex-wrap gap-3">
+        <nav id="deck-breadcrumb" aria-label="Ruta de navegación" class="flex items-center gap-1.5 text-xs font-semibold text-gray-400 flex-wrap"></nav>
+        <div id="deck-nav-actions" class="flex items-center gap-2"></div>
+      </div>
+
+      <!-- GALERÍA DE DECKS (VISTA GENERAL, #/decks) -->
+      <div id="deck-overview" class="space-y-6">
+        <div class="flex items-end justify-between flex-wrap gap-3">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-black font-display text-white tracking-wide">Decks Listos</h2>
+            <p class="text-xs sm:text-sm text-gray-400 mt-1 max-w-2xl">Elige un mazo para ver su lista completa. Cada mazo (y cada sección) tiene su propio enlace directo que puedes copiar y compartir.</p>
+          </div>
+          <div id="deck-overview-summary" class="text-[11px] font-mono text-gray-400 px-3 py-1.5 rounded-xl bg-white/5 border border-white/10"></div>
         </div>
-        <div id="deck-selector-buttons" class="flex items-center gap-2.5 flex-wrap"></div>
+        <div id="deck-gallery" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5"></div>
+      </div>
+
+      <!-- DETALLE DEL MAZO SELECCIONADO (#/decks/<mazo>) -->
+      <div id="deck-detail" class="hidden space-y-7">
+
+      <!-- PESTAÑAS DE MAZOS: ENLACES DIRECTOS -->
+      <div class="glass-panel p-2.5 rounded-3xl shadow-xl flex items-center gap-2.5 overflow-x-auto">
+        <div class="hidden sm:flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-gray-400 px-2 shrink-0">
+          <i data-lucide="folder-kanban" class="w-4 h-4 text-cyan-400"></i>
+          <span>Mazos</span>
+        </div>
+        <div id="deck-selector-buttons" class="flex items-center gap-2 flex-nowrap"></div>
       </div>
 
       <!-- HERO BANNER DEL DECK SELECCIONADO (CRIMSON CARBON) -->
       <div id="deck-hero-card" class="bg-gradient-to-r from-[#0d1d36] via-[#091426] to-[#09090d] border border-cyan-400/30 rounded-3xl p-7 shadow-2xl relative overflow-hidden">
         <div class="absolute -right-16 -top-16 w-80 h-80 bg-cyan-600/10 rounded-full blur-3xl pointer-events-none"></div>
+        <img id="deck-hero-cover" src="" alt="" aria-hidden="true" class="hero-cover-mask hidden absolute right-0 top-0 h-full w-2/3 sm:w-1/2 object-cover opacity-30 pointer-events-none select-none">
 
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative z-10">
           <div class="space-y-3">
@@ -534,6 +587,11 @@
             <p id="deck-desc" class="text-xs sm:text-sm text-gray-300 max-w-3xl leading-relaxed">
               Descripción del deck...
             </p>
+
+            <div class="max-w-md space-y-1.5 pt-1">
+              <div id="deck-comp-bar" class="flex h-2 rounded-full overflow-hidden bg-black/50 border border-white/10"></div>
+              <div id="deck-comp-legend" class="flex flex-wrap gap-x-3 gap-y-0.5 text-[10px] font-mono text-gray-400"></div>
+            </div>
           </div>
 
           <div class="flex flex-wrap lg:flex-col gap-2.5 shrink-0">
@@ -548,6 +606,10 @@
             <button onclick="downloadYDK()" class="flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-200 hover:text-white border border-white/10 text-xs font-semibold transition">
               <i data-lucide="download" class="w-4 h-4 text-cyan-300"></i>
               <span>Descargar .YDK</span>
+            </button>
+            <button onclick="copyDeckLink()" class="flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-200 hover:text-white border border-white/10 text-xs font-semibold transition" title="Copia el enlace directo a este mazo">
+              <i data-lucide="link-2" class="w-4 h-4 text-cyan-300"></i>
+              <span>Copiar enlace del mazo</span>
             </button>
             <button onclick="editDeckInBuilder()" class="flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl bg-cyan-950/70 hover:bg-cyan-900 text-cyan-200 border border-cyan-700/50 text-xs font-semibold transition">
               <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
@@ -617,26 +679,26 @@
         
         <!-- Quick-Jump Pills -->
         <div class="flex items-center gap-1.5 overflow-x-auto pb-1 lg:pb-0">
-          <button onclick="scrollToDeckSection('deck-sec-monsters')" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold whitespace-nowrap transition">
+          <a data-sec="deck-sec-monsters" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-monsters')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold whitespace-nowrap transition">
             <span>🟡 Monstruos</span>
             <span id="qj-monsters-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
-          </button>
-          <button onclick="scrollToDeckSection('deck-sec-spells')" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-bold whitespace-nowrap transition">
+          </a>
+          <a data-sec="deck-sec-spells" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-spells')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-bold whitespace-nowrap transition">
             <span>🟢 Mágicas</span>
             <span id="qj-spells-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
-          </button>
-          <button onclick="scrollToDeckSection('deck-sec-traps')" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-pink-500/10 hover:bg-pink-500/20 text-pink-300 border border-pink-500/30 text-xs font-bold whitespace-nowrap transition">
+          </a>
+          <a data-sec="deck-sec-traps" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-traps')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-pink-500/10 hover:bg-pink-500/20 text-pink-300 border border-pink-500/30 text-xs font-bold whitespace-nowrap transition">
             <span>🟣 Trampas</span>
             <span id="qj-traps-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
-          </button>
-          <button onclick="scrollToDeckSection('deck-sec-extra')" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-500/10 hover:bg-purple-500/20 text-purple-300 border border-purple-500/30 text-xs font-bold whitespace-nowrap transition">
+          </a>
+          <a data-sec="deck-sec-extra" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-extra')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-500/10 hover:bg-purple-500/20 text-purple-300 border border-purple-500/30 text-xs font-bold whitespace-nowrap transition">
             <span>⬛ Extra Deck</span>
             <span id="qj-extra-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
-          </button>
-          <button id="qj-side-btn" onclick="scrollToDeckSection('deck-sec-side')" class="hidden flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 text-xs font-bold whitespace-nowrap transition">
+          </a>
+          <a id="qj-side-btn" data-sec="deck-sec-side" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-side')" class="qj-pill hidden flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 text-xs font-bold whitespace-nowrap transition">
             <span>🟦 Side Deck</span>
             <span id="qj-side-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
-          </button>
+          </a>
         </div>
 
         <!-- Buscador Interno + Densidad de Vista -->
@@ -684,6 +746,9 @@
           <div class="flex items-center gap-2.5">
             <span class="w-3.5 h-3.5 rounded-full bg-amber-500 shadow-glow-amber"></span>
             <h3 class="text-xl font-bold font-display text-amber-300">Monstruos</h3>
+            <button onclick="copySectionLink('monstruos')" class="p-1.5 rounded-lg text-gray-500 hover:text-cyan-300 hover:bg-white/5 transition" title="Copiar enlace a esta sección" aria-label="Copiar enlace a esta sección">
+              <i data-lucide="link-2" class="w-3.5 h-3.5"></i>
+            </button>
             <span id="deck-monsters-count-pill" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">0 Cartas</span>
           </div>
           <span class="text-xs text-gray-400 hidden sm:inline">Haz clic en cualquier carta para ver su efecto e información</span>
@@ -696,6 +761,9 @@
           <div class="flex items-center gap-2.5">
             <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 shadow-glow-emerald"></span>
             <h3 class="text-xl font-bold font-display text-emerald-300">Cartas Mágicas</h3>
+            <button onclick="copySectionLink('magias')" class="p-1.5 rounded-lg text-gray-500 hover:text-cyan-300 hover:bg-white/5 transition" title="Copiar enlace a esta sección" aria-label="Copiar enlace a esta sección">
+              <i data-lucide="link-2" class="w-3.5 h-3.5"></i>
+            </button>
             <span id="deck-spells-count-pill" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">0 Cartas</span>
           </div>
           <span class="text-xs text-gray-400 hidden sm:inline">Búsqueda, aceleración, fusión y limpieza de campo</span>
@@ -708,6 +776,9 @@
           <div class="flex items-center gap-2.5">
             <span class="w-3.5 h-3.5 rounded-full bg-pink-500"></span>
             <h3 class="text-xl font-bold font-display text-pink-300">Cartas de Trampa</h3>
+            <button onclick="copySectionLink('trampas')" class="p-1.5 rounded-lg text-gray-500 hover:text-cyan-300 hover:bg-white/5 transition" title="Copiar enlace a esta sección" aria-label="Copiar enlace a esta sección">
+              <i data-lucide="link-2" class="w-3.5 h-3.5"></i>
+            </button>
             <span id="deck-traps-count-pill" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-pink-500/10 text-pink-400 border border-pink-500/20">0 Cartas</span>
           </div>
           <span class="text-xs text-gray-400 hidden sm:inline">Protección, anulación y control</span>
@@ -720,6 +791,9 @@
           <div class="flex items-center gap-2.5">
             <span class="w-3.5 h-3.5 rounded-full bg-indigo-500 shadow-glow-purple"></span>
             <h3 class="text-xl font-bold font-display text-indigo-300">Extra Deck</h3>
+            <button onclick="copySectionLink('extra')" class="p-1.5 rounded-lg text-gray-500 hover:text-cyan-300 hover:bg-white/5 transition" title="Copiar enlace a esta sección" aria-label="Copiar enlace a esta sección">
+              <i data-lucide="link-2" class="w-3.5 h-3.5"></i>
+            </button>
             <span id="deck-extra-count-pill" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">0 Cartas</span>
           </div>
           <span class="text-xs text-gray-400 hidden sm:inline">Fusiones, Sincronías y Enlaces (Links)</span>
@@ -732,12 +806,21 @@
           <div class="flex items-center gap-2.5">
             <span class="w-3.5 h-3.5 rounded-full bg-cyan-400 shadow-glow-cyan"></span>
             <h3 class="text-xl font-bold font-display text-cyan-300">Side Deck</h3>
+            <button onclick="copySectionLink('side')" class="p-1.5 rounded-lg text-gray-500 hover:text-cyan-300 hover:bg-white/5 transition" title="Copiar enlace a esta sección" aria-label="Copiar enlace a esta sección">
+              <i data-lucide="link-2" class="w-3.5 h-3.5"></i>
+            </button>
             <span id="deck-side-count-pill" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">0 Cartas</span>
           </div>
           <span class="text-xs text-gray-400 hidden sm:inline">Cartas de intercambio táctico entre duelos</span>
         </div>
         <div id="deck-side-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"></div>
       </section>
+
+      <!-- NAVEGACIÓN ENTRE MAZOS -->
+      <div id="deck-pager" class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-white/[0.06]"></div>
+      <p class="text-[10px] text-gray-500 text-center font-mono">Atajos: <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">[</kbd> <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">]</kbd> cambiar de mazo · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">/</kbd> buscar · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">1</kbd>–<kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">5</kbd> saltar a sección</p>
+
+      </div><!-- /deck-detail -->
 
     </div>
   </div>
@@ -1075,6 +1158,9 @@
     <span class="mt-3 text-[11px] text-gray-400 bg-white/5 px-3 py-1 rounded-full border border-white/10">Haz clic en cualquier lugar o presiona Esc para cerrar</span>
   </div>
 
+  <!-- NOTIFICACIONES (TOASTS) -->
+  <div id="toast-root" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[80] flex flex-col items-center gap-2 pointer-events-none"></div>
+
   <!-- BOTÓN FLOTANTE VOLVER ARRIBA -->
   <button id="btn-scroll-top" onclick="scrollToTop()" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-2xl bg-[#0c1a30]/90 hover:bg-cyan-600 text-cyan-300 hover:text-white border border-cyan-500/40 shadow-2xl shadow-cyan-500/20 backdrop-blur-xl flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none translate-y-3" title="Volver arriba">
     <i data-lucide="arrow-up" class="w-5 h-5"></i>
@@ -1082,7 +1168,7 @@
 
   <!-- FOOTER -->
   <footer class="border-t border-white/[0.06] bg-[#050811] py-8 text-center text-xs text-gray-500 mt-auto">
-    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <div class="max-w-7xl mx-auto px-4 sm:pr-20 flex flex-col sm:flex-row items-center justify-between gap-3">
       <div class="flex items-center gap-2">
         <span class="font-display font-bold text-gray-300">TCG VAULT PRO</span>
         <span>•</span>
@@ -1157,6 +1243,32 @@
       return Boolean(card && card.category && card.category.toLowerCase().includes('suelta'));
     }
 
+    // ----- SLUGS / ENLACES DE MAZOS -----
+    var deckSlugMap = new Map();
+    function slugify(str) {
+      return String(str || '')
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+    }
+    function refreshDeckSlugs() {
+      deckSlugMap = new Map();
+      const used = new Set();
+      allDecks.forEach((d, i) => {
+        const base = slugify(d.slug || d.short_name || d.name || d.id) || ('mazo-' + (i + 1));
+        let slug = base, n = 2;
+        while (used.has(slug)) slug = base + '-' + (n++);
+        used.add(slug);
+        deckSlugMap.set(d, slug);
+      });
+    }
+    function getDeckSlug(d) {
+      if (!d) return '';
+      if (!deckSlugMap.has(d)) refreshDeckSlugs();
+      return deckSlugMap.get(d) || slugify(d.id);
+    }
+
     function buildDeckUsageMap() {
       deckUsageMap = new Map();
       allDecks.forEach(d => {
@@ -1166,7 +1278,7 @@
           const key = (c.name || '').trim().toLowerCase();
           if (!key) return;
           if (!deckUsageMap.has(key)) deckUsageMap.set(key, []);
-          deckUsageMap.get(key).push({ deckName: label, count: c.count || 1 });
+          deckUsageMap.get(key).push({ deckName: label, deckSlug: getDeckSlug(d), count: c.count || 1 });
         });
       });
     }
@@ -1228,44 +1340,262 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function switchMainTab(tab) {
-      const secInv = document.getElementById('section-inventory');
-      const secDecks = document.getElementById('section-decks');
-      const secBuilder = document.getElementById('section-builder');
-      
-      const btnInv = document.getElementById('tab-btn-inventory');
-      const btnDecks = document.getElementById('tab-btn-decks');
-      const btnBuilder = document.getElementById('tab-btn-builder');
+    // ==========================================
+    // NAVEGACIÓN POR ENLACES
+    //   #/coleccion · #/decks · #/decks/<mazo> · #/decks/<mazo>/<sección> · #/builder
+    // ==========================================
+    const TAB_PATHS = { inventory: '/coleccion', decks: '/decks', builder: '/builder' };
+    const DECK_SECTION_MAP = {
+      monstruos: { id: 'deck-sec-monsters', label: 'Monstruos' },
+      magias:    { id: 'deck-sec-spells',   label: 'Cartas Mágicas' },
+      trampas:   { id: 'deck-sec-traps',    label: 'Trampas' },
+      extra:     { id: 'deck-sec-extra',    label: 'Extra Deck' },
+      side:      { id: 'deck-sec-side',     label: 'Side Deck' }
+    };
+    const DECK_SECTION_KEYS = Object.keys(DECK_SECTION_MAP);
+    const DECK_SECTION_BY_ID = {};
+    DECK_SECTION_KEYS.forEach(k => { DECK_SECTION_BY_ID[DECK_SECTION_MAP[k].id] = k; });
 
-      const mobInv = document.getElementById('mob-tab-inv');
-      const mobDecks = document.getElementById('mob-tab-decks');
-      const mobBuilder = document.getElementById('mob-tab-builder');
+    let routeState = { tab: 'inventory', deckSlug: '', section: '' };
+    let lastRouteKey = '';
+    let spyTicking = false;
 
-      [secInv, secDecks, secBuilder].forEach(s => s.classList.add('hidden'));
-      [btnInv, btnDecks, btnBuilder].forEach(b => {
-        b.className = "flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap";
+    function parseRoute() {
+      const raw = (location.hash || '').replace(/^#\/?/, '').split('?')[0];
+      const parts = raw.split('/').filter(Boolean).map(p => { try { return decodeURIComponent(p); } catch (e) { return p; } });
+      const head = (parts[0] || '').toLowerCase();
+      if (head === 'decks' || head === 'mazos') {
+        return { tab: 'decks', deckSlug: (parts[1] || '').toLowerCase(), section: (parts[2] || '').toLowerCase() };
+      }
+      if (head === 'builder' || head === 'constructor') return { tab: 'builder', deckSlug: '', section: '' };
+      return { tab: 'inventory', deckSlug: '', section: '' };
+    }
+
+    function deckPath(deck, section) {
+      return '/decks/' + encodeURIComponent(getDeckSlug(deck)) + (section ? '/' + section : '');
+    }
+    function deckHref(deck, section) { return '#' + deckPath(deck, section); }
+    function absoluteDeckUrl(deck, section) { return location.href.split('#')[0] + deckHref(deck, section); }
+
+    function navigate(path, replace) {
+      const target = '#' + path;
+      if (location.hash === target) { applyRoute(); return; }
+      if (replace) { history.replaceState(null, '', target); applyRoute(); }
+      else { location.hash = target; }
+    }
+
+    function switchMainTab(tab) { navigate(TAB_PATHS[tab] || TAB_PATHS.inventory); }
+    function selectDeck(idx) { const d = allDecks[idx]; if (d) navigate(deckPath(d)); }
+
+    function applyRoute() {
+      const r = parseRoute();
+      if (r.tab === 'decks' && r.deckSlug) {
+        const idx = allDecks.findIndex(d => getDeckSlug(d) === r.deckSlug || String(d.id).toLowerCase() === r.deckSlug);
+        if (idx === -1) {
+          showToast('No encontré ese mazo. Te muestro todos los decks.', 'alert-triangle');
+          navigate('/decks', true);
+          return;
+        }
+        if (allDecks[idx] !== activeDeck) {
+          const searchInput = document.getElementById('deck-internal-search');
+          if (searchInput) searchInput.value = '';
+        }
+        activeDeckIndex = idx;
+        activeDeck = allDecks[idx];
+        r.deckSlug = getDeckSlug(activeDeck);
+        if (r.section && !DECK_SECTION_MAP[r.section]) r.section = '';
+      } else {
+        r.section = '';
+      }
+      routeState = r;
+
+      const key = r.tab + '|' + r.deckSlug;
+      const changed = key !== lastRouteKey;
+      lastRouteKey = key;
+
+      showTab(r.tab);
+      updateDocumentTitle();
+      renderDeckMenu();
+
+      if (!r.section) {
+        window.scrollTo({ top: 0, behavior: changed ? 'auto' : 'smooth' });
+      } else {
+        requestAnimationFrame(() => scrollToDeckSection(DECK_SECTION_MAP[r.section].id, { updateUrl: false, behavior: changed ? 'auto' : 'smooth' }));
+      }
+    }
+
+    function updateDocumentTitle() {
+      let title = 'ROIVMAES VAULT - Yu-Gi-Oh! TCG';
+      if (routeState.tab === 'decks') {
+        title = (routeState.deckSlug && activeDeck)
+          ? `${activeDeck.short_name || activeDeck.name} · Decks · ROIVMAES VAULT`
+          : 'Decks Listos · ROIVMAES VAULT';
+      } else if (routeState.tab === 'builder') {
+        title = 'Deck Builder · ROIVMAES VAULT';
+      }
+      document.title = title;
+    }
+
+    function showTab(tab) {
+      const secs = { inventory: 'section-inventory', decks: 'section-decks', builder: 'section-builder' };
+      const desk = { inventory: 'tab-btn-inventory', decks: 'tab-btn-decks', builder: 'tab-btn-builder' };
+      const mob  = { inventory: 'mob-tab-inv', decks: 'mob-tab-decks', builder: 'mob-tab-builder' };
+      const baseDesk = "flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap";
+      const activeDesk = "nav-tab-active flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap";
+      const baseMob = "px-2.5 py-1 rounded-lg text-gray-400 font-bold";
+      const activeMob = "px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold shadow-glow-cyan";
+
+      Object.keys(secs).forEach(k => {
+        const s = document.getElementById(secs[k]);
+        if (s) s.classList.toggle('hidden', k !== tab);
+        const b = document.getElementById(desk[k]);
+        if (b) {
+          b.className = (k === tab) ? activeDesk : baseDesk;
+          if (k === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+        }
+        const m = document.getElementById(mob[k]);
+        if (m) m.className = (k === tab) ? activeMob : baseMob;
       });
-      [mobInv, mobDecks, mobBuilder].forEach(m => m.className = "px-2.5 py-1 rounded-lg text-gray-400 font-bold");
 
-      if (tab === 'inventory') {
-        secInv.classList.remove('hidden');
-        btnInv.className = "nav-tab-active flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap";
-        mobInv.className = "px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold shadow-glow-cyan";
-      } else if (tab === 'decks') {
-        secDecks.classList.remove('hidden');
-        btnDecks.className = "nav-tab-active flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap";
-        mobDecks.className = "px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold shadow-glow-cyan";
-        renderDeckSelector();
-        renderDeckView();
+      if (tab === 'decks') {
+        renderDecksPage();
       } else if (tab === 'builder') {
-        secBuilder.classList.remove('hidden');
-        btnBuilder.className = "nav-tab-active flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap";
-        mobBuilder.className = "px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold shadow-glow-cyan";
         renderBuilderView();
         filterBuilderCatalog();
       }
 
       lucide.createIcons();
+    }
+
+    function renderDecksPage() {
+      const overview = document.getElementById('deck-overview');
+      const detail = document.getElementById('deck-detail');
+      const showDetail = Boolean(routeState.deckSlug && activeDeck);
+      if (overview) overview.classList.toggle('hidden', showDetail);
+      if (detail) detail.classList.toggle('hidden', !showDetail);
+      renderDeckBreadcrumb(showDetail);
+      if (showDetail) {
+        renderDeckSelector();
+        renderDeckView();
+        renderDeckPager();
+        markActiveDeckPill(routeState.section);
+      } else {
+        renderDeckOverview();
+      }
+      lucide.createIcons();
+    }
+
+    // ----- Scroll-spy: mantiene el enlace de la URL en la sección que estás viendo -----
+    function onDeckScrollSpy() {
+      if (routeState.tab !== 'decks' || !routeState.deckSlug || !activeDeck) return;
+      const detail = document.getElementById('deck-detail');
+      if (!detail || detail.classList.contains('hidden')) return;
+      const secs = DECK_SECTION_KEYS
+        .map(k => ({ k, el: document.getElementById(DECK_SECTION_MAP[k].id) }))
+        .filter(o => o.el && !o.el.classList.contains('hidden'));
+      let current = '';
+      secs.forEach(o => { if (o.el.getBoundingClientRect().top <= 220) current = o.k; });
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 6;
+      if (atBottom && window.scrollY > 200 && secs.length) current = secs[secs.length - 1].k;
+      if (current !== routeState.section) setRouteSection(current);
+    }
+
+    function setRouteSection(key) {
+      routeState.section = key || '';
+      if (!activeDeck || routeState.tab !== 'decks' || !routeState.deckSlug) return;
+      const target = deckHref(activeDeck, key);
+      if (location.hash !== target) history.replaceState(null, '', target);
+      markActiveDeckPill(key);
+      updateBreadcrumbSection(key);
+    }
+
+    function onRouteKeydown(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target;
+      const tag = (t && t.tagName) || '';
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (t && t.isContentEditable)) return;
+      if (routeState.tab !== 'decks' || !routeState.deckSlug) return;
+      const modalOpen = ['full-image-modal', 'share-modal', 'card-modal', 'hand-simulator-modal'].some(id => {
+        const m = document.getElementById(id);
+        return m && !m.classList.contains('hidden');
+      });
+      if (modalOpen) return;
+      const n = allDecks.length;
+      if ((e.key === '[' || e.key === ']') && n > 1) {
+        selectDeck((activeDeckIndex + (e.key === ']' ? 1 : -1) + n) % n);
+      } else if (e.key === '/') {
+        e.preventDefault();
+        const s = document.getElementById('deck-internal-search');
+        if (s) s.focus();
+      } else if (/^[1-5]$/.test(e.key)) {
+        const key = DECK_SECTION_KEYS[parseInt(e.key, 10) - 1];
+        scrollToDeckSection(DECK_SECTION_MAP[key].id);
+      }
+    }
+
+    function initRouter() {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      refreshDeckSlugs();
+      window.addEventListener('hashchange', applyRoute);
+      window.addEventListener('scroll', () => {
+        if (spyTicking) return;
+        spyTicking = true;
+        requestAnimationFrame(() => { spyTicking = false; onDeckScrollSpy(); });
+      }, { passive: true });
+      window.addEventListener('keydown', onRouteKeydown);
+      applyRoute();
+    }
+
+    // ----- Utilidades: copiar enlaces y notificaciones -----
+    function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+      return new Promise((resolve, reject) => {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          ok ? resolve() : reject(new Error('copy failed'));
+        } catch (err) { reject(err); }
+      });
+    }
+
+    function showToast(message, icon) {
+      const root = document.getElementById('toast-root');
+      if (!root) return;
+      const el = document.createElement('div');
+      el.className = 'vault-toast pointer-events-auto flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[#0b1626]/95 border border-cyan-400/40 text-cyan-100 text-xs font-semibold shadow-2xl shadow-cyan-500/20 backdrop-blur-xl';
+      el.innerHTML = `<i data-lucide="${icon || 'check-circle-2'}" class="w-4 h-4 text-cyan-300"></i><span>${escHtml(message)}</span>`;
+      root.appendChild(el);
+      lucide.createIcons();
+      setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => el.remove(), 320);
+      }, 2600);
+    }
+
+    function copyDeckLink() {
+      if (!activeDeck) return;
+      copyText(absoluteDeckUrl(activeDeck, routeState.section || ''))
+        .then(() => showToast(`Enlace de '${activeDeck.short_name || activeDeck.name}' copiado`, 'link-2'))
+        .catch(() => showToast('No se pudo copiar el enlace', 'alert-triangle'));
+    }
+    function copyDeckLinkByIndex(idx) {
+      const d = allDecks[idx];
+      if (!d) return;
+      copyText(absoluteDeckUrl(d))
+        .then(() => showToast(`Enlace de '${d.short_name || d.name}' copiado`, 'link-2'))
+        .catch(() => showToast('No se pudo copiar el enlace', 'alert-triangle'));
+    }
+    function copySectionLink(key) {
+      if (!activeDeck) return;
+      copyText(absoluteDeckUrl(activeDeck, key))
+        .then(() => showToast(`Enlace a «${DECK_SECTION_MAP[key].label}» copiado`, 'link-2'))
+        .catch(() => showToast('No se pudo copiar el enlace', 'alert-triangle'));
     }
 
     function setViewMode(mode) {
@@ -1295,6 +1625,7 @@
       applyFilters();
 
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
+      initRouter();
 
       window.addEventListener('scroll', () => {
         const scrollBtn = document.getElementById('btn-scroll-top');
@@ -1608,46 +1939,288 @@
     // ==========================================
     // RENDERIZADO DE DECKS LISTOS
     // ==========================================
+    const DECK_THEMES = {
+      red:    { icon: 'flame',     text: 'text-rose-300',   chip: 'bg-rose-500/15 text-rose-200 border-rose-400/40',     glow: 'from-rose-600/35',   ring: 'hover:border-rose-400/60' },
+      cyan:   { icon: 'snowflake', text: 'text-sky-300',    chip: 'bg-sky-500/15 text-sky-200 border-sky-400/40',        glow: 'from-sky-600/35',    ring: 'hover:border-sky-400/60' },
+      amber:  { icon: 'sun',       text: 'text-amber-300',  chip: 'bg-amber-500/15 text-amber-200 border-amber-400/40',  glow: 'from-amber-600/35',  ring: 'hover:border-amber-400/60' },
+      purple: { icon: 'zap',       text: 'text-purple-300', chip: 'bg-purple-500/15 text-purple-200 border-purple-400/40', glow: 'from-purple-600/35', ring: 'hover:border-purple-400/60' }
+    };
+    function deckTheme(deck) { return DECK_THEMES[(deck && deck.tag_color)] || DECK_THEMES.cyan; }
+
+    function escHtml(str) {
+      return String(str == null ? '' : str).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    }
+
+    function deckCounts(deck) {
+      const s = (deck && deck.stats) || {};
+      return {
+        main: s.main_total || 0, extra: s.extra_total || 0, side: s.side_total || 0,
+        monsters: s.monsters || 0, spells: s.spells || 0, traps: s.traps || 0,
+        owned: s.owned_count, cost: s.total_cost || 0
+      };
+    }
+
+    function getDeckCover(deck) {
+      if (!deck) return '';
+      if (deck.cover_image) return deck.cover_image;
+      const cards = deck.cards || [];
+      let c = deck.cover_card ? cards.find(x => (x.name || '').toLowerCase() === String(deck.cover_card).toLowerCase()) : null;
+      if (!c) {
+        const pool = cards.filter(x => x.section === 'extra' || x.section === 'monsters');
+        c = pool.slice().sort((a, b) => (parseInt(b.atk) || 0) - (parseInt(a.atk) || 0))[0] || cards[0];
+      }
+      return (c && (c.image_url_cropped || c.image_url_small || c.image_url)) || '';
+    }
+
+    // ----- Pestañas de mazos (enlaces reales) -----
     function renderDeckSelector() {
       const container = document.getElementById('deck-selector-buttons');
       if (!container || allDecks.length === 0) return;
 
       container.innerHTML = allDecks.map((deck, idx) => {
         const isActive = idx === activeDeckIndex;
-        const activeClass = isActive 
-          ? "bg-cyan-600 text-white border-cyan-400 shadow-glow-cyan" 
-          : "bg-[#0f0f15] hover:bg-[#14223b] text-gray-300 border-white/10";
-
-        const badgeBg = deck.tag_color === 'red'
-          ? 'bg-cyan-950/70 text-rose-200 border-cyan-400/40'
-          : (deck.tag_color === 'purple' 
-            ? 'bg-purple-900/60 text-purple-200 border-purple-500/40' 
-            : (deck.tag_color === 'cyan'
-              ? 'bg-sky-900/60 text-sky-200 border-sky-400/40'
-              : 'bg-amber-900/60 text-amber-200 border-amber-500/40'));
-
-        const deckIcon = deck.tag_color === 'red' ? 'flame' : (deck.tag_color === 'purple' ? 'zap' : (deck.tag_color === 'cyan' ? 'snowflake' : 'shield'));
-        const deckCost = deck.stats?.total_cost || 0;
-
+        const t = deckTheme(deck);
+        const c = deckCounts(deck);
+        const cls = isActive
+          ? 'bg-cyan-600/90 text-white border-cyan-300 shadow-glow-cyan'
+          : 'bg-[#0f0f15] hover:bg-[#14223b] text-gray-300 border-white/10';
         return `
-          <div class="flex items-center group/btn relative">
-            <button onclick="selectDeck(${idx})" class="flex items-center gap-2.5 px-4 py-2 pr-8 rounded-2xl border text-xs font-semibold transition ${activeClass}">
-              <i data-lucide="${deckIcon}" class="w-3.5 h-3.5"></i>
-              <span>${deck.short_name || deck.name}</span>
-              <span class="text-[9px] px-1.5 py-0.2 rounded border ${badgeBg}">${deck.format}</span>
-              <span class="text-[10px] font-bold font-stats text-cyan-200 bg-black/60 px-2 py-0.5 rounded-lg">$${deckCost.toFixed(2)}</span>
-            </button>
-            <button onclick="event.stopPropagation(); deleteAnyDeck('${deck.id || idx}')" class="absolute right-2 p-1 text-gray-400 hover:text-red-400 hover:bg-red-950/80 rounded-lg transition" title="Eliminar mazo">
-              <i data-lucide="trash-2" class="w-3 h-3"></i>
-            </button>
-          </div>
+          <a href="${deckHref(deck)}" ${isActive ? 'aria-current="page"' : ''} title="Abrir ${escHtml(deck.name)}"
+             class="flex items-center gap-2.5 px-4 py-2 rounded-2xl border text-xs font-semibold transition whitespace-nowrap ${cls}">
+            <i data-lucide="${t.icon}" class="w-3.5 h-3.5"></i>
+            <span>${escHtml(deck.short_name || deck.name)}</span>
+            <span class="text-[10px] font-mono px-1.5 py-0.5 rounded-md bg-black/40 text-gray-300">${c.main}·${c.extra}${c.side ? '·' + c.side : ''}</span>
+            <span class="text-[10px] font-bold font-stats text-cyan-200 bg-black/60 px-2 py-0.5 rounded-lg">$${c.cost.toFixed(2)}</span>
+          </a>
         `;
       }).join('');
 
       lucide.createIcons();
     }
 
-    
+    // ----- Menú desplegable del header: un enlace directo por mazo -----
+    function renderDeckMenu() {
+      const list = document.getElementById('deck-menu-list');
+      if (!list) return;
+      const viewing = routeState.tab === 'decks' && routeState.deckSlug ? activeDeck : null;
+      list.innerHTML = allDecks.map(deck => {
+        const t = deckTheme(deck);
+        const c = deckCounts(deck);
+        const isCurrent = viewing === deck;
+        return `
+          <a href="${deckHref(deck)}" class="flex items-center gap-3 px-3 py-2.5 rounded-xl transition ${isCurrent ? 'bg-cyan-500/15 border border-cyan-400/30' : 'hover:bg-cyan-500/10 border border-transparent'}">
+            <span class="w-9 h-9 shrink-0 rounded-xl flex items-center justify-center bg-black/50 border border-white/10 ${t.text}"><i data-lucide="${t.icon}" class="w-4 h-4"></i></span>
+            <span class="flex-1 min-w-0">
+              <span class="block text-xs font-bold text-white truncate">${escHtml(deck.short_name || deck.name)}</span>
+              <span class="block text-[10px] font-mono text-gray-400">${c.main} Main · ${c.extra} Extra${c.side ? ' · ' + c.side + ' Side' : ''} · $${c.cost.toFixed(2)}</span>
+            </span>
+            <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-gray-500"></i>
+          </a>
+        `;
+      }).join('') || '<div class="px-3 py-3 text-xs text-gray-500">Aún no hay mazos guardados.</div>';
+      lucide.createIcons();
+    }
+
+    // ----- Galería general (#/decks) -----
+    function renderDeckOverview() {
+      const grid = document.getElementById('deck-gallery');
+      const summary = document.getElementById('deck-overview-summary');
+      if (!grid) return;
+      const totalCost = allDecks.reduce((a, d) => a + (d.stats?.total_cost || 0), 0);
+      if (summary) summary.textContent = `${allDecks.length} mazos · valor total $${totalCost.toFixed(2)} USD`;
+
+      const cards = allDecks.map((deck, idx) => {
+        const t = deckTheme(deck);
+        const c = deckCounts(deck);
+        const total = c.main + c.extra + c.side;
+        const owned = (c.owned == null) ? total : c.owned;
+        const pct = total ? Math.round((owned / total) * 100) : 100;
+        const mainSum = Math.max(1, c.monsters + c.spells + c.traps);
+        const cover = getDeckCover(deck);
+        const name = escHtml(deck.short_name || deck.name);
+        const href = deckHref(deck);
+        const chipDefs = [
+          ['monstruos', '🟡 Monstruos', c.monsters],
+          ['magias', '🟢 Mágicas', c.spells],
+          ['trampas', '🟣 Trampas', c.traps],
+          ['extra', '⬛ Extra', c.extra]
+        ];
+        if (c.side) chipDefs.push(['side', '🟦 Side', c.side]);
+        const chips = chipDefs.map(([k, label, n]) =>
+          `<a href="${deckHref(deck, k)}" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-cyan-500/15 border border-white/10 hover:border-cyan-400/40 text-[10px] font-bold text-gray-300 hover:text-cyan-200 transition whitespace-nowrap">${label} <span class="font-mono text-gray-400">${n}</span></a>`
+        ).join('');
+
+        return `
+          <article class="deck-gallery-card group relative flex flex-col rounded-3xl overflow-hidden bg-[#0a101a]/90 border border-white/10 ${t.ring}">
+            <a href="${href}" class="block" aria-label="Abrir ${name}">
+              <div class="relative h-44 overflow-hidden bg-[#050811]">
+                ${cover ? `<img src="${escHtml(cover)}" alt="" loading="lazy" class="cover-img absolute inset-0 w-full h-full object-cover opacity-70">` : ''}
+                <div class="absolute inset-0 bg-gradient-to-br ${t.glow} via-transparent to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0a101a] via-[#0a101a]/40 to-transparent"></div>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider border backdrop-blur-md ${t.chip}">${escHtml(deck.format || '')}</span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-bold font-stats bg-black/70 text-cyan-200 border border-cyan-400/30 backdrop-blur-md">$${c.cost.toFixed(2)}</span>
+                <div class="absolute bottom-3 left-5 right-5 flex items-center gap-2.5">
+                  <span class="w-9 h-9 shrink-0 rounded-xl flex items-center justify-center bg-black/60 border border-white/15 ${t.text}"><i data-lucide="${t.icon}" class="w-5 h-5"></i></span>
+                  <h3 class="text-xl font-black font-display text-white tracking-wide drop-shadow">${name}</h3>
+                </div>
+              </div>
+              <p class="px-5 pt-4 text-xs text-gray-400 leading-relaxed line-clamp-3">${escHtml(deck.description || '')}</p>
+            </a>
+
+            <div class="px-5 pt-4 pb-5 mt-auto space-y-3.5">
+              <div class="grid grid-cols-3 gap-2 text-center">
+                <div class="rounded-xl bg-black/40 border border-white/[0.06] py-2"><div class="text-[9px] uppercase font-bold text-gray-500">Main</div><div class="text-lg font-black font-stats text-white">${c.main}</div></div>
+                <div class="rounded-xl bg-black/40 border border-white/[0.06] py-2"><div class="text-[9px] uppercase font-bold text-gray-500">Extra</div><div class="text-lg font-black font-stats text-purple-300">${c.extra}</div></div>
+                <div class="rounded-xl bg-black/40 border border-white/[0.06] py-2"><div class="text-[9px] uppercase font-bold text-gray-500">Side</div><div class="text-lg font-black font-stats text-cyan-300">${c.side}</div></div>
+              </div>
+
+              <div>
+                <div class="flex h-2 rounded-full overflow-hidden bg-black/50 border border-white/10" title="Monstruos / Mágicas / Trampas del Main Deck">
+                  <span class="bg-amber-400" style="width:${(c.monsters / mainSum) * 100}%"></span>
+                  <span class="bg-emerald-400" style="width:${(c.spells / mainSum) * 100}%"></span>
+                  <span class="bg-pink-400" style="width:${(c.traps / mainSum) * 100}%"></span>
+                </div>
+                <div class="flex justify-between text-[10px] font-mono text-gray-500 mt-1.5">
+                  <span>${owned}/${total} cartas · ${pct}% en colección</span>
+                  <span>${c.monsters}M · ${c.spells}S · ${c.traps}T</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-1.5">${chips}</div>
+
+              <div class="flex items-center gap-2 pt-1">
+                <a href="${href}" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white text-xs font-bold transition shadow-lg shadow-cyan-500/20">
+                  <span>Abrir mazo</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </a>
+                <button onclick="copyDeckLinkByIndex(${idx})" class="p-2.5 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-white/10 hover:border-cyan-400/40 transition" title="Copiar enlace directo" aria-label="Copiar enlace directo a ${name}">
+                  <i data-lucide="link-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      });
+
+      cards.push(`
+        <a href="#/builder" class="deck-gallery-card group flex flex-col items-center justify-center gap-3 min-h-[22rem] rounded-3xl border-2 border-dashed border-white/15 hover:border-cyan-400/60 bg-white/[0.02] text-gray-400 hover:text-cyan-200 transition text-center p-6">
+          <span class="w-14 h-14 rounded-2xl flex items-center justify-center bg-cyan-500/10 border border-cyan-400/30 text-cyan-300"><i data-lucide="plus" class="w-7 h-7"></i></span>
+          <span class="text-sm font-bold">Crear un mazo nuevo</span>
+          <span class="text-[11px] text-gray-500 max-w-[14rem]">Arma tu propia lista en el Deck Builder y aparecerá aquí con su enlace directo.</span>
+        </a>
+      `);
+
+      grid.innerHTML = cards.join('');
+      lucide.createIcons();
+    }
+
+    // ----- Migas de pan + acciones de enlace -----
+    function breadcrumbSectionHtml(key) {
+      if (!key || !DECK_SECTION_MAP[key] || !activeDeck) return '';
+      return `<i data-lucide="chevron-right" class="w-3 h-3 text-gray-600"></i><span class="text-cyan-300">${DECK_SECTION_MAP[key].label}</span>`;
+    }
+    function updateBreadcrumbSection(key) {
+      const span = document.getElementById('deck-bc-section');
+      if (!span) return;
+      span.innerHTML = breadcrumbSectionHtml(key);
+      lucide.createIcons();
+    }
+
+    function renderDeckBreadcrumb(showDetail) {
+      const bc = document.getElementById('deck-breadcrumb');
+      const act = document.getElementById('deck-nav-actions');
+      if (!bc || !act) return;
+      const sep = '<i data-lucide="chevron-right" class="w-3 h-3 text-gray-600"></i>';
+      const home = `<a href="#/coleccion" class="inline-flex items-center gap-1 hover:text-cyan-300 transition"><i data-lucide="home" class="w-3 h-3"></i>Inicio</a>`;
+
+      if (!showDetail || !activeDeck) {
+        bc.innerHTML = `${home}${sep}<span class="text-cyan-300">Decks Listos</span>`;
+        act.innerHTML = `
+          <a href="#/builder" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-cyan-500/30 text-xs font-semibold transition">
+            <i data-lucide="plus" class="w-3.5 h-3.5"></i><span>Nuevo mazo</span>
+          </a>`;
+        return;
+      }
+
+      bc.innerHTML = `${home}${sep}<a href="#/decks" class="hover:text-cyan-300 transition">Decks Listos</a>${sep}<a href="${deckHref(activeDeck)}" class="hover:text-cyan-300 transition ${routeState.section ? '' : 'text-cyan-300'}">${escHtml(activeDeck.short_name || activeDeck.name)}</a><span id="deck-bc-section" class="inline-flex items-center gap-1.5">${breadcrumbSectionHtml(routeState.section)}</span>`;
+
+      const n = allDecks.length;
+      const prev = allDecks[(activeDeckIndex - 1 + n) % n];
+      const next = allDecks[(activeDeckIndex + 1) % n];
+      const navBtns = n > 1 ? `
+        <a href="${deckHref(prev)}" title="Mazo anterior ( [ )" aria-label="Mazo anterior" class="p-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-300 hover:text-white border border-white/10 transition"><i data-lucide="chevron-left" class="w-4 h-4"></i></a>
+        <a href="${deckHref(next)}" title="Mazo siguiente ( ] )" aria-label="Mazo siguiente" class="p-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-300 hover:text-white border border-white/10 transition"><i data-lucide="chevron-right" class="w-4 h-4"></i></a>` : '';
+      act.innerHTML = `
+        ${navBtns}
+        <button onclick="copyDeckLink()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-cyan-500/30 text-xs font-semibold transition" title="Copiar enlace directo">
+          <i data-lucide="link-2" class="w-3.5 h-3.5"></i><span>Copiar enlace</span>
+        </button>`;
+    }
+
+    // ----- Mazo anterior / siguiente al final del detalle -----
+    function renderDeckPager() {
+      const box = document.getElementById('deck-pager');
+      if (!box) return;
+      const n = allDecks.length;
+      if (n < 2 || !activeDeck) { box.innerHTML = ''; return; }
+      const prev = allDecks[(activeDeckIndex - 1 + n) % n];
+      const next = allDecks[(activeDeckIndex + 1) % n];
+      const card = (deck, dir) => {
+        const t = deckTheme(deck);
+        const c = deckCounts(deck);
+        const isNext = dir === 'next';
+        return `
+          <a href="${deckHref(deck)}" class="group flex items-center gap-4 p-4 rounded-2xl glass-panel border border-white/10 hover:border-cyan-400/50 transition ${isNext ? 'sm:flex-row-reverse sm:text-right' : ''} ${n === 2 ? 'sm:col-span-2' : ''}">
+            <i data-lucide="${isNext ? 'arrow-right' : 'arrow-left'}" class="w-5 h-5 text-cyan-400 shrink-0"></i>
+            <span class="w-10 h-10 shrink-0 rounded-xl flex items-center justify-center bg-black/50 border border-white/10 ${t.text}"><i data-lucide="${t.icon}" class="w-5 h-5"></i></span>
+            <span class="min-w-0">
+              <span class="block text-[10px] uppercase tracking-widest text-gray-500 font-bold">${isNext ? 'Siguiente mazo' : 'Mazo anterior'}</span>
+              <span class="block text-sm font-bold text-white truncate group-hover:text-cyan-300 transition">${escHtml(deck.short_name || deck.name)}</span>
+              <span class="block text-[11px] font-mono text-gray-400">${c.main} · ${c.extra} · ${c.side} · $${c.cost.toFixed(2)}</span>
+            </span>
+          </a>`;
+      };
+      box.innerHTML = (n === 2) ? card(next, 'next') : card(prev, 'prev') + card(next, 'next');
+      lucide.createIcons();
+    }
+
+    // ----- Extras del hero del mazo: portada y barra de composición -----
+    function updateDeckHeroExtras() {
+      if (!activeDeck) return;
+      const img = document.getElementById('deck-hero-cover');
+      const cover = getDeckCover(activeDeck);
+      if (img) {
+        if (cover) { img.src = cover; img.classList.remove('hidden'); }
+        else { img.classList.add('hidden'); }
+      }
+      const c = deckCounts(activeDeck);
+      const sum = Math.max(1, c.monsters + c.spells + c.traps);
+      const bar = document.getElementById('deck-comp-bar');
+      if (bar) {
+        bar.innerHTML = `<span class="bg-amber-400" style="width:${(c.monsters / sum) * 100}%"></span><span class="bg-emerald-400" style="width:${(c.spells / sum) * 100}%"></span><span class="bg-pink-400" style="width:${(c.traps / sum) * 100}%"></span>`;
+      }
+      const legend = document.getElementById('deck-comp-legend');
+      if (legend) {
+        legend.innerHTML = `<span><span class="inline-block w-2 h-2 rounded-full bg-amber-400 mr-1"></span>Monstruos ${c.monsters}</span><span><span class="inline-block w-2 h-2 rounded-full bg-emerald-400 mr-1"></span>Mágicas ${c.spells}</span><span><span class="inline-block w-2 h-2 rounded-full bg-pink-400 mr-1"></span>Trampas ${c.traps}</span>`;
+      }
+    }
+
+    function updateDeckToolbarLinks() {
+      if (!activeDeck) return;
+      document.querySelectorAll('#deck-quick-toolbar .qj-pill').forEach(a => {
+        a.href = deckHref(activeDeck, DECK_SECTION_BY_ID[a.dataset.sec]);
+      });
+    }
+    function markActiveDeckPill(key) {
+      document.querySelectorAll('#deck-quick-toolbar .qj-pill').forEach(a => {
+        a.classList.toggle('deck-pill-active', Boolean(key) && DECK_SECTION_BY_ID[a.dataset.sec] === key);
+      });
+    }
+    function onDeckPillClick(ev, secId) {
+      ev.preventDefault();
+      scrollToDeckSection(secId);
+      return false;
+    }
+
     function escJsAttr(str) {
       return String(str || '')
         .replace(/\\/g, '\\\\')
@@ -1679,40 +2252,18 @@
       buildDeckUsageMap();
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
 
-      if (allDecks.length === 0) {
-        activeDeck = null;
-        activeDeckIndex = -1;
-        document.getElementById('deck-title').innerText = "Sin mazos guardados";
-        document.getElementById('deck-desc').innerText = "Crea un mazo nuevo en el Deck Builder.";
-        document.getElementById('deck-monsters-grid').innerHTML = "";
-        document.getElementById('deck-spells-grid').innerHTML = "";
-        document.getElementById('deck-traps-grid').innerHTML = "";
-        document.getElementById('deck-extra-grid').innerHTML = "";
-        const sideGridClear = document.getElementById('deck-side-grid');
-        if (sideGridClear) sideGridClear.innerHTML = "";
-      } else {
-        activeDeckIndex = 0;
-        activeDeck = allDecks[0];
-        renderDeckView();
-      }
-
-      renderDeckSelector();
+      refreshDeckSlugs();
+      activeDeckIndex = allDecks.length ? 0 : -1;
+      activeDeck = allDecks.length ? allDecks[0] : null;
+      renderDeckMenu();
       renderCards();
-      alert(`El mazo '${deckName}' fue eliminado.`);
+      showToast(`Mazo '${deckName}' eliminado`, 'trash-2');
+      navigate('/decks', true);
     }
 
     function deleteCurrentActiveDeck() {
       if (!activeDeck) return;
       deleteAnyDeck(activeDeck.id || activeDeckIndex);
-    }
-
-    function selectDeck(idx) {
-      activeDeckIndex = idx;
-      activeDeck = allDecks[idx];
-      const searchInput = document.getElementById('deck-internal-search');
-      if (searchInput) searchInput.value = '';
-      renderDeckSelector();
-      renderDeckView();
     }
 
     function editDeckInBuilder() {
@@ -1739,10 +2290,13 @@
       switchMainTab('builder');
     }
 
-    function scrollToDeckSection(sectionId) {
+    function scrollToDeckSection(sectionId, opts) {
+      opts = opts || {};
       const el = document.getElementById(sectionId);
-      if (el && !el.classList.contains('hidden')) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (!el || el.classList.contains('hidden')) return;
+      el.scrollIntoView({ behavior: opts.behavior || 'smooth', block: 'start' });
+      if (opts.updateUrl !== false && activeDeck) {
+        setRouteSection(DECK_SECTION_BY_ID[sectionId]);
       }
     }
 
@@ -1875,6 +2429,8 @@
       renderDeckGrid('deck-extra-grid', extra, 'lg:grid-cols-5');
       renderDeckGrid('deck-side-grid', side, 'lg:grid-cols-6');
 
+      updateDeckHeroExtras();
+      updateDeckToolbarLinks();
       lucide.createIcons();
     }
 
@@ -2363,6 +2919,8 @@
       renderCards();
 
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
+      refreshDeckSlugs();
+      renderDeckMenu();
       document.getElementById('builder-saved-status').innerText = "✓ Guardado con éxito";
       document.getElementById('builder-saved-status').className = "text-[10px] text-cyan-300 bg-cyan-950/80 px-2.5 py-0.5 rounded-full border border-cyan-500/40 shadow";
 
@@ -2447,6 +3005,7 @@
       const spells = activeDeck.cards.filter(c => c.section === 'spells');
       const traps = activeDeck.cards.filter(c => c.section === 'traps');
       const extra = activeDeck.cards.filter(c => c.section === 'extra');
+      const side = activeDeck.cards.filter(c => c.section === 'side');
 
       text += `🟡 MONSTRUOS (${activeDeck.stats.monsters}):\n`;
       monsters.forEach(c => text += `${c.count}x ${c.name} - $${(parseFloat(c.prices?.tcgplayer) || 0).toFixed(2)} c/u (${c.note})\n`);
@@ -2460,8 +3019,14 @@
       text += `\n⬛ EXTRA DECK (${activeDeck.stats.extra_total}):\n`;
       extra.forEach(c => text += `${c.count}x ${c.name} - $${(parseFloat(c.prices?.tcgplayer) || 0).toFixed(2)} c/u (${c.note})\n`);
 
-      navigator.clipboard.writeText(text).then(() => {
-        alert(`¡Lista con precios del mazo '${activeDeck.short_name || activeDeck.name}' copiada al portapapeles con éxito!`);
+      if (side.length) {
+        text += `\n🟦 SIDE DECK (${activeDeck.stats.side_total || 0}):\n`;
+        side.forEach(c => text += `${c.count}x ${c.name} - $${(parseFloat(c.prices?.tcgplayer) || 0).toFixed(2)} c/u (${c.note})\n`);
+      }
+      text += `\nEnlace: ${absoluteDeckUrl(activeDeck)}\n`;
+
+      copyText(text).then(() => {
+        showToast(`Lista con precios de '${activeDeck.short_name || activeDeck.name}' copiada`, 'copy');
       }).catch(err => {
         console.error("Error al copiar:", err);
       });
@@ -2572,9 +3137,9 @@
 
       if (usedInDecks.length > 0) {
         usageContainer.innerHTML = usedInDecks.map(u => `
-          <span class="px-2.5 py-0.5 rounded-full bg-cyan-950/80 text-cyan-300 border border-cyan-500/40 text-[10px] font-bold">
-            ✓ ${u.deckName} (x${u.count})
-          </span>
+          <a href="#/decks/${u.deckSlug}" onclick="closeModal()" title="Abrir el mazo ${escHtml(u.deckName)}" class="px-2.5 py-0.5 rounded-full bg-cyan-950/80 hover:bg-cyan-800/70 text-cyan-300 border border-cyan-500/40 text-[10px] font-bold transition cursor-pointer">
+            ✓ ${escHtml(u.deckName)} (x${u.count}) ↗
+          </a>
         `).join('');
       } else {
         usageContainer.innerHTML = `<span class="text-gray-500 text-[10px]">No está asignada a ningún mazo activo</span>`;
@@ -2853,7 +3418,7 @@
     // COMPARTIR BÓVEDA PÚBLICA
     // ==========================================
     function openShareModal() {
-      const currentUrl = window.location.href.split('#')[0];
+      const currentUrl = window.location.href;
       document.getElementById('share-link-input').value = currentUrl;
       document.getElementById('share-modal').classList.remove('hidden');
       document.body.style.overflow = 'hidden';
@@ -2867,9 +3432,10 @@
     function copyShareLink() {
       const input = document.getElementById('share-link-input');
       input.select();
-      navigator.clipboard.writeText(input.value).then(() => {
+      copyText(input.value).then(() => {
         const btnText = document.getElementById('share-copy-text');
         btnText.innerText = "¡Copiado!";
+        showToast('Enlace copiado al portapapeles', 'link-2');
         setTimeout(() => { btnText.innerText = "Copiar Link"; }, 2000);
       });
     }
