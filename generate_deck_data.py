@@ -103,7 +103,7 @@ def generate_all_decks():
                 {"name": "Book of Eclipse", "count": 1, "section": "side", "note": "Adquisición Nueva — Voltea boca abajo todo el campo rival en Spell Speed 2"},
                 {"name": "Hero's Rule 1: Five Freedoms", "count": 1, "section": "side", "note": "Cartas Sueltas — Destierra hasta 5 cartas de cualquier cementerio"},
                 {"name": "Drowning Mirror Force", "count": 1, "section": "side", "note": "Decks y Cajas — Baraja atacantes directos del rival al mazo"},
-                {"name": "Form Change", "count": 1, "section": "side", "note": "Midterm Paradox — Intercambia Fusiones HÉROE Nv. 8 en Battle Phase"}
+                {"name": "Forbidden Dress", "count": 1, "section": "side", "note": "Adquisición Nueva — Magia rápida que protege a Trinity/Nova Master contra destrucción y selección"}
             ]
         },
 
