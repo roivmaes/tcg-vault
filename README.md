@@ -1,4 +1,4 @@
-# 🎴 ROIVMAES VAULT
+# 🎴 DUELIST DECKBOOK
 ### Yu-Gi-Oh! TCG • Colección Física, Decks Competitivos & Visual Deck Builder
 
 Plataforma interactiva para la gestión de cartas físicas, análisis de mazos competitivos y visualizador de valor de mercado en tiempo real, conectado a tu colección y potenciado por la base de datos oficial de **YGOPRODeck**.
