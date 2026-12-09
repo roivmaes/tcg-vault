@@ -34,7 +34,7 @@ def generate_all_decks():
             "format": "Avanzado / Moderno",
             "tag": "HÉROE / Agresivo & Fusión",
             "tag_color": "red",
-            "description": "Baraja HÉROE revisada y 100% física: motor de Fusión (2x Polymerization, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Swing of Memories y The Warrior Returning Alive, Evil HERO Vicious Claws/Malicious Edge, Sangan, Hand Traps (Veiler, Droll), Forbidden Chalice, Galaxy Cyclone y Breakthrough Skill. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
+            "description": "Baraja HÉROE revisada y 100% física: motor de Fusión (2x Polymerization, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Swing of Memories y The Warrior Returning Alive, Blue Flame Swordsman, 2x Evil HERO Vicious Claws, Sangan, Hand Traps (Veiler, Droll), Forbidden Chalice, Forbidden Lance, Galaxy Cyclone y Breakthrough Skill. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
             "cards_spec": [
                 # MONSTRUOS (17)
                 {"name": "Vision HERO Vyon", "count": 1, "section": "monsters", "note": "Carta Suelta — Envía a Denier al cementerio y busca Polymerization"},
@@ -47,7 +47,7 @@ def generate_all_decks():
                 {"name": "Elemental HERO Avian", "count": 1, "section": "monsters", "note": "Midterm Paradox — Nv.3 VIENTO (Normal): material de Tempest, buscable con Sangan"},
                 {"name": "Elemental HERO Burstinatrix", "count": 1, "section": "monsters", "note": "Midterm Paradox — Nv.3 FUEGO (Normal): material de Nova Master, buscable con Sangan"},
                 {"name": "Evil HERO Vicious Claws", "count": 2, "section": "monsters", "note": "Cartas Sueltas — 2 copias: Héroe Malvado Garras Cruentas"},
-                {"name": "Evil HERO Malicious Edge", "count": 2, "section": "monsters", "note": "Cartas Sueltas — 2 copias: 2600 ATK con daño de penetración (1 tributo)"},
+                {"name": "Blue Flame Swordsman", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Guerrero Nv.4 FUEGO: material de Nova Master, Xyz Rango 4/Cross Crusader y da +600 ATK a otro Guerrero"},
                 {"name": "King of the Swamp", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Busca Polymerization o sustituye cualquier material de fusión (ej. Neos)"},
                 {"name": "Sangan", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Busca a Vyon, Blazeman, Denier o Hand Traps"},
                 {"name": "Effect Veiler", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que niega efectos de monstruos rivales"},
@@ -68,6 +68,7 @@ def generate_all_decks():
                 {"name": "Twin Twisters", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye hasta 2 magias/trampas descartando 1 carta"},
                 {"name": "Dark Ruler No More", "count": 1, "section": "spells", "note": "Decks y Cajas — Apaga todos los monstruos rivales sin que puedan responder"},
                 {"name": "Forbidden Chalice", "count": 1, "section": "spells", "note": "Adquisición Nueva — Magia rápida: niega los efectos de un monstruo en campo o da +400 ATK en Damage Step"},
+                {"name": "Forbidden Lance", "count": 1, "section": "spells", "note": "Adquisición Nueva — Magia rápida: protege a Trinity/Nova Master de Magias/Trampas o baja 800 ATK al rival"},
 
                 # TRAMPAS (8)
                 {"name": "Hero Signal", "count": 1, "section": "traps", "note": "Midterm Paradox — Invoca un Elemental HERO del mazo si destruyen un monstruo"},
