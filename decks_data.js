@@ -3399,7 +3399,7 @@ var TCG_DECKS_DATA = [
     "format": "Edison (Abril 2010)",
     "tag": "Lightsworn / Edison Retro",
     "tag_color": "amber",
-    "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Shrink, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
+    "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 2x Wulf, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Shrink, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
     "stats": {
       "main_total": 40,
       "extra_total": 4,
@@ -3408,7 +3408,7 @@ var TCG_DECKS_DATA = [
       "spells": 11,
       "traps": 6,
       "owned_count": 59,
-      "total_cost": 29.02
+      "total_cost": 29.84
     },
     "cards": [
       {
@@ -3601,11 +3601,11 @@ var TCG_DECKS_DATA = [
         "name": "Wulf, Lightsworn Beast",
         "original_name": "Wulf, Lightsworn Beast",
         "section": "monsters",
-        "count": 1,
-        "note": "Decks y Cajas — Invocación especial inmediata al cementerio",
+        "count": 2,
+        "note": "Decks y Cajas + Adquisición — 2 copias: Invocación especial inmediata al caer al cementerio",
         "owned": true,
-        "sheet_id": "172",
-        "sheet_category": "Decks y Cajas",
+        "sheet_id": "761",
+        "sheet_category": "Adquisición Nueva",
         "box_location": "Colección Física",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
@@ -3751,37 +3751,6 @@ var TCG_DECKS_DATA = [
           "cardmarket": "0.53"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Aurkus%2C%20Lightsworn%20Druid"
-      },
-      {
-        "name": "Shire, Lightsworn Spirit",
-        "original_name": "Shire, Lightsworn Spirit",
-        "section": "monsters",
-        "count": 1,
-        "note": "Decks y Cajas — Gana 300 ATK por cada Lightsworn diferente en GY",
-        "owned": true,
-        "sheet_id": "176",
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Colección Física",
-        "type": "Effect Monster",
-        "humanReadableCardType": "Effect Monster",
-        "frameType": "effect",
-        "desc": "This card gains 300 ATK for each \"Lightsworn\" monster with a different name in your Graveyard. During each of your End Phases: Send the top 2 cards of your Deck to the Graveyard.",
-        "race": "Fairy",
-        "archetype": "Lightsworn",
-        "atk": 400,
-        "def": 1400,
-        "level": 3,
-        "attribute": "LIGHT",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/2420921.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2420921.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2420921.jpg",
-        "prices": {
-          "tcgplayer": "0.32",
-          "cardmarket": "0.23"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shire%2C%20Lightsworn%20Spirit"
       },
       {
         "name": "Card Trooper",

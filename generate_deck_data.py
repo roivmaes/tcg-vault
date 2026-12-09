@@ -188,7 +188,7 @@ def generate_all_decks():
             "format": "Edison (Abril 2010)",
             "tag": "Lightsworn / Edison Retro",
             "tag_color": "amber",
-            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Shrink, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
+            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 2x Wulf, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Shrink, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
             "cards_spec": [
                 # MONSTRUOS (23)
                 {"name": "Judgment Dragon", "count": 2, "section": "monsters", "note": "Decks y Cajas + Adquisición — Jefe supremo de 3000 ATK (Semi-Limitada a 2)"},
@@ -197,12 +197,11 @@ def generate_all_decks():
                 {"name": "Honest", "count": 2, "section": "monsters", "note": "Decks y Cajas + Adquisición — Handtrap de combate para monstruos LUZ (Semi-Limitada a 2)"},
                 {"name": "Lumina, Lightsworn Summoner", "count": 1, "section": "monsters", "note": "Decks y Cajas — Resucitadora de Lightsworn (Limitada a 1 en Edison)"},
                 {"name": "Celestia, Lightsworn Angel", "count": 1, "section": "monsters", "note": "Decks y Cajas — Tributo Lightsworn que destruye 2 cartas"},
-                {"name": "Wulf, Lightsworn Beast", "count": 1, "section": "monsters", "note": "Decks y Cajas — Invocación especial inmediata al cementerio"},
+                {"name": "Wulf, Lightsworn Beast", "count": 2, "section": "monsters", "note": "Decks y Cajas + Adquisición — 2 copias: Invocación especial inmediata al caer al cementerio"},
                 {"name": "Ehren, Lightsworn Monk", "count": 1, "section": "monsters", "note": "Decks y Cajas — Devuelve monstruos en defensa al mazo sin activar Flip"},
                 {"name": "Jain, Lightsworn Paladin", "count": 1, "section": "monsters", "note": "Decks y Cajas — Atacante de 2100 ATK y molienda"},
                 {"name": "Garoth, Lightsworn Warrior", "count": 1, "section": "monsters", "note": "Decks y Cajas — Robo y aceleración de molienda"},
                 {"name": "Aurkus, Lightsworn Druid", "count": 1, "section": "monsters", "note": "Decks y Cajas — Protege a los Lightsworn contra efectos que seleccionan"},
-                {"name": "Shire, Lightsworn Spirit", "count": 1, "section": "monsters", "note": "Decks y Cajas — Gana 300 ATK por cada Lightsworn diferente en GY"},
                 {"name": "Card Trooper", "count": 1, "section": "monsters", "note": "Set de Principiante 2 Jugadores — Muele hasta 3 cartas y roba al destruirse (Limitada a 1 en Edison)"},
                 {"name": "Necro Gardna", "count": 1, "section": "monsters", "note": "Decks y Cajas — Anula un ataque desde el cementerio (Limitada a 1 en Edison)"},
                 {"name": "Tragoedia", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Handtrap defensiva que escala ATK y controla monstruos (Limitada a 1 en Edison)"},

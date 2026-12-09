@@ -4729,7 +4729,7 @@
     "name": "Shire, Lightsworn Spirit",
     "original_name": "Shire, Lightsworn Spirit",
     "category": "Decks y Cajas",
-    "deck_assigned": "Lightsworn Edison (Main)",
+    "deck_assigned": "Libre",
     "type": "Effect Monster",
     "humanReadableCardType": "Effect Monster",
     "frameType": "effect",
@@ -20458,5 +20458,32 @@
       "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=No%20Entry%21%21"
+  },
+  {
+    "sheet_id": "761",
+    "name": "Wulf, Lightsworn Beast",
+    "original_name": "Wulf, Lightsworn Beast",
+    "category": "Adquisición Nueva",
+    "deck_assigned": "Lightsworn Edison (Main)",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "Cannot be Normal Summoned/Set. Must be Special Summoned by a card effect. If this card is sent from your Deck to the GY: Special Summon it.",
+    "race": "Beast-Warrior",
+    "archetype": "Lightsworn",
+    "atk": 2100,
+    "def": 300,
+    "level": 4,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/58996430.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/58996430.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58996430.jpg",
+    "prices": {
+      "tcgplayer": "1.14",
+      "cardmarket": "1.58"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wulf%2C%20Lightsworn%20Beast"
   }
 ]
