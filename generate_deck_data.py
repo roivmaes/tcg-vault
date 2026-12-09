@@ -34,7 +34,7 @@ def generate_all_decks():
             "format": "Avanzado / Moderno",
             "tag": "HÉROE / Agresivo & Fusión",
             "tag_color": "red",
-            "description": "Baraja HÉROE revisada y depurada: motor de Fusión (2x Polymerization, Miracle Fusion, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix) para Tempest, Nova Master y Soul Union, Evil HERO Vicious Claws/Malicious Edge, Sangan, Hand Traps (Veiler, Droll, Ghost Mourner) y Solemn Judgment. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
+            "description": "Baraja HÉROE revisada y 100% física: motor de Fusión (2x Polymerization, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Swing of Memories y Fifth Hope, Evil HERO Vicious Claws/Malicious Edge, Sangan, Hand Traps (Veiler, Droll, Ghost Mourner), Galaxy Cyclone y Breakthrough Skill. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
             "cards_spec": [
                 # MONSTRUOS (17)
                 {"name": "Vision HERO Vyon", "count": 1, "section": "monsters", "note": "Carta Suelta — Envía a Denier al cementerio y busca Polymerization"},
@@ -57,9 +57,10 @@ def generate_all_decks():
                 # MAGIAS (15)
                 {"name": "A Hero Lives", "count": 2, "section": "spells", "note": "Carta Suelta / Cartas Sueltas — 2 copias: invoca un Elemental HERO Nv.4- del mazo (Blazeman, Wildheart, Alius, Bubbleman, Sparkman, Avian, Burstinatrix) sin monstruos boca arriba"},
                 {"name": "Polymerization", "count": 2, "section": "spells", "note": "Decks y Cajas / Midterm Paradox — 2 copias: magia de fusión principal"},
-                {"name": "Miracle Fusion", "count": 1, "section": "spells", "note": "Midterm Paradox — Fusión Elemental HERO desterrando materiales del campo o GY"},
+                {"name": "Swing of Memories", "count": 1, "section": "spells", "note": "Set de Principiante 2 Jugadores — Revive un Elemental HERO Normal (Neos Alius, Sparkman, Avian, Burstinatrix) del GY para Xyz, Link o Fusión"},
                 {"name": "Book of Moon", "count": 1, "section": "spells", "note": "Decks y Cajas — Magia rápida: voltea un monstruo boca abajo para cortar ataques/efectos o proteger a Trinity"},
-                {"name": "The Warrior Returning Alive", "count": 2, "section": "spells", "note": "Set de Principiante 2 Jugadores — 2 copias: recupera a Vyon, Blazeman o Denier del GY"},
+                {"name": "Fifth Hope", "count": 1, "section": "spells", "note": "Midterm Paradox — Recicla 5 Elemental HERO del cementerio al mazo y roba 2 cartas"},
+                {"name": "Galaxy Cyclone", "count": 1, "section": "spells", "note": "Set de Principiante 2 Jugadores — Destruye 1 Mágica/Trampa colocada y se destierra del GY para destruir 1 boca arriba"},
                 {"name": "Monster Reborn", "count": 1, "section": "spells", "note": "Decks y Cajas / Cartas Sueltas — Resurrección universal"},
                 {"name": "Skyscraper 2 - Hero City", "count": 1, "section": "spells", "note": "Midterm Paradox — Revive héroes caídos en batalla"},
                 {"name": "Raigeki", "count": 1, "section": "spells", "note": "Decks y Cajas — Destruye todos los monstruos del rival"},
@@ -71,7 +72,7 @@ def generate_all_decks():
                 # TRAMPAS (8)
                 {"name": "Hero Signal", "count": 1, "section": "traps", "note": "Midterm Paradox — Invoca un Elemental HERO del mazo si destruyen un monstruo"},
                 {"name": "Soul Union", "count": 1, "section": "traps", "note": "Cartas Sueltas — Trampa: Invoca por Fusión un Elemental HERO desterrando materiales del GY"},
-                {"name": "Solemn Judgment", "count": 1, "section": "traps", "note": "Midterm Paradox — Niega cualquier invocación, magia o trampa pagando mitad de LP"},
+                {"name": "Breakthrough Skill", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega los efectos de un monstruo rival en campo y una segunda vez desterrándola del GY"},
                 {"name": "Solemn Warning", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega invocaciones pagando 2000 LP"},
                 {"name": "Crackdown", "count": 1, "section": "traps", "note": "Decks y Cajas — Roba el control permanente de un monstruo rival"},
                 {"name": "Drowning Mirror Force", "count": 1, "section": "traps", "note": "Decks y Cajas — Baraja todos los monstruos atacantes rivales al mazo"},

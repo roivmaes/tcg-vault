@@ -382,7 +382,7 @@
     "name": "Breakthrough Skill",
     "original_name": "Breakthrough Skill",
     "category": "Decks y Cajas",
-    "deck_assigned": "Libre",
+    "deck_assigned": "HÉROE (Main)",
     "type": "Trap Card",
     "humanReadableCardType": "Normal Trap",
     "frameType": "trap",
@@ -10774,60 +10774,6 @@
   },
   {
     "sheet_id": "400",
-    "name": "The Warrior Returning Alive",
-    "original_name": "The Warrior Returning Alive",
-    "category": "Set de Principiante 2 Jugadores",
-    "deck_assigned": "HÉROE (Main)",
-    "type": "Spell Card",
-    "humanReadableCardType": "Normal Spell",
-    "frameType": "spell",
-    "desc": "Target 1 Warrior-Type monster in your Graveyard; add that target to your hand.",
-    "race": "Normal",
-    "archetype": "",
-    "atk": null,
-    "def": null,
-    "level": null,
-    "attribute": null,
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/95281259.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/95281259.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/95281259.jpg",
-    "prices": {
-      "tcgplayer": "0.08",
-      "cardmarket": "0.03"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Warrior%20Returning%20Alive"
-  },
-  {
-    "sheet_id": "401",
-    "name": "The Warrior Returning Alive",
-    "original_name": "The Warrior Returning Alive",
-    "category": "Set de Principiante 2 Jugadores",
-    "deck_assigned": "HÉROE (Main)",
-    "type": "Spell Card",
-    "humanReadableCardType": "Normal Spell",
-    "frameType": "spell",
-    "desc": "Target 1 Warrior-Type monster in your Graveyard; add that target to your hand.",
-    "race": "Normal",
-    "archetype": "",
-    "atk": null,
-    "def": null,
-    "level": null,
-    "attribute": null,
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/95281259.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/95281259.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/95281259.jpg",
-    "prices": {
-      "tcgplayer": "0.08",
-      "cardmarket": "0.03"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Warrior%20Returning%20Alive"
-  },
-  {
-    "sheet_id": "402",
     "name": "One-Time Passcode",
     "original_name": "One-Time Passcode",
     "category": "Set de Principiante 2 Jugadores",
@@ -10854,7 +10800,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=One-Time%20Passcode"
   },
   {
-    "sheet_id": "403",
+    "sheet_id": "401",
     "name": "D.D. Crow",
     "original_name": "D.D. Crow",
     "category": "Set de Principiante 2 Jugadores",
@@ -10881,7 +10827,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=D.D.%20Crow"
   },
   {
-    "sheet_id": "404",
+    "sheet_id": "402",
     "name": "Obsessive Uvualoop",
     "original_name": "Obsessive Uvualoop",
     "category": "Set de Principiante 2 Jugadores",
@@ -10908,7 +10854,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Obsessive%20Uvualoop"
   },
   {
-    "sheet_id": "405",
+    "sheet_id": "403",
     "name": "Visas Starfrost",
     "original_name": "Visas Starfrost",
     "category": "Set de Principiante 2 Jugadores",
@@ -10935,7 +10881,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Visas%20Starfrost"
   },
   {
-    "sheet_id": "406",
+    "sheet_id": "404",
     "name": "Mannadium Fearless",
     "original_name": "Mannadium Fearless",
     "category": "Set de Principiante 2 Jugadores",
@@ -10962,7 +10908,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mannadium%20Fearless"
   },
   {
-    "sheet_id": "407",
+    "sheet_id": "405",
     "name": "Barrier Resonator",
     "original_name": "Barrier Resonator",
     "category": "Set de Principiante 2 Jugadores",
@@ -10989,7 +10935,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Barrier%20Resonator"
   },
   {
-    "sheet_id": "408",
+    "sheet_id": "406",
     "name": "Fissure",
     "original_name": "Fissure",
     "category": "Set de Principiante 2 Jugadores",
@@ -11016,7 +10962,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fissure"
   },
   {
-    "sheet_id": "409",
+    "sheet_id": "407",
     "name": "Mask of Darkness",
     "original_name": "Mask of Darkness",
     "category": "Set de Principiante 2 Jugadores",
@@ -11043,7 +10989,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mask%20of%20Darkness"
   },
   {
-    "sheet_id": "410",
+    "sheet_id": "408",
     "name": "Kunai with Chain",
     "original_name": "Kunai with Chain",
     "category": "Set de Principiante 2 Jugadores",
@@ -11070,7 +11016,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kunai%20with%20Chain"
   },
   {
-    "sheet_id": "411",
+    "sheet_id": "409",
     "name": "Mask of the Accursed",
     "original_name": "Mask of the Accursed",
     "category": "Set de Principiante 2 Jugadores",
@@ -11097,7 +11043,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mask%20of%20the%20Accursed"
   },
   {
-    "sheet_id": "412",
+    "sheet_id": "410",
     "name": "Magic Cylinder",
     "original_name": "Magic Cylinder",
     "category": "Set de Principiante 2 Jugadores",
@@ -11124,7 +11070,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magic%20Cylinder"
   },
   {
-    "sheet_id": "413",
+    "sheet_id": "411",
     "name": "Mage Power",
     "original_name": "Mage Power",
     "category": "Set de Principiante 2 Jugadores",
@@ -11151,7 +11097,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mage%20Power"
   },
   {
-    "sheet_id": "414",
+    "sheet_id": "412",
     "name": "Mobius the Frost Monarch",
     "original_name": "Mobius the Frost Monarch",
     "category": "Set de Principiante 2 Jugadores",
@@ -11178,7 +11124,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mobius%20the%20Frost%20Monarch"
   },
   {
-    "sheet_id": "415",
+    "sheet_id": "413",
     "name": "Card Trooper",
     "original_name": "Card Trooper",
     "category": "Set de Principiante 2 Jugadores",
@@ -11205,7 +11151,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Card%20Trooper"
   },
   {
-    "sheet_id": "416",
+    "sheet_id": "414",
     "name": "Quillbolt Hedgehog",
     "original_name": "Quillbolt Hedgehog",
     "category": "Set de Principiante 2 Jugadores",
@@ -11232,7 +11178,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Quillbolt%20Hedgehog"
   },
   {
-    "sheet_id": "417",
+    "sheet_id": "415",
     "name": "Dark Resonator",
     "original_name": "Dark Resonator",
     "category": "Set de Principiante 2 Jugadores",
@@ -11259,7 +11205,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Resonator"
   },
   {
-    "sheet_id": "418",
+    "sheet_id": "416",
     "name": "Power Frame",
     "original_name": "Power Frame",
     "category": "Set de Principiante 2 Jugadores",
@@ -11286,7 +11232,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Power%20Frame"
   },
   {
-    "sheet_id": "419",
+    "sheet_id": "417",
     "name": "White Elephant's Gift",
     "original_name": "White Elephant's Gift",
     "category": "Set de Principiante 2 Jugadores",
@@ -11313,7 +11259,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=White%20Elephant%27s%20Gift"
   },
   {
-    "sheet_id": "420",
+    "sheet_id": "418",
     "name": "Liberty at Last!",
     "original_name": "Liberty at Last!",
     "category": "Set de Principiante 2 Jugadores",
@@ -11340,7 +11286,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Liberty%20at%20Last%21"
   },
   {
-    "sheet_id": "421",
+    "sheet_id": "419",
     "name": "Phantom King Hydride",
     "original_name": "Phantom King Hydride",
     "category": "Set de Principiante 2 Jugadores",
@@ -11367,7 +11313,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Phantom%20King%20Hydride"
   },
   {
-    "sheet_id": "422",
+    "sheet_id": "420",
     "name": "Supply Squad",
     "original_name": "Supply Squad",
     "category": "Set de Principiante 2 Jugadores",
@@ -11394,11 +11340,11 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Supply%20Squad"
   },
   {
-    "sheet_id": "423",
+    "sheet_id": "421",
     "name": "Galaxy Cyclone",
     "original_name": "Galaxy Cyclone",
     "category": "Set de Principiante 2 Jugadores",
-    "deck_assigned": "Libre",
+    "deck_assigned": "HÉROE (Main)",
     "type": "Spell Card",
     "humanReadableCardType": "Normal Spell",
     "frameType": "spell",
@@ -11421,7 +11367,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Galaxy%20Cyclone"
   },
   {
-    "sheet_id": "424",
+    "sheet_id": "422",
     "name": "Mannadium Fearless",
     "original_name": "Mannadium Fearless",
     "category": "Set de Principiante 2 Jugadores",
@@ -11448,7 +11394,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mannadium%20Fearless"
   },
   {
-    "sheet_id": "425",
+    "sheet_id": "423",
     "name": "Back to the Front",
     "original_name": "Back to the Front",
     "category": "Set de Principiante 2 Jugadores",
@@ -11475,7 +11421,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Back%20to%20the%20Front"
   },
   {
-    "sheet_id": "426",
+    "sheet_id": "424",
     "name": "Stygian Sergeants",
     "original_name": "Stygian Sergeants",
     "category": "Set de Principiante 2 Jugadores",
@@ -11502,7 +11448,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Stygian%20Sergeants"
   },
   {
-    "sheet_id": "427",
+    "sheet_id": "425",
     "name": "Coral Dragon",
     "original_name": "Coral Dragon",
     "category": "Set de Principiante 2 Jugadores",
@@ -11529,7 +11475,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Coral%20Dragon"
   },
   {
-    "sheet_id": "428",
+    "sheet_id": "426",
     "name": "Rampaging Smashtank Rhynosaber",
     "original_name": "Rampaging Smashtank Rhynosaber",
     "category": "Set de Principiante 2 Jugadores",
@@ -11556,7 +11502,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Rampaging%20Smashtank%20Rhynosaber"
   },
   {
-    "sheet_id": "429",
+    "sheet_id": "427",
     "name": "Mannadium Prime-Heart",
     "original_name": "Mannadium Prime-Heart",
     "category": "Set de Principiante 2 Jugadores",
@@ -11583,7 +11529,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mannadium%20Prime-Heart"
   },
   {
-    "sheet_id": "430",
+    "sheet_id": "428",
     "name": "Queen's Knight",
     "original_name": "Queen's Knight",
     "category": "Set de Principiante 2 Jugadores",
@@ -11610,7 +11556,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Queen%27s%20Knight"
   },
   {
-    "sheet_id": "431",
+    "sheet_id": "429",
     "name": "Giant Soldier of Stone",
     "original_name": "Giant Soldier of Stone",
     "category": "Set de Principiante 2 Jugadores",
@@ -11637,7 +11583,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Giant%20Soldier%20of%20Stone"
   },
   {
-    "sheet_id": "432",
+    "sheet_id": "430",
     "name": "La Jinn the Mystical Genie of the Lamp",
     "original_name": "La Jinn the Mystical Genie of the Lamp",
     "category": "Set de Principiante 2 Jugadores",
@@ -11664,7 +11610,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=La%20Jinn%20the%20Mystical%20Genie%20of%20the%20Lamp"
   },
   {
-    "sheet_id": "433",
+    "sheet_id": "431",
     "name": "Rabidragon",
     "original_name": "Rabidragon",
     "category": "Set de Principiante 2 Jugadores",
@@ -11691,7 +11637,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Rabidragon"
   },
   {
-    "sheet_id": "434",
+    "sheet_id": "432",
     "name": "Dark Magician",
     "original_name": "Dark Magician",
     "category": "Set de Principiante 2 Jugadores",
@@ -11718,7 +11664,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Magician"
   },
   {
-    "sheet_id": "435",
+    "sheet_id": "433",
     "name": "Ojama Yellow",
     "original_name": "Ojama Yellow",
     "category": "Set de Principiante 2 Jugadores",
@@ -11745,7 +11691,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ojama%20Yellow"
   },
   {
-    "sheet_id": "436",
+    "sheet_id": "434",
     "name": "Swordstalker",
     "original_name": "Swordstalker",
     "category": "Set de Principiante 2 Jugadores",
@@ -11772,7 +11718,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Swordstalker"
   },
   {
-    "sheet_id": "437",
+    "sheet_id": "435",
     "name": "Trade-In",
     "original_name": "Trade-In",
     "category": "Set de Principiante 2 Jugadores",
@@ -11799,7 +11745,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trade-In"
   },
   {
-    "sheet_id": "438",
+    "sheet_id": "436",
     "name": "Needle Ceiling",
     "original_name": "Needle Ceiling",
     "category": "Set de Principiante 2 Jugadores",
@@ -11826,7 +11772,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Needle%20Ceiling"
   },
   {
-    "sheet_id": "439",
+    "sheet_id": "437",
     "name": "Draining Shield",
     "original_name": "Draining Shield",
     "category": "Set de Principiante 2 Jugadores",
@@ -11853,7 +11799,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Draining%20Shield"
   },
   {
-    "sheet_id": "440",
+    "sheet_id": "438",
     "name": "White Ninja",
     "original_name": "White Ninja",
     "category": "Set de Principiante 2 Jugadores",
@@ -11880,7 +11826,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=White%20Ninja"
   },
   {
-    "sheet_id": "441",
+    "sheet_id": "439",
     "name": "Thousand Knives",
     "original_name": "Thousand Knives",
     "category": "Set de Principiante 2 Jugadores",
@@ -11907,7 +11853,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Thousand%20Knives"
   },
   {
-    "sheet_id": "442",
+    "sheet_id": "440",
     "name": "Cost Down",
     "original_name": "Cost Down",
     "category": "Set de Principiante 2 Jugadores",
@@ -11934,7 +11880,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cost%20Down"
   },
   {
-    "sheet_id": "443",
+    "sheet_id": "441",
     "name": "Call of the Haunted",
     "original_name": "Call of the Haunted",
     "category": "Set de Principiante 2 Jugadores",
@@ -11961,61 +11907,61 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Call%20of%20the%20Haunted"
   },
   {
+    "sheet_id": "442",
+    "name": "Cyber Dragon",
+    "original_name": "Cyber Dragon",
+    "category": "Set de Principiante 2 Jugadores",
+    "deck_assigned": "Lightsworn Edison (Side)",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "If only your opponent controls a monster, you can Special Summon this card (from your hand).",
+    "race": "Machine",
+    "archetype": "Cyber Dragon",
+    "atk": 2100,
+    "def": 1600,
+    "level": 5,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/70095154.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70095154.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70095154.jpg",
+    "prices": {
+      "tcgplayer": "0.20",
+      "cardmarket": "0.07"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cyber%20Dragon"
+  },
+  {
+    "sheet_id": "443",
+    "name": "Cyber Dragon",
+    "original_name": "Cyber Dragon",
+    "category": "Set de Principiante 2 Jugadores",
+    "deck_assigned": "Lightsworn Edison (Side)",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "If only your opponent controls a monster, you can Special Summon this card (from your hand).",
+    "race": "Machine",
+    "archetype": "Cyber Dragon",
+    "atk": 2100,
+    "def": 1600,
+    "level": 5,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/70095154.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70095154.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70095154.jpg",
+    "prices": {
+      "tcgplayer": "0.20",
+      "cardmarket": "0.07"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cyber%20Dragon"
+  },
+  {
     "sheet_id": "444",
-    "name": "Cyber Dragon",
-    "original_name": "Cyber Dragon",
-    "category": "Set de Principiante 2 Jugadores",
-    "deck_assigned": "Lightsworn Edison (Side)",
-    "type": "Effect Monster",
-    "humanReadableCardType": "Effect Monster",
-    "frameType": "effect",
-    "desc": "If only your opponent controls a monster, you can Special Summon this card (from your hand).",
-    "race": "Machine",
-    "archetype": "Cyber Dragon",
-    "atk": 2100,
-    "def": 1600,
-    "level": 5,
-    "attribute": "LIGHT",
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/70095154.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70095154.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70095154.jpg",
-    "prices": {
-      "tcgplayer": "0.20",
-      "cardmarket": "0.07"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cyber%20Dragon"
-  },
-  {
-    "sheet_id": "445",
-    "name": "Cyber Dragon",
-    "original_name": "Cyber Dragon",
-    "category": "Set de Principiante 2 Jugadores",
-    "deck_assigned": "Lightsworn Edison (Side)",
-    "type": "Effect Monster",
-    "humanReadableCardType": "Effect Monster",
-    "frameType": "effect",
-    "desc": "If only your opponent controls a monster, you can Special Summon this card (from your hand).",
-    "race": "Machine",
-    "archetype": "Cyber Dragon",
-    "atk": 2100,
-    "def": 1600,
-    "level": 5,
-    "attribute": "LIGHT",
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/70095154.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70095154.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70095154.jpg",
-    "prices": {
-      "tcgplayer": "0.20",
-      "cardmarket": "0.07"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cyber%20Dragon"
-  },
-  {
-    "sheet_id": "446",
     "name": "Eldlich the Golden Lord",
     "original_name": "Eldlich the Golden Lord",
     "category": "Set de Principiante 2 Jugadores",
@@ -12042,7 +11988,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eldlich%20the%20Golden%20Lord"
   },
   {
-    "sheet_id": "447",
+    "sheet_id": "445",
     "name": "Skill Successor",
     "original_name": "Skill Successor",
     "category": "Set de Principiante 2 Jugadores",
@@ -12069,7 +12015,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Skill%20Successor"
   },
   {
-    "sheet_id": "448",
+    "sheet_id": "446",
     "name": "Crane Crane",
     "original_name": "Crane Crane",
     "category": "Set de Principiante 2 Jugadores",
@@ -12096,7 +12042,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crane%20Crane"
   },
   {
-    "sheet_id": "449",
+    "sheet_id": "447",
     "name": "Xyz Reborn",
     "original_name": "Xyz Reborn",
     "category": "Set de Principiante 2 Jugadores",
@@ -12123,7 +12069,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Xyz%20Reborn"
   },
   {
-    "sheet_id": "450",
+    "sheet_id": "448",
     "name": "Dark Magician Girl",
     "original_name": "Dark Magician Girl",
     "category": "Set de Principiante 2 Jugadores",
@@ -12150,7 +12096,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Magician%20Girl"
   },
   {
-    "sheet_id": "451",
+    "sheet_id": "449",
     "name": "Chiron the Mage",
     "original_name": "Chiron the Mage",
     "category": "Set de Principiante 2 Jugadores",
@@ -12177,7 +12123,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Chiron%20the%20Mage"
   },
   {
-    "sheet_id": "452",
+    "sheet_id": "450",
     "name": "Magician of Faith",
     "original_name": "Magician of Faith",
     "category": "Set de Principiante 2 Jugadores",
@@ -12204,7 +12150,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magician%20of%20Faith"
   },
   {
-    "sheet_id": "453",
+    "sheet_id": "451",
     "name": "Penguin Soldier",
     "original_name": "Penguin Soldier",
     "category": "Set de Principiante 2 Jugadores",
@@ -12231,7 +12177,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Penguin%20Soldier"
   },
   {
-    "sheet_id": "454",
+    "sheet_id": "452",
     "name": "Needle Ceiling",
     "original_name": "Needle Ceiling",
     "category": "Set de Principiante 2 Jugadores",
@@ -12258,7 +12204,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Needle%20Ceiling"
   },
   {
-    "sheet_id": "455",
+    "sheet_id": "453",
     "name": "Gravity Axe - Grarl",
     "original_name": "Gravity Axe - Grarl",
     "category": "Set de Principiante 2 Jugadores",
@@ -12285,7 +12231,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gravity%20Axe%20-%20Grarl"
   },
   {
-    "sheet_id": "456",
+    "sheet_id": "454",
     "name": "Dark Factory of Mass Production",
     "original_name": "Dark Factory of Mass Production",
     "category": "Set de Principiante 2 Jugadores",
@@ -12312,7 +12258,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Factory%20of%20Mass%20Production"
   },
   {
-    "sheet_id": "457",
+    "sheet_id": "455",
     "name": "Gyroid",
     "original_name": "Gyroid",
     "category": "Set de Principiante 2 Jugadores",
@@ -12339,11 +12285,11 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gyroid"
   },
   {
-    "sheet_id": "458",
+    "sheet_id": "456",
     "name": "Swing of Memories",
     "original_name": "Swing of Memories",
     "category": "Set de Principiante 2 Jugadores",
-    "deck_assigned": "Libre",
+    "deck_assigned": "HÉROE (Main)",
     "type": "Spell Card",
     "humanReadableCardType": "Normal Spell",
     "frameType": "spell",
@@ -12366,7 +12312,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Swing%20of%20Memories"
   },
   {
-    "sheet_id": "459",
+    "sheet_id": "457",
     "name": "Beast King Barbaros",
     "original_name": "Beast King Barbaros",
     "category": "Set de Principiante 2 Jugadores",
@@ -12393,7 +12339,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beast%20King%20Barbaros"
   },
   {
-    "sheet_id": "460",
+    "sheet_id": "458",
     "name": "Burden of the Mighty",
     "original_name": "Burden of the Mighty",
     "category": "Set de Principiante 2 Jugadores",
@@ -12420,7 +12366,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Burden%20of%20the%20Mighty"
   },
   {
-    "sheet_id": "461",
+    "sheet_id": "459",
     "name": "Fighting Spirit",
     "original_name": "Fighting Spirit",
     "category": "Set de Principiante 2 Jugadores",
@@ -12447,7 +12393,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fighting%20Spirit"
   },
   {
-    "sheet_id": "462",
+    "sheet_id": "460",
     "name": "Gagaga Magician",
     "original_name": "Gagaga Magician",
     "category": "Set de Principiante 2 Jugadores",
@@ -12474,7 +12420,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gagaga%20Magician"
   },
   {
-    "sheet_id": "463",
+    "sheet_id": "461",
     "name": "Star Changer",
     "original_name": "Star Changer",
     "category": "Set de Principiante 2 Jugadores",
@@ -12501,7 +12447,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Star%20Changer"
   },
   {
-    "sheet_id": "464",
+    "sheet_id": "462",
     "name": "Attraffic Control",
     "original_name": "Attraffic Control",
     "category": "Set de Principiante 2 Jugadores",
@@ -12528,7 +12474,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Attraffic%20Control"
   },
   {
-    "sheet_id": "465",
+    "sheet_id": "463",
     "name": "Night Beam",
     "original_name": "Night Beam",
     "category": "Set de Principiante 2 Jugadores",
@@ -12555,7 +12501,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Night%20Beam"
   },
   {
-    "sheet_id": "466",
+    "sheet_id": "464",
     "name": "Star Drawing",
     "original_name": "Star Drawing",
     "category": "Set de Principiante 2 Jugadores",
@@ -12582,7 +12528,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Star%20Drawing"
   },
   {
-    "sheet_id": "467",
+    "sheet_id": "465",
     "name": "Magical Broker",
     "original_name": "Magical Broker",
     "category": "Set de Principiante 2 Jugadores",
@@ -12609,7 +12555,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magical%20Broker"
   },
   {
-    "sheet_id": "468",
+    "sheet_id": "466",
     "name": "Fierce Tiger Monghu",
     "original_name": "Fierce Tiger Monghu",
     "category": "Set de Principiante 2 Jugadores",
@@ -12636,7 +12582,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fierce%20Tiger%20Monghu"
   },
   {
-    "sheet_id": "469",
+    "sheet_id": "467",
     "name": "Daigusto Emeral",
     "original_name": "Daigusto Emeral",
     "category": "Set de Principiante 2 Jugadores",
@@ -12663,7 +12609,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Daigusto%20Emeral"
   },
   {
-    "sheet_id": "470",
+    "sheet_id": "468",
     "name": "Number 20: Giga-Brilliant",
     "original_name": "Number 20: Giga-Brilliant",
     "category": "Set de Principiante 2 Jugadores",
@@ -12690,7 +12636,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Number%2020%3A%20Giga-Brilliant"
   },
   {
-    "sheet_id": "471",
+    "sheet_id": "469",
     "name": "Castel, the Skyblaster Musketeer",
     "original_name": "Castel, the Skyblaster Musketeer",
     "category": "Set de Principiante 2 Jugadores",
@@ -12717,7 +12663,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Castel%2C%20the%20Skyblaster%20Musketeer"
   },
   {
-    "sheet_id": "472",
+    "sheet_id": "470",
     "name": "Divine Arsenal AA-ZEUS - Sky Thunder",
     "original_name": "Divine Arsenal AA-ZEUS - Sky Thunder",
     "category": "Set de Principiante 2 Jugadores",
@@ -12744,7 +12690,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Divine%20Arsenal%20AA-ZEUS%20-%20Sky%20Thunder"
   },
   {
-    "sheet_id": "473",
+    "sheet_id": "471",
     "name": "Elemental HERO Tempest",
     "original_name": "Elemental HERO Tempest",
     "category": "Midterm Paradox",
@@ -12771,7 +12717,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Tempest"
   },
   {
-    "sheet_id": "474",
+    "sheet_id": "472",
     "name": "Elemental HERO Avian",
     "original_name": "Elemental HERO Avian",
     "category": "Midterm Paradox",
@@ -12798,7 +12744,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Avian"
   },
   {
-    "sheet_id": "475",
+    "sheet_id": "473",
     "name": "Elemental HERO Burstinatrix",
     "original_name": "Elemental HERO Burstinatrix",
     "category": "Midterm Paradox",
@@ -12825,7 +12771,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Burstinatrix"
   },
   {
-    "sheet_id": "476",
+    "sheet_id": "474",
     "name": "Elemental HERO Clayman",
     "original_name": "Elemental HERO Clayman",
     "category": "Midterm Paradox",
@@ -12852,7 +12798,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Clayman"
   },
   {
-    "sheet_id": "477",
+    "sheet_id": "475",
     "name": "Elemental HERO Sparkman",
     "original_name": "Elemental HERO Sparkman",
     "category": "Midterm Paradox",
@@ -12879,7 +12825,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Sparkman"
   },
   {
-    "sheet_id": "478",
+    "sheet_id": "476",
     "name": "Elemental HERO Wildheart",
     "original_name": "Elemental HERO Wildheart",
     "category": "Midterm Paradox",
@@ -12906,7 +12852,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Wildheart"
   },
   {
-    "sheet_id": "479",
+    "sheet_id": "477",
     "name": "Elemental HERO Bubbleman",
     "original_name": "Elemental HERO Bubbleman",
     "category": "Midterm Paradox",
@@ -12933,7 +12879,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Bubbleman"
   },
   {
-    "sheet_id": "480",
+    "sheet_id": "478",
     "name": "Skyscraper",
     "original_name": "Skyscraper",
     "category": "Midterm Paradox",
@@ -12960,7 +12906,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Skyscraper"
   },
   {
-    "sheet_id": "481",
+    "sheet_id": "479",
     "name": "Skyscraper 2 - Hero City",
     "original_name": "Skyscraper 2 - Hero City",
     "category": "Midterm Paradox",
@@ -12987,11 +12933,11 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Skyscraper%202%20-%20Hero%20City"
   },
   {
-    "sheet_id": "482",
+    "sheet_id": "480",
     "name": "Fifth Hope",
     "original_name": "Fifth Hope",
     "category": "Midterm Paradox",
-    "deck_assigned": "Libre",
+    "deck_assigned": "HÉROE (Main)",
     "type": "Spell Card",
     "humanReadableCardType": "Normal Spell",
     "frameType": "spell",
@@ -13014,7 +12960,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fifth%20Hope"
   },
   {
-    "sheet_id": "483",
+    "sheet_id": "481",
     "name": "H - Heated Heart",
     "original_name": "H - Heated Heart",
     "category": "Midterm Paradox",
@@ -13041,7 +12987,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=H%20-%20Heated%20Heart"
   },
   {
-    "sheet_id": "484",
+    "sheet_id": "482",
     "name": "R - Righteous Justice",
     "original_name": "R - Righteous Justice",
     "category": "Midterm Paradox",
@@ -13068,7 +13014,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=R%20-%20Righteous%20Justice"
   },
   {
-    "sheet_id": "485",
+    "sheet_id": "483",
     "name": "Elemental Recharge",
     "original_name": "Elemental Recharge",
     "category": "Midterm Paradox",
@@ -13095,34 +13041,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20Recharge"
   },
   {
-    "sheet_id": "486",
-    "name": "Miracle Fusion",
-    "original_name": "Miracle Fusion",
-    "category": "Midterm Paradox",
-    "deck_assigned": "HÉROE (Main)",
-    "type": "Spell Card",
-    "humanReadableCardType": "Normal Spell",
-    "frameType": "spell",
-    "desc": "Fusion Summon 1 \"Elemental HERO\" Fusion Monster from your Extra Deck, by banishing Fusion Materials listed on it from your field or your GY.",
-    "race": "Normal",
-    "archetype": "Elemental HERO",
-    "atk": null,
-    "def": null,
-    "level": null,
-    "attribute": null,
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/45906428.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45906428.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45906428.jpg",
-    "prices": {
-      "tcgplayer": "0.24",
-      "cardmarket": "0.15"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Miracle%20Fusion"
-  },
-  {
-    "sheet_id": "487",
+    "sheet_id": "484",
     "name": "Hero Signal",
     "original_name": "Hero Signal",
     "category": "Midterm Paradox",
@@ -13149,7 +13068,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Signal"
   },
   {
-    "sheet_id": "488",
+    "sheet_id": "485",
     "name": "Hero Counterattack",
     "original_name": "Hero Counterattack",
     "category": "Midterm Paradox",
@@ -13176,7 +13095,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Counterattack"
   },
   {
-    "sheet_id": "489",
+    "sheet_id": "486",
     "name": "Feather Wind",
     "original_name": "Feather Wind",
     "category": "Midterm Paradox",
@@ -13203,7 +13122,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Feather%20Wind"
   },
   {
-    "sheet_id": "490",
+    "sheet_id": "487",
     "name": "Form Change",
     "original_name": "Form Change",
     "category": "Midterm Paradox",
@@ -13230,7 +13149,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Form%20Change"
   },
   {
-    "sheet_id": "491",
+    "sheet_id": "488",
     "name": "Super Vehicroid Jumbo Drill",
     "original_name": "Super Vehicroid Jumbo Drill",
     "category": "Midterm Paradox",
@@ -13257,7 +13176,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super%20Vehicroid%20Jumbo%20Drill"
   },
   {
-    "sheet_id": "492",
+    "sheet_id": "489",
     "name": "Super Vehicroid - Stealth Union",
     "original_name": "Super Vehicroid - Stealth Union",
     "category": "Midterm Paradox",
@@ -13284,7 +13203,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super%20Vehicroid%20-%20Stealth%20Union"
   },
   {
-    "sheet_id": "493",
+    "sheet_id": "490",
     "name": "UFOroid Fighter",
     "original_name": "UFOroid Fighter",
     "category": "Midterm Paradox",
@@ -13311,7 +13230,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=UFOroid%20Fighter"
   },
   {
-    "sheet_id": "494",
+    "sheet_id": "491",
     "name": "Submarineroid",
     "original_name": "Submarineroid",
     "category": "Midterm Paradox",
@@ -13338,7 +13257,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Submarineroid"
   },
   {
-    "sheet_id": "495",
+    "sheet_id": "492",
     "name": "Ambulanceroid",
     "original_name": "Ambulanceroid",
     "category": "Midterm Paradox",
@@ -13365,7 +13284,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ambulanceroid"
   },
   {
-    "sheet_id": "496",
+    "sheet_id": "493",
     "name": "Rescueroid",
     "original_name": "Rescueroid",
     "category": "Midterm Paradox",
@@ -13392,7 +13311,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Rescueroid"
   },
   {
-    "sheet_id": "497",
+    "sheet_id": "494",
     "name": "Expressroid",
     "original_name": "Expressroid",
     "category": "Midterm Paradox",
@@ -13419,7 +13338,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Expressroid"
   },
   {
-    "sheet_id": "498",
+    "sheet_id": "495",
     "name": "Truckroid",
     "original_name": "Truckroid",
     "category": "Midterm Paradox",
@@ -13446,7 +13365,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Truckroid"
   },
   {
-    "sheet_id": "499",
+    "sheet_id": "496",
     "name": "Drillroid",
     "original_name": "Drillroid",
     "category": "Midterm Paradox",
@@ -13473,7 +13392,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Drillroid"
   },
   {
-    "sheet_id": "500",
+    "sheet_id": "497",
     "name": "Patroid",
     "original_name": "Patroid",
     "category": "Midterm Paradox",
@@ -13500,7 +13419,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Patroid"
   },
   {
-    "sheet_id": "501",
+    "sheet_id": "498",
     "name": "Gyroid",
     "original_name": "Gyroid",
     "category": "Midterm Paradox",
@@ -13527,7 +13446,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gyroid"
   },
   {
-    "sheet_id": "502",
+    "sheet_id": "499",
     "name": "Jetroid",
     "original_name": "Jetroid",
     "category": "Midterm Paradox",
@@ -13554,7 +13473,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jetroid"
   },
   {
-    "sheet_id": "503",
+    "sheet_id": "500",
     "name": "Decoyroid",
     "original_name": "Decoyroid",
     "category": "Midterm Paradox",
@@ -13581,7 +13500,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Decoyroid"
   },
   {
-    "sheet_id": "504",
+    "sheet_id": "501",
     "name": "Mixeroid",
     "original_name": "Mixeroid",
     "category": "Midterm Paradox",
@@ -13608,7 +13527,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mixeroid"
   },
   {
-    "sheet_id": "505",
+    "sheet_id": "502",
     "name": "UFOroid",
     "original_name": "UFOroid",
     "category": "Midterm Paradox",
@@ -13635,7 +13554,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=UFOroid"
   },
   {
-    "sheet_id": "506",
+    "sheet_id": "503",
     "name": "Cyber Phoenix",
     "original_name": "Cyber Phoenix",
     "category": "Midterm Paradox",
@@ -13662,7 +13581,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cyber%20Phoenix"
   },
   {
-    "sheet_id": "507",
+    "sheet_id": "504",
     "name": "Power Bond",
     "original_name": "Power Bond",
     "category": "Midterm Paradox",
@@ -13689,7 +13608,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Power%20Bond"
   },
   {
-    "sheet_id": "508",
+    "sheet_id": "505",
     "name": "Vehicroid Connection Zone",
     "original_name": "Vehicroid Connection Zone",
     "category": "Midterm Paradox",
@@ -13716,7 +13635,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vehicroid%20Connection%20Zone"
   },
   {
-    "sheet_id": "509",
+    "sheet_id": "506",
     "name": "Supercharge",
     "original_name": "Supercharge",
     "category": "Midterm Paradox",
@@ -13743,7 +13662,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Supercharge"
   },
   {
-    "sheet_id": "510",
+    "sheet_id": "507",
     "name": "Megaroid City",
     "original_name": "Megaroid City",
     "category": "Midterm Paradox",
@@ -13770,7 +13689,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Megaroid%20City"
   },
   {
-    "sheet_id": "511",
+    "sheet_id": "508",
     "name": "Weapon Change",
     "original_name": "Weapon Change",
     "category": "Midterm Paradox",
@@ -13797,7 +13716,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Weapon%20Change"
   },
   {
-    "sheet_id": "512",
+    "sheet_id": "509",
     "name": "Emergeroid Call",
     "original_name": "Emergeroid Call",
     "category": "Midterm Paradox",
@@ -13824,7 +13743,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Emergeroid%20Call"
   },
   {
-    "sheet_id": "513",
+    "sheet_id": "510",
     "name": "Water Dragon Cluster",
     "original_name": "Water Dragon Cluster",
     "category": "Midterm Paradox",
@@ -13851,7 +13770,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Water%20Dragon%20Cluster"
   },
   {
-    "sheet_id": "514",
+    "sheet_id": "511",
     "name": "Water Dragon",
     "original_name": "Water Dragon",
     "category": "Midterm Paradox",
@@ -13878,7 +13797,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Water%20Dragon"
   },
   {
-    "sheet_id": "515",
+    "sheet_id": "512",
     "name": "Hydrogeddon",
     "original_name": "Hydrogeddon",
     "category": "Midterm Paradox",
@@ -13905,7 +13824,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hydrogeddon"
   },
   {
-    "sheet_id": "516",
+    "sheet_id": "513",
     "name": "Oxygeddon",
     "original_name": "Oxygeddon",
     "category": "Midterm Paradox",
@@ -13932,7 +13851,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Oxygeddon"
   },
   {
-    "sheet_id": "517",
+    "sheet_id": "514",
     "name": "Duoterion",
     "original_name": "Duoterion",
     "category": "Midterm Paradox",
@@ -13959,7 +13878,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Duoterion"
   },
   {
-    "sheet_id": "518",
+    "sheet_id": "515",
     "name": "Dynatherium",
     "original_name": "Dynatherium",
     "category": "Midterm Paradox",
@@ -13986,7 +13905,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dynatherium"
   },
   {
-    "sheet_id": "519",
+    "sheet_id": "516",
     "name": "Jurrac Protops",
     "original_name": "Jurrac Protops",
     "category": "Midterm Paradox",
@@ -14013,7 +13932,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jurrac%20Protops"
   },
   {
-    "sheet_id": "520",
+    "sheet_id": "517",
     "name": "Carboneddon",
     "original_name": "Carboneddon",
     "category": "Midterm Paradox",
@@ -14040,7 +13959,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Carboneddon"
   },
   {
-    "sheet_id": "521",
+    "sheet_id": "518",
     "name": "Bonding - H2O",
     "original_name": "Bonding - H2O",
     "category": "Midterm Paradox",
@@ -14067,7 +13986,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Bonding%20-%20H2O"
   },
   {
-    "sheet_id": "522",
+    "sheet_id": "519",
     "name": "Bonding - D2O",
     "original_name": "Bonding - D2O",
     "category": "Midterm Paradox",
@@ -14094,7 +14013,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Bonding%20-%20D2O"
   },
   {
-    "sheet_id": "523",
+    "sheet_id": "520",
     "name": "Bonding - DHO",
     "original_name": "Bonding - DHO",
     "category": "Midterm Paradox",
@@ -14121,7 +14040,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Bonding%20-%20DHO"
   },
   {
-    "sheet_id": "524",
+    "sheet_id": "521",
     "name": "Fossil Dig",
     "original_name": "Fossil Dig",
     "category": "Midterm Paradox",
@@ -14148,7 +14067,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fossil%20Dig"
   },
   {
-    "sheet_id": "525",
+    "sheet_id": "522",
     "name": "Magnetic Field",
     "original_name": "Magnetic Field",
     "category": "Midterm Paradox",
@@ -14175,7 +14094,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magnetic%20Field"
   },
   {
-    "sheet_id": "526",
+    "sheet_id": "523",
     "name": "Fossil Excavation",
     "original_name": "Fossil Excavation",
     "category": "Midterm Paradox",
@@ -14202,7 +14121,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fossil%20Excavation"
   },
   {
-    "sheet_id": "527",
+    "sheet_id": "524",
     "name": "Oh Tokenbaum!",
     "original_name": "Oh Tokenbaum!",
     "category": "Midterm Paradox",
@@ -14229,7 +14148,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Oh%20Tokenbaum%21"
   },
   {
-    "sheet_id": "528",
+    "sheet_id": "525",
     "name": "Survival's End",
     "original_name": "Survival's End",
     "category": "Midterm Paradox",
@@ -14256,7 +14175,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Survival%27s%20End"
   },
   {
-    "sheet_id": "529",
+    "sheet_id": "526",
     "name": "Gate Guardian",
     "original_name": "Gate Guardian",
     "category": "Midterm Paradox",
@@ -14283,7 +14202,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gate%20Guardian"
   },
   {
-    "sheet_id": "530",
+    "sheet_id": "527",
     "name": "Sanga of the Thunder",
     "original_name": "Sanga of the Thunder",
     "category": "Midterm Paradox",
@@ -14310,7 +14229,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Sanga%20of%20the%20Thunder"
   },
   {
-    "sheet_id": "531",
+    "sheet_id": "528",
     "name": "Kazejin",
     "original_name": "Kazejin",
     "category": "Midterm Paradox",
@@ -14337,7 +14256,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kazejin"
   },
   {
-    "sheet_id": "532",
+    "sheet_id": "529",
     "name": "Suijin",
     "original_name": "Suijin",
     "category": "Midterm Paradox",
@@ -14364,7 +14283,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Suijin"
   },
   {
-    "sheet_id": "533",
+    "sheet_id": "530",
     "name": "Wall Shadow",
     "original_name": "Wall Shadow",
     "category": "Midterm Paradox",
@@ -14391,7 +14310,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wall%20Shadow"
   },
   {
-    "sheet_id": "534",
+    "sheet_id": "531",
     "name": "Dungeon Worm",
     "original_name": "Dungeon Worm",
     "category": "Midterm Paradox",
@@ -14418,7 +14337,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dungeon%20Worm"
   },
   {
-    "sheet_id": "535",
+    "sheet_id": "532",
     "name": "Monster Tamer",
     "original_name": "Monster Tamer",
     "category": "Midterm Paradox",
@@ -14443,6 +14362,87 @@
       "cardmarket": "3.53"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Monster%20Tamer"
+  },
+  {
+    "sheet_id": "533",
+    "name": "Labyrinth Wall",
+    "original_name": "Labyrinth Wall",
+    "category": "Midterm Paradox",
+    "deck_assigned": "Libre",
+    "type": "Normal Monster",
+    "humanReadableCardType": "Normal Monster",
+    "frameType": "normal",
+    "desc": "These walls form a labyrinth with no exit for enemies.",
+    "race": "Rock",
+    "archetype": "",
+    "atk": 0,
+    "def": 3000,
+    "level": 5,
+    "attribute": "EARTH",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/67284908.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/67284908.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/67284908.jpg",
+    "prices": {
+      "tcgplayer": "0.09",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Labyrinth%20Wall"
+  },
+  {
+    "sheet_id": "534",
+    "name": "Shadow Ghoul",
+    "original_name": "Shadow Ghoul",
+    "category": "Midterm Paradox",
+    "deck_assigned": "Libre",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "This card gains 100 ATK for each monster in your Graveyard.",
+    "race": "Zombie",
+    "archetype": "",
+    "atk": 1600,
+    "def": 1300,
+    "level": 5,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/30778711.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/30778711.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30778711.jpg",
+    "prices": {
+      "tcgplayer": "0.15",
+      "cardmarket": "0.13"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shadow%20Ghoul"
+  },
+  {
+    "sheet_id": "535",
+    "name": "Magical Labyrinth",
+    "original_name": "Magical Labyrinth",
+    "category": "Midterm Paradox",
+    "deck_assigned": "Libre",
+    "type": "Spell Card",
+    "humanReadableCardType": "Equip Spell",
+    "frameType": "spell",
+    "desc": "Equip only to \"Labyrinth Wall\". You can Tribute the equipped monster; Special Summon \"Wall Shadow\" from your Deck.",
+    "race": "Equip",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/64389297.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/64389297.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/64389297.jpg",
+    "prices": {
+      "tcgplayer": "0.13",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magical%20Labyrinth"
   },
   {
     "sheet_id": "536",
@@ -14473,87 +14473,6 @@
   },
   {
     "sheet_id": "537",
-    "name": "Shadow Ghoul",
-    "original_name": "Shadow Ghoul",
-    "category": "Midterm Paradox",
-    "deck_assigned": "Libre",
-    "type": "Effect Monster",
-    "humanReadableCardType": "Effect Monster",
-    "frameType": "effect",
-    "desc": "This card gains 100 ATK for each monster in your Graveyard.",
-    "race": "Zombie",
-    "archetype": "",
-    "atk": 1600,
-    "def": 1300,
-    "level": 5,
-    "attribute": "DARK",
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/30778711.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/30778711.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30778711.jpg",
-    "prices": {
-      "tcgplayer": "0.15",
-      "cardmarket": "0.13"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shadow%20Ghoul"
-  },
-  {
-    "sheet_id": "538",
-    "name": "Magical Labyrinth",
-    "original_name": "Magical Labyrinth",
-    "category": "Midterm Paradox",
-    "deck_assigned": "Libre",
-    "type": "Spell Card",
-    "humanReadableCardType": "Equip Spell",
-    "frameType": "spell",
-    "desc": "Equip only to \"Labyrinth Wall\". You can Tribute the equipped monster; Special Summon \"Wall Shadow\" from your Deck.",
-    "race": "Equip",
-    "archetype": "",
-    "atk": null,
-    "def": null,
-    "level": null,
-    "attribute": null,
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/64389297.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/64389297.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/64389297.jpg",
-    "prices": {
-      "tcgplayer": "0.13",
-      "cardmarket": "0.02"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magical%20Labyrinth"
-  },
-  {
-    "sheet_id": "539",
-    "name": "Labyrinth Wall",
-    "original_name": "Labyrinth Wall",
-    "category": "Midterm Paradox",
-    "deck_assigned": "Libre",
-    "type": "Normal Monster",
-    "humanReadableCardType": "Normal Monster",
-    "frameType": "normal",
-    "desc": "These walls form a labyrinth with no exit for enemies.",
-    "race": "Rock",
-    "archetype": "",
-    "atk": 0,
-    "def": 3000,
-    "level": 5,
-    "attribute": "EARTH",
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/67284908.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/67284908.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/67284908.jpg",
-    "prices": {
-      "tcgplayer": "0.09",
-      "cardmarket": "0.02"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Labyrinth%20Wall"
-  },
-  {
-    "sheet_id": "540",
     "name": "Labyrinth Tank",
     "original_name": "Labyrinth Tank",
     "category": "Midterm Paradox",
@@ -14580,7 +14499,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Labyrinth%20Tank"
   },
   {
-    "sheet_id": "541",
+    "sheet_id": "538",
     "name": "Defense Maiden",
     "original_name": "Defense Maiden",
     "category": "Midterm Paradox",
@@ -14601,7 +14520,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "542",
+    "sheet_id": "539",
     "name": "Damage Translation",
     "original_name": "Damage Translation",
     "category": "Midterm Paradox",
@@ -14628,34 +14547,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Damage%20Translation"
   },
   {
-    "sheet_id": "543",
-    "name": "Solemn Judgment",
-    "original_name": "Solemn Judgment",
-    "category": "Midterm Paradox",
-    "deck_assigned": "HÉROE (Main)",
-    "type": "Trap Card",
-    "humanReadableCardType": "Counter Trap",
-    "frameType": "trap",
-    "desc": "When a monster(s) would be Summoned, OR a Spell/Trap Card is activated: Pay half your LP; negate the Summon or activation, and if you do, destroy that card.",
-    "race": "Counter",
-    "archetype": "Solemn",
-    "atk": null,
-    "def": null,
-    "level": null,
-    "attribute": null,
-    "scale": null,
-    "linkval": null,
-    "image_url": "https://images.ygoprodeck.com/images/cards/41420027.jpg",
-    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/41420027.jpg",
-    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/41420027.jpg",
-    "prices": {
-      "tcgplayer": "1.13",
-      "cardmarket": "0.43"
-    },
-    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solemn%20Judgment"
-  },
-  {
-    "sheet_id": "544",
+    "sheet_id": "540",
     "name": "Kunai with Chain",
     "original_name": "Kunai with Chain",
     "category": "Midterm Paradox",
@@ -14682,7 +14574,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kunai%20with%20Chain"
   },
   {
-    "sheet_id": "545",
+    "sheet_id": "541",
     "name": "Des Koala",
     "original_name": "Des Koala",
     "category": "Midterm Paradox",
@@ -14709,7 +14601,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Des%20Koala"
   },
   {
-    "sheet_id": "546",
+    "sheet_id": "542",
     "name": "Crystal Tree",
     "original_name": "Crystal Tree",
     "category": "Midterm Paradox",
@@ -14736,7 +14628,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crystal%20Tree"
   },
   {
-    "sheet_id": "547",
+    "sheet_id": "543",
     "name": "Soul Exchange",
     "original_name": "Soul Exchange",
     "category": "Midterm Paradox",
@@ -14763,7 +14655,7 @@
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/68005187.jpg"
   },
   {
-    "sheet_id": "548",
+    "sheet_id": "544",
     "name": "Dogoran, the Mad Flame Kaiju",
     "original_name": "Dogoran, the Mad Flame Kaiju",
     "category": "Midterm Paradox",
@@ -14790,7 +14682,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dogoran%2C%20the%20Mad%20Flame%20Kaiju"
   },
   {
-    "sheet_id": "549",
+    "sheet_id": "545",
     "name": "Pot of Greed",
     "original_name": "Pot of Greed",
     "category": "Midterm Paradox",
@@ -14817,7 +14709,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pot%20of%20Greed"
   },
   {
-    "sheet_id": "550",
+    "sheet_id": "546",
     "name": "Heavy Storm",
     "original_name": "Heavy Storm",
     "category": "Midterm Paradox",
@@ -14844,7 +14736,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Heavy%20Storm"
   },
   {
-    "sheet_id": "551",
+    "sheet_id": "547",
     "name": "Call of the Haunted",
     "original_name": "Call of the Haunted",
     "category": "Midterm Paradox",
@@ -14871,7 +14763,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Call%20of%20the%20Haunted"
   },
   {
-    "sheet_id": "552",
+    "sheet_id": "548",
     "name": "HEROES UNITE - FUSION!!",
     "original_name": "Skill: HEROes Unite - Fusion!!",
     "category": "Midterm Paradox",
@@ -14898,7 +14790,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=HEROES%20UNITE%20-%20FUSION%21%21"
   },
   {
-    "sheet_id": "553",
+    "sheet_id": "549",
     "name": "Skill: The Next Neos!",
     "original_name": "Skill: The Next Neos!",
     "category": "Midterm Paradox",
@@ -14919,7 +14811,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "554",
+    "sheet_id": "550",
     "name": "Power Bond",
     "original_name": "Skill: Power Bond",
     "category": "Midterm Paradox",
@@ -14946,7 +14838,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Power%20Bond"
   },
   {
-    "sheet_id": "555",
+    "sheet_id": "551",
     "name": "Skill: Roids Charge!",
     "original_name": "Skill: Roids Charge!",
     "category": "Midterm Paradox",
@@ -14967,7 +14859,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "556",
+    "sheet_id": "552",
     "name": "Skill: Chemical Analysis",
     "original_name": "Skill: Chemical Analysis",
     "category": "Midterm Paradox",
@@ -14988,7 +14880,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "557",
+    "sheet_id": "553",
     "name": "Skill: Dinosaur Math!",
     "original_name": "Skill: Dinosaur Math!",
     "category": "Midterm Paradox",
@@ -15009,7 +14901,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "558",
+    "sheet_id": "554",
     "name": "Behold, Gate Guardian!",
     "original_name": "Skill: Behold, Gate Guardian!",
     "category": "Midterm Paradox",
@@ -15036,7 +14928,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Behold%2C%20Gate%20Guardian%21"
   },
   {
-    "sheet_id": "559",
+    "sheet_id": "555",
     "name": "Skill: Labyrinth Elements",
     "original_name": "Skill: Labyrinth Elements",
     "category": "Midterm Paradox",
@@ -15057,7 +14949,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "560",
+    "sheet_id": "556",
     "name": "Skill: Destiny's Light!",
     "original_name": "Skill: Destiny's Light!",
     "category": "Midterm Paradox",
@@ -15078,7 +14970,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "561",
+    "sheet_id": "557",
     "name": "Skill: Labyrinth Reinforcements",
     "original_name": "Skill: Labyrinth Reinforcements",
     "category": "Midterm Paradox",
@@ -15099,7 +14991,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "562",
+    "sheet_id": "558",
     "name": "Skill: Fusion Equation",
     "original_name": "Skill: Fusion Equation",
     "category": "Midterm Paradox",
@@ -15120,7 +15012,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "563",
+    "sheet_id": "559",
     "name": "Skill: Power of the Elements!",
     "original_name": "Skill: Power of the Elements!",
     "category": "Midterm Paradox",
@@ -15141,7 +15033,7 @@
     "deck_assigned": "Libre"
   },
   {
-    "sheet_id": "564",
+    "sheet_id": "560",
     "name": "Card Trooper",
     "original_name": "Card Trooper",
     "category": "Adquisición Nueva (Carta Extra)",
@@ -15168,7 +15060,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Card%20Trooper"
   },
   {
-    "sheet_id": "565",
+    "sheet_id": "561",
     "name": "Witchcrafter Golem Aruru",
     "original_name": "Witchcrafter Golem Aruru",
     "category": "Adquisición Nueva",
@@ -15195,7 +15087,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Witchcrafter%20Golem%20Aruru"
   },
   {
-    "sheet_id": "566",
+    "sheet_id": "562",
     "name": "Dark Doriado",
     "original_name": "Dark Doriado",
     "category": "Adquisición Nueva",
@@ -15222,7 +15114,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Doriado"
   },
   {
-    "sheet_id": "567",
+    "sheet_id": "563",
     "name": "Condemned Witch",
     "original_name": "Condemned Witch",
     "category": "Adquisición Nueva",
@@ -15249,7 +15141,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Condemned%20Witch"
   },
   {
-    "sheet_id": "568",
+    "sheet_id": "564",
     "name": "Steam Gyroid",
     "original_name": "Steam Gyroid",
     "category": "Adquisición Nueva",
@@ -15276,7 +15168,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Steam%20Gyroid"
   },
   {
-    "sheet_id": "569",
+    "sheet_id": "565",
     "name": "Sangan",
     "original_name": "Sangan",
     "category": "Adquisición Nueva",
@@ -15303,7 +15195,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Sangan"
   },
   {
-    "sheet_id": "570",
+    "sheet_id": "566",
     "name": "Ryu-Kishin Clown",
     "original_name": "Ryu-Kishin Clown",
     "category": "Adquisición Nueva",
@@ -15330,7 +15222,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ryu-Kishin%20Clown"
   },
   {
-    "sheet_id": "571",
+    "sheet_id": "567",
     "name": "Unshaven Angler",
     "original_name": "Unshaven Angler",
     "category": "Adquisición Nueva",
@@ -15357,7 +15249,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Unshaven%20Angler"
   },
   {
-    "sheet_id": "572",
+    "sheet_id": "568",
     "name": "Whirlwind Prodigy",
     "original_name": "Whirlwind Prodigy",
     "category": "Adquisición Nueva",
@@ -15384,7 +15276,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Whirlwind%20Prodigy"
   },
   {
-    "sheet_id": "573",
+    "sheet_id": "569",
     "name": "Stone Statue of the Aztecs",
     "original_name": "Stone Statue of the Aztecs",
     "category": "Adquisición Nueva",
@@ -15411,7 +15303,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Stone%20Statue%20of%20the%20Aztecs"
   },
   {
-    "sheet_id": "574",
+    "sheet_id": "570",
     "name": "Ambulanceroid",
     "original_name": "Ambulanceroid",
     "category": "Adquisición Nueva",
@@ -15438,7 +15330,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ambulanceroid"
   },
   {
-    "sheet_id": "575",
+    "sheet_id": "571",
     "name": "The Winged Dragon of Ra",
     "original_name": "The Winged Dragon of Ra",
     "category": "Adquisición Nueva",
@@ -15465,7 +15357,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Winged%20Dragon%20of%20Ra"
   },
   {
-    "sheet_id": "576",
+    "sheet_id": "572",
     "name": "The Legendary Exodia Incarnate",
     "original_name": "The Legendary Exodia Incarnate",
     "category": "Adquisición Nueva",
@@ -15492,7 +15384,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Legendary%20Exodia%20Incarnate"
   },
   {
-    "sheet_id": "577",
+    "sheet_id": "573",
     "name": "Magician's Valkyria",
     "original_name": "Magician's Valkyria",
     "category": "Adquisición Nueva",
@@ -15519,7 +15411,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magician%27s%20Valkyria"
   },
   {
-    "sheet_id": "578",
+    "sheet_id": "574",
     "name": "Silent Magician LV8",
     "original_name": "Silent Magician LV8",
     "category": "Adquisición Nueva",
@@ -15546,7 +15438,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Silent%20Magician%20LV8"
   },
   {
-    "sheet_id": "579",
+    "sheet_id": "575",
     "name": "Silent Magician LV4",
     "original_name": "Silent Magician LV4",
     "category": "Adquisición Nueva",
@@ -15573,7 +15465,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Silent%20Magician%20LV4"
   },
   {
-    "sheet_id": "580",
+    "sheet_id": "576",
     "name": "Right Arm of the Forbidden One",
     "original_name": "Right Arm of the Forbidden One",
     "category": "Adquisición Nueva",
@@ -15600,7 +15492,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Right%20Arm%20of%20the%20Forbidden%20One"
   },
   {
-    "sheet_id": "581",
+    "sheet_id": "577",
     "name": "Left Arm of the Forbidden One",
     "original_name": "Left Arm of the Forbidden One",
     "category": "Adquisición Nueva",
@@ -15627,7 +15519,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Left%20Arm%20of%20the%20Forbidden%20One"
   },
   {
-    "sheet_id": "582",
+    "sheet_id": "578",
     "name": "Right Leg of the Forbidden One",
     "original_name": "Right Leg of the Forbidden One",
     "category": "Adquisición Nueva",
@@ -15654,7 +15546,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Right%20Leg%20of%20the%20Forbidden%20One"
   },
   {
-    "sheet_id": "583",
+    "sheet_id": "579",
     "name": "Left Leg of the Forbidden One",
     "original_name": "Left Leg of the Forbidden One",
     "category": "Adquisición Nueva",
@@ -15681,7 +15573,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Left%20Leg%20of%20the%20Forbidden%20One"
   },
   {
-    "sheet_id": "584",
+    "sheet_id": "580",
     "name": "Exodia Necross",
     "original_name": "Exodia Necross",
     "category": "Adquisición Nueva",
@@ -15708,7 +15600,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Exodia%20Necross"
   },
   {
-    "sheet_id": "585",
+    "sheet_id": "581",
     "name": "The Tricky",
     "original_name": "The Tricky",
     "category": "Adquisición Nueva",
@@ -15735,7 +15627,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Tricky"
   },
   {
-    "sheet_id": "586",
+    "sheet_id": "582",
     "name": "Big Shield Gardna",
     "original_name": "Big Shield Gardna",
     "category": "Adquisición Nueva",
@@ -15762,7 +15654,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Big%20Shield%20Gardna"
   },
   {
-    "sheet_id": "587",
+    "sheet_id": "583",
     "name": "Blast Magician",
     "original_name": "Blast Magician",
     "category": "Adquisición Nueva",
@@ -15789,7 +15681,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blast%20Magician"
   },
   {
-    "sheet_id": "588",
+    "sheet_id": "584",
     "name": "Latinum, Exarch of Dark World",
     "original_name": "Latinum, Exarch of Dark World",
     "category": "Adquisición Nueva",
@@ -15816,7 +15708,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Latinum%2C%20Exarch%20of%20Dark%20World"
   },
   {
-    "sheet_id": "589",
+    "sheet_id": "585",
     "name": "Mechanical Hound",
     "original_name": "Mechanical Hound",
     "category": "Adquisición Nueva",
@@ -15843,7 +15735,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mechanical%20Hound"
   },
   {
-    "sheet_id": "590",
+    "sheet_id": "586",
     "name": "Ra's Disciple",
     "original_name": "Ra's Disciple",
     "category": "Adquisición Nueva",
@@ -15870,7 +15762,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ra%27s%20Disciple"
   },
   {
-    "sheet_id": "591",
+    "sheet_id": "587",
     "name": "Ra's Disciple",
     "original_name": "Ra's Disciple",
     "category": "Adquisición Nueva",
@@ -15897,7 +15789,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ra%27s%20Disciple"
   },
   {
-    "sheet_id": "592",
+    "sheet_id": "588",
     "name": "Ra's Disciple",
     "original_name": "Ra's Disciple",
     "category": "Adquisición Nueva",
@@ -15924,7 +15816,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ra%27s%20Disciple"
   },
   {
-    "sheet_id": "593",
+    "sheet_id": "589",
     "name": "Photon Sabre Tiger",
     "original_name": "Photon Sabre Tiger",
     "category": "Adquisición Nueva",
@@ -15951,7 +15843,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Photon%20Sabre%20Tiger"
   },
   {
-    "sheet_id": "594",
+    "sheet_id": "590",
     "name": "Crass Clown",
     "original_name": "Crass Clown",
     "category": "Adquisición Nueva",
@@ -15978,7 +15870,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crass%20Clown"
   },
   {
-    "sheet_id": "595",
+    "sheet_id": "591",
     "name": "Cycroid",
     "original_name": "Cycroid",
     "category": "Adquisición Nueva",
@@ -16005,7 +15897,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cycroid"
   },
   {
-    "sheet_id": "596",
+    "sheet_id": "592",
     "name": "Steamroid",
     "original_name": "Steamroid",
     "category": "Adquisición Nueva",
@@ -16032,7 +15924,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Steamroid"
   },
   {
-    "sheet_id": "597",
+    "sheet_id": "593",
     "name": "Kaiser Sea Horse",
     "original_name": "Kaiser Sea Horse",
     "category": "Adquisición Nueva",
@@ -16059,7 +15951,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kaiser%20Sea%20Horse"
   },
   {
-    "sheet_id": "598",
+    "sheet_id": "594",
     "name": "Stealthroid",
     "original_name": "Stealthroid",
     "category": "Adquisición Nueva",
@@ -16086,7 +15978,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Stealthroid"
   },
   {
-    "sheet_id": "599",
+    "sheet_id": "595",
     "name": "Hexa Spirit of the Ice Barrier",
     "original_name": "Hexa Spirit of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16113,7 +16005,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hexa%20Spirit%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "600",
+    "sheet_id": "596",
     "name": "Blizzed, Defender of the Ice Barrier",
     "original_name": "Blizzed, Defender of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16140,7 +16032,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blizzed%2C%20Defender%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "601",
+    "sheet_id": "597",
     "name": "Ronintoadin",
     "original_name": "Ronintoadin",
     "category": "Adquisición Nueva",
@@ -16167,7 +16059,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ronintoadin"
   },
   {
-    "sheet_id": "602",
+    "sheet_id": "598",
     "name": "Dupe Frog",
     "original_name": "Dupe Frog",
     "category": "Adquisición Nueva",
@@ -16194,7 +16086,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dupe%20Frog"
   },
   {
-    "sheet_id": "603",
+    "sheet_id": "599",
     "name": "Aqua Spirit",
     "original_name": "Aqua Spirit",
     "category": "Adquisición Nueva",
@@ -16221,7 +16113,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Aqua%20Spirit"
   },
   {
-    "sheet_id": "604",
+    "sheet_id": "600",
     "name": "Genex Undine",
     "original_name": "Genex Undine",
     "category": "Adquisición Nueva",
@@ -16248,7 +16140,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Genex%20Undine"
   },
   {
-    "sheet_id": "605",
+    "sheet_id": "601",
     "name": "Genex Controller",
     "original_name": "Genex Controller",
     "category": "Adquisición Nueva",
@@ -16275,7 +16167,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Genex%20Controller"
   },
   {
-    "sheet_id": "606",
+    "sheet_id": "602",
     "name": "General Grunard of the Ice Barrier",
     "original_name": "General Grunard of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16302,7 +16194,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=General%20Grunard%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "607",
+    "sheet_id": "603",
     "name": "General Gantala of the Ice Barrier",
     "original_name": "General Gantala of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16329,7 +16221,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=General%20Gantala%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "608",
+    "sheet_id": "604",
     "name": "Medium of the Ice Barrier",
     "original_name": "Medium of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16356,7 +16248,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Medium%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "609",
+    "sheet_id": "605",
     "name": "General Raiho of the Ice Barrier",
     "original_name": "General Raiho of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16383,7 +16275,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=General%20Raiho%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "610",
+    "sheet_id": "606",
     "name": "Dai-sojo of the Ice Barrier",
     "original_name": "Dai-sojo of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16410,7 +16302,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dai-sojo%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "611",
+    "sheet_id": "607",
     "name": "Dance Princess of the Ice Barrier",
     "original_name": "Dance Princess of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16437,7 +16329,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dance%20Princess%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "612",
+    "sheet_id": "608",
     "name": "Spellbreaker of the Ice Barrier",
     "original_name": "Spellbreaker of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16464,7 +16356,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spellbreaker%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "613",
+    "sheet_id": "609",
     "name": "Warlock of the Ice Barrier",
     "original_name": "Warlock of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16491,7 +16383,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Warlock%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "614",
+    "sheet_id": "610",
     "name": "Cryomancer of the Ice Barrier",
     "original_name": "Cryomancer of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -16518,7 +16410,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cryomancer%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "615",
+    "sheet_id": "611",
     "name": "Fishborg Launcher",
     "original_name": "Fishborg Launcher",
     "category": "Adquisición Nueva",
@@ -16545,7 +16437,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fishborg%20Launcher"
   },
   {
-    "sheet_id": "616",
+    "sheet_id": "612",
     "name": "Keeper of the Shrine",
     "original_name": "Keeper of the Shrine",
     "category": "Adquisición Nueva",
@@ -16572,7 +16464,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Keeper%20of%20the%20Shrine"
   },
   {
-    "sheet_id": "617",
+    "sheet_id": "613",
     "name": "Valkyrian Knight",
     "original_name": "Valkyrian Knight",
     "category": "Adquisición Nueva",
@@ -16599,7 +16491,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Valkyrian%20Knight"
   },
   {
-    "sheet_id": "618",
+    "sheet_id": "614",
     "name": "Command Knight",
     "original_name": "Command Knight",
     "category": "Adquisición Nueva",
@@ -16626,7 +16518,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Command%20Knight"
   },
   {
-    "sheet_id": "619",
+    "sheet_id": "615",
     "name": "Archfiend Black Skull Dragon",
     "original_name": "Archfiend Black Skull Dragon",
     "category": "Adquisición Nueva",
@@ -16653,7 +16545,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Archfiend%20Black%20Skull%20Dragon"
   },
   {
-    "sheet_id": "620",
+    "sheet_id": "616",
     "name": "Jirai Gumo",
     "original_name": "Jirai Gumo",
     "category": "Adquisición Nueva",
@@ -16680,7 +16572,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jirai%20Gumo"
   },
   {
-    "sheet_id": "621",
+    "sheet_id": "617",
     "name": "Blazewing Butterfly",
     "original_name": "Blazewing Butterfly",
     "category": "Adquisición Nueva",
@@ -16707,7 +16599,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blazewing%20Butterfly"
   },
   {
-    "sheet_id": "622",
+    "sheet_id": "618",
     "name": "Gemini Summoner",
     "original_name": "Gemini Summoner",
     "category": "Adquisición Nueva",
@@ -16734,7 +16626,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gemini%20Summoner"
   },
   {
-    "sheet_id": "623",
+    "sheet_id": "619",
     "name": "Phoenix Gearfried",
     "original_name": "Phoenix Gearfried",
     "category": "Adquisición Nueva",
@@ -16761,7 +16653,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Phoenix%20Gearfried"
   },
   {
-    "sheet_id": "624",
+    "sheet_id": "620",
     "name": "Time Wizard",
     "original_name": "Time Wizard",
     "category": "Adquisición Nueva",
@@ -16788,7 +16680,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Time%20Wizard"
   },
   {
-    "sheet_id": "625",
+    "sheet_id": "621",
     "name": "Blue Flame Swordsman",
     "original_name": "Blue Flame Swordsman",
     "category": "Adquisición Nueva",
@@ -16815,7 +16707,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blue%20Flame%20Swordsman"
   },
   {
-    "sheet_id": "626",
+    "sheet_id": "622",
     "name": "Rocket Warrior",
     "original_name": "Rocket Warrior",
     "category": "Adquisición Nueva",
@@ -16842,7 +16734,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Rocket%20Warrior"
   },
   {
-    "sheet_id": "627",
+    "sheet_id": "623",
     "name": "Goblin Attack Force",
     "original_name": "Goblin Attack Force",
     "category": "Adquisición Nueva",
@@ -16869,7 +16761,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Goblin%20Attack%20Force"
   },
   {
-    "sheet_id": "628",
+    "sheet_id": "624",
     "name": "Baby Dragon",
     "original_name": "Baby Dragon",
     "category": "Adquisición Nueva",
@@ -16896,7 +16788,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Baby%20Dragon"
   },
   {
-    "sheet_id": "629",
+    "sheet_id": "625",
     "name": "Alligator's Sword",
     "original_name": "Alligator's Sword",
     "category": "Adquisición Nueva",
@@ -16923,7 +16815,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Alligator%27s%20Sword"
   },
   {
-    "sheet_id": "630",
+    "sheet_id": "626",
     "name": "Axe Raider",
     "original_name": "Axe Raider",
     "category": "Adquisición Nueva",
@@ -16950,7 +16842,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Axe%20Raider"
   },
   {
-    "sheet_id": "631",
+    "sheet_id": "627",
     "name": "Red-Eyes Flare Metal Dragon",
     "original_name": "Red-Eyes Flare Metal Dragon",
     "category": "Adquisición Nueva",
@@ -16977,7 +16869,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Flare%20Metal%20Dragon"
   },
   {
-    "sheet_id": "632",
+    "sheet_id": "628",
     "name": "Red-Eyes Black Dragon",
     "original_name": "Red-Eyes Black Dragon",
     "category": "Adquisición Nueva",
@@ -17004,7 +16896,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Black%20Dragon"
   },
   {
-    "sheet_id": "633",
+    "sheet_id": "629",
     "name": "The Black Stone of Legend",
     "original_name": "The Black Stone of Legend",
     "category": "Adquisición Nueva",
@@ -17031,7 +16923,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Black%20Stone%20of%20Legend"
   },
   {
-    "sheet_id": "634",
+    "sheet_id": "630",
     "name": "Black Metal Dragon",
     "original_name": "Black Metal Dragon",
     "category": "Adquisición Nueva",
@@ -17058,7 +16950,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Black%20Metal%20Dragon"
   },
   {
-    "sheet_id": "635",
+    "sheet_id": "631",
     "name": "Red-Eyes Archfiend of Lightning",
     "original_name": "Red-Eyes Archfiend of Lightning",
     "category": "Adquisición Nueva",
@@ -17085,7 +16977,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Archfiend%20of%20Lightning"
   },
   {
-    "sheet_id": "636",
+    "sheet_id": "632",
     "name": "Red-Eyes Retro Dragon",
     "original_name": "Red-Eyes Retro Dragon",
     "category": "Adquisición Nueva",
@@ -17112,7 +17004,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Retro%20Dragon"
   },
   {
-    "sheet_id": "637",
+    "sheet_id": "633",
     "name": "Red-Eyes Black Flare Dragon",
     "original_name": "Red-Eyes Black Flare Dragon",
     "category": "Adquisición Nueva",
@@ -17139,7 +17031,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Black%20Flare%20Dragon"
   },
   {
-    "sheet_id": "638",
+    "sheet_id": "634",
     "name": "Alligator's Sword Dragon",
     "original_name": "Alligator's Sword Dragon",
     "category": "Adquisición Nueva",
@@ -17166,7 +17058,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Alligator%27s%20Sword%20Dragon"
   },
   {
-    "sheet_id": "639",
+    "sheet_id": "635",
     "name": "Kidmodo Dragon",
     "original_name": "Kidmodo Dragon",
     "category": "Adquisición Nueva",
@@ -17193,7 +17085,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kidmodo%20Dragon"
   },
   {
-    "sheet_id": "640",
+    "sheet_id": "636",
     "name": "Tiger Dragon",
     "original_name": "Tiger Dragon",
     "category": "Adquisición Nueva",
@@ -17220,7 +17112,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tiger%20Dragon"
   },
   {
-    "sheet_id": "641",
+    "sheet_id": "637",
     "name": "Ancient Lamp",
     "original_name": "Ancient Lamp",
     "category": "Adquisición Nueva",
@@ -17247,7 +17139,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ancient%20Lamp"
   },
   {
-    "sheet_id": "642",
+    "sheet_id": "638",
     "name": "Blade Knight",
     "original_name": "Blade Knight",
     "category": "Adquisición Nueva",
@@ -17274,7 +17166,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blade%20Knight"
   },
   {
-    "sheet_id": "643",
+    "sheet_id": "639",
     "name": "Vorse Raider",
     "original_name": "Vorse Raider",
     "category": "Adquisición Nueva",
@@ -17301,7 +17193,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vorse%20Raider"
   },
   {
-    "sheet_id": "644",
+    "sheet_id": "640",
     "name": "Battle Ox",
     "original_name": "Battle Ox",
     "category": "Adquisición Nueva",
@@ -17328,7 +17220,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Battle%20Ox"
   },
   {
-    "sheet_id": "645",
+    "sheet_id": "641",
     "name": "Master with Eyes of Blue",
     "original_name": "Master with Eyes of Blue",
     "category": "Adquisición Nueva",
@@ -17355,7 +17247,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Master%20with%20Eyes%20of%20Blue"
   },
   {
-    "sheet_id": "646",
+    "sheet_id": "642",
     "name": "Protector with Eyes of Blue",
     "original_name": "Protector with Eyes of Blue",
     "category": "Adquisición Nueva",
@@ -17382,7 +17274,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Protector%20with%20Eyes%20of%20Blue"
   },
   {
-    "sheet_id": "647",
+    "sheet_id": "643",
     "name": "The White Stone of Ancients",
     "original_name": "The White Stone of Ancients",
     "category": "Adquisición Nueva",
@@ -17409,7 +17301,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20White%20Stone%20of%20Ancients"
   },
   {
-    "sheet_id": "648",
+    "sheet_id": "644",
     "name": "Dragon Spirit of White",
     "original_name": "Dragon Spirit of White",
     "category": "Adquisición Nueva",
@@ -17436,7 +17328,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragon%20Spirit%20of%20White"
   },
   {
-    "sheet_id": "649",
+    "sheet_id": "645",
     "name": "Silent Angler",
     "original_name": "Silent Angler",
     "category": "Adquisición Nueva",
@@ -17463,7 +17355,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Silent%20Angler"
   },
   {
-    "sheet_id": "650",
+    "sheet_id": "646",
     "name": "First of the Dragons",
     "original_name": "First of the Dragons",
     "category": "Adquisición Nueva",
@@ -17490,7 +17382,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=First%20of%20the%20Dragons"
   },
   {
-    "sheet_id": "651",
+    "sheet_id": "647",
     "name": "Azure-Eyes Silver Dragon",
     "original_name": "Azure-Eyes Silver Dragon",
     "category": "Adquisición Nueva",
@@ -17517,7 +17409,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Azure-Eyes%20Silver%20Dragon"
   },
   {
-    "sheet_id": "652",
+    "sheet_id": "648",
     "name": "Rider of the Storm Winds",
     "original_name": "Rider of the Storm Winds",
     "category": "Adquisición Nueva",
@@ -17544,7 +17436,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Rider%20of%20the%20Storm%20Winds"
   },
   {
-    "sheet_id": "653",
+    "sheet_id": "649",
     "name": "King of the Swamp",
     "original_name": "King of the Swamp",
     "category": "Adquisición Nueva",
@@ -17571,7 +17463,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=King%20of%20the%20Swamp"
   },
   {
-    "sheet_id": "654",
+    "sheet_id": "650",
     "name": "Infernal Punisher",
     "original_name": "Infernal Punisher",
     "category": "Adquisición Nueva",
@@ -17598,7 +17490,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Infernal%20Punisher"
   },
   {
-    "sheet_id": "655",
+    "sheet_id": "651",
     "name": "Hallo, the Spirit of Tricks",
     "original_name": "Hallo, the Spirit of Tricks",
     "category": "Adquisición Nueva",
@@ -17625,7 +17517,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hallo%2C%20the%20Spirit%20of%20Tricks"
   },
   {
-    "sheet_id": "656",
+    "sheet_id": "652",
     "name": "Zuijin of the Ice Barrier",
     "original_name": "Zuijin of the Ice Barrier",
     "category": "Adquisición Nueva",
@@ -17652,7 +17544,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Zuijin%20of%20the%20Ice%20Barrier"
   },
   {
-    "sheet_id": "657",
+    "sheet_id": "653",
     "name": "Marshmallon",
     "original_name": "Marshmallon",
     "category": "Adquisición Nueva",
@@ -17679,7 +17571,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Marshmallon"
   },
   {
-    "sheet_id": "658",
+    "sheet_id": "654",
     "name": "Blockman",
     "original_name": "Blockman",
     "category": "Adquisición Nueva",
@@ -17706,7 +17598,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blockman"
   },
   {
-    "sheet_id": "659",
+    "sheet_id": "655",
     "name": "Loud Cloud the Storm Serpent",
     "original_name": "Loud Cloud the Storm Serpent",
     "category": "Adquisición Nueva",
@@ -17733,7 +17625,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Loud%20Cloud%20the%20Storm%20Serpent"
   },
   {
-    "sheet_id": "660",
+    "sheet_id": "656",
     "name": "Sea Koala",
     "original_name": "Sea Koala",
     "category": "Adquisición Nueva",
@@ -17760,7 +17652,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Sea%20Koala"
   },
   {
-    "sheet_id": "661",
+    "sheet_id": "657",
     "name": "Frost and Flame Dragon",
     "original_name": "Frost and Flame Dragon",
     "category": "Adquisición Nueva",
@@ -17787,7 +17679,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Frost%20and%20Flame%20Dragon"
   },
   {
-    "sheet_id": "662",
+    "sheet_id": "658",
     "name": "Des Wombat",
     "original_name": "Des Wombat",
     "category": "Adquisición Nueva",
@@ -17814,7 +17706,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Des%20Wombat"
   },
   {
-    "sheet_id": "663",
+    "sheet_id": "659",
     "name": "White Magician Pikeru",
     "original_name": "White Magician Pikeru",
     "category": "Adquisición Nueva",
@@ -17841,7 +17733,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=White%20Magician%20Pikeru"
   },
   {
-    "sheet_id": "664",
+    "sheet_id": "660",
     "name": "Duoterion",
     "original_name": "Duoterion",
     "category": "Adquisición Nueva",
@@ -17868,7 +17760,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Duoterion"
   },
   {
-    "sheet_id": "665",
+    "sheet_id": "661",
     "name": "Duoterion",
     "original_name": "Duoterion",
     "category": "Adquisición Nueva",
@@ -17895,7 +17787,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Duoterion"
   },
   {
-    "sheet_id": "666",
+    "sheet_id": "662",
     "name": "Hyozanryu",
     "original_name": "Hyozanryu",
     "category": "Adquisición Nueva",
@@ -17922,7 +17814,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hyozanryu"
   },
   {
-    "sheet_id": "667",
+    "sheet_id": "663",
     "name": "Dark Catapulter",
     "original_name": "Dark Catapulter",
     "category": "Adquisición Nueva",
@@ -17949,7 +17841,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Catapulter"
   },
   {
-    "sheet_id": "668",
+    "sheet_id": "664",
     "name": "Goddess with the Third Eye",
     "original_name": "Goddess with the Third Eye",
     "category": "Adquisición Nueva",
@@ -17976,7 +17868,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Goddess%20with%20the%20Third%20Eye"
   },
   {
-    "sheet_id": "669",
+    "sheet_id": "665",
     "name": "Unmasked Dragon",
     "original_name": "Unmasked Dragon",
     "category": "Adquisición Nueva",
@@ -18003,7 +17895,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Unmasked%20Dragon"
   },
   {
-    "sheet_id": "670",
+    "sheet_id": "666",
     "name": "Fairy Tail - Luna",
     "original_name": "Fairy Tail - Luna",
     "category": "Adquisición Nueva",
@@ -18030,7 +17922,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fairy%20Tail%20-%20Luna"
   },
   {
-    "sheet_id": "671",
+    "sheet_id": "667",
     "name": "Fairy Tail - Rella",
     "original_name": "Fairy Tail - Rella",
     "category": "Adquisición Nueva",
@@ -18057,7 +17949,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fairy%20Tail%20-%20Rella"
   },
   {
-    "sheet_id": "672",
+    "sheet_id": "668",
     "name": "Fairy Tail - Sleeper",
     "original_name": "Fairy Tail - Sleeper",
     "category": "Adquisición Nueva",
@@ -18084,7 +17976,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fairy%20Tail%20-%20Sleeper"
   },
   {
-    "sheet_id": "673",
+    "sheet_id": "669",
     "name": "Ranryu",
     "original_name": "Ranryu",
     "category": "Adquisición Nueva",
@@ -18111,7 +18003,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ranryu"
   },
   {
-    "sheet_id": "674",
+    "sheet_id": "670",
     "name": "Inari Fire",
     "original_name": "Inari Fire",
     "category": "Adquisición Nueva",
@@ -18138,7 +18030,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Inari%20Fire"
   },
   {
-    "sheet_id": "675",
+    "sheet_id": "671",
     "name": "Jigabyte",
     "original_name": "Jigabyte",
     "category": "Adquisición Nueva",
@@ -18165,7 +18057,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jigabyte"
   },
   {
-    "sheet_id": "676",
+    "sheet_id": "672",
     "name": "Nefarious Archfiend Eater of Nefariousness",
     "original_name": "Nefarious Archfiend Eater of Nefariousness",
     "category": "Adquisición Nueva",
@@ -18192,7 +18084,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Nefarious%20Archfiend%20Eater%20of%20Nefariousness"
   },
   {
-    "sheet_id": "677",
+    "sheet_id": "673",
     "name": "Photon Sabre Tiger",
     "original_name": "Photon Sabre Tiger",
     "category": "Adquisición Nueva (Carta Extra)",
@@ -18219,7 +18111,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Photon%20Sabre%20Tiger"
   },
   {
-    "sheet_id": "678",
+    "sheet_id": "674",
     "name": "Hardened Armed Dragon",
     "original_name": "Hardened Armed Dragon",
     "category": "Adquisición Nueva",
@@ -18246,7 +18138,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hardened%20Armed%20Dragon"
   },
   {
-    "sheet_id": "679",
+    "sheet_id": "675",
     "name": "Gizmek Makami, the Ferocious Fanged Fortress",
     "original_name": "Gizmek Makami, the Ferocious Fanged Fortress",
     "category": "Adquisición Nueva",
@@ -18273,7 +18165,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gizmek%20Makami%2C%20the%20Ferocious%20Fanged%20Fortress"
   },
   {
-    "sheet_id": "680",
+    "sheet_id": "676",
     "name": "Evilswarm Salamandra",
     "original_name": "Evilswarm Salamandra",
     "category": "Adquisición Nueva",
@@ -18300,7 +18192,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evilswarm%20Salamandra"
   },
   {
-    "sheet_id": "681",
+    "sheet_id": "677",
     "name": "Bazoo the Soul-Eater",
     "original_name": "Bazoo the Soul-Eater",
     "category": "Adquisición Nueva",
@@ -18327,7 +18219,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Bazoo%20the%20Soul-Eater"
   },
   {
-    "sheet_id": "682",
+    "sheet_id": "678",
     "name": "Angel O1",
     "original_name": "Angel O1",
     "category": "Adquisición Nueva",
@@ -18354,7 +18246,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Angel%20O1"
   },
   {
-    "sheet_id": "683",
+    "sheet_id": "679",
     "name": "Dream Clown",
     "original_name": "Dream Clown",
     "category": "Adquisición Nueva",
@@ -18381,7 +18273,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dream%20Clown"
   },
   {
-    "sheet_id": "684",
+    "sheet_id": "680",
     "name": "Magical Broker",
     "original_name": "Magical Broker",
     "category": "Adquisición Nueva",
@@ -18408,7 +18300,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magical%20Broker"
   },
   {
-    "sheet_id": "685",
+    "sheet_id": "681",
     "name": "Jurrac Iguanon",
     "original_name": "Jurrac Iguanon",
     "category": "Adquisición Nueva",
@@ -18435,7 +18327,7 @@
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jurrac%20Iguanon"
   },
   {
-    "sheet_id": "686",
+    "sheet_id": "682",
     "name": "Denko Sekka",
     "original_name": "Denko Sekka",
     "category": "Adquisición Nueva",
