@@ -12,16 +12,16 @@ Plataforma interactiva para la gestión de cartas físicas, análisis de mazos c
 Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configurados con **100% de cartas físicas** en tu inventario, sin compartir cartas entre ellos.
 
 ### 1. 🔴 Mazo HÉROE (Formato Avanzado / Moderno) — *(Agresivo / Fusión / Xyz & Links)*
-* **Composición:** **40 Main Deck** (16 Monstruos, 17 Mágicas, 7 Trampas) + **13 Extra Deck**.
-* **Estrategia:** Baraja HÉROE revisada y 100% física: motor de Fusión (2x *Polymerization*, *Soul Union*, *King of the Swamp*, *Blazeman*, *Vyon*), Elemental HERO Normales (*Sparkman*, *Avian*, *Burstinatrix*, *Neos Alius*) con *Swing of Memories* y *The Warrior Returning Alive*, *Blue Flame Swordsman*, 2x *Evil HERO Vicious Claws*, *Sangan*, Hand Traps (*Effect Veiler*, *Droll & Lock Bird*), *Forbidden Chalice*, *Forbidden Lance*, *Book of Moon*, *Galaxy Cyclone* y *Breakthrough Skill*.
+* **Composición:** **40 Main Deck** (15 Monstruos, 17 Mágicas, 8 Trampas) + **13 Extra Deck**.
+* **Estrategia:** Baraja HÉROE revisada y 100% física: motor de Fusión (2x *Polymerization*, *Fusion Reserve*, *Soul Union*, *King of the Swamp*, *Blazeman*, *Vyon*), Elemental HERO Normales (*Sparkman*, *Avian*, *Burstinatrix*, *Neos Alius*) con *Swing of Memories* y *The Warrior Returning Alive*, *Blue Flame Swordsman*, 2x *Evil HERO Vicious Claws*, *Sangan*, *Effect Veiler*, *Forbidden Chalice*, *Forbidden Lance*, *Book of Moon*, *Galaxy Cyclone* y *Breakthrough Skill*.
 * **Extra Deck (13):** *Vision HERO Trinity*, *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Elemental HERO Tempest*, *Xtra HERO Cross Crusader* (x2), *Xtra HERO Dread Decimator*, *Dharc the Dark Charmer, Gloomy*, *Castel, the Skyblaster Musketeer*, *Daigusto Emeral*, *Heroic Champion - Magnum Excalibur*, *Divine Arsenal AA-ZEUS - Sky Thunder*.
 * **Estado:** **53/53 Completo (100% en Colección)**.
 
 ### 2. ❄️ Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno) — *(Sincronía & Control AGUA)*
-* **Composición:** **40 Main Deck** (24 Monstruos, 11 Mágicas, 5 Trampas) + **5 Extra Deck**.
+* **Composición:** **40 Main Deck** (24 Monstruos, 11 Mágicas, 5 Trampas) + **4 Extra Deck**.
 * **Estrategia:** Baraja de control y Sincronías 100% AGUA basada en *Freezing Chains* (*Revealer*, *Speaker*, *Hexa Spirit*, *General Wayne*, *Raiho*, *Gantala*, *Medium*, *Spellbreaker*, *Blizzed*) potenciada con 3x *Ice Doll*, *Ice Doll Mirror*, *Magic Triangle of the Ice Barrier*, *Moulinglacia*, *Fishborg Launcher*, *Silent Angler*, *Aqua Spirit*, *Zuijin of the Ice Barrier*, *Penguin Soldier* y *Swords of Revealing Light*.
-* **Extra Deck (5):** *Trishula, Zero Dragon of the Ice Barrier*, *Gungnir, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, 2x *Coral Dragon*.
-* **Estado:** **45/45 Completo (100% en Colección)**.
+* **Extra Deck (4):** *Trishula, Zero Dragon of the Ice Barrier*, *Gungnir, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, *Coral Dragon*.
+* **Estado:** **44/44 Completo (100% en Colección)**.
 
 ### 3. 🟡 Mazo LIGHTSWORN (Formato EDISON) — *(Edison 2010 Competitivo + Side Deck)*
 * **Composición:** **40 Main Deck** (23 Monstruos, 11 Mágicas, 6 Trampas) + **4 Extra Deck** + **7 Side Deck**.

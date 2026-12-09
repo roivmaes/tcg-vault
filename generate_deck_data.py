@@ -34,7 +34,7 @@ def generate_all_decks():
             "format": "Avanzado / Moderno",
             "tag": "HÉROE / Agresivo & Fusión",
             "tag_color": "red",
-            "description": "Baraja HÉROE revisada y 100% física: motor de Fusión (2x Polymerization, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Swing of Memories y The Warrior Returning Alive, Blue Flame Swordsman, 2x Evil HERO Vicious Claws, Sangan, Hand Traps (Veiler, Droll), Forbidden Chalice, Forbidden Lance, Galaxy Cyclone y Breakthrough Skill. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
+            "description": "Baraja HÉROE revisada y 100% física: motor de Fusión (2x Polymerization, Fusion Reserve, Soul Union, King of the Swamp, Blazeman, Vyon), Elemental HERO Normales (Sparkman, Avian, Burstinatrix, Neos Alius) con Swing of Memories y The Warrior Returning Alive, Blue Flame Swordsman, 2x Evil HERO Vicious Claws, Sangan, Effect Veiler, Forbidden Chalice, Forbidden Lance, Galaxy Cyclone y Breakthrough Skill. Extra Deck de 13 cartas con Fusiones (incl. Tempest), Enlaces y Xyz (Castel, Emeral, Magnum Excalibur, AA-ZEUS).",
             "cards_spec": [
                 # MONSTRUOS (17)
                 {"name": "Vision HERO Vyon", "count": 1, "section": "monsters", "note": "Carta Suelta — Envía a Denier al cementerio y busca Polymerization"},
@@ -51,7 +51,6 @@ def generate_all_decks():
                 {"name": "King of the Swamp", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Busca Polymerization o sustituye cualquier material de fusión (ej. Neos)"},
                 {"name": "Sangan", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Busca a Vyon, Blazeman, Denier o Hand Traps"},
                 {"name": "Effect Veiler", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que niega efectos de monstruos rivales"},
-                {"name": "Droll & Lock Bird", "count": 1, "section": "monsters", "note": "Decks y Cajas — Handtrap que detiene búsquedas del oponente"},
 
                 # MAGIAS (15)
                 {"name": "A Hero Lives", "count": 2, "section": "spells", "note": "Carta Suelta / Cartas Sueltas — 2 copias: invoca un Elemental HERO Nv.4- del mazo (Blazeman, Wildheart, Alius, Bubbleman, Sparkman, Avian, Burstinatrix) sin monstruos boca arriba"},
@@ -74,6 +73,7 @@ def generate_all_decks():
                 {"name": "Hero Signal", "count": 1, "section": "traps", "note": "Midterm Paradox — Invoca un Elemental HERO del mazo si destruyen un monstruo"},
                 {"name": "Soul Union", "count": 1, "section": "traps", "note": "Cartas Sueltas — Trampa: Invoca por Fusión un Elemental HERO desterrando materiales del GY"},
                 {"name": "Breakthrough Skill", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega los efectos de un monstruo rival en campo y una segunda vez desterrándola del GY"},
+                {"name": "Fusion Reserve", "count": 1, "section": "traps", "note": "Adquisición Nueva — Revela Tempest en Extra Deck para buscar a Bubbleman, Sparkman o Avian y recuperar Polymerization del GY"},
                 {"name": "Solemn Warning", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega invocaciones pagando 2000 LP"},
                 {"name": "Crackdown", "count": 1, "section": "traps", "note": "Decks y Cajas — Roba el control permanente de un monstruo rival"},
                 {"name": "Drowning Mirror Force", "count": 1, "section": "traps", "note": "Decks y Cajas — Baraja todos los monstruos atacantes rivales al mazo"},
@@ -95,16 +95,16 @@ def generate_all_decks():
             ]
         },
 
-        # 2. ICE BARRIER / AGUA (40 Main + 5 Extra — Sincronía & Control AGUA)
+        # 2. ICE BARRIER / AGUA (40 Main + 4 Extra — Sincronía & Control AGUA)
         {
             "id": "ice_barrier_water",
             "name": "Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno)",
             "short_name": "Mazo Ice Barrier",
-            "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 5 Extra Deck): Control de hielo, motor Ice Doll y 5 Sincronías AGUA",
+            "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 4 Extra Deck): Control de hielo, motor Ice Doll y 4 Sincronías AGUA",
             "format": "Avanzado / Moderno",
             "tag": "Ice Barrier / Sincronía & Control AGUA",
             "tag_color": "cyan",
-            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Magic Triangle of the Ice Barrier, Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Penguin Soldier y Blizzed. Extra Deck legal 100% AGUA con Trishula Zero, Gungnir, Dewloren y 2x Coral Dragon.",
+            "description": "Mazo de control y Sincronías 100% AGUA centrado en la Barrera de Hielo (Freezing Chains) potenciado con 3x Ice Doll, Ice Doll Mirror, Magic Triangle of the Ice Barrier, Moulinglacia, Fishborg Launcher, Silent Angler, Aqua Spirit, Zuijin, Penguin Soldier y Blizzed. Extra Deck legal 100% AGUA con Trishula Zero, Gungnir, Dewloren y Coral Dragon.",
             "cards_spec": [
                 # MONSTRUOS (25)
                 {"name": "Revealer of the Ice Barrier", "count": 1, "section": "monsters", "note": "Decks y Cajas (Freezing Chains) — Descarta 1 carta para invocar un Cantante Ice Barrier del mazo"},
@@ -153,7 +153,7 @@ def generate_all_decks():
                 {"name": "Trishula, Zero Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 11: destierra hasta 3 cartas rivales y flota en Trishula"},
                 {"name": "Gungnir, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 7: descarta hasta 2 cartas para destruir hasta 2 cartas rivales"},
                 {"name": "Dewloren, Tiger King of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 6: rebota cartas continuas para ganar ATK masivo"},
-                {"name": "Coral Dragon", "count": 2, "section": "extra", "note": "Decks y Cajas / Set Principiante 2 Jugadores — 2 copias: Sincronía Cantante Nv. 6 que destruye y roba 1 carta"}
+                {"name": "Coral Dragon", "count": 1, "section": "extra", "note": "Decks y Cajas — Sincronía Cantante Nv. 6 que destruye 1 carta y roba 1 carta al ir al GY"}
             ]
         },
 
