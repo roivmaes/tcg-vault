@@ -194,7 +194,7 @@ def generate_all_decks():
             "format": "Edison (Abril 2010)",
             "tag": "Lightsworn / Edison Retro",
             "tag_color": "amber",
-            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 2x Wulf, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia, Super-Nimble Mega Hamster), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Shrink, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
+            "description": "Mazo Lightsworn competitivo y 100% legal para el formato Edison (Abril 2010), actualizado con nuevas adquisiciones (2x Judgment Dragon, 3x Lyla, 3x Ryko, 2x Honest, 2x Wulf, Shire, 3x Solar Recharge, 2x Gold Sarcophagus, Plaguespreader Zombie, Tragoedia), Extra Deck de 4 Sincronías clave (Catastor, Goyo Guardian, Brionac, Black Rose Dragon) y Side Deck completo de 15 cartas (Cyber Dragon x2, Mobius, D.D. Crow, Fissure, Pot of Avarice, Call of the Haunted, Shrink, Brain Control, Jinzo, Vanquishing Light, Glorious Illusion, Needle Ceiling, Shield Crush, Cursed Seal of the Forbidden Spell).",
             "cards_spec": [
                 # MONSTRUOS (23)
                 {"name": "Judgment Dragon", "count": 2, "section": "monsters", "note": "Decks y Cajas + Adquisición — Jefe supremo de 3000 ATK (Semi-Limitada a 2)"},
@@ -211,7 +211,7 @@ def generate_all_decks():
                 {"name": "Card Trooper", "count": 1, "section": "monsters", "note": "Set de Principiante 2 Jugadores — Muele hasta 3 cartas y roba al destruirse (Limitada a 1 en Edison)"},
                 {"name": "Necro Gardna", "count": 1, "section": "monsters", "note": "Decks y Cajas — Anula un ataque desde el cementerio (Limitada a 1 en Edison)"},
                 {"name": "Tragoedia", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Handtrap defensiva que escala ATK y controla monstruos (Limitada a 1 en Edison)"},
-                {"name": "Super-Nimble Mega Hamster", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Efecto Flip: invoca a Ryko boca abajo desde el mazo"},
+                {"name": "Shire, Lightsworn Spirit", "count": 1, "section": "monsters", "note": "Decks y Cajas — Gana 300 ATK por cada Lightsworn diferente en GY"},
                 {"name": "Plaguespreader Zombie", "count": 1, "section": "monsters", "note": "Adquisición Nueva — Cantante Nv. 2 que revive desde el GY para Sincronías (Limitada a 1 en Edison)"},
 
                 # MAGIAS (11)

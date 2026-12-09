@@ -27,7 +27,7 @@ Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configur
 
 ### 3. 🟡 Mazo LIGHTSWORN (Formato EDISON) — *(Edison 2010 Competitivo + Side Deck)*
 * **Composición:** **40 Main Deck** (23 Monstruos, 11 Mágicas, 6 Trampas) + **4 Extra Deck** + **15 Side Deck**.
-* **Estrategia:** Diseñado y 100% legal para el formato retro competitivo Edison (Abril 2010), sin conflictos con HÉROE y Dark World. Potenciado con nuevas adquisiciones: 2x *Judgment Dragon*, 3x *Lyla*, 3x *Ryko*, 2x *Honest*, 2x *Wulf*, *Lumina*, *Card Trooper*, *Tragoedia*, *Super-Nimble Mega Hamster*, *Plaguespreader Zombie*, 3x *Solar Recharge*, 2x *Gold Sarcophagus*, 2x *Monster Reincarnation*, *Charge of the Light Brigade*, *Foolish Burial*, *Reinforcement of the Army* y 2x *Beckoning Light*.
+* **Estrategia:** Diseñado y 100% legal para el formato retro competitivo Edison (Abril 2010), sin conflictos con HÉROE y Dark World. Potenciado con nuevas adquisiciones: 2x *Judgment Dragon*, 3x *Lyla*, 3x *Ryko*, 2x *Honest*, 2x *Wulf*, *Shire*, *Lumina*, *Card Trooper*, *Tragoedia*, *Plaguespreader Zombie*, 3x *Solar Recharge*, 2x *Gold Sarcophagus*, 2x *Monster Reincarnation*, *Charge of the Light Brigade*, *Foolish Burial*, *Reinforcement of the Army* y 2x *Beckoning Light*.
 * **Extra Deck (4):** *Ally of Justice Catastor*, *Goyo Guardian*, *Brionac, Dragon of the Ice Barrier*, *Black Rose Dragon*.
 * **Side Deck (15):** 2x *Cyber Dragon*, *Mobius the Frost Monarch*, *D.D. Crow*, *Fissure*, *Pot of Avarice*, *Call of the Haunted*, *Shrink*, *Brain Control*, *Jinzo*, *Vanquishing Light*, *Glorious Illusion*, *Needle Ceiling*, *Shield Crush*, *Cursed Seal of the Forbidden Spell*.
 * **Estado:** **59/59 Completo (100% en Colección)**.
