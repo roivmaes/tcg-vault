@@ -30,7 +30,7 @@ def generate_all_decks():
             "id": "hero_deck",
             "name": "Mazo HÉROE (Formato Avanzado / Moderno)",
             "short_name": "Mazo HÉROE",
-            "subtitle": "Mazo HÉROE Optimizado (40 Main Deck + 13 Extra Deck): Fusiones, Enlaces, Xyz Rango 4, Zeus y Hand Traps",
+            "subtitle": "Mazo HÉROE Optimizado (40 Main Deck + 15 Extra Deck + 8 Side Deck): Fusiones, Enlaces, Xyz Rango 4, Zeus y Hand Traps",
             "format": "Avanzado / Moderno",
             "tag": "HÉROE / Agresivo & Fusión",
             "tag_color": "red",
@@ -79,19 +79,31 @@ def generate_all_decks():
                 {"name": "Crackdown", "count": 1, "section": "traps", "note": "Decks y Cajas — Roba el control permanente de un monstruo rival"},
                 {"name": "Fiendish Chain", "count": 1, "section": "traps", "note": "Decks y Cajas — Niega efectos e impide atacar a un monstruo rival"},
 
-                # EXTRA DECK (13)
+                # EXTRA DECK (15)
                 {"name": "Vision HERO Trinity", "count": 1, "section": "extra", "note": "Carta Suelta — Fusión devastadora de 5000 ATK y 3 ataques"},
                 {"name": "Elemental HERO Nova Master", "count": 1, "section": "extra", "note": "Cartas Sueltas / Midterm Paradox — Fusión Blazeman/Burstinatrix (FUEGO) + Elemental HERO"},
                 {"name": "Elemental HERO Escuridao", "count": 1, "section": "extra", "note": "Carta Suelta — Fusión con monstruo Oscuridad (Vyon/Denier)"},
                 {"name": "Elemental HERO Neos Knight", "count": 1, "section": "extra", "note": "Carta Suelta — Fusión con King of the Swamp + Guerrero: doble ataque"},
                 {"name": "Elemental HERO Tempest", "count": 1, "section": "extra", "note": "Midterm Paradox — Fusión Avian + Sparkman + Bubbleman (2800 ATK, protege de destrucción en batalla)"},
+                {"name": "First of the Dragons", "count": 1, "section": "extra", "note": "Adquisición Nueva — 2 Monstruos Normales (Sparkman/Avian/Burstinatrix): inmune a efectos de monstruos"},
+                {"name": "Lightstorm Dragon", "count": 1, "section": "extra", "note": "Cartas Sueltas — Sincronía Nv. 9 (Veiler + Fusión Nv. 8): destruye M/T y tiene 2500 DEF para Dragon's Mind"},
                 {"name": "Xtra HERO Cross Crusader", "count": 2, "section": "extra", "note": "Cartas Sueltas — 2 copias: Link-2 buscador y revividor de HÉROES"},
                 {"name": "Xtra HERO Dread Decimator", "count": 1, "section": "extra", "note": "Carta Suelta — Link-3 con daño de penetración y boost de ATK"},
                 {"name": "Dharc the Dark Charmer, Gloomy", "count": 1, "section": "extra", "note": "Cartas Sueltas — Link-2: revive un monstruo OSCURIDAD del cementerio rival"},
                 {"name": "Castel, the Skyblaster Musketeer", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Xyz Rango 4: baraja cualquier carta boca arriba al mazo"},
                 {"name": "Daigusto Emeral", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Xyz Rango 4: recicla 3 monstruos del GY y roba 1 carta"},
                 {"name": "Heroic Champion - Magnum Excalibur", "count": 1, "section": "extra", "note": "Carta Suelta — Xyz Rango 4 Guerrero: sube a 4000 ATK para rematar"},
-                {"name": "Divine Arsenal AA-ZEUS - Sky Thunder", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Xyz Rango 12: sobre cualquier Xyz tras batallar para limpiar el campo"}
+                {"name": "Divine Arsenal AA-ZEUS - Sky Thunder", "count": 1, "section": "extra", "note": "Set de Principiante 2 Jugadores — Xyz Rango 12: sobre cualquier Xyz tras batallar para limpiar el campo"},
+
+                # SIDE DECK (8)
+                {"name": "Dogoran, the Mad Flame Kaiju", "count": 1, "section": "side", "note": "Midterm Paradox — Tributa jefes inmunes del rival y es FUEGO para Nova Master"},
+                {"name": "Denko Sekka", "count": 1, "section": "side", "note": "Adquisición Nueva — Bloquea por completo las Mágicas/Trampas colocadas del rival yendo 2.º"},
+                {"name": "Night Beam", "count": 1, "section": "side", "note": "Set de Principiante 2 Jugadores — Destruye 1 Mágica/Trampa colocada sin que el rival pueda encadenarla"},
+                {"name": "Twister", "count": 1, "section": "side", "note": "Adquisición Nueva — Respuesta rápida contra floodgates boca arriba"},
+                {"name": "Book of Eclipse", "count": 1, "section": "side", "note": "Adquisición Nueva — Voltea boca abajo todo el campo rival en Spell Speed 2"},
+                {"name": "Hero's Rule 1: Five Freedoms", "count": 1, "section": "side", "note": "Cartas Sueltas — Destierra hasta 5 cartas de cualquier cementerio"},
+                {"name": "Drowning Mirror Force", "count": 1, "section": "side", "note": "Decks y Cajas — Baraja atacantes directos del rival al mazo"},
+                {"name": "Form Change", "count": 1, "section": "side", "note": "Midterm Paradox — Intercambia Fusiones HÉROE Nv. 8 en Battle Phase"}
             ]
         },
 
@@ -100,7 +112,7 @@ def generate_all_decks():
             "id": "ice_barrier_water",
             "name": "Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno)",
             "short_name": "Mazo Ice Barrier",
-            "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 4 Extra Deck): Control de hielo, motor Ice Doll y 4 Sincronías AGUA",
+            "subtitle": "Mazo Ice Barrier / AGUA (40 Main Deck + 4 Extra Deck + 8 Side Deck): Control de hielo, motor Ice Doll y 4 Sincronías AGUA",
             "format": "Avanzado / Moderno",
             "tag": "Ice Barrier / Sincronía & Control AGUA",
             "tag_color": "cyan",
@@ -153,7 +165,17 @@ def generate_all_decks():
                 {"name": "Trishula, Zero Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 11: destierra hasta 3 cartas rivales y flota en Trishula"},
                 {"name": "Gungnir, Dragon of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 7: descarta hasta 2 cartas para destruir hasta 2 cartas rivales"},
                 {"name": "Dewloren, Tiger King of the Ice Barrier", "count": 1, "section": "extra", "note": "Decks y Cajas (Freezing Chains) — Sincronía 6: rebota cartas continuas para ganar ATK masivo"},
-                {"name": "Coral Dragon", "count": 1, "section": "extra", "note": "Decks y Cajas — Sincronía Cantante Nv. 6 que destruye 1 carta y roba 1 carta al ir al GY"}
+                {"name": "Coral Dragon", "count": 1, "section": "extra", "note": "Decks y Cajas — Sincronía Cantante Nv. 6 que destruye 1 carta y roba 1 carta al ir al GY"},
+
+                # SIDE DECK (8)
+                {"name": "Spiritual Water Art - Aoi", "count": 1, "section": "side", "note": "Adquisición Nueva — Tributa 1 AGUA para mirar la mano rival y descartarle 1 carta (brutal yendo 1.º)"},
+                {"name": "Mirror of the Ice Barrier", "count": 1, "section": "side", "note": "Adquisición Nueva — Castiga efectos que destierren tus cartas desde mano, campo o GY"},
+                {"name": "Eisbahn", "count": 1, "section": "side", "note": "Adquisición Nueva — Cambia a Defensa a cualquier monstruo no-AGUA invocado"},
+                {"name": "Terror of Trishula", "count": 1, "section": "side", "note": "Adquisición Nueva — Trampa de arquetipo con negación/destierro junto a Sincronías Ice Barrier"},
+                {"name": "Skill Drain", "count": 1, "section": "side", "note": "Decks y Cajas — Floodgate (Limitada a 1) para frenar efectos de monstruos rivales"},
+                {"name": "Mind Crush", "count": 1, "section": "side", "note": "Decks y Cajas — Castiga buscadores descartando cartas de la mano rival"},
+                {"name": "Paleozoic Dinomischus", "count": 1, "section": "side", "note": "Decks y Cajas — Destierra carta boca arriba y vuelve del GY como Nv. 2 AGUA Aqua"},
+                {"name": "Enemy Controller", "count": 1, "section": "side", "note": "Adquisición Nueva — Cambia posición o tributa para robar un monstruo rival para Sincronía"}
             ]
         },
 

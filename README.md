@@ -12,16 +12,18 @@ Plataforma interactiva para la gestión de cartas físicas, análisis de mazos c
 Los 3 mazos cuentan con **exactamente 40 cartas de Main Deck** y están configurados con **100% de cartas físicas** en tu inventario, sin compartir cartas entre ellos.
 
 ### 1. 🔴 Mazo HÉROE (Formato Avanzado / Moderno) — *(Agresivo / Fusión / Xyz & Links)*
-* **Composición:** **40 Main Deck** (15 Monstruos, 18 Mágicas, 7 Trampas) + **13 Extra Deck**.
+* **Composición:** **40 Main Deck** (15 Monstruos, 18 Mágicas, 7 Trampas) + **15 Extra Deck** + **8 Side Deck**.
 * **Estrategia:** Baraja HÉROE optimizada y 100% física: motor de Fusión (2x *Polymerization*, *Fusion Substitute*, *Fusion Reserve*, *Soul Union*, *King of the Swamp*, *Blazeman*, *Vyon*), Elemental HERO Normales (*Sparkman*, *Avian*, *Burstinatrix*, *Neos Alius*) con *Unexpected Dai*, *Swing of Memories* y *The Warrior Returning Alive*, *Blue Flame Swordsman*, 2x *Evil HERO Vicious Claws*, *Sangan*, *Effect Veiler*, *Forbidden Chalice*, *Forbidden Lance*, *Book of Moon*, *Galaxy Cyclone*, *Breakthrough Skill* y *Dragon's Mind*.
-* **Extra Deck (13):** *Vision HERO Trinity*, *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Elemental HERO Tempest*, *Xtra HERO Cross Crusader* (x2), *Xtra HERO Dread Decimator*, *Dharc the Dark Charmer, Gloomy*, *Castel, the Skyblaster Musketeer*, *Daigusto Emeral*, *Heroic Champion - Magnum Excalibur*, *Divine Arsenal AA-ZEUS - Sky Thunder*.
-* **Estado:** **53/53 Completo (100% en Colección)**.
+* **Extra Deck (15):** *Vision HERO Trinity*, *Elemental HERO Nova Master*, *Elemental HERO Escuridao*, *Elemental HERO Neos Knight*, *Elemental HERO Tempest*, *First of the Dragons*, *Lightstorm Dragon*, *Xtra HERO Cross Crusader* (x2), *Xtra HERO Dread Decimator*, *Dharc the Dark Charmer, Gloomy*, *Castel, the Skyblaster Musketeer*, *Daigusto Emeral*, *Heroic Champion - Magnum Excalibur*, *Divine Arsenal AA-ZEUS - Sky Thunder*.
+* **Side Deck (8):** *Dogoran, the Mad Flame Kaiju*, *Denko Sekka*, *Night Beam*, *Twister*, *Book of Eclipse*, *Hero's Rule 1: Five Freedoms*, *Drowning Mirror Force*, *Form Change*.
+* **Estado:** **63/63 Completo (100% en Colección)**.
 
 ### 2. ❄️ Mazo ICE BARRIER / AGUA (Formato Avanzado / Moderno) — *(Sincronía & Control AGUA)*
-* **Composición:** **40 Main Deck** (24 Monstruos, 11 Mágicas, 5 Trampas) + **4 Extra Deck**.
+* **Composición:** **40 Main Deck** (24 Monstruos, 11 Mágicas, 5 Trampas) + **4 Extra Deck** + **8 Side Deck**.
 * **Estrategia:** Baraja de control y Sincronías 100% AGUA basada en *Freezing Chains* (*Revealer*, *Speaker*, *Hexa Spirit*, *General Wayne*, *Raiho*, *Gantala*, *Medium*, *Spellbreaker*, *Blizzed*) potenciada con 3x *Ice Doll*, *Ice Doll Mirror*, *Spellbook of Knowledge* (10 Spellcasters), *Moulinglacia*, *Fishborg Launcher*, *Silent Angler*, *Aqua Spirit*, *Zuijin of the Ice Barrier*, *Penguin Soldier* y *Swords of Revealing Light*.
 * **Extra Deck (4):** *Trishula, Zero Dragon of the Ice Barrier*, *Gungnir, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, *Coral Dragon*.
-* **Estado:** **44/44 Completo (100% en Colección)**.
+* **Side Deck (8):** *Spiritual Water Art - Aoi*, *Mirror of the Ice Barrier*, *Eisbahn*, *Terror of Trishula*, *Skill Drain*, *Mind Crush*, *Paleozoic Dinomischus*, *Enemy Controller*.
+* **Estado:** **52/52 Completo (100% en Colección)**.
 
 ### 3. 🟡 Mazo LIGHTSWORN (Formato EDISON) — *(Edison 2010 Competitivo + Side Deck)*
 * **Composición:** **40 Main Deck** (23 Monstruos, 11 Mágicas, 6 Trampas) + **4 Extra Deck** + **7 Side Deck**.
