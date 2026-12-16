@@ -291,7 +291,7 @@
                   PRO
                 </span>
               </div>
-              <p class="text-[10.5px] text-gray-400/80 tracking-normal hidden xl:block font-medium leading-none mt-1">Bóveda de Cartas, Decks & Cotizaciones en Vivo</p>
+              <p class="text-[10.5px] text-gray-400/80 tracking-normal hidden 2xl:block font-medium leading-none mt-1">Bóveda de Cartas, Decks & Cotizaciones en Vivo</p>
             </div>
           </div>
         </div>
@@ -341,6 +341,12 @@
               <span class="text-gray-400 text-[10px] uppercase font-bold tracking-wider">Cartera:</span>
               <span id="header-quick-total-value" class="font-bold font-stats text-cyan-300 text-sm">$0.00 USD</span>
             </div>
+          </div>
+
+          <!-- Selector de Idioma de Cartas (ES / EN) -->
+          <div class="flex items-center p-0.5 bg-[#09121f] rounded-xl border border-white/10 text-[11px] font-black shadow-inner" title="Cambiar idioma de nombres y efectos de las cartas (Español / Inglés)">
+            <button id="lang-btn-es" onclick="setCardLang('es')" class="px-2 py-1.5 rounded-lg bg-cyan-600 text-white transition">ES</button>
+            <button id="lang-btn-en" onclick="setCardLang('en')" class="px-2 py-1.5 rounded-lg text-gray-400 hover:text-white transition">EN</button>
           </div>
 
           <!-- Botón Búsqueda Rápida (Ctrl+K) -->
@@ -821,11 +827,56 @@
 
       </div>
 
+      <!-- PANEL INTERACTIVO: PISTAS, COMBOS Y ESTRATEGIA DEL MAZO -->
+      <section id="deck-tactical-guide" class="hidden glass-panel rounded-3xl border border-amber-400/30 shadow-2xl overflow-hidden scroll-mt-36">
+        <div class="px-5 sm:px-6 py-4 bg-gradient-to-r from-amber-500/10 via-[#0a1324] to-cyan-500/10 border-b border-white/10 flex items-center justify-between gap-3 flex-wrap">
+          <button onclick="toggleDeckGuide()" class="flex items-center gap-3 text-left group flex-1 min-w-[220px]">
+            <span class="w-10 h-10 rounded-2xl bg-amber-500/15 border border-amber-400/40 flex items-center justify-center text-amber-300 shrink-0 shadow">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </span>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-sm sm:text-base font-black font-display text-amber-200 group-hover:text-white transition tracking-wide">Pistas y Estrategia del Mazo</h3>
+                <span class="text-[9px] font-mono uppercase px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-400/30">Guía Interactiva</span>
+              </div>
+              <p id="guide-tagline" class="text-[11px] text-gray-400 truncate mt-0.5"></p>
+            </div>
+            <i data-lucide="chevron-down" id="guide-chevron" class="w-4 h-4 text-gray-400 transition-transform duration-300 rotate-180 shrink-0"></i>
+          </button>
+
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <button onclick="setDeckGuideTab('phases')" data-gtab="phases" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-600 text-white transition shadow">🎯 Plan</button>
+            <button onclick="setDeckGuideTab('combos')" data-gtab="combos" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🔥 5 Combos</button>
+            <button onclick="setDeckGuideTab('mistakes')" data-gtab="mistakes" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">⚠️ Errores</button>
+            <button onclick="setDeckGuideTab('side')" data-gtab="side" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🟦 Side Deck</button>
+          </div>
+        </div>
+
+        <div id="deck-guide-body" class="p-5 sm:p-6 space-y-5">
+          <!-- Regla #1 Destacada -->
+          <div id="guide-golden-rule" class="rounded-2xl p-4 bg-gradient-to-r from-amber-500/15 via-orange-500/10 to-transparent border border-amber-400/40 flex items-start gap-3">
+            <span class="p-2 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-400/40 shrink-0 mt-0.5">
+              <i data-lucide="zap" class="w-4 h-4"></i>
+            </span>
+            <div class="space-y-1">
+              <h4 id="guide-golden-title" class="text-xs sm:text-sm font-black text-amber-200"></h4>
+              <p id="guide-golden-body" class="text-xs text-gray-200 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <!-- Contenido dinámico de la pestaña activa -->
+          <div id="guide-tab-content"></div>
+        </div>
+      </section>
+
       <!-- BARRA DE NAVEGACIÓN RÁPIDA, BUSCADOR Y DENSIDAD DEL MAZO -->
       <div id="deck-quick-toolbar" class="glass-panel rounded-2xl p-3.5 shadow-xl flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3 md:sticky md:top-[5.25rem] z-30 border border-cyan-500/20">
         
         <!-- Quick-Jump Pills -->
         <div class="flex items-center gap-1.5 overflow-x-auto pb-1 lg:pb-0">
+          <button id="qj-guide-btn" onclick="jumpToDeckGuide()" class="hidden flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-xs font-bold whitespace-nowrap transition">
+            <span>🧭 Pistas</span>
+          </button>
           <a data-sec="deck-sec-monsters" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-monsters')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold whitespace-nowrap transition">
             <span>🟡 Monstruos</span>
             <span id="qj-monsters-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
@@ -1208,13 +1259,21 @@
           </span>
         </div>
 
-        <div>
-          <h2 id="modal-card-name" class="text-2xl font-bold font-display text-white tracking-wide">
-            Nombre de la Carta
-          </h2>
-          <p id="modal-card-type-line" class="text-xs text-gray-400 font-medium mt-0.5">
-            [ Tipo / Subtipo ]
-          </p>
+        <div class="flex items-start justify-between gap-2">
+          <div class="min-w-0">
+            <h2 id="modal-card-name" class="text-2xl font-bold font-display text-white tracking-wide leading-tight">
+              Nombre de la Carta
+            </h2>
+            <p id="modal-card-alt-name" class="hidden text-xs font-mono text-cyan-300/80 mt-0.5"></p>
+            <p id="modal-card-type-line" class="text-xs text-gray-400 font-medium mt-1">
+              [ Tipo / Subtipo ]
+            </p>
+          </div>
+          <!-- Switch rápido EN / ES dentro del modal -->
+          <div class="flex items-center p-0.5 bg-[#080d1a] rounded-xl border border-white/10 text-[10px] font-black shrink-0" title="Alternar idioma de esta carta">
+            <button id="modal-lang-es" onclick="setCardLang('es')" class="px-2 py-1 rounded-lg bg-cyan-600 text-white transition">ES</button>
+            <button id="modal-lang-en" onclick="setCardLang('en')" class="px-2 py-1 rounded-lg text-gray-400 hover:text-white transition">EN</button>
+          </div>
         </div>
 
         <div id="modal-stats-bar" class="flex items-center gap-3 py-2 border-y border-white/10 text-xs">
@@ -1243,10 +1302,25 @@
         </div>
 
         <div>
-          <h4 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1">Descripción / Efecto:</h4>
+          <div class="flex items-center justify-between mb-1">
+            <h4 class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Descripción / Efecto:</h4>
+            <span id="modal-desc-lang-badge" class="text-[9px] font-mono uppercase px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">Español Oficial</span>
+          </div>
           <div id="modal-card-desc" class="bg-[#080d1a] p-3.5 rounded-xl border border-white/[0.08] text-xs text-gray-300 leading-relaxed font-normal whitespace-pre-line max-h-40 overflow-y-auto">
             Texto del efecto...
           </div>
+        </div>
+
+        <!-- PISTA TÁCTICA PERSONALIZADA PARA ESTA CARTA -->
+        <div id="modal-tactical-tip" class="hidden rounded-2xl p-3.5 bg-gradient-to-br from-amber-500/15 via-[#0d1626] to-[#080d1a] border border-amber-400/40 space-y-1.5 shadow">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] uppercase font-black tracking-wider text-amber-300 flex items-center gap-1.5">
+              <i data-lucide="lightbulb" class="w-3.5 h-3.5 text-amber-300"></i>
+              <span>Pista Táctica en tu Mazo</span>
+            </span>
+            <span id="modal-tip-role" class="text-[9px] font-bold px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-200 border border-amber-400/30">Rol</span>
+          </div>
+          <p id="modal-tip-text" class="text-xs text-amber-50/95 leading-relaxed"></p>
         </div>
 
         <!-- INDICADOR DE USO EN MAZOS -->
@@ -1356,6 +1430,7 @@
   <!-- ARCHIVOS DE DATOS LOCALES -->
   <script src="cards_data.js"></script>
   <script src="decks_data.js"></script>
+  <script src="deck_guides_data.js"></script>
 
   <!-- LÓGICA DE LA APLICACIÓN -->
   <script>
@@ -1363,7 +1438,138 @@
       ? TCG_INITIAL_CARDS
       : ((typeof window !== 'undefined' && window.ALL_CARDS) ? window.ALL_CARDS : []);
     let initialDecks = (typeof TCG_DECKS_DATA !== 'undefined') ? TCG_DECKS_DATA : [];
+    let deckGuidesMap = (typeof TCG_DECK_GUIDES !== 'undefined') ? TCG_DECK_GUIDES : {};
     let customDecks = [];
+    let cardLang = (function() {
+      try { return localStorage.getItem('DUELIST_CARD_LANG') === 'en' ? 'en' : 'es'; }
+      catch (e) { return 'es'; }
+    })();
+    let deckGuideExpanded = true;
+    let deckGuideActiveTab = 'phases';
+
+    const ES_TYPE_MAP = {
+      'Normal Monster': 'Monstruo Normal',
+      'Effect Monster': 'Monstruo de Efecto',
+      'Flip Effect Monster': 'Monstruo de Efecto de Volteo',
+      'Tuner Monster': 'Monstruo Cantante',
+      'Tuner Effect Monster': 'Monstruo Cantante / Efecto',
+      'Tuner Normal Monster': 'Monstruo Cantante Normal',
+      'Gemini Monster': 'Monstruo Géminis',
+      'Spirit Monster': 'Monstruo Spirit',
+      'Union Effect Monster': 'Monstruo de Unión',
+      'Toon Monster': 'Monstruo Toon',
+      'Ritual Monster': 'Monstruo de Ritual',
+      'Ritual Effect Monster': 'Monstruo de Ritual / Efecto',
+      'Fusion Monster': 'Monstruo de Fusión',
+      'Fusion Effect Monster': 'Monstruo de Fusión',
+      'Synchro Monster': 'Monstruo de Sincronía',
+      'Synchro Effect Monster': 'Monstruo de Sincronía',
+      'Synchro Tuner Monster': 'Monstruo de Sincronía Cantante',
+      'Synchro Tuner Effect Monster': 'Monstruo de Sincronía Cantante',
+      'XYZ Monster': 'Monstruo Xyz',
+      'XYZ Effect Monster': 'Monstruo Xyz',
+      'Link Monster': 'Monstruo de Enlace',
+      'Link Effect Monster': 'Monstruo de Enlace',
+      'Spell Card': 'Carta Mágica',
+      'Normal Spell': 'Magia Normal',
+      'Quick-Play Spell': 'Magia de Juego Rápido',
+      'Continuous Spell': 'Magia Continua',
+      'Field Spell': 'Magia de Campo',
+      'Equip Spell': 'Magia de Equipo',
+      'Ritual Spell': 'Magia de Ritual',
+      'Trap Card': 'Carta de Trampa',
+      'Normal Trap': 'Trampa Normal',
+      'Continuous Trap': 'Trampa Continua',
+      'Counter Trap': 'Trampa de Contraefecto',
+      'Skill Card': 'Carta de Habilidad'
+    };
+    const ES_RACE_MAP = {
+      'Aqua': 'Aqua', 'Beast': 'Bestia', 'Beast-Warrior': 'Guerrero-Bestia', 'Creator-God': 'Dios Creador',
+      'Cyberse': 'Ciberso', 'Dinosaur': 'Dinosaurio', 'Divine-Beast': 'Bestia Divina', 'Dragon': 'Dragón',
+      'Fairy': 'Hada', 'Fiend': 'Demonio', 'Fish': 'Pez', 'Insect': 'Insecto', 'Machine': 'Máquina',
+      'Plant': 'Planta', 'Psychic': 'Psíquico', 'Pyro': 'Piro', 'Reptile': 'Reptil', 'Rock': 'Roca',
+      'Sea Serpent': 'Serpiente Marina', 'Spellcaster': 'Lanzador de Conjuros', 'Thunder': 'Trueno',
+      'Warrior': 'Guerrero', 'Winged Beast': 'Bestia Alada', 'Wyrm': 'Wyrm', 'Zombie': 'Zombi',
+      'Normal': 'Normal', 'Quick-Play': 'Juego Rápido', 'Continuous': 'Continua', 'Field': 'Campo',
+      'Equip': 'Equipo', 'Counter': 'Contraefecto', 'Ritual': 'Ritual'
+    };
+    const ES_ATTR_MAP = {
+      'LIGHT': 'LUZ', 'DARK': 'OSCURIDAD', 'WATER': 'AGUA', 'FIRE': 'FUEGO',
+      'EARTH': 'TIERRA', 'WIND': 'VIENTO', 'DIVINE': 'DIVINO'
+    };
+
+    function getCardDisplayName(card) {
+      if (!card) return '';
+      return (cardLang === 'es' && card.name_es) ? card.name_es : (card.name || '');
+    }
+    function getCardAltName(card) {
+      if (!card) return '';
+      const primary = getCardDisplayName(card);
+      const other = cardLang === 'es' ? (card.name || '') : (card.name_es || '');
+      return (other && other.toLowerCase() !== primary.toLowerCase()) ? other : '';
+    }
+    function getCardDisplayDesc(card) {
+      if (!card) return '';
+      return (cardLang === 'es' && card.desc_es) ? card.desc_es : (card.desc || '');
+    }
+    function getCardDisplayType(card) {
+      const raw = (card && (card.humanReadableCardType || card.type)) || 'Carta';
+      if (cardLang !== 'es') return raw;
+      return ES_TYPE_MAP[raw] || ES_TYPE_MAP[card.type] || raw;
+    }
+    function getCardDisplayRace(race) {
+      if (!race) return '';
+      return cardLang === 'es' ? (ES_RACE_MAP[race] || race) : race;
+    }
+    function getCardDisplayAttr(attr) {
+      if (!attr) return '';
+      return cardLang === 'es' ? (ES_ATTR_MAP[attr.toUpperCase()] || attr) : attr;
+    }
+    function getCardTacticalTip(cardName, preferredDeckId) {
+      const key = String(cardName || '').trim().toLowerCase();
+      if (!key) return null;
+      if (preferredDeckId && deckGuidesMap[preferredDeckId]?.card_tips?.[key]) {
+        return { ...deckGuidesMap[preferredDeckId].card_tips[key], deckId: preferredDeckId };
+      }
+      for (const [dId, g] of Object.entries(deckGuidesMap)) {
+        if (g?.card_tips?.[key]) return { ...g.card_tips[key], deckId: dId };
+      }
+      return null;
+    }
+
+    function updateLangButtons() {
+      const pairs = [
+        ['lang-btn-es', 'lang-btn-en', 'px-2 py-1.5 rounded-lg'],
+        ['modal-lang-es', 'modal-lang-en', 'px-2 py-1 rounded-lg']
+      ];
+      pairs.forEach(([esId, enId, base]) => {
+        const bEs = document.getElementById(esId);
+        const bEn = document.getElementById(enId);
+        if (bEs && bEn) {
+          bEs.className = `${base} transition ${cardLang === 'es' ? 'bg-cyan-600 text-white shadow' : 'text-gray-400 hover:text-white'}`;
+          bEn.className = `${base} transition ${cardLang === 'en' ? 'bg-cyan-600 text-white shadow' : 'text-gray-400 hover:text-white'}`;
+        }
+      });
+    }
+
+    function setCardLang(lang, silent) {
+      cardLang = lang === 'en' ? 'en' : 'es';
+      try { localStorage.setItem('DUELIST_CARD_LANG', cardLang); } catch (e) {}
+      updateLangButtons();
+      renderTopJewels();
+      renderCards();
+      if (routeState.tab === 'decks' && routeState.deckSlug && activeDeck) renderDeckView();
+      if (routeState.tab === 'builder') { renderBuilderView(); filterBuilderCatalog(); }
+      const simModal = document.getElementById('hand-simulator-modal');
+      if (simModal && !simModal.classList.contains('hidden')) renderSimulatedHand();
+      const cardModal = document.getElementById('card-modal');
+      if (cardModal && !cardModal.classList.contains('hidden') && currentModalCard) populateModalWithCard(currentModalCard);
+      const cmdModal = document.getElementById('command-palette-modal');
+      if (cmdModal && !cmdModal.classList.contains('hidden')) renderCommandResults();
+      if (!silent) {
+        showToast(cardLang === 'es' ? 'Cartas en Español oficial (con referencia EN)' : 'Cards switched to English (with ES reference)', 'languages');
+      }
+    }
 
     function loadCustomDecks() {
       const customMap = new Map();
@@ -1824,6 +2030,7 @@
 
     window.addEventListener('DOMContentLoaded', () => {
       lucide.createIcons();
+      updateLangButtons();
       updateStatistics();
       applyFilters();
       initCard3DTilt();
@@ -1961,14 +2168,15 @@
       strip.innerHTML = top.map((item, idx) => {
         const c = item.card;
         const safeName = escJsAttr(c.name);
+        const dispName = getCardDisplayName(c);
         return `
           <div onclick="openModalByName('${safeName}')" class="jewel-card snap-start shrink-0 w-44 sm:w-48 rounded-2xl p-2.5 flex items-center gap-2.5 cursor-pointer group">
             <div class="relative w-12 h-[68px] shrink-0 rounded-lg overflow-hidden bg-[#050811] border border-amber-400/30">
-              <img src="${c.image_url_small || c.image_url}" alt="${escHtml(c.name)}" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
+              <img src="${c.image_url_small || c.image_url}" alt="${escHtml(dispName)}" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
               <span class="absolute top-0.5 left-0.5 text-[8px] font-black px-1 rounded bg-amber-400 text-black font-stats">#${idx + 1}</span>
             </div>
             <div class="min-w-0 flex-1">
-              <div class="text-[11px] font-bold text-gray-100 truncate group-hover:text-amber-200 transition" title="${escHtml(c.name)}">${escHtml(c.name)}</div>
+              <div class="text-[11px] font-bold text-gray-100 truncate group-hover:text-amber-200 transition" title="${escHtml(dispName)}">${escHtml(dispName)}</div>
               <div class="text-[9.5px] text-gray-400 truncate">${escHtml(c.category || '')}</div>
               <div class="mt-1 flex items-center justify-between">
                 <span class="text-sm font-black font-stats text-amber-300">$${item.price.toFixed(2)}</span>
@@ -2040,12 +2248,14 @@
 
         if (query) {
           const matchName = card.name.toLowerCase().includes(query);
+          const matchNameEs = card.name_es && card.name_es.toLowerCase().includes(query);
           const matchOrig = card.original_name && card.original_name.toLowerCase().includes(query);
           const matchDesc = card.desc && card.desc.toLowerCase().includes(query);
+          const matchDescEs = card.desc_es && card.desc_es.toLowerCase().includes(query);
           const matchArch = card.archetype && card.archetype.toLowerCase().includes(query);
           const matchRace = card.race && card.race.toLowerCase().includes(query);
           const matchId = String(card.sheet_id || '') === query;
-          if (!matchName && !matchOrig && !matchDesc && !matchArch && !matchRace && !matchId) return false;
+          if (!matchName && !matchNameEs && !matchOrig && !matchDesc && !matchDescEs && !matchArch && !matchRace && !matchId) return false;
         }
 
         if (typeFilter !== 'all') {
@@ -2211,11 +2421,11 @@
 
                 <div class="p-3 flex-1 flex flex-col justify-between bg-[#080d1a]">
                   <div>
-                    <h3 class="text-xs font-bold text-gray-100 truncate group-hover:text-cyan-300 transition" title="${card.name}">
-                      ${card.name}
+                    <h3 class="text-xs font-bold text-gray-100 truncate group-hover:text-cyan-300 transition" title="${escHtml(getCardDisplayName(card))}${getCardAltName(card) ? ' (' + escHtml(getCardAltName(card)) + ')' : ''}">
+                      ${escHtml(getCardDisplayName(card))}
                     </h3>
                     <p class="text-[10px] text-gray-400 truncate mt-0.5">
-                      ${card.humanReadableCardType || card.type}
+                      ${getCardAltName(card) ? escHtml(getCardAltName(card)) : escHtml(getCardDisplayType(card))}
                     </p>
                   </div>
 
@@ -2230,7 +2440,7 @@
                         ${card.level ? `<span class="text-amber-400 font-normal text-[10px]">⭐${card.level}</span>` : ''}
                       </div>
                     ` : `
-                      <span class="text-[10px] text-gray-400 truncate">${card.race || 'Mágica/Trampa'}</span>
+                      <span class="text-[10px] text-gray-400 truncate">${escHtml(getCardDisplayRace(card.race) || getCardDisplayType(card))}</span>
                     `}
 
                     <span class="font-black text-emerald-400 text-xs tracking-tight">
@@ -2258,20 +2468,20 @@
               </td>
               <td class="py-2.5 px-4">
                 <div class="font-bold text-gray-100 text-xs hover:text-cyan-300 flex items-center gap-2">
-                  <span>${card.name}</span>
+                  <span>${escHtml(getCardDisplayName(card))}</span>
                   ${copyCount > 1 ? `<span class="text-[10px] px-1.5 py-0.2 rounded bg-cyan-400 text-black font-black font-stats">x${copyCount}</span>` : ''}
                   ${usageList ? `<span class="text-[9px] px-1.5 py-0.2 rounded bg-cyan-950 text-cyan-300 border border-cyan-500/30 font-semibold">⚔️ Mazo</span>` : ''}
                 </div>
-                <div class="text-[10px] text-gray-500">${card.category}</div>
+                <div class="text-[10px] text-gray-500">${getCardAltName(card) ? escHtml(getCardAltName(card)) + ' · ' : ''}${escHtml(card.category)}</div>
               </td>
               <td class="py-2.5 px-4">
                 <span class="px-2 py-0.5 rounded text-[10px] font-semibold ${style.badge}">
-                  ${card.humanReadableCardType || card.type}
+                  ${escHtml(getCardDisplayType(card))}
                 </span>
-                <span class="text-[10px] text-gray-400 ml-1.5">${card.race}</span>
+                <span class="text-[10px] text-gray-400 ml-1.5">${escHtml(getCardDisplayRace(card.race))}</span>
               </td>
               <td class="py-2.5 px-4 text-center text-xs">
-                ${card.attribute ? `${ATTR_ICONS[card.attribute] || ''} ${card.attribute}` : '-'}
+                ${card.attribute ? `${ATTR_ICONS[card.attribute] || ''} ${getCardDisplayAttr(card.attribute)}` : '-'}
               </td>
               <td class="py-2.5 px-4 text-center font-stats font-bold text-amber-400">
                 ${card.level ? `⭐ ${card.level}` : '-'}
@@ -2744,8 +2954,10 @@
       const matchesQuery = (c) => {
         if (!query) return true;
         return (c.name || '').toLowerCase().includes(query) ||
+               (c.name_es || '').toLowerCase().includes(query) ||
                (c.original_name || '').toLowerCase().includes(query) ||
                (c.desc || '').toLowerCase().includes(query) ||
+               (c.desc_es || '').toLowerCase().includes(query) ||
                (c.note || '').toLowerCase().includes(query) ||
                (c.race || '').toLowerCase().includes(query) ||
                (c.archetype || '').toLowerCase().includes(query);
@@ -2792,6 +3004,138 @@
 
       updateDeckHeroExtras();
       updateDeckToolbarLinks();
+      renderDeckGuide();
+      lucide.createIcons();
+    }
+
+    // ==========================================
+    // GUÍA TÁCTICA & PISTAS INTERACTIVAS DEL MAZO
+    // ==========================================
+    function toggleDeckGuide() {
+      deckGuideExpanded = !deckGuideExpanded;
+      const body = document.getElementById('deck-guide-body');
+      const chev = document.getElementById('guide-chevron');
+      if (body) body.classList.toggle('hidden', !deckGuideExpanded);
+      if (chev) chev.classList.toggle('rotate-180', deckGuideExpanded);
+    }
+
+    function jumpToDeckGuide() {
+      deckGuideExpanded = true;
+      const body = document.getElementById('deck-guide-body');
+      const chev = document.getElementById('guide-chevron');
+      if (body) body.classList.remove('hidden');
+      if (chev) chev.classList.add('rotate-180');
+      const sec = document.getElementById('deck-tactical-guide');
+      if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function setDeckGuideTab(tabKey) {
+      deckGuideActiveTab = tabKey;
+      deckGuideExpanded = true;
+      const body = document.getElementById('deck-guide-body');
+      const chev = document.getElementById('guide-chevron');
+      if (body) body.classList.remove('hidden');
+      if (chev) chev.classList.add('rotate-180');
+      document.querySelectorAll('.guide-tab-btn').forEach(btn => {
+        const active = btn.dataset.gtab === tabKey;
+        btn.className = active
+          ? 'guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-600 text-white transition shadow'
+          : 'guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition';
+      });
+      renderDeckGuideTabContent();
+    }
+
+    function renderDeckGuide() {
+      const sec = document.getElementById('deck-tactical-guide');
+      const qjBtn = document.getElementById('qj-guide-btn');
+      if (!sec) return;
+      const guide = activeDeck ? deckGuidesMap[activeDeck.id] : null;
+      if (!guide) {
+        sec.classList.add('hidden');
+        if (qjBtn) qjBtn.classList.add('hidden');
+        return;
+      }
+      sec.classList.remove('hidden');
+      if (qjBtn) qjBtn.classList.remove('hidden');
+
+      const tagEl = document.getElementById('guide-tagline');
+      const gTitle = document.getElementById('guide-golden-title');
+      const gBody = document.getElementById('guide-golden-body');
+      if (tagEl) tagEl.innerText = guide.tagline || '';
+      if (gTitle) gTitle.innerText = guide.golden_rule?.title || '';
+      if (gBody) gBody.innerText = guide.golden_rule?.body || '';
+
+      renderDeckGuideTabContent();
+    }
+
+    function renderDeckGuideTabContent() {
+      const box = document.getElementById('guide-tab-content');
+      if (!box || !activeDeck) return;
+      const guide = deckGuidesMap[activeDeck.id];
+      if (!guide) return;
+
+      if (deckGuideActiveTab === 'phases') {
+        box.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            ${(guide.phases || []).map((p, idx) => `
+              <div class="rounded-2xl p-4 ${idx === 2 ? 'bg-gradient-to-br from-cyan-950/60 via-[#0a1324] to-[#070c17] border border-cyan-400/35' : 'bg-[#080f1d] border border-white/10'} space-y-2.5">
+                <h4 class="text-xs sm:text-sm font-black ${idx === 2 ? 'text-cyan-300' : 'text-amber-300'} font-display">${escHtml(p.title)}</h4>
+                <ul class="space-y-1.5 text-xs text-gray-300 leading-relaxed list-disc pl-4">
+                  ${(p.points || []).map(pt => `<li>${escHtml(pt)}</li>`).join('')}
+                </ul>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (deckGuideActiveTab === 'combos') {
+        box.innerHTML = `
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-3.5">
+            ${(guide.combos || []).map(c => `
+              <div class="rounded-2xl p-4 bg-[#080f1d] border border-cyan-500/25 space-y-2.5">
+                <div class="flex items-start justify-between gap-2 flex-wrap">
+                  <h4 class="text-xs sm:text-sm font-black text-white">${escHtml(c.name)}</h4>
+                  <span class="text-[10px] font-mono px-2 py-0.5 rounded-lg bg-cyan-500/10 text-cyan-300 border border-cyan-500/25">${escHtml(c.req)}</span>
+                </div>
+                <ol class="space-y-1 text-xs text-gray-300 list-decimal pl-4 leading-relaxed">
+                  ${(c.steps || []).map(s => `<li>${escHtml(s)}</li>`).join('')}
+                </ol>
+                <div class="text-[11px] font-bold text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 rounded-xl px-3 py-1.5">
+                  ✓ ${escHtml(c.result)}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (deckGuideActiveTab === 'mistakes') {
+        box.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            ${(guide.mistakes || []).map(m => `
+              <div class="rounded-2xl p-3.5 bg-[#080f1d] border border-white/10 space-y-1.5">
+                <div class="text-xs font-bold text-rose-300">✗ ${escHtml(m.bad)}</div>
+                <div class="text-xs text-emerald-200/95 leading-relaxed">✓ <span class="text-gray-200">${escHtml(m.fix)}</span></div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (deckGuideActiveTab === 'side') {
+        box.innerHTML = `
+          <div class="space-y-2.5">
+            ${(guide.side_guide || []).map(s => `
+              <div class="rounded-2xl p-3.5 bg-[#080f1d] border border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-3">
+                <div class="text-xs font-black text-white md:w-1/4">${escHtml(s.matchup)}</div>
+                <div class="flex-1 flex flex-wrap items-center gap-1.5">
+                  <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">+IN</span>
+                  ${(s.in || []).map(x => `<span class="text-[11px] px-2 py-0.5 rounded-lg bg-emerald-950/60 text-emerald-100 border border-emerald-500/20">${escHtml(x)}</span>`).join('')}
+                </div>
+                <div class="flex-1 flex flex-wrap items-center gap-1.5">
+                  <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-rose-500/20 text-rose-300 border border-rose-500/30">-OUT</span>
+                  ${(s.out || []).map(x => `<span class="text-[11px] px-2 py-0.5 rounded-lg bg-rose-950/60 text-rose-100 border border-rose-500/20">${escHtml(x)}</span>`).join('')}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
       lucide.createIcons();
     }
 
@@ -2814,16 +3158,18 @@
         const totalCardPrice = unitPrice * (card.count || 1);
         const safeName = escJsAttr(card.name);
         const safeSection = escJsAttr(card.section || '');
+        const dispName = getCardDisplayName(card);
+        const tipInfo = getCardTacticalTip(card.name, activeDeck?.id);
 
         if (deckViewDensity === 'compact') {
           return `
-            <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')" title="${card.name}${card.note ? ' — ' + card.note : ''}">
+            <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')" title="${escHtml(dispName)}${tipInfo ? ' — 💡 ' + escHtml(tipInfo.role) : ''}">
               <div class="tcg-card relative bg-[#0d1424] rounded-xl overflow-hidden border ${style.border} transition-all duration-200 cursor-pointer flex flex-col h-full shadow">
                 <div class="h-1 w-full ${style.topBar}"></div>
                 <div class="relative w-full aspect-[293/427] bg-[#050811] overflow-hidden flex items-center justify-center p-1">
                   <img
                     src="${card.image_url_small || card.image_url}"
-                    alt="${card.name}"
+                    alt="${escHtml(dispName)}"
                     loading="lazy"
                     class="w-full h-full object-contain rounded transition-transform duration-200 group-hover:scale-105"
                   >
@@ -2835,7 +3181,7 @@
                   </span>
                 </div>
                 <div class="px-1.5 py-1.5 bg-[#080d1a]">
-                  <p class="text-[10px] font-semibold text-gray-200 truncate group-hover:text-cyan-300 transition">${card.name}</p>
+                  <p class="text-[10px] font-semibold text-gray-200 truncate group-hover:text-cyan-300 transition">${escHtml(dispName)}</p>
                 </div>
               </div>
             </div>
@@ -2858,7 +3204,7 @@
               <div class="relative w-full aspect-[293/427] bg-[#050811] overflow-hidden flex items-center justify-center p-2">
                 <img 
                   src="${card.image_url_small || card.image_url}" 
-                  alt="${card.name}" 
+                  alt="${escHtml(dispName)}" 
                   loading="lazy" 
                   class="w-full h-full object-contain rounded-lg transition-transform duration-300 group-hover:scale-105"
                 >
@@ -2871,6 +3217,12 @@
                   <span class="text-[9px] text-emerald-500 font-bold">$</span>${unitPrice.toFixed(2)}
                 </span>
 
+                ${tipInfo ? `
+                  <span class="absolute bottom-3 left-3 text-[9px] font-bold px-2 py-0.5 rounded-lg bg-amber-950/90 text-amber-200 border border-amber-400/40 backdrop-blur-md shadow z-20 max-w-[54%] truncate" title="💡 ${escHtml(tipInfo.tip)}">
+                    💡 ${escHtml(tipInfo.role)}
+                  </span>
+                ` : ''}
+
                 <div class="absolute top-3 left-3 z-20">
                   ${ownedBadge}
                 </div>
@@ -2878,11 +3230,11 @@
 
               <div class="p-3 flex-1 flex flex-col justify-between bg-[#080d1a]">
                 <div>
-                  <h4 class="text-xs font-bold text-gray-100 truncate group-hover:text-cyan-300 transition" title="${card.name}">
-                    ${card.name}
+                  <h4 class="text-xs font-bold text-gray-100 truncate group-hover:text-cyan-300 transition" title="${escHtml(dispName)}">
+                    ${escHtml(dispName)}
                   </h4>
-                  <p class="text-[10px] text-amber-300/90 truncate font-medium mt-0.5" title="${card.note || ''}">
-                    ${card.note || card.type}
+                  <p class="text-[10px] text-amber-300/90 truncate font-medium mt-0.5" title="${escHtml(tipInfo ? tipInfo.tip : (card.note || ''))}">
+                    ${escHtml(tipInfo ? tipInfo.tip : (card.note || getCardDisplayType(card)))}
                   </p>
                 </div>
 
@@ -3068,7 +3420,7 @@
             </div>
 
             <div class="mt-2 px-1">
-              <h5 class="text-[11px] font-bold text-gray-100 truncate" title="${card.name}">${card.name}</h5>
+              <h5 class="text-[11px] font-bold text-gray-100 truncate" title="${escHtml(getCardDisplayName(card))}">${escHtml(getCardDisplayName(card))}</h5>
               <div class="flex items-center justify-between text-[10px] text-gray-400 font-stats mt-0.5">
                 <span>Total: $${(unitPrice * count).toFixed(2)}</span>
                 <span class="text-amber-400 font-mono">#${card.sheet_id || ''}</span>
@@ -3120,9 +3472,11 @@
       const matches = allCards.filter(card => {
         if (query) {
           const matchName = card.name.toLowerCase().includes(query);
+          const matchNameEs = card.name_es && card.name_es.toLowerCase().includes(query);
           const matchOrig = card.original_name && card.original_name.toLowerCase().includes(query);
           const matchDesc = card.desc && card.desc.toLowerCase().includes(query);
-          if (!matchName && !matchOrig && !matchDesc) return false;
+          const matchDescEs = card.desc_es && card.desc_es.toLowerCase().includes(query);
+          if (!matchName && !matchNameEs && !matchOrig && !matchDesc && !matchDescEs) return false;
         }
 
         if (builderCatalogCategory !== 'all') {
@@ -3163,9 +3517,9 @@
             </div>
 
             <div class="mt-2 px-1">
-              <h5 class="text-[11px] font-bold text-gray-100 truncate" title="${card.name}">${card.name}</h5>
+              <h5 class="text-[11px] font-bold text-gray-100 truncate" title="${escHtml(getCardDisplayName(card))}">${escHtml(getCardDisplayName(card))}</h5>
               <div class="flex items-center justify-between text-[10px] text-gray-400 font-stats mt-0.5">
-                <span>${card.race || card.type}</span>
+                <span>${escHtml(getCardDisplayRace(card.race) || getCardDisplayType(card))}</span>
                 <span class="text-amber-400 font-mono">#${card.sheet_id || ''}</span>
               </div>
             </div>
@@ -3470,18 +3824,45 @@
         : (resolvedSheetId ? `ID #${resolvedSheetId}` : `Mazo: x${card.count || 1}`);
 
       document.getElementById('modal-card-img').src = card.image_url || card.image_url_small;
-      document.getElementById('modal-card-name').innerText = card.name;
+      document.getElementById('modal-card-name').innerText = getCardDisplayName(card);
+      const altNameEl = document.getElementById('modal-card-alt-name');
+      const altName = getCardAltName(card);
+      if (altNameEl) {
+        altNameEl.innerText = altName;
+        altNameEl.classList.toggle('hidden', !altName);
+      }
       document.getElementById('modal-card-category').innerText = resolvedCategory;
       document.getElementById('modal-card-id').innerText = copyIdsText;
-      document.getElementById('modal-card-type-line').innerText = `[ ${card.type || 'Carta'} • ${card.race || 'General'} ]`;
-      document.getElementById('modal-card-desc').innerText = card.desc || 'Sin descripción disponible.';
+      document.getElementById('modal-card-type-line').innerText = `[ ${getCardDisplayType(card)} • ${getCardDisplayRace(card.race) || 'General'} ]`;
+      document.getElementById('modal-card-desc').innerText = getCardDisplayDesc(card) || 'Sin descripción disponible.';
+      const descLangBadge = document.getElementById('modal-desc-lang-badge');
+      if (descLangBadge) {
+        descLangBadge.innerText = (cardLang === 'es' && card.desc_es) ? 'Español Oficial' : 'English TCG';
+      }
+      updateLangButtons();
       document.getElementById('modal-card-floating-price').innerText = formattedPrice;
+
+      // Pista táctica en mazo (si existe en alguna de las guías)
+      const tipBox = document.getElementById('modal-tactical-tip');
+      const tipRole = document.getElementById('modal-tip-role');
+      const tipText = document.getElementById('modal-tip-text');
+      const preferredDeck = (modalMode === 'deck' || modalMode === 'hand') && activeDeck ? activeDeck.id : null;
+      const tipInfo = getCardTacticalTip(card.name, preferredDeck);
+      if (tipBox && tipRole && tipText) {
+        if (tipInfo) {
+          tipRole.innerText = tipInfo.role;
+          tipText.innerText = tipInfo.tip;
+          tipBox.classList.remove('hidden');
+        } else {
+          tipBox.classList.add('hidden');
+        }
+      }
 
       const attrBox = document.getElementById('modal-attribute-box');
       if (card.attribute) {
         attrBox.classList.remove('hidden');
         document.getElementById('modal-attr-icon').innerText = ATTR_ICONS[card.attribute] || '🔮';
-        document.getElementById('modal-card-attribute').innerText = card.attribute;
+        document.getElementById('modal-card-attribute').innerText = getCardDisplayAttr(card.attribute);
       } else {
         attrBox.classList.add('hidden');
       }
@@ -3494,7 +3875,7 @@
         lvlBox.classList.add('hidden');
       }
 
-      document.getElementById('modal-card-race').innerText = card.archetype ? `${card.race || ''} (${card.archetype})` : (card.race || '');
+      document.getElementById('modal-card-race').innerText = card.archetype ? `${getCardDisplayRace(card.race) || ''} (${card.archetype})` : (getCardDisplayRace(card.race) || '');
 
       const atkDefRow = document.getElementById('modal-atk-def-row');
       if (card.atk !== null && card.atk !== undefined) {
@@ -3821,7 +4202,7 @@
                 ${used ? `<span class="absolute inset-x-1 top-1/2 -translate-y-1/2 py-0.5 text-center text-[10px] font-black tracking-widest bg-cyan-500/90 text-black rounded-md shadow-lg">JUGADA</span>` : ''}
               </div>
               <div class="mt-1.5 text-center space-y-1">
-                <span class="block text-[11px] font-bold text-gray-200 truncate" title="${card.name}">${card.name}</span>
+                <span class="block text-[11px] font-bold text-gray-200 truncate" title="${escHtml(getCardDisplayName(card))}">${escHtml(getCardDisplayName(card))}</span>
                 <div class="flex items-center justify-between gap-1 px-0.5">
                   <span class="text-[10px] text-cyan-300 font-stats font-bold">$${price.toFixed(2)}</span>
                   <button onclick="toggleSimCardUsed(${idx}, event)" class="text-[9px] px-1.5 py-0.5 rounded-md font-bold border transition ${used ? 'bg-cyan-500/20 text-cyan-200 border-cyan-400/40' : 'bg-white/5 hover:bg-cyan-500/20 text-gray-400 hover:text-cyan-200 border-white/10'}">
@@ -3975,6 +4356,7 @@
       cmdItems = [];
 
       const quickTools = [
+        { title: cardLang === 'es' ? 'Cambiar idioma de cartas a Inglés (EN)' : 'Cambiar idioma de cartas a Español (ES)', sub: 'Alterna nombres y textos oficiales ES ↔ EN', icon: 'languages', badge: cardLang === 'es' ? 'EN' : 'ES', action: () => setCardLang(cardLang === 'es' ? 'en' : 'es') },
         { title: 'Iniciar Modo Duelo (Calculadora 8000 LP + Moneda + Dado)', sub: 'Herramienta de mesa en vivo', icon: 'shield-alert', badge: 'DUELO', action: () => openDuelTracker() },
         { title: 'Ver Adquisiciones Nuevas', sub: 'Filtra todas tus cartas recién agregadas', icon: 'zap', badge: 'FILTRO', action: () => { switchMainTab('inventory'); setCategoryFilter('new'); } },
         { title: 'Abrir Guía Maestra PDF (PC / A4)', sub: 'Manual completo de 23 páginas carta por carta', icon: 'book-open', badge: 'PDF', action: () => window.open('Guia_Maestra_Mazos_Duelist_Deckbook.pdf', '_blank') },
@@ -4004,14 +4386,16 @@
         }
       });
 
-      // Cartas de la colección (hasta 14 resultados únicos)
+      // Cartas de la colección (búsqueda bilingüe ES + EN, hasta 14 resultados únicos)
       const seenCards = new Set();
       const cardPool = q
         ? allCards.filter(c =>
             (c.name || '').toLowerCase().includes(q) ||
+            (c.name_es || '').toLowerCase().includes(q) ||
             (c.original_name || '').toLowerCase().includes(q) ||
             (c.archetype || '').toLowerCase().includes(q) ||
             (c.desc || '').toLowerCase().includes(q) ||
+            (c.desc_es || '').toLowerCase().includes(q) ||
             String(c.sheet_id || '') === q
           )
         : allCards.slice().sort((a, b) => (parseFloat(b.prices?.tcgplayer) || 0) - (parseFloat(a.prices?.tcgplayer) || 0));
@@ -4022,10 +4406,12 @@
         seenCards.add(k);
         const price = parseFloat(c.prices?.tcgplayer) || 0;
         const used = deckUsageMap.get(k);
+        const dispName = getCardDisplayName(c);
+        const altName = getCardAltName(c);
         cmdItems.push({
           kind: 'card',
-          title: c.name,
-          sub: `${c.humanReadableCardType || c.type} · ${c.category || ''}${used ? ' · ⚔️ ' + used.map(u => u.deckName).join(', ') : ''}`,
+          title: dispName,
+          sub: `${altName ? altName + ' · ' : ''}${getCardDisplayType(c)} · ${c.category || ''}${used ? ' · ⚔️ ' + used.map(u => u.deckName).join(', ') : ''}`,
           img: c.image_url_small || c.image_url,
           badge: `$${price.toFixed(2)}`,
           action: () => openModalByName(c.name)

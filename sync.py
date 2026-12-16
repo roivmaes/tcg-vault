@@ -2,10 +2,31 @@ import urllib.request
 import urllib.parse
 import csv
 import json
+import os
 import re
+import sqlite3
+import tempfile
 
 SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/1KXhGXwg2Ab5pvTjSDBGrOR9-4KYmvnEceJsUCBaY9NA/export?format=csv&gid=0"
 API_URL = "https://db.ygoprodeck.com/api/v7/cardinfo.php"
+ES_CDB_URL = "https://raw.githubusercontent.com/ryoken08/CDBEsp/master/cards.cdb"
+
+def load_spanish_cdb():
+    es_map = {}
+    try:
+        cdb_path = os.path.join(tempfile.gettempdir(), "duelist_deckbook_cards_es.cdb")
+        if not os.path.exists(cdb_path):
+            req = urllib.request.Request(ES_CDB_URL, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=30) as resp, open(cdb_path, "wb") as f:
+                f.write(resp.read())
+        con = sqlite3.connect(cdb_path)
+        for cid, name, desc in con.execute("SELECT id, name, desc FROM texts"):
+            if name and desc:
+                es_map[int(cid)] = (name.strip(), desc.replace("\r\n", "\n").strip())
+        con.close()
+    except Exception as e:
+        print("Aviso: no se pudo cargar CDB en español:", e)
+    return es_map
 
 MANUAL_ALIASES = {
     "black stone of legend": "the black stone of legend",
@@ -68,6 +89,10 @@ def main():
         all_cards = json.loads(resp.read().decode('utf-8'))['data']
     print(f"Total cartas en YGOPRODeck: {len(all_cards)}")
 
+    print("2b. Cargando textos oficiales en Español (CDBEsp)...")
+    es_by_id = load_spanish_cdb()
+    print(f"Total traducciones ES cargadas: {len(es_by_id)}")
+
     # Index cards by normalized name and clean symbols
     card_index = {}
     for c in all_cards:
@@ -99,16 +124,22 @@ def main():
             matched += 1
             primary_img = info.get('card_images', [{}])[0]
             card_prices = info.get('card_prices', [{}])[0] if info.get('card_prices') else {}
+            cid_int = int(info.get('id', 0) or 0)
+            es_entry = es_by_id.get(cid_int)
+            name_en = info.get('name', item['name'])
+            desc_en = info.get('desc', '')
             
             final_cards.append({
                 "sheet_id": item['id'],
-                "name": info.get('name', item['name']),
+                "name": name_en,
+                "name_es": es_entry[0] if es_entry else name_en,
                 "original_name": item['name'],
                 "category": item['category'] or "Sin Categoría",
                 "type": info.get('type', 'Unknown'),
                 "humanReadableCardType": info.get('humanReadableCardType', info.get('type', '')),
                 "frameType": info.get('frameType', 'normal'),
-                "desc": info.get('desc', ''),
+                "desc": desc_en,
+                "desc_es": es_entry[1] if es_entry else desc_en,
                 "race": info.get('race', ''),
                 "archetype": info.get('archetype', ''),
                 "atk": info.get('atk', None),
