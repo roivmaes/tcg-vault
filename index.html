@@ -599,7 +599,7 @@
         </div>
 
         <!-- Fila 2: Filtros desplegables con diseño dark glass -->
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 pt-3.5 border-t border-white/[0.08]">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 pt-3.5 border-t border-white/[0.08]">
           <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Tipo de Carta</label>
             <select id="filter-type" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
@@ -648,6 +648,16 @@
           </div>
 
           <div>
+            <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Idioma Carta</label>
+            <select id="filter-card-lang" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
+              <option value="all">Todos los idiomas</option>
+              <option value="es">🇪🇸 Español</option>
+              <option value="en">🇺🇸 Inglés</option>
+              <option value="unassigned">📝 Sin definir</option>
+            </select>
+          </div>
+
+          <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Rango de Precio</label>
             <select id="filter-price-range" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="all">Todos los precios</option>
@@ -657,7 +667,7 @@
             </select>
           </div>
 
-          <div class="col-span-2 sm:col-span-1">
+          <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Ordenar por</label>
             <select id="sort-by" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="price_desc">💰 Mayor Costo ($$ → $)</option>
@@ -702,6 +712,7 @@
               <th class="py-3.5 px-4">Nombre</th>
               <th class="py-3.5 px-4">Tipo & Raza</th>
               <th class="py-3.5 px-4">Rareza / Set</th>
+              <th class="py-3.5 px-4 text-center">Idioma</th>
               <th class="py-3.5 px-4 text-center">Atributo</th>
               <th class="py-3.5 px-4 text-center">Nivel</th>
               <th class="py-3.5 px-4 text-center">ATK / DEF</th>
@@ -1322,6 +1333,7 @@
             </span>
             <span id="modal-card-rarity-badge" class="hidden px-2.5 py-1 rounded-lg text-[11px] font-black border tracking-wide"></span>
             <span id="modal-card-set-badge" class="hidden px-2 py-1 rounded-lg text-[10px] font-mono bg-white/5 text-gray-200 border border-white/15"></span>
+            <span id="modal-card-phys-lang" class="hidden px-2 py-1 rounded-lg text-[10px] font-bold border"></span>
           </div>
           <span id="modal-card-id" class="text-xs font-mono text-gray-400">
             ID #0
@@ -1721,6 +1733,19 @@
       if (r === 'rare' || (r.includes('rare') && !r.includes('common'))) return { tier: 'rare', cls: 'rar-rare', short: 'Rare', weight: 30 };
       if (r.includes('common')) return { tier: 'common', cls: 'rar-common', short: 'Common', weight: 10 };
       return { tier: 'rare', cls: 'rar-rare', short: raw, weight: 25 };
+    }
+
+    function getPhysLangMeta(lang) {
+      const raw = String(lang || '').trim();
+      if (!raw) return null;
+      const low = raw.toLowerCase();
+      if (low.includes('espa') || low === 'es') {
+        return { code: 'es', short: '🇪🇸 ES', full: '🇪🇸 Español', cls: 'bg-amber-500/20 text-amber-200 border-amber-400/45' };
+      }
+      if (low.includes('ingl') || low.includes('engl') || low === 'en') {
+        return { code: 'en', short: '🇺🇸 EN', full: '🇺🇸 Inglés', cls: 'bg-sky-500/20 text-sky-200 border-sky-400/45' };
+      }
+      return { code: 'other', short: raw, full: raw, cls: 'bg-white/10 text-gray-200 border-white/20' };
     }
 
     // ----- SLUGS / ENLACES DE MAZOS -----
@@ -2318,6 +2343,8 @@
       const attrFilter = document.getElementById('filter-attribute').value;
       const rarityFilterEl = document.getElementById('filter-rarity');
       const rarityFilter = rarityFilterEl ? rarityFilterEl.value : 'all';
+      const cardLangFilterEl = document.getElementById('filter-card-lang');
+      const cardLangFilter = cardLangFilterEl ? cardLangFilterEl.value : 'all';
       const priceRange = document.getElementById('filter-price-range').value;
       const sortBy = document.getElementById('sort-by').value;
 
@@ -2350,8 +2377,9 @@
           const matchRace = card.race && card.race.toLowerCase().includes(query);
           const matchRarity = card.rarity && card.rarity.toLowerCase().includes(query);
           const matchSet = card.set_code && card.set_code.toLowerCase().includes(query);
+          const matchPhysLang = card.card_language && card.card_language.toLowerCase().includes(query);
           const matchId = String(card.sheet_id || '') === query;
-          if (!matchName && !matchNameEs && !matchOrig && !matchDesc && !matchDescEs && !matchArch && !matchRace && !matchRarity && !matchSet && !matchId) return false;
+          if (!matchName && !matchNameEs && !matchOrig && !matchDesc && !matchDescEs && !matchArch && !matchRace && !matchRarity && !matchSet && !matchPhysLang && !matchId) return false;
         }
 
         if (typeFilter !== 'all') {
@@ -2379,6 +2407,13 @@
           if (!['has_rarity', 'unassigned'].includes(rarityFilter)) {
             if (!meta || meta.tier !== rarityFilter) return false;
           }
+        }
+
+        if (cardLangFilter !== 'all') {
+          const lm = getPhysLangMeta(card.card_language);
+          if (cardLangFilter === 'unassigned' && lm) return false;
+          if (cardLangFilter === 'es' && (!lm || lm.code !== 'es')) return false;
+          if (cardLangFilter === 'en' && (!lm || lm.code !== 'en')) return false;
         }
 
         if (priceRange !== 'all') {
@@ -2484,6 +2519,7 @@
           const priceFormatted = copyCount > 1 ? `x${copyCount} $${(priceNum * copyCount).toFixed(2)}` : `$${priceNum.toFixed(2)}`;
           const rarMeta = getRarityMeta(card.rarity);
           const rarTierAttr = rarMeta ? `data-rarity-tier="${rarMeta.tier}"` : '';
+          const physLangMeta = getPhysLangMeta(card.card_language);
 
           return `
             <div class="card-container group" onclick="openModal(${idx}, 'inventory')">
@@ -2501,15 +2537,22 @@
                     onerror="this.src='https://images.ygoprodeck.com/images/cards_small/back.jpg'"
                   >
                   
-                  <div class="absolute top-3 left-3 flex flex-col items-start gap-1 max-w-[58%] z-20">
+                  <div class="absolute top-3 left-3 flex flex-col items-start gap-1 max-w-[60%] z-20">
                     <span class="max-w-full truncate text-[9px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-md ${categoryBadgeColor} shadow" title="${escHtml(card.category || 'TCG')}">
                       ${escHtml(card.category || 'TCG')}
                     </span>
-                    ${rarMeta ? `
-                      <span class="max-w-full truncate text-[9px] font-black px-2 py-0.5 rounded-md border backdrop-blur-md ${rarMeta.cls} shadow" title="Rareza: ${escHtml(card.rarity)}${card.set_code ? ' · ' + escHtml(card.set_code) : ''}">
-                        ${escHtml(rarMeta.short)}
-                      </span>
-                    ` : ''}
+                    <div class="flex items-center gap-1 flex-wrap">
+                      ${rarMeta ? `
+                        <span class="truncate text-[9px] font-black px-2 py-0.5 rounded-md border backdrop-blur-md ${rarMeta.cls} shadow" title="Rareza: ${escHtml(card.rarity)}${card.set_code ? ' · ' + escHtml(card.set_code) : ''}">
+                          ${escHtml(rarMeta.short)}
+                        </span>
+                      ` : ''}
+                      ${physLangMeta ? `
+                        <span class="text-[9px] font-black px-1.5 py-0.5 rounded-md border backdrop-blur-md ${physLangMeta.cls} shadow" title="Idioma físico: ${escHtml(physLangMeta.full)}">
+                          ${physLangMeta.short}
+                        </span>
+                      ` : ''}
+                    </div>
                   </div>
 
                   ${copyCount > 1 ? `
@@ -2607,6 +2650,14 @@
                     : `<span class="text-[10px] text-gray-600">—</span>`;
                   const setLine = card.set_code ? `<div class="text-[10px] font-mono text-gray-400 mt-0.5">${escHtml(card.set_code)}</div>` : '';
                   return badge + setLine;
+                })()}
+              </td>
+              <td class="py-2.5 px-4 text-center">
+                ${(() => {
+                  const lm = getPhysLangMeta(card.card_language);
+                  return lm
+                    ? `<span class="inline-block px-2 py-0.5 rounded-md border text-[10px] font-bold ${lm.cls}">${lm.short}</span>`
+                    : `<span class="text-[10px] text-gray-600">—</span>`;
                 })()}
               </td>
               <td class="py-2.5 px-4 text-center text-xs">
@@ -3291,6 +3342,7 @@
         const tipInfo = getCardTacticalTip(card.name, activeDeck?.id);
         const rarMeta = getRarityMeta(card.rarity || (invMatch && invMatch.rarity));
         const rarTierAttr = rarMeta ? `data-rarity-tier="${rarMeta.tier}"` : '';
+        const physLangMeta = getPhysLangMeta(card.card_language || (invMatch && invMatch.card_language));
 
         if (deckViewDensity === 'compact') {
           return `
@@ -3356,7 +3408,10 @@
 
                 <div class="absolute top-3 left-3 z-20 flex flex-col items-start gap-1 max-w-[66%]">
                   ${ownedBadge}
-                  ${rarMeta ? `<span class="text-[9px] font-black px-2 py-0.5 rounded-md border backdrop-blur-md ${rarMeta.cls} shadow">${escHtml(rarMeta.short)}</span>` : ''}
+                  <div class="flex items-center gap-1 flex-wrap">
+                    ${rarMeta ? `<span class="text-[9px] font-black px-2 py-0.5 rounded-md border backdrop-blur-md ${rarMeta.cls} shadow">${escHtml(rarMeta.short)}</span>` : ''}
+                    ${physLangMeta ? `<span class="text-[9px] font-black px-1.5 py-0.5 rounded-md border backdrop-blur-md ${physLangMeta.cls} shadow" title="Idioma físico: ${escHtml(physLangMeta.full)}">${physLangMeta.short}</span>` : ''}
+                  </div>
                 </div>
               </div>
 
@@ -3967,7 +4022,9 @@
       const resolvedRarity = card.rarity || (matchedInv && matchedInv.rarity) || '';
       const resolvedSetCode = card.set_code || (matchedInv && matchedInv.set_code) || '';
       const resolvedSetName = card.set_name || (matchedInv && matchedInv.set_name) || '';
+      const resolvedPhysLang = card.card_language || (matchedInv && matchedInv.card_language) || '';
       const rarMeta = getRarityMeta(resolvedRarity);
+      const physLangMeta = getPhysLangMeta(resolvedPhysLang);
       const rarBadgeEl = document.getElementById('modal-card-rarity-badge');
       if (rarBadgeEl) {
         if (rarMeta) {
@@ -3984,6 +4041,15 @@
           setBadgeEl.classList.remove('hidden');
         } else {
           setBadgeEl.classList.add('hidden');
+        }
+      }
+      const physLangEl = document.getElementById('modal-card-phys-lang');
+      if (physLangEl) {
+        if (physLangMeta) {
+          physLangEl.innerText = physLangMeta.full;
+          physLangEl.className = `px-2 py-1 rounded-lg text-[10px] font-bold border ${physLangMeta.cls}`;
+        } else {
+          physLangEl.className = 'hidden';
         }
       }
       const modalFront = document.getElementById('modal-card-front');
@@ -4150,6 +4216,8 @@
       document.getElementById('filter-attribute').value = 'all';
       const rf = document.getElementById('filter-rarity');
       if (rf) rf.value = 'all';
+      const lf = document.getElementById('filter-card-lang');
+      if (lf) lf.value = 'all';
       document.getElementById('filter-price-range').value = 'all';
       document.getElementById('sort-by').value = 'price_desc';
       setCategoryFilter('all');
@@ -4559,6 +4627,7 @@
             (c.desc_es || '').toLowerCase().includes(q) ||
             (c.rarity || '').toLowerCase().includes(q) ||
             (c.set_code || '').toLowerCase().includes(q) ||
+            (c.card_language || '').toLowerCase().includes(q) ||
             String(c.sheet_id || '') === q
           )
         : allCards.slice().sort((a, b) => (parseFloat(b.prices?.tcgplayer) || 0) - (parseFloat(a.prices?.tcgplayer) || 0));

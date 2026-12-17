@@ -137,6 +137,22 @@ def match_card_set(info, set_code, rarity):
                 return s
     return None
 
+def resolve_card_language(raw_lang, set_code):
+    val = (raw_lang or "").strip()
+    low = val.lower()
+    if low in ("es", "esp", "español", "espanol", "spanish"):
+        return "Español"
+    if low in ("en", "eng", "inglés", "ingles", "english"):
+        return "Inglés"
+    if val:
+        return val
+    code_up = (set_code or "").strip().upper()
+    if re.search(r"-(SP|ES)", code_up):
+        return "Español"
+    if re.search(r"-EN", code_up):
+        return "Inglés"
+    return ""
+
 def normalize_name(name):
     if not name:
         return ""
@@ -163,6 +179,8 @@ def main():
             status = row[5].strip() if len(row) > 5 else ""
             rarity = row[6].strip() if len(row) > 6 else ""
             set_code = row[7].strip().upper() if len(row) > 7 else ""
+            raw_lang = row[8].strip() if len(row) > 8 else ""
+            card_language = resolve_card_language(raw_lang, set_code)
             if name:
                 sheet_data.append({
                     "id": card_id,
@@ -172,7 +190,8 @@ def main():
                     "ygolink": ygolink,
                     "status": status,
                     "rarity": rarity,
-                    "set_code": set_code
+                    "set_code": set_code,
+                    "card_language": card_language
                 })
     print(f"Total cartas en Google Sheet: {len(sheet_data)}")
 
@@ -256,6 +275,7 @@ def main():
                 "rarity": rarity,
                 "set_code": set_code,
                 "set_name": set_name,
+                "card_language": item.get('card_language', ''),
                 "type": info.get('type', 'Unknown'),
                 "humanReadableCardType": info.get('humanReadableCardType', info.get('type', '')),
                 "frameType": info.get('frameType', 'normal'),
@@ -291,6 +311,7 @@ def main():
                 "rarity": item.get('rarity', ''),
                 "set_code": item.get('set_code', ''),
                 "set_name": "",
+                "card_language": item.get('card_language', ''),
                 "type": "Desconocido",
                 "humanReadableCardType": "Carta",
                 "frameType": "normal",
@@ -337,6 +358,7 @@ def main():
                         dc["rarity"] = src.get("rarity", "")
                         dc["set_code"] = src.get("set_code", "")
                         dc["set_name"] = src.get("set_name", "")
+                        dc["card_language"] = src.get("card_language", "")
                         if src.get("name_es"):
                             dc["name_es"] = src["name_es"]
                         if src.get("desc_es"):

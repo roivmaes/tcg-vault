@@ -56,7 +56,8 @@
         "desc_es": "Si esta carta es Invocada de Modo Normal o Especial: puedes mandar al Cementerio 1 monstruo \"HÉROE\" en tu Deck. Sólo puedes usar este efecto de \"HÉROE Visión de Vyon\" una vez por turno. Una vez por turno: puedes desterrar 1 monstruo \"HÉROE\" en tu Cementerio; añade a tu mano 1 \"Polimerización\" en tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Destiny HERO - Denier",
@@ -92,7 +93,8 @@
         "desc_es": "Si esta carta es Invocada de Modo Normal o Especial: puedes tomar 1 de tus monstruos \"HÉROE del Destino\" en tu Deck, Cementerio o que esté desterrado, y ponerlo en la parte superior de tu Deck. Sólo puedes usar este efecto de \"HÉROE del Destino - Negador\" una vez por turno. Si tienes un monstruo \"HÉROE del Destino\" en tu Campo o en tu Cementerio, que no sea \"HÉROE del Destino - Negador\": puedes Invocar esta carta de Modo Especial desde tu Cementerio. Sólo puedes usar este efecto de \"HÉROE del Destino - Negador\" una vez por Duelo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Blazeman",
@@ -128,7 +130,8 @@
         "desc_es": "Si esta carta es Invocada de Modo Normal o Especial: puedes añadir a tu mano 1 \"Polimerización\" en tu Deck. Durante tu Main Phase: puedes activar este efecto; por el resto de este turno no puedes Invocar monstruos de Modo Especial, excepto Monstruos de Fusión, y además manda al Cementerio 1 monstruo \"HÉROE Elemental\" en tu Deck, excepto \"HÉROE Elemental Blazeman\" y, si lo haces, hasta el final de este turno el Atributo y ATK/DEF de esta carta se convierten en los mismos que los del monstruo mandado al Cementerio. Sólo puedes usar 1 efecto de \"HÉROE Elemental Blazeman\" por turno, y sólo una vez ese turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Wildheart",
@@ -164,7 +167,8 @@
         "desc_es": "No es afectado por efectos de Trampas.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Neos Alius",
@@ -200,7 +204,8 @@
         "desc_es": "Esta carta se trata como un Monstruo Normal mientras esté boca arriba en el Campo o en el Cementerio. Mientras esta carta sea un Monstruo Normal en el Campo, puedes Invocarla de Modo Normal para que se convierta en un Monstruo de Efecto con este efecto.\n● El nombre de esta carta se convierte en \"HÉROE Elemental Neos\" mientras esté en el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Bubbleman",
@@ -236,7 +241,8 @@
         "desc_es": "Si esta es la única carta en tu mano, puedes Invocarla de Modo Especial (desde tu mano). Cuando esta carta es Invocada: puedes robar 2 cartas. No debes controlar otras cartas ni tener cartas en tu mano para activar y resolver este efecto.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Sparkman",
@@ -272,7 +278,8 @@
         "desc_es": "Un HÉROE Elemental y guerrero de la luz hábil con muchos tipos de armamento. Su Llamarada Resplandeciente corta el camino de la vileza.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Avian",
@@ -308,7 +315,8 @@
         "desc_es": "Un HÉROE Elemental alado que gira cruzando el cielo y manipula el viento. Su movimiento personal, Rompeplumas, le propina a la vileza un golpe desde el cielo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Burstinatrix",
@@ -344,7 +352,8 @@
         "desc_es": "Una manipuladora de las llamas que es la primera mujer de los HÉROE Elementales. Su Llamarada quema la vileza.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Evil HERO Vicious Claws",
@@ -380,7 +389,8 @@
         "desc_es": "Puedes seleccionar 1 monstruo \"HÉROE\" en el Campo; Invoca esta carta de Modo Especial desde tu mano en Posición de Defensa y, si lo haces, ese monstruo gana 300 ATK. Sólo puedes usar este efecto de \"HÉROE Malvado Garras Cruentas\" una vez por turno. Si uno o más monstruos que controlas son destruidos en batalla o por el efecto de una carta, mientras esta carta está en tu Cementerio: puedes Invocar esta carta de Modo Especial y después, si tienes un monstruo en tu Cementerio que mencione \"Fusión Oscura\", puedes destruir 1 carta en el Campo. Sólo puedes usar este efecto de \"HÉROE Malvado Garras Cruentas\" una vez por Duelo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Blue Flame Swordsman",
@@ -416,7 +426,8 @@
         "desc_es": "Una vez por turno, durante la Battle Phase de cualquier jugador: puedes seleccionar otro monstruo de Tipo Guerrero que controles; esta carta pierde exactamente 600 ATK y, si lo haces, ese monstruo gana 600 ATK. Cuando esta carta que controlas es destruida por una carta de tu adversario y mandada a tu Cementerio (en batalla o por efecto de una carta): puedes desterrar esta carta de tu Cementerio, y después seleccionar 1 monstruo de FUEGO de Tipo Guerrero en tu Cementerio; Invoca ese objetivo de Modo Especial.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "King of the Swamp",
@@ -452,7 +463,8 @@
         "desc_es": "Esta carta en tu mano, Campo o Cementerio puede ser usada como sustituto de 1 Material de Fusión cuyo nombre sea mencionado en la Carta de Monstruo de Fusión, pero los otros materiales deben ser correctos. Puedes descartar esta carta al Cementerio; añade a tu mano 1 \"Polimerización\" en tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Sangan",
@@ -488,7 +500,8 @@
         "desc_es": "Si esta carta es mandada del Campo al Cementerio: añade a tu mano 1 monstruo con 1500 ATK o menos en tu Deck, pero por el resto de este turno no puedes activar cartas, o efectos de cartas, con ese nombre. Sólo puedes usar este efecto de \"Sangan\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Effect Veiler",
@@ -524,7 +537,8 @@
         "desc_es": "Durante la Main Phase de tu adversario (Efecto Rápido): puedes mandar al Cementerio esta carta en tu mano, y después seleccionar 1 Monstruo de Efecto que controle tu adversario; hasta el final de este turno, niega los efectos de ese monstruo boca arriba que controla tu adversario.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "A Hero Lives",
@@ -560,7 +574,8 @@
         "desc_es": "Si no controlas monstruos boca arriba: paga la mitad de tus LP; Invoca de Modo Especial, desde tu Deck, 1 monstruo \"HÉROE Elemental\" de Nivel 4 o menor.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Polymerization",
@@ -596,7 +611,8 @@
         "desc_es": "Invoca por Fusión 1 Monstruo de Fusión desde tu Deck Extra, usando monstruos en tu mano o Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Swing of Memories",
@@ -632,7 +648,8 @@
         "desc_es": "Selecciona 1 Monstruo Normal en tu Cementerio; Invócalo de Modo Especial, pero destrúyelo durante la End Phase de este turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Book of Moon",
@@ -668,7 +685,8 @@
         "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; cambia ese objetivo a Posición de Defensa boca abajo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "The Warrior Returning Alive",
@@ -704,7 +722,8 @@
         "desc_es": "Selecciona 1 monstruo Guerrero en tu Cementerio; añade ese objetivo a tu mano.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Galaxy Cyclone",
@@ -740,7 +759,8 @@
         "desc_es": "Selecciona 1 Mágica/Trampa Colocada en el Campo; destrúyela. Durante tu Main Phase, excepto el turno en el que esta carta fue mandada al Cementerio: puedes desterrar esta carta en tu Cementerio, y después seleccionar 1 Mágica/Trampa boca arriba en el Campo; destrúyela. Sólo puedes usar este efecto de \"Ciclón de la Galaxia\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Monster Reborn",
@@ -776,7 +796,8 @@
         "desc_es": "Selecciona 1 monstruo en cualquier Cementerio; Invócalo de Modo Especial.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Fusion Substitute",
@@ -812,7 +833,8 @@
         "desc_es": "(Esta carta se trata siempre como \"Polimerización\").\nInvoca por Fusión 1 Monstruo de Fusión desde tu Deck Extra, usando como Material de Fusión monstruos que controles. Puedes desterrar esta carta en tu Cementerio, y después seleccionar 1 Monstruo de Fusión en tu Cementerio; devuélvelo al Deck Extra, y después roba 1 carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Unexpected Dai",
@@ -848,7 +870,8 @@
         "desc_es": "Si no controlas monstruos: Invoca de Modo Especial, desde el Deck, 1 Monstruo Normal de Nivel 4 o menor.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Raigeki",
@@ -884,7 +907,8 @@
         "desc_es": "Destruye todos los monstruos que controle tu adversario.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Dark Hole",
@@ -920,7 +944,8 @@
         "desc_es": "Destruye todos los monstruos en el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Harpie's Feather Duster",
@@ -956,7 +981,8 @@
         "desc_es": "Destruye todas las Mágicas y Trampas que controle tu adversario.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Twin Twisters",
@@ -992,7 +1018,8 @@
         "desc_es": "Descarta 1 carta, y después selecciona hasta 2 Mágicas/Trampas en el Campo; destrúyelas.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Dark Ruler No More",
@@ -1028,7 +1055,8 @@
         "desc_es": "Hasta el final de este turno, niega los efectos de todos los monstruos boca arriba que tu adversario controle en este momento y además, por el resto de este turno después de que esta carta se resuelva, tu adversario no recibe daño. Ningún jugador puede activar efectos de monstruos en respuesta a la activación de esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Forbidden Chalice",
@@ -1064,7 +1092,8 @@
         "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; hasta el final de este turno, ese objetivo gana 400 ATK, pero sus efectos son negados.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Forbidden Lance",
@@ -1100,7 +1129,8 @@
         "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; hasta el final de este turno, ese objetivo pierde 800 ATK, pero no es afectado por los efectos de otras Mágicas/Trampas.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Dragon's Mind",
@@ -1136,7 +1166,8 @@
         "desc_es": "Cuando es activada una Carta Mágica/de Trampa, o efecto de monstruo, mientras controlas un monstruo con 2500 ATK o DEF original: niega la activación y, si lo haces, destruye esa carta. Si esta carta está en tu Cementerio: puedes pagar 2500 LP; Coloca esta carta, pero destiérrala cuando deje el Campo. Sólo puedes usar cada efecto de \"Mente del Dragón\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Soul Union",
@@ -1172,7 +1203,8 @@
         "desc_es": "Target 1 face-up monster on the field and 1 \"Elemental HERO\" monster in your GY; that monster on the field gains ATK equal to the ATK of that other monster in the GY (until the end of this turn), then if an \"Elemental HERO\" Normal Monster is in your field or GY, you can Fusion Summon 1 \"Elemental HERO\" Fusion Monster from your Extra Deck, by banishing its materials from your GY. You can only activate 1 \"Soul Union\" per turn.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Breakthrough Skill",
@@ -1208,7 +1240,8 @@
         "desc_es": "Selecciona 1 Monstruo de Efecto que controle tu adversario; niega los efectos de ese monstruo boca arriba que controle tu adversario hasta el final de este turno. Durante tu turno, excepto el turno en el que esta carta fue mandada al Cementerio: puedes desterrar esta carta en tu Cementerio, y después seleccionar 1 Monstruo de Efecto que controle tu adversario; niega los efectos de ese objetivo hasta el final de este turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Fusion Reserve",
@@ -1244,7 +1277,8 @@
         "desc_es": "Muestra 1 Monstruo de Fusión en tu Deck Extra, añade a tu mano, desde tu Deck, 1 de los Materiales de Fusión cuyo nombre esté listado específicamente en esa carta, y después puedes añadir a tu mano, 1 \"Polimerización\" en tu Cementerio.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Solemn Warning",
@@ -1280,7 +1314,8 @@
         "desc_es": "Cuando uno o más monstruos fueran a ser Invocados, O cuando es activada una Carta Mágica/de Trampa o efecto de monstruo, que incluya un efecto que Invoque de Modo Especial uno o más monstruos: paga 2000 LP; niega la Invocación o activación y, si lo haces, destrúyela.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Crackdown",
@@ -1316,7 +1351,8 @@
         "desc_es": "Activa esta carta seleccionando 1 monstruo boca arriba que controle tu adversario; toma el control de ese monstruo. Mientras controles ese monstruo, éste no puede atacar o activar efectos. Cuando ese monstruo deje el Campo, destruye esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Fiendish Chain",
@@ -1352,7 +1388,8 @@
         "desc_es": "Activa esta carta seleccionando 1 Monstruo de Efecto en el Campo; niega los efectos de ese monstruo boca arriba mientras esté en el Campo, y además ese monstruo boca arriba no puede atacar. Cuando es destruido, destruye esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Vision HERO Trinity",
@@ -1388,7 +1425,8 @@
         "desc_es": "3 monstruos \"HÉROE\"\nDespués de que esta carta sea Invocada por Fusión, por el resto de este turno, el ATK de esta carta se convierte en el doble de su ATK original. Esta carta Invocada por Fusión puede hacer un segundo y tercer ataque durante cada Battle Phase. No puede atacar directamente.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Nova Master",
@@ -1424,7 +1462,8 @@
         "desc_es": "1 monstruo \"HÉROE Elemental\" + 1 monstruo de FUEGO\nDebe ser Invocado por Fusión. Si esta carta destruye un monstruo del adversario en batalla: roba 1 carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Escuridao",
@@ -1460,7 +1499,8 @@
         "desc_es": "1 monstruo \"HÉROE Elemental\" + 1 monstruo de OSCURIDAD\nDebe ser Invocado por Fusión. Gana 100 ATK por cada monstruo \"HÉROE Elemental\" en tu Cementerio.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Neos Knight",
@@ -1496,7 +1536,8 @@
         "desc_es": "\"HÉROE Elemental Neos\" + 1 monstruo Guerrero\nDebe ser Invocada por Fusión. Gana ATK igual a la mitad del ATK original del Material de Fusión Guerrero utilizado en su Invocación por Fusión, excepto \"HÉROE Elemental Neos\". Puede hacer un segundo ataque durante cada Battle Phase. Tu adversario no recibe daño de batalla de ataques que involucren a esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Elemental HERO Tempest",
@@ -1532,7 +1573,8 @@
         "desc_es": "\"HÉROE Elemental Avian\" + \"HÉROE Elemental Sparkman\" + \"HÉROE Elemental Bubbleman\"\nEste monstruo no puede ser Invocado mediante una Invocación Especial excepto mediante una Invocación de Fusión. Manda 1carta (exceptuando ésta) de tu Campo al Cementerio para seleccionar 1 monstruo en tu Campo. Mientras esta carta esté boca arriba en el Campo, el monstruo seleccionado no es destruido como resultado de una batalla. (El cálculo de daño se aplica normalmente.)",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "First of the Dragons",
@@ -1568,7 +1610,8 @@
         "desc_es": "2 Monstruos Normales\nDebe ser Invocado por Fusión y no puede ser Invocado de Modo Especial de otra forma. Sólo puedes controlar 1 \"El Primero de los Dragones\". Esta carta no puede ser destruida en batalla, excepto en batalla con un Monstruo Normal, y no es afectada por los efectos de otros monstruos.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Lightstorm Dragon",
@@ -1604,7 +1647,8 @@
         "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nSi esta carta es Invocada de Modo Especial: puedes seleccionar Mágicas/Trampas en el Campo hasta el número de Monstruos Normales en tu Cementerio +1; destrúyelas. Si esta carta es destruida en batalla o por el efecto de una carta: puedes seleccionar 1 Mágica/Trampa en tu Cementerio; Colócala, pero no puede ser activada a menos que controles un Monstruo Normal. Sólo puedes usar cada efecto de \"Dragón Tormentaluz\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Xtra HERO Cross Crusader",
@@ -1640,7 +1684,8 @@
         "desc_es": "2 monstruos Guerrero\nSi esta carta es Invocada por Enlace: puedes seleccionar 1 monstruo \"HÉROE del Destino\" en tu Cementerio; Invócalo de Modo Especial. Puedes Sacrificar 1 monstruo \"HÉROE del Destino\"; añade a tu mano 1 monstruo \"HÉROE\" con nombre diferente en tu Deck. Sólo puedes usar cada efecto de \"HÉROE Xtra Cruzado de la Cruz\" una vez por turno, y además, en el turno en el que activaste cualquier efecto de esta carta, no puedes Invocar monstruos de Modo Especial, excepto monstruos \"HÉROE\".",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Xtra HERO Dread Decimator",
@@ -1676,7 +1721,8 @@
         "desc_es": "2+ monstruos \"HÉROE\"\nEsta carta, y además cualquier monstruo \"HÉROE\"al que apunte, ganan 100 ATK por cada monstruo \"HÉROE\" con nombres diferentes en tu Cementerio. Si esta carta ataca a un monstruo en Posición de Defensa, inflige daño de batalla de penetración.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Dharc the Dark Charmer, Gloomy",
@@ -1712,7 +1758,8 @@
         "desc_es": "2 monstruos, incluyendo un monstruo de OSCURIDAD\n(Esta carta se trata siempre como una carta \"Familiar Poseído\").\nPuedes seleccionar 1 monstruo de OSCURIDAD en el Cementerio de tu adversario; Invócalo de Modo Especial a tu zona a la que apunte esta carta. Si esta carta Invocada por Enlace es destruida en batalla, o es destruida por el efecto de una carta del adversario mientras está en la Zona de Monstruos de su dueño: puedes añadir a tu mano 1 monstruo de OSCURIDAD con 1500 DEF o menos en tu Deck. Sólo puedes usar cada efecto de \"Dharc el Encantador Oscuro, Sombrío\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Castel, the Skyblaster Musketeer",
@@ -1748,7 +1795,8 @@
         "desc_es": "2 monstruos de Nivel 4\nPuedes desacoplar 1 material de esta carta, y después seleccionar 1 monstruo boca arriba en el Campo; cámbialo a Posición de Defensa boca abajo. Puedes desacoplar 2 materiales de esta carta, y después seleccionar otra carta boca arriba en el Campo; barájala al Deck. Sólo puedes usar 1 efecto de \"Castel, el Cañonero Mosquetero\" por turno, y sólo una vez ese turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Daigusto Emeral",
@@ -1784,7 +1832,8 @@
         "desc_es": "2 monstruos de Nivel 4\nUna vez por turno: puedes desacoplar de esta carta 1 material, y después activar 1 de estos efectos.\n● Selecciona 3 monstruos en tu Cementerio; baraja esos 3 monstruos al Deck, y después roba 1 carta.\n● Selecciona 1 Monstruo que no sea de Efecto en tu Cementerio; Invoca ese objetivo de Modo Especial.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Heroic Champion - Magnum Excalibur",
@@ -1820,7 +1869,8 @@
         "desc_es": "2 monstruos Guerrero de Nivel 4\nSi esta carta batalla con un monstruo del adversario, durante el cálculo de daño: puedes desacoplar 2 materiales de esta carta; duplica el ATK de esta carta sólo durante el cálculo de daño. Una vez por turno, durante la Main Phase (Efecto Rápido): puedes seleccionar otro monstruo boca arriba que controles; equípale esta carta que controlas como una Mágica de Equipo que le da 2000 ATK/DEF. Puedes desterrar esta carta en tu Cementerio; baraja al Deck 3 monstruos Guerrero en tu Cementerio.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Divine Arsenal AA-ZEUS - Sky Thunder",
@@ -1856,7 +1906,8 @@
         "desc_es": "2 monstruos de Nivel 12\nUna vez por turno, si un Monstruo Xyz batalló este turno, puedes también Invocar Xyz \"Divino Arsenal AA-ZEUS - Trueno del Cielo\" usando como material 1 Monstruo Xyz que controles. (Transfiere sus materiales a esta carta). (Efecto Rápido): puedes desacoplar 2 materiales de esta carta; manda al Cementerio todas las demás cartas en el Campo. Una vez por turno, si otra u otras cartas que controles son destruidas en batalla o por el efecto de una carta del adversario: puedes acoplar a esta carta 1 carta en tu mano, Deck o Deck Extra como material.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Dogoran, the Mad Flame Kaiju",
@@ -1892,7 +1943,8 @@
         "desc_es": "Puedes Invocar esta carta de Modo Especial (desde tu mano) al Campo de tu adversario en Posición de Ataque, Sacrificando 1 monstruo que él controle. Si tu adversario controla un monstruo \"Kaiju\", puedes Invocar esta carta de Modo Especial (desde tu mano) en Posición de Ataque. Sólo puedes controlar 1 monstruo \"Kaiju\". Una vez por turno: puedes retirar 3 Contadores Kaiju en cualquier lugar del Campo; destruye todos los monstruos que controle tu adversario. Esta carta no puede atacar el turno en el que este efecto es activado.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Denko Sekka",
@@ -1928,7 +1980,8 @@
         "desc_es": "No puede ser Invocado de Modo Especial. Mientras no controles Mágicas/Trampas Colocadas, ningún jugador puede Colocar Mágicas/Trampas ni activar Cartas Mágicas/de Trampa que estén Colocadas en el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Night Beam",
@@ -1964,7 +2017,8 @@
         "desc_es": "Selecciona 1 Mágica/Trampa Colocada que controle tu adversario; destruye ese objetivo. Tu adversario no puede activar la carta seleccionada en respuesta a la activación de esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Twister",
@@ -2000,7 +2054,8 @@
         "desc_es": "Paga 500 LP, y después selecciona 1 Mágica/Trampa boca arriba en el Campo; destruye ese objetivo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Book of Eclipse",
@@ -2036,7 +2091,8 @@
         "desc_es": "Cambia todos los monstruos boca arriba en el Campo a Posición de Defensa boca abajo. Durante la End Phase de este turno, cambia a Posición de Defensa boca arriba tantos monstruos en Posición de Defensa boca abajo que controle tu adversario como sea posible, y después tu adversario roba tantas cartas como el número de monstruos cambiados boca arriba por este efecto.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Hero's Rule 1: Five Freedoms",
@@ -2072,7 +2128,8 @@
         "desc_es": "Selecciona hasta 5 cartas en cualquier Cementerio; destiérralas. Si esta carta está en tu Cementerio, excepto el turno en el que fue mandada allí: puedes desterrarla y después seleccionar 1 de tus monstruos \"HÉROE Elemental\" desterrados; Invócalo de Modo Especial, ignorando sus condiciones de Invocación. Sólo puedes usar este efecto de \"Regla del Héroe 1: Cinco Libertades\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Drowning Mirror Force",
@@ -2108,7 +2165,8 @@
         "desc_es": "Cuando un monstruo del adversario declara un ataque directo: baraja al Deck todos los monstruos en Posición de Ataque de tu adversario.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Forbidden Dress",
@@ -2144,7 +2202,8 @@
         "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; hasta el final de este turno, ese objetivo pierde 600 ATK, pero no puede ser seleccionado o destruido por otros efectos de cartas.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       }
     ]
   },
@@ -2205,7 +2264,8 @@
         "desc_es": "Mientras controles otro monstruo \"Barrera de Hielo\", tu adversario no puede Invocar por Sacrificio. Sólo puedes usar cada uno de los siguientes efectos de \"Develador de la Barrera de Hielo\" una vez por turno. Puedes descartar 1 carta; Invoca de Modo Especial, desde tu Deck, 1 Cantante \"Barrera de Hielo\" y además, por el resto de este turno, no puedes Invocar monstruos de Modo Especial, excepto monstruos de AGUA. Si para activar el efecto de un monstruo \"Barrera de Hielo\" fueras a descartar, o mandar al Cementerio una o más cartas en tu mano, puedes desterrar esta carta en tu Cementerio en lugar de 1 de esas cartas.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Speaker for the Ice Barriers",
@@ -2241,7 +2301,8 @@
         "desc_es": "Mientras controles otro monstruo \"Barrera de Hielo\", los monstruos en Posición de Defensa que controle tu adversario no pueden cambiar sus posiciones de batalla. Sólo puedes usar cada uno de los siguientes efectos de \"Oradora de la Barrera de Hielo\" una vez por turno. Si controlas un monstruo \"Barrera de Hielo\": puedes Invocar esta carta de Modo Especial desde tu mano. Si controlas un monstruo \"Barrera de Hielo\": puedes desterrar esta carta en tu Cementerio; Invoca de Modo Especial 1 \"Ficha Barrera de Hielo\" (Aqua/AGUA/Nivel 1/ATK 0/DEF 0).",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Hexa Spirit of the Ice Barrier",
@@ -2277,7 +2338,8 @@
         "desc_es": "Mientras controles otro monstruo \"Barrera de Hielo\", los monstruos que controle tu adversario pierden 500 ATK/DEF. Durante tu Main Phase: puedes mandar al Cementerio 1 monstruo \"Barrera de Hielo\" de Nivel 3 o menor en tu Deck y, si lo haces, hasta el final de este turno el Nivel de esta carta se convierte en el mismo que el de ese monstruo. Sólo puedes usar este efecto de \"Hexa Espíritu de la Barrera de Hielo\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "General Wayne of the Ice Barrier",
@@ -2313,7 +2375,8 @@
         "desc_es": "Las Mágicas y Trampas en el Campo mandadas al Cementerio de tu adversario son desterradas en su lugar. Sólo puedes usar cada uno de los siguientes efectos de \"General Wayne de la Barrera de Hielo\" una vez por turno. Si tu adversario controla un monstruo y tú controlas un monstruo \"Barrera de Hielo\": puedes Invocar esta carta de Modo Especial desde tu mano. Si esta carta es Invocada de Modo Normal o Especial: puedes añadir a tu mano 1 Mágica/Trampa \"Barrera de Hielo\" en tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Prior of the Ice Barrier",
@@ -2349,7 +2412,8 @@
         "desc_es": "Si controlas un monstruo \"Barrera de Hielo\", puedes Invocar esta carta de Modo Especial (desde tu mano). El turno en el que Invocas de esta forma no puedes Invocar de Modo Especial monstruos de Nivel 5 o mayor. Puedes Sacrificar esta carta, y después seleccionar 1 monstruo \"Barrera de Hielo\" en tu Cementerio, excepto \"Prior de la Barrera de Hielo\"; Invoca ese objetivo de Modo Especial.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Strategist of the Ice Barrier",
@@ -2385,7 +2449,8 @@
         "desc_es": "Una vez por turno: puedes mandar al Cementerio 1 monstruo \"Barrera de Hielo\" en tu mano; roba 1 carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Defender of the Ice Barrier",
@@ -2421,7 +2486,8 @@
         "desc_es": "Mientras controles otro monstruo \"Barrera de Hielo\", los monstruos que controle tu adversario no pueden declarar un ataque si su ATK es mayor o igual que la DEF de esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Cryomancer of the Ice Barrier",
@@ -2457,7 +2523,8 @@
         "desc_es": "Mientras controles otro monstruo \"Barrera de Hielo\", los monstruos de Nivel 4 o mayor no pueden declarar un ataque.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Dance Princess of the Ice Barrier",
@@ -2493,7 +2560,8 @@
         "desc_es": "Una vez por turno, si controlas otro monstruo \"Barrera de Hielo\": puedes mostrar cualquier número de monstruos \"Barrera de Hielo\" en tu mano, y después seleccionar el mismo número de Mágicas/Trampas Colocadas que controle tu adversario; devuelve esos objetivos a la mano.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "General Raiho of the Ice Barrier",
@@ -2529,7 +2597,8 @@
         "desc_es": "Cuando se resuelve un efecto de un monstruo de tu adversario que fue activado en el Campo, éste debe descartar 1 carta o el efecto es negado (a su elección).",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "General Gantala of the Ice Barrier",
@@ -2565,7 +2634,8 @@
         "desc_es": "Una vez por turno, durante tu End Phase: puedes seleccionar 1 monstruo \"Barrera de Hielo\" en tu Cementerio, excepto \"General Gantala de la Barrera de Hielo\"; Invócalo de Modo Especial.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Medium of the Ice Barrier",
@@ -2601,7 +2671,8 @@
         "desc_es": "Si tu adversario controla 4 o más cartas que tú, puedes Invocar esta carta de Modo Especial (desde tu mano). Tu adversario sólo puede activar 1 Carta Mágica/de Trampa cada turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Spellbreaker of the Ice Barrier",
@@ -2637,7 +2708,8 @@
         "desc_es": "Una vez por turno: puedes mandar al Cementerio 1 monstruo \"Barrera de Hielo\" en tu mano; hasta el final de tu próximo turno ningún jugador puede activar Cartas Mágicas, mientras este monstruo esté boca arriba en el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Warlock of the Ice Barrier",
@@ -2673,7 +2745,8 @@
         "desc_es": "Mientras controles otro monstruo \"Barrera de Hielo\", ambos jugadores deben Colocar las Cartas Mágicas antes de activarlas, y además si cualquier jugador Coloca una Carta Mágica, no pueden activar esa Carta Mágica hasta su próximo turno.\n\n* El texto anterior no es oficial y describe la funcionalidad de la carta en el OCG.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Ice Doll",
@@ -2709,7 +2782,8 @@
         "desc_es": "Puedes descartar otro monstruo de AGUA; Invoca esta carta de Modo Especial desde tu mano. Si esta carta es Invocada de Modo Normal o Especial: puedes añadir a tu mano 1 monstruo de AGUA Lanzador de Conjuros en tu Deck. Si esta carta es mandada del Campo al Cementerio: puedes añadir a tu mano 1 \"Espejo de la Muñeca de Hielo\" en tu Deck. Sólo puedes usar cada efecto de \"Muñeca de Hielo\" una vez por turno, y además no puedes Invocar de Modo Especial el turno en el que activas cualquiera de los efectos de esta carta, excepto monstruos de AGUA.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Moulinglacia the Elemental Lord",
@@ -2745,7 +2819,8 @@
         "desc_es": "No puede ser Invocado de Modo Normal/Colocado. Debe ser Invocado de Modo Especial (desde tu mano) teniendo exactamente 5 monstruos de AGUA en tu Cementerio. Si esta carta es Invocada de Modo Especial: descarta 2 cartas al azar de la mano de tu adversario (o toda su mano si tiene menos de 2 cartas). Sólo puedes usar este efecto de \"Molinglaciar el Señor Elemental\" una vez por turno. Si esta carta boca arriba deja el Campo, sáltate la Battle Phase de tu próximo turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Penguin Soldier",
@@ -2781,7 +2856,8 @@
         "desc_es": "VOLTEO: Puedes seleccionar hasta 2 monstruos en el Campo; devuelve esos objetivos a la mano.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Fishborg Launcher",
@@ -2817,7 +2893,8 @@
         "desc_es": "No puede ser usado como Material de Sincronía, excepto para la Invocación por Sincronía de un Monstruo de Sincronía de AGUA. Si tienes uno o más monstruos en tu Cementerio además de \"Lanzador Pezborg\", y todos ellos son de AGUA: puedes Invocar esta carta de Modo Especial desde tu Cementerio, pero destiérrala cuando deje el Campo. Sólo puedes usar este efecto de \"Lanzador Pezborg\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Silent Angler",
@@ -2853,7 +2930,8 @@
         "desc_es": "Si controlas un monstruo de AGUA, puedes Invocar esta carta de Modo Especial (desde tu mano), pero por el resto de este turno no puedes Invocar monstruos de Modo Especial desde tu mano.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Aqua Spirit",
@@ -2889,7 +2967,8 @@
         "desc_es": "No puede ser Invocado de Modo Normal/Colocado. Debe ser primero Invocado de Modo Especial (desde tu mano) desterrando 1 monstruo de AGUA en tu Cementerio. Una vez por turno, durante la Standby Phase de tu adversario: puedes seleccionar 1 monstruo boca arriba que controle tu adversario; cambia la posición de batalla de ese objetivo y, si lo haces, por el resto de este turno éste no puede cambiar su posición de batalla.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Zuijin of the Ice Barrier",
@@ -2925,7 +3004,8 @@
         "desc_es": "Puedes Sacrificar esta carta; Invoca de Modo Especial, desde tu mano, 1 monstruo \"Barrera de Hielo\" de Nivel 5 o mayor. Si esta carta está en tu Cementerio, excepto en el turno en el que ésta fue mandada allí: puedes seleccionar 1 monstruo de AGUA de Nivel 3 o mayor que controles; reduce su Nivel exactamente en 2 y, si lo haces, Invoca esta carta de Modo Especial, pero destiérrala cuando deje el Campo. Sólo puedes usar cada efecto de \"Zuijin de la Barrera de Hielo\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Blizzed, Defender of the Ice Barrier",
@@ -2961,7 +3041,8 @@
         "desc_es": "Si esta carta es destruida en batalla y mandada al Cementerio: roba 1 carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Medallion of the Ice Barrier",
@@ -2997,7 +3078,8 @@
         "desc_es": "Añade a tu mano 1 monstruo \"Barrera de Hielo\" en tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Freezing Chains of the Ice Barrier",
@@ -3033,7 +3115,8 @@
         "desc_es": "Cuando esta carta es activada: puedes seleccionar 1 monstruo \"Barrera de Hielo\" de Nivel 4 o menor en tu Cementerio; Invócalo de Modo Especial. Mientras controles 3 o más monstruos \"Barrera de Hielo\", los monstruos \"Barrera de Hielo\" que controles no son afectados por los efectos activados de los monstruos de tu adversario que fueron Invocados de Modo Especial desde el Deck Extra. Sólo puedes activar 1 \"Cadenas Congeladas de la Barrera de Hielo\" por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Winds Over the Ice Barrier",
@@ -3069,7 +3152,8 @@
         "desc_es": "Sacrifica cualquier número de monstruos \"Barrera de Hielo\"; Invoca de Modo Especial, desde tu Deck, ese mismo número de monstruos \"Barrera de Hielo\" de Nivel 4 o menor con nombres diferentes entre sí. Durante tu Main Phase, excepto en el turno en el que esta carta fue mandada al Cementerio: puedes desterrar esta carta en tu Cementerio, y después seleccionar 1 de tus monstruos \"Barrera de Hielo\" que esté desterrado o en tu Cementerio; añádelo a tu mano. Sólo puedes usar cada efecto de \"Vientos Sobre la Barrera de Hielo\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Spellbook of Knowledge",
@@ -3105,7 +3189,8 @@
         "desc_es": "Manda al Cementerio 1 monstruo Lanzador de Conjuros que controles u otra carta \"Libro de Magia\" en tu mano o Campo boca arriba, excepto \"Libro de Magia del Conocimiento\" y, si lo haces, roba 2 cartas. Sólo puedes activar 1 \"Libro de Magia del Conocimiento\" por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Ice Doll Mirror",
@@ -3141,7 +3226,8 @@
         "desc_es": "Manda al Cementerio 1 monstruo de AGUA en tu mano o Campo boca arriba; Invoca de Modo Especial, desde tu mano o Deck, 1 monstruo con el mismo nombre que 1 monstruo de AGUA que controles, y además no puedes Invocar de Modo Especial por el resto de este turno después de que esta carta se resuelva, excepto monstruos de AGUA. Puedes desterrar esta carta en tu Cementerio; añade a tu mano 1 \"Muñeca de Hielo\" en tu Deck o Cementerio. Sólo puedes usar cada efecto de \"Espejo de la Muñeca de Hielo\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Swords of Revealing Light",
@@ -3177,7 +3263,8 @@
         "desc_es": "Después de la activación de esta carta, ésta permanece en el Campo, pero debes destruirla durante la End Phase del 3er. turno de tu adversario. Cuando esta carta es activada: si tu adversario controla un monstruo boca abajo, voltea boca arriba todos los monstruos que controle. Mientras esta carta esté boca arriba en el Campo, los monstruos de tu adversario no pueden declarar un ataque.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Twin Pillars of Ice",
@@ -3213,7 +3300,8 @@
         "desc_es": "Invoca de Modo Especial, en Posición de Defensa, 2 \"Ficha Pilar de Hielo\" (Aqua/AGUA/Nivel 4/ATK 1900/DEF 1200), y además no puedes Invocar de Modo Especial desde el Deck Extra por el resto de este turno después de que esta carta se resuelva. Durante tu Main Phase: puedes desterrar esta carta en tu Cementerio; inmediatamente después de que se resuelva este efecto, Invoca de Modo Normal 1 monstruo de AGUA. Sólo puedes usar cada efecto de \"Pilares de Hielo Gemelos\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Salvage",
@@ -3249,7 +3337,8 @@
         "desc_es": "Selecciona 2 monstruos de AGUA con 1500 ATK o menos en tu Cementerio; añade esos objetivos a tu mano.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Surface",
@@ -3285,7 +3374,8 @@
         "desc_es": "Selecciona 1 monstruo Pez, Serpiente Marina o Aqua de Nivel 3 o menor en tu Cementerio; Invócalo de Modo Especial en Posición de Defensa.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Mystical Space Typhoon",
@@ -3321,7 +3411,8 @@
         "desc_es": "Selecciona 1 Mágica/Trampa en el Campo; destruye ese objetivo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Torrential Tribute",
@@ -3357,7 +3448,8 @@
         "desc_es": "Cuando uno o más monstruos son Invocados: destruye todos los monstruos en el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Storming Mirror Force",
@@ -3393,7 +3485,8 @@
         "desc_es": "Cuando un monstruo del adversario declara un ataque: devuelve a la mano todos los monstruos en Posición de Ataque de tu adversario.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Call of the Haunted",
@@ -3429,7 +3522,8 @@
         "desc_es": "Activa esta carta seleccionando 1 monstruo en tu Cementerio; Invoca ese objetivo de Modo Especial en Posición de Ataque. Cuando esta carta deja el Campo, destruye ese monstruo. Cuando ese monstruo es destruido, destruye esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Back to the Front",
@@ -3465,7 +3559,8 @@
         "desc_es": "Selecciona 1 monstruo en tu Cementerio; Invócalo de Modo Especial en Posición de Defensa.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Heavy Storm Duster",
@@ -3501,7 +3596,8 @@
         "desc_es": "Selecciona hasta 2 Mágicas/Trampas en el Campo; destrúyelas. En el turno en que activas esta carta no puedes realizar tu Battle Phase.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Trishula, Zero Dragon of the Ice Barrier",
@@ -3537,7 +3633,8 @@
         "desc_es": "1 Cantante + 2+ monstruos que no sean Cantantes\nCuando esta carta es Invocada por Sincronía: puedes desterrar hasta 3 cartas que controle tu adversario. Si esta carta Invocada por Sincronía controlada por su dueño es destruida por una carta del adversario: puedes Invocar de Modo Especial, desde tu Deck Extra o Cementerio, 1 \"Trishula, Dragón de la Barrera de Hielo\", su ATK se convierte en 3300, y después divide a la mitad el ATK de cualquier monstruo boca arriba que controle tu adversario en este momento, y además niega sus efectos. Sólo puedes usar este efecto de \"Trishula, Dragón Cero de la Barrera de Hielo\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Gungnir, Dragon of the Ice Barrier",
@@ -3573,7 +3670,8 @@
         "desc_es": "1 Cantante + 1+ monstruos de AGUA que no sean Cantantes\nUna vez por turno: puedes descartar al Cementerio hasta 2 cartas, y después seleccionar el mismo número de cartas que controle tu adversario; destrúyelas.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Dewloren, Tiger King of the Ice Barrier",
@@ -3609,7 +3707,8 @@
         "desc_es": "1 Cantante + 1+ monstruos de AGUA que no sean Cantantes\nPuedes seleccionar cualquier número de otras cartas boca arriba que controles; devuelve esos objetivos a la mano y, si lo haces, hasta el final de este turno esta carta gana 500 ATK por cada carta devuelta a la mano por este efecto. Sólo puedes usar este efecto de \"Dewloren, Rey Tigre de la Barrera de Hielo\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Coral Dragon",
@@ -3645,7 +3744,8 @@
         "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nUna vez por turno: puedes descartar 1 carta, y después seleccionar 1 carta que controle tu adversario; destrúyela. Si esta carta Invocada por Sincronía es mandada del Campo al Cementerio: puedes robar 1 carta. Sólo puedes usar este efecto de \"Dragón de Coral\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Spiritual Water Art - Aoi",
@@ -3681,7 +3781,8 @@
         "desc_es": "Sacrifica 1 monstruo de AGUA; mira la mano de tu adversario, y después manda al Cementerio 1 carta en su mano.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Mirror of the Ice Barrier",
@@ -3717,7 +3818,8 @@
         "desc_es": "Durante este turno, cada vez que una o más cartas en tu mano, Campo y/o Cementerio son desterradas por el efecto activado de un monstruo de tu adversario, aplica los siguientes efectos, basándote en de dónde fueron desterradas las cartas.\n● Mano: Destierra hasta 2 cartas al azar en la mano de tu adversario.\n● Campo: Destierra hasta 2 cartas que controle tu adversario.\n● Cementerio: Destierra hasta 2 cartas en el Cementerio de tu adversario.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Eisbahn",
@@ -3753,7 +3855,8 @@
         "desc_es": "Si uno o más monstruos que no sean de AGUA son Invocados de Modo Normal o Especial mientras controlas un monstruo de AGUA: cambia ese o esos monstruos Invocados a Posición de Defensa.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Terror of Trishula",
@@ -3789,7 +3892,8 @@
         "desc_es": "Aplica estos efectos, en secuencia, dependiendo del número de Monstruos de Sincronía \"Barrera de Hielo\" con nombres diferentes que controles;\n● 1+: Destierra 1 carta que controle tu adversario.\n● 2+: Destierra 1 carta en el Cementerio de tu adversario.\n● 3+: Destierra 1 carta al azar en la mano de tu adversario.\nCuando tu adversario activa una carta o efecto que selecciona uno o más Monstruos de Sincronía \"Barrera de Hielo\" que controles: puedes desterrar esta carta en tu Cementerio; niega ese efecto.\nSólo puedes usar cada efecto de \"Terror de Trishula\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Skill Drain",
@@ -3825,7 +3929,8 @@
         "desc_es": "Activa esta carta pagando 1000 LP. Niega los efectos de todos los monstruos boca arriba mientras estén boca arriba en el Campo (pero sus efectos todavía pueden ser activados).",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Mind Crush",
@@ -3861,7 +3966,8 @@
         "desc_es": "Declara 1 nombre de carta; si esa carta está en la mano de tu adversario, debe descartar todas las copias de ella que tenga, de otro modo tú descartas 1 carta al azar.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Paleozoic Dinomischus",
@@ -3897,7 +4003,8 @@
         "desc_es": "Selecciona 1 carta boca arriba en el Campo; descarta 1 carta y, si lo haces, destiérrala. Una vez por Cadena, cuando una Carta de Trampa es activada mientras esta carta esté en tu Cementerio: puedes Invocar esta carta de Modo Especial como un Monstruo Normal (Aqua/AGUA/Nivel 2/ATK 1200/DEF 0). (Esta carta NO se trata como una Trampa). Si es Invocada de esta forma, esta carta no es afectada por efectos de monstruos, y además destiérrala cuando deje el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Enemy Controller",
@@ -3933,7 +4040,8 @@
         "desc_es": "Activa 1 de estos efectos;\n● Selecciona 1 monstruo boca arriba que controle tu adversario; cambia la posición de batalla de ese objetivo.\n● Sacrifica 1 monstruo, y después selecciona 1 monstruo boca arriba que controle tu adversario; toma el control de ese objetivo hasta la End Phase.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       }
     ]
   },
@@ -3994,7 +4102,8 @@
         "desc_es": "No puede ser Invocado de Modo Normal/Colocado. Debe ser Invocado de Modo Especial (desde tu mano) teniendo 4 o más monstruos \"Luminoso/a\" de nombre diferente en tu Cementerio. Puedes pagar 1000 LP; destruye todas las demás cartas en el Campo. Una vez por turno, durante tu End Phase: manda al Cementerio las 4 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Lyla, Lightsworn Sorceress",
@@ -4030,7 +4139,8 @@
         "desc_es": "Puedes seleccionar 1 Mágica/Trampa que controle tu adversario; la posición de batalla de esta carta no puede ser cambiada hasta el final de tu próximo turno, y además cambia esta carta que controlas de Posición de Ataque boca arriba a Posición de Defensa boca arriba y, si lo haces, destruye ese objetivo. Una vez por turno, durante tu End Phase: manda al Cementerio las 3 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Ryko, Lightsworn Hunter",
@@ -4066,7 +4176,8 @@
         "desc_es": "VOLTEO: Aplica estos efectos (simultáneamente).\n● Puedes destruir 1 carta en el Campo.\n● Manda al Cementerio las 3 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Honest",
@@ -4102,7 +4213,8 @@
         "desc_es": "Durante tu Main Phase: puedes devolver a la mano esta carta boca arriba en el Campo. Durante el Damage Step, cuando un monstruo de LUZ que controles batalle (Efecto Rápido): puedes mandar al Cementerio esta carta en tu mano; ese monstruo gana ATK igual al ATK del monstruo del adversario con el que está batallando, hasta el final de este turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Lumina, Lightsworn Summoner",
@@ -4138,7 +4250,8 @@
         "desc_es": "Una vez por turno: puedes descartar 1 carta, y después seleccionar 1 monstruo \"Luminoso/a\" de Nivel 4 o menor en tu Cementerio; Invócalo de Modo Especial. Una vez por turno, durante tu End Phase: manda al Cementerio las 3 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Celestia, Lightsworn Angel",
@@ -4174,7 +4287,8 @@
         "desc_es": "Cuando Invocas esta carta por Sacrificio Sacrificando un monstruo \"Luminoso/a\": puedes mandar al Cementerio las 4 cartas de la parte superior de tu Deck, y después seleccionar hasta 2 cartas que controle tu adversario; destruye esos objetivos.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Wulf, Lightsworn Beast",
@@ -4210,7 +4324,8 @@
         "desc_es": "No puede ser Invocada de Modo Normal/Colocada. Debe ser Invocada de Modo Especial por efecto de una carta. Si esta carta es mandada al Cementerio desde tu Deck: Invócala de Modo Especial.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Ehren, Lightsworn Monk",
@@ -4246,7 +4361,8 @@
         "desc_es": "Si esta carta ataca a un monstruo en Posición de Defensa, antes del cálculo de daño: baraja al Deck a ese monstruo. Una vez por turno, durante tu End Phase: manda al Cementerio las 3 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Jain, Lightsworn Paladin",
@@ -4282,7 +4398,8 @@
         "desc_es": "Si esta carta ataca a un monstruo de tu adversario, gana 300 ATK sólo durante el Damage Step. Una vez por turno, durante tu End Phase: manda al Cementerio las 2 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Garoth, Lightsworn Warrior",
@@ -4318,7 +4435,8 @@
         "desc_es": "Cada vez que mandes al Cementerio una o más cartas desde tu Deck por efecto de un monstruo \"Luminoso/a\" que controles, excepto \"Garoth, Guerrero Luminoso\": manda al Cementerio las 2 cartas de la parte superior de tu Deck, y después roba 1 carta por cada monstruo \"Luminoso/a\" mandado al Cementerio por este efecto.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Aurkus, Lightsworn Druid",
@@ -4354,7 +4472,8 @@
         "desc_es": "Ningún jugador puede seleccionar monstruos \"Luminoso/a\" (estén donde estén) con efectos de cartas. Durante cada una de tus End Phases: manda al Cementerio las 2 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Card Trooper",
@@ -4390,7 +4509,8 @@
         "desc_es": "Una vez por turno: puedes elegir un número del 1 al 3, y después mandar al Cementerio ese mismo número de cartas de la parte superior de tu Deck; hasta el final de este turno, esta carta gana 500 ATK por cada carta mandada al Cementerio de esta forma. Si esta carta que controlas es destruida y mandada a tu Cementerio: roba 1 carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Necro Gardna",
@@ -4426,7 +4546,8 @@
         "desc_es": "Durante el turno de tu adversario: puedes desterrar esta carta en tu Cementerio; este turno, niega el próximo ataque de un monstruo que controle tu adversario (éste es un Efecto Rápido).",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Tragoedia",
@@ -4462,7 +4583,8 @@
         "desc_es": "Cuando recibes daño de batalla: puedes Invocar esta carta de Modo Especial desde tu mano. Gana 600 ATK/DEF por cada carta en tu mano. Una vez por turno: puedes mandar al Cementerio 1 monstruo en tu mano, y después seleccionar 1 monstruo boca arriba que controle tu adversario con el mismo Nivel que el monstruo mandado tenía en la mano; toma el control de ese monstruo boca arriba. Una vez por turno: puedes seleccionar 1 monstruo en tu Cementerio; hasta el final de este turno, el Nivel de esta carta se convierte en el mismo que el de ese objetivo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Shire, Lightsworn Spirit",
@@ -4498,7 +4620,8 @@
         "desc_es": "Esta carta gana 300 ATK por cada monstruo \"Luminoso/a\" de nombre diferente en tu Cementerio. Durante cada una de tus End Phases: manda al Cementerio las 2 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Plaguespreader Zombie",
@@ -4534,7 +4657,8 @@
         "desc_es": "Si esta carta está en tu Cementerio: puedes poner en la parte superior del Deck 1 carta en tu mano; Invoca esta carta de Modo Especial, pero destiérrala cuando deje el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Solar Recharge",
@@ -4570,7 +4694,8 @@
         "desc_es": "Descarta 1 monstruo \"Luminoso/a\"; roba 2 cartas, y después manda al Cementerio las 2 cartas de la parte superior de tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Gold Sarcophagus",
@@ -4606,7 +4731,8 @@
         "desc_es": "Destierra 1 carta en tu Deck, boca arriba. Durante tu 2da. Standby Phase, después de la activación de esta carta, añade a la mano esa carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Monster Reincarnation",
@@ -4642,7 +4768,8 @@
         "desc_es": "Descarta 1 carta, y después selecciona 1 monstruo en tu Cementerio; añádelo a tu mano.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Charge of the Light Brigade",
@@ -4678,7 +4805,8 @@
         "desc_es": "Manda al Cementerio las 3 cartas de la parte superior de tu Deck; añade a tu mano 1 monstruo \"Luminoso/a\" de Nivel 4 o menor en tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Foolish Burial",
@@ -4714,7 +4842,8 @@
         "desc_es": "Manda al Cementerio 1 monstruo en tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Reinforcement of the Army",
@@ -4750,7 +4879,8 @@
         "desc_es": "Añade a tu mano 1 monstruo Guerrero de Nivel 4 o menor en tu Deck.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Mystical Space Typhoon",
@@ -4786,7 +4916,8 @@
         "desc_es": "Selecciona 1 Mágica/Trampa en el Campo; destruye ese objetivo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Beckoning Light",
@@ -4822,7 +4953,8 @@
         "desc_es": "Descarta toda tu mano, y después añade a tu mano, desde tu Cementerio, 1 monstruo de LUZ por cada carta descartada al Cementerio por este efecto.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Bottomless Trap Hole",
@@ -4858,7 +4990,8 @@
         "desc_es": "Cuando tu adversario Invoca uno o más monstruos con 1500 ATK o más: destruye ese o esos monstruos con 1500 ATK o más y, si lo haces, destiérralos.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Torrential Tribute",
@@ -4894,7 +5027,8 @@
         "desc_es": "Cuando uno o más monstruos son Invocados: destruye todos los monstruos en el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Compulsory Evacuation Device",
@@ -4930,7 +5064,8 @@
         "desc_es": "Selecciona 1 monstruo en el Campo; devuelve a la mano ese objetivo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Mirror Force",
@@ -4966,7 +5101,8 @@
         "desc_es": "Cuando un monstruo del adversario declara un ataque: destruye todos los monstruos en Posición de Ataque de tu adversario.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Ally of Justice Catastor",
@@ -5002,7 +5138,8 @@
         "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nAl comienzo del Damage Step, si esta carta batalla con un monstruo boca arriba que no sea de OSCURIDAD: destruye ese monstruo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Goyo Guardian",
@@ -5038,7 +5175,8 @@
         "desc_es": "1 Cantante de TIERRA + 1+ monstruos que no sean Cantantes\nCuando esta carta destruye un monstruo del adversario en batalla y lo manda al Cementerio: puedes Invocar ese monstruo de Modo Especial a tu Campo, en Posición de Defensa.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Brionac, Dragon of the Ice Barrier",
@@ -5074,7 +5212,8 @@
         "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nPuedes descartar al Cementerio cualquier número de cartas, y después seleccionar el mismo número de cartas que controle tu adversario; devuelve esas cartas a la mano. Sólo puedes usar este efecto de \"Brionac, Dragón de la Barrera de Hielo\" una vez por turno.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Black Rose Dragon",
@@ -5110,7 +5249,8 @@
         "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nCuando esta carta es Invocada por Sincronía: puedes destruir todas las cartas en el Campo. Una vez por turno: puedes desterrar 1 monstruo Planta en tu Cementerio, y después seleccionar 1 monstruo en Posición de Defensa que controle tu adversario; cambia ese objetivo a Posición de Ataque boca arriba y, si lo haces, hasta el final de este turno su ATK se convierte en 0.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Cyber Dragon",
@@ -5146,7 +5286,8 @@
         "desc_es": "Si sólo tu adversario controla un monstruo, puedes Invocar esta carta de Modo Especial (desde tu mano).",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Mobius the Frost Monarch",
@@ -5182,7 +5323,8 @@
         "desc_es": "Cuando esta carta es Invocada por Sacrificio: puedes seleccionar hasta 2 Cartas Mágicas/de Trampa en el Campo; destruye esos objetivos.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "D.D. Crow",
@@ -5218,7 +5360,8 @@
         "desc_es": "(Efecto Rápido): puedes descartar esta carta al Cementerio, y después seleccionar 1 carta en el Cementerio de tu adversario; destierra ese objetivo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Fissure",
@@ -5254,7 +5397,8 @@
         "desc_es": "Destruye el monstruo boca arriba con ATK más bajo que controle tu adversario (si hay más de uno, tú eliges cual).",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Pot of Avarice",
@@ -5290,7 +5434,8 @@
         "desc_es": "Selecciona 5 monstruos en tu Cementerio; baraja los 5 al Deck, y después roba 2 cartas.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Call of the Haunted",
@@ -5326,7 +5471,8 @@
         "desc_es": "Activa esta carta seleccionando 1 monstruo en tu Cementerio; Invoca ese objetivo de Modo Especial en Posición de Ataque. Cuando esta carta deja el Campo, destruye ese monstruo. Cuando ese monstruo es destruido, destruye esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Shrink",
@@ -5362,7 +5508,8 @@
         "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; hasta el final de este turno su ATK original se divide a la mitad.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Brain Control",
@@ -5398,7 +5545,8 @@
         "desc_es": "Paga 800 LP, y después selecciona 1 monstruo boca arriba que controle tu adversario que pueda ser Invocado de Modo Normal/Colocado; toma el control de ese objetivo hasta la End Phase.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Jinzo",
@@ -5434,7 +5582,8 @@
         "desc_es": "No se pueden activar Cartas de Trampa, ni sus efectos en el Campo. Niega todos los efectos de Trampas en el Campo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Vanquishing Light",
@@ -5470,7 +5619,8 @@
         "desc_es": "Cuando fueran a ser Invocados uno o más monstruos: Sacrifica 1 monstruo \"Luminoso/a\"; niega la Invocación y, si lo haces, destruye a ese o esos monstruos.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Glorious Illusion",
@@ -5506,7 +5656,8 @@
         "desc_es": "Activa esta carta seleccionando 1 monstruo \"Luminoso/a\" en tu Cementerio; Invoca ese objetivo de Modo Especial en Posición de Ataque boca arriba. Durante cada una de tus End Phases: manda al Cementerio las 2 cartas de la parte superior de tu Deck. Cuando esta carta deja el Campo, destruye ese monstruo. Cuando ese monstruo deja el Campo, destruye esta carta.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Needle Ceiling",
@@ -5542,7 +5693,8 @@
         "desc_es": "Cuando hay 4 o más monstruos en el Campo: destruye todos los monstruos boca arriba.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Shield Crush",
@@ -5578,7 +5730,8 @@
         "desc_es": "Selecciona 1 monstruo en Posición de Defensa en el Campo; destruye ese objetivo.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       },
       {
         "name": "Cursed Seal of the Forbidden Spell",
@@ -5614,7 +5767,8 @@
         "desc_es": "Cuando es activada una Carta Mágica: descarta 1 Mágica; niega la activación y, si lo haces, destrúyela y, si haces eso, por el resto de este Duelo tu adversario no puede activar Cartas Mágicas con ese nombre.",
         "rarity": "",
         "set_code": "",
-        "set_name": ""
+        "set_name": "",
+        "card_language": ""
       }
     ]
   }
