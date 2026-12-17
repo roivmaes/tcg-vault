@@ -115,6 +115,51 @@
       opacity: 1;
     }
 
+    /* FOIL 3D DIFERENCIADO POR RAREZA FÍSICA */
+    .tcg-card[data-rarity-tier="common"] .foil-overlay {
+      background: radial-gradient(circle at var(--mx) var(--my), rgba(255, 255, 255, 0.14) 0%, transparent 55%);
+      mix-blend-mode: soft-light;
+    }
+    .tcg-card[data-rarity-tier="rare"] .foil-overlay {
+      background:
+        radial-gradient(circle at var(--mx) var(--my), rgba(226, 232, 240, 0.34) 0%, transparent 55%),
+        linear-gradient(135deg, transparent 25%, rgba(203, 213, 225, 0.22) 50%, transparent 75%);
+    }
+    .tcg-card[data-rarity-tier="super"] .foil-overlay {
+      background:
+        radial-gradient(circle at var(--mx) var(--my), rgba(165, 243, 252, 0.38) 0%, rgba(34, 211, 238, 0.22) 28%, transparent 62%),
+        linear-gradient(125deg, transparent 15%, rgba(34, 211, 238, 0.28) 48%, rgba(56, 189, 248, 0.24) 64%, transparent 88%);
+    }
+    .tcg-card[data-rarity-tier="ultra"] .foil-overlay,
+    .tcg-card[data-rarity-tier="gold"] .foil-overlay {
+      background:
+        radial-gradient(circle at var(--mx) var(--my), rgba(254, 240, 138, 0.42) 0%, rgba(245, 158, 11, 0.24) 30%, transparent 64%),
+        linear-gradient(125deg, transparent 10%, rgba(251, 191, 36, 0.34) 38%, rgba(254, 240, 138, 0.30) 52%, rgba(217, 119, 6, 0.26) 68%, transparent 92%);
+    }
+    .tcg-card[data-rarity-tier="secret"] .foil-overlay,
+    .tcg-card[data-rarity-tier="qcsr"] .foil-overlay {
+      background:
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.08) 0px, rgba(255, 255, 255, 0.08) 2px, transparent 2px, transparent 7px),
+        repeating-linear-gradient(-45deg, rgba(34, 211, 238, 0.10) 0px, rgba(34, 211, 238, 0.10) 2px, transparent 2px, transparent 7px),
+        radial-gradient(circle at var(--mx) var(--my), rgba(255, 255, 255, 0.48) 0%, rgba(244, 114, 182, 0.26) 24%, rgba(34, 211, 238, 0.22) 48%, transparent 72%),
+        linear-gradient(125deg, transparent 5%, rgba(250, 204, 21, 0.26) 25%, rgba(52, 211, 153, 0.28) 42%, rgba(56, 189, 248, 0.32) 58%, rgba(192, 132, 252, 0.32) 76%, transparent 95%);
+    }
+    .tcg-card[data-rarity-tier="ghost"] .foil-overlay {
+      background:
+        radial-gradient(circle at var(--mx) var(--my), rgba(248, 250, 252, 0.50) 0%, rgba(186, 230, 253, 0.28) 32%, transparent 66%),
+        linear-gradient(130deg, transparent 12%, rgba(226, 232, 240, 0.34) 45%, rgba(196, 181, 253, 0.26) 62%, transparent 90%);
+    }
+
+    /* BADGES ESTILIZADOS POR RAREZA */
+    .rar-common { background: rgba(71, 85, 105, 0.72); color: #cbd5e1; border-color: rgba(148, 163, 184, 0.35); }
+    .rar-rare { background: linear-gradient(135deg, rgba(148, 163, 184, 0.35), rgba(51, 65, 85, 0.85)); color: #f1f5f9; border-color: rgba(203, 213, 225, 0.55); }
+    .rar-super { background: linear-gradient(135deg, rgba(6, 182, 212, 0.35), rgba(14, 116, 144, 0.85)); color: #a5f3fc; border-color: rgba(34, 211, 238, 0.6); }
+    .rar-ultra { background: linear-gradient(135deg, rgba(245, 158, 11, 0.42), rgba(146, 64, 14, 0.88)); color: #fef08a; border-color: rgba(251, 191, 36, 0.75); box-shadow: 0 0 10px -2px rgba(245, 158, 11, 0.45); }
+    .rar-gold { background: linear-gradient(135deg, rgba(234, 179, 8, 0.52), rgba(113, 63, 18, 0.92)); color: #fef9c3; border-color: rgba(253, 224, 71, 0.8); }
+    .rar-secret { background: linear-gradient(125deg, rgba(236, 72, 153, 0.55), rgba(139, 92, 246, 0.65), rgba(6, 182, 212, 0.6)); color: #ffffff; border-color: rgba(244, 114, 182, 0.75); box-shadow: 0 0 12px -2px rgba(192, 132, 252, 0.6); }
+    .rar-qcsr { background: linear-gradient(125deg, rgba(251, 191, 36, 0.7), rgba(236, 72, 153, 0.65), rgba(34, 211, 238, 0.7)); color: #ffffff; border-color: rgba(254, 240, 138, 0.9); box-shadow: 0 0 14px -2px rgba(251, 191, 36, 0.65); }
+    .rar-ghost { background: linear-gradient(135deg, rgba(226, 232, 240, 0.48), rgba(125, 211, 252, 0.42)); color: #f8fafc; border-color: rgba(241, 245, 249, 0.8); }
+
     /* TOP JOYAS GOLD SHIMMER */
     .jewel-card {
       background: linear-gradient(155deg, rgba(245, 158, 11, 0.12) 0%, rgba(10, 16, 28, 0.96) 55%, rgba(6, 10, 18, 0.98) 100%);
@@ -266,28 +311,28 @@
     <!-- Línea luminosa de haz de luz en el borde superior -->
     <div class="h-[2px] w-full header-light-bar"></div>
 
-    <div class="w-full px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between min-h-[5rem] py-2 gap-4 flex-wrap xl:flex-nowrap">
+    <div class="w-full px-3 sm:px-5 lg:px-6">
+      <div class="flex items-center justify-between min-h-[4.75rem] py-2 gap-2.5 2xl:gap-4 flex-wrap xl:flex-nowrap">
         
         <!-- LOGO Y MARCA -->
-        <div class="flex items-center gap-4 flex-shrink-0">
-          <div class="flex items-center gap-3.5 cursor-pointer group" onclick="switchMainTab('inventory')">
+        <div class="flex items-center gap-3 flex-shrink-0">
+          <div class="flex items-center gap-2.5 2xl:gap-3.5 cursor-pointer group" onclick="switchMainTab('inventory')">
             
             <!-- Emblema Cyberpunk con Halo Cian / Zafiro -->
             <div class="relative flex-shrink-0">
               <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 via-sky-400 to-blue-600 rounded-xl blur-md opacity-40 group-hover:opacity-85 transition duration-300"></div>
-              <div class="relative w-11 h-11 rounded-xl bg-gradient-to-br from-[#0c1929] via-[#09121f] to-[#050811] border border-cyan-500/40 p-0.5 flex items-center justify-center shadow-xl">
+              <div class="relative w-10 h-10 2xl:w-11 2xl:h-11 rounded-xl bg-gradient-to-br from-[#0c1929] via-[#09121f] to-[#050811] border border-cyan-500/40 p-0.5 flex items-center justify-center shadow-xl">
                 <i data-lucide="sparkles" class="w-5 h-5 text-cyan-400 group-hover:text-cyan-300 transition-colors duration-300 drop-shadow-[0_0_10px_rgba(6,182,212,0.9)]"></i>
               </div>
             </div>
 
             <!-- Título & Subtítulo (Espaciado y alineación perfectos) -->
             <div class="flex flex-col justify-center">
-              <div class="flex items-center gap-2 whitespace-nowrap">
-                <span class="text-xl sm:text-2xl font-black font-display tracking-wider bg-gradient-to-r from-white via-cyan-100 to-cyan-400 bg-clip-text text-transparent drop-shadow-[0_2px_10px_rgba(6,182,212,0.35)] leading-tight">
+              <div class="flex items-center gap-1.5 2xl:gap-2 whitespace-nowrap">
+                <span class="text-lg sm:text-xl 2xl:text-2xl font-black font-display tracking-wider bg-gradient-to-r from-white via-cyan-100 to-cyan-400 bg-clip-text text-transparent drop-shadow-[0_2px_10px_rgba(6,182,212,0.35)] leading-tight">
                   DUELIST DECKBOOK
                 </span>
-                <span class="text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-400 border border-cyan-500/40 shadow-glow-cyan self-center">
+                <span class="text-[9px] font-extrabold uppercase tracking-widest px-1.5 2xl:px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-400 border border-cyan-500/40 shadow-glow-cyan self-center">
                   PRO
                 </span>
               </div>
@@ -297,15 +342,15 @@
         </div>
 
         <!-- NAVEGACIÓN PRINCIPAL: ENLACES DIRECTOS A CADA VISTA -->
-        <nav aria-label="Navegación principal" class="hidden md:flex items-center p-1.5 bg-[#0a111d]/90 rounded-2xl border border-white/[0.08] shadow-inner flex-shrink-0">
-          <a id="tab-btn-inventory" href="#/coleccion" class="nav-tab-active flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap">
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center p-1 bg-[#0a111d]/90 rounded-2xl border border-white/[0.08] shadow-inner flex-shrink-0">
+          <a id="tab-btn-inventory" href="#/coleccion" class="nav-tab-active flex items-center gap-1.5 2xl:gap-2 px-3 2xl:px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap">
             <i data-lucide="archive" class="w-4 h-4"></i>
             <span>Colección</span>
             <span id="header-collection-badge" class="px-1.5 py-0.2 rounded-full bg-black/60 text-gray-300 text-[10px] font-mono">0</span>
           </a>
 
           <div class="relative group" id="deck-menu-wrap">
-            <a id="tab-btn-decks" href="#/decks" aria-haspopup="true" class="flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap">
+            <a id="tab-btn-decks" href="#/decks" aria-haspopup="true" class="flex items-center gap-1.5 2xl:gap-2 px-3 2xl:px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap">
               <i data-lucide="swords" class="w-4 h-4 text-cyan-400"></i>
               <span>Decks Listos</span>
               <span id="header-deck-count-badge" class="px-1.5 py-0.2 rounded-full bg-cyan-500/20 text-cyan-300 text-[10px] font-bold">3</span>
@@ -324,7 +369,7 @@
             </div>
           </div>
 
-          <a id="tab-btn-builder" href="#/builder" class="flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap">
+          <a id="tab-btn-builder" href="#/builder" class="flex items-center gap-1.5 2xl:gap-2 px-3 2xl:px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap">
             <i data-lucide="hammer" class="w-4 h-4 text-cyan-400"></i>
             <span>Deck Builder</span>
             <span class="px-1.5 py-0.2 rounded-full bg-cyan-500/20 text-cyan-300 text-[9px] font-black uppercase tracking-wider">PRO</span>
@@ -332,7 +377,7 @@
         </nav>
 
         <!-- WIDGET LATERAL DERECHO: VALOR EN VIVO Y ACCIONES -->
-        <div class="flex items-center gap-2 flex-shrink-0">
+        <div class="flex items-center gap-1.5 2xl:gap-2 flex-shrink-0">
           
           <!-- Mini Widget de Cartera en el Header -->
           <div class="hidden 2xl:flex items-center gap-3 px-3 py-1.5 rounded-xl bg-[#09121f] border border-white/[0.08] shadow-inner">
@@ -350,16 +395,17 @@
           </div>
 
           <!-- Botón Búsqueda Rápida (Ctrl+K) -->
-          <button onclick="openCommandPalette()" class="flex items-center gap-2 px-2.5 sm:px-3 py-2 text-xs font-semibold rounded-xl bg-[#0a1424] hover:bg-[#132440] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/50 transition shadow-md whitespace-nowrap group" title="Búsqueda instantánea y comandos rápidos (Ctrl+K)">
+          <button onclick="openCommandPalette()" class="flex items-center gap-1.5 px-2.5 2xl:px-3 py-2 text-xs font-semibold rounded-xl bg-[#0a1424] hover:bg-[#132440] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/50 transition shadow-md whitespace-nowrap group" title="Búsqueda instantánea y comandos rápidos (Ctrl+K)">
             <i data-lucide="search" class="w-3.5 h-3.5 text-cyan-400"></i>
-            <span class="hidden sm:inline text-gray-300">Buscar</span>
-            <kbd class="hidden xl:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono rounded-md bg-black/50 text-cyan-300 border border-white/10">Ctrl K</kbd>
+            <span class="hidden 2xl:inline text-gray-300">Buscar</span>
+            <kbd class="hidden 2xl:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono rounded-md bg-black/50 text-cyan-300 border border-white/10">Ctrl K</kbd>
           </button>
 
           <!-- Botón Modo Duelo (Calculadora LP + Moneda + Dado) -->
-          <button onclick="openDuelTracker()" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 text-xs font-bold rounded-xl bg-gradient-to-r from-amber-500/20 to-orange-600/20 hover:from-amber-500/35 hover:to-orange-600/35 text-amber-200 border border-amber-400/45 transition shadow-md whitespace-nowrap group" title="Calculadora de Puntos de Vida (LP), Moneda y Dado para duelos en mesa">
+          <button onclick="openDuelTracker()" class="flex items-center gap-1.5 px-2.5 2xl:px-3 py-2 text-xs font-bold rounded-xl bg-gradient-to-r from-amber-500/20 to-orange-600/20 hover:from-amber-500/35 hover:to-orange-600/35 text-amber-200 border border-amber-400/45 transition shadow-md whitespace-nowrap group" title="Calculadora de Puntos de Vida (LP), Moneda y Dado para duelos en mesa">
             <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-300 group-hover:scale-110 transition-transform"></i>
-            <span class="hidden sm:inline">Duelo LP</span>
+            <span class="hidden sm:inline 2xl:hidden">LP</span>
+            <span class="hidden 2xl:inline">Duelo LP</span>
           </button>
 
           <!-- Botón Compartir Catálogo Público -->
@@ -553,7 +599,7 @@
         </div>
 
         <!-- Fila 2: Filtros desplegables con diseño dark glass -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3.5 border-t border-white/[0.08]">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 pt-3.5 border-t border-white/[0.08]">
           <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Tipo de Carta</label>
             <select id="filter-type" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
@@ -585,6 +631,23 @@
           </div>
 
           <div>
+            <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Rareza Física</label>
+            <select id="filter-rarity" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
+              <option value="all">Todas las rarezas</option>
+              <option value="has_rarity">💎 Con rareza registrada</option>
+              <option value="unassigned">📝 Sin registrar aún</option>
+              <option value="common">Common</option>
+              <option value="rare">Rare</option>
+              <option value="super">Super Rare</option>
+              <option value="ultra">✨ Ultra Rare</option>
+              <option value="secret">🌈 Secret / Prismatic / Platinum</option>
+              <option value="gold">🏆 Gold / Ultimate Rare</option>
+              <option value="qcsr">👑 QCSR / Starlight / Collector's</option>
+              <option value="ghost">👻 Ghost Rare</option>
+            </select>
+          </div>
+
+          <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Rango de Precio</label>
             <select id="filter-price-range" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="all">Todos los precios</option>
@@ -594,11 +657,12 @@
             </select>
           </div>
 
-          <div>
+          <div class="col-span-2 sm:col-span-1">
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Ordenar por</label>
             <select id="sort-by" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="price_desc">💰 Mayor Costo ($$ → $)</option>
               <option value="price_asc">💰 Menor Costo ($ → $$)</option>
+              <option value="rarity_desc">💎 Mayor Rareza</option>
               <option value="id_desc">🆕 Más Recientes (ID ↓)</option>
               <option value="id_asc">ID Original (Google Sheet ↑)</option>
               <option value="name_asc">Nombre (A → Z)</option>
@@ -637,6 +701,7 @@
               <th class="py-3.5 px-4">Carta</th>
               <th class="py-3.5 px-4">Nombre</th>
               <th class="py-3.5 px-4">Tipo & Raza</th>
+              <th class="py-3.5 px-4">Rareza / Set</th>
               <th class="py-3.5 px-4 text-center">Atributo</th>
               <th class="py-3.5 px-4 text-center">Nivel</th>
               <th class="py-3.5 px-4 text-center">ATK / DEF</th>
@@ -1223,7 +1288,7 @@
         <div id="modal-ambient-glow" class="absolute inset-0 pointer-events-none opacity-80"></div>
         <div class="flip-card-wrapper card-container w-64 sm:w-72 max-h-[420px] relative z-10">
           <div id="modal-flip-inner" class="flip-card-inner relative w-full h-full aspect-[293/427]">
-            <div class="flip-card-front tcg-card absolute inset-0 rounded-xl overflow-hidden cursor-zoom-in group shadow-2xl border border-white/15" onclick="openFullImage()">
+            <div id="modal-card-front" class="flip-card-front tcg-card absolute inset-0 rounded-xl overflow-hidden cursor-zoom-in group shadow-2xl border border-white/15" onclick="openFullImage()">
               <div class="foil-overlay absolute inset-0 z-10 pointer-events-none"></div>
               <img id="modal-card-img" src="" alt="Carta TCG" class="w-full h-full object-contain">
               <div class="absolute top-2 left-2 bg-black/85 backdrop-blur-md px-2.5 py-1 rounded-lg text-xs font-bold text-emerald-400 border border-emerald-500/40 flex items-center gap-1 shadow-lg z-20">
@@ -1250,10 +1315,14 @@
 
       <!-- Columna Derecha: Información completa -->
       <div class="md:w-1/2 p-6 overflow-y-auto space-y-4">
-        <div class="flex items-center justify-between gap-2 pr-10">
-          <span id="modal-card-category" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">
-            Categoría
-          </span>
+        <div class="flex items-center justify-between gap-2 pr-10 flex-wrap">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span id="modal-card-category" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">
+              Categoría
+            </span>
+            <span id="modal-card-rarity-badge" class="hidden px-2.5 py-1 rounded-lg text-[11px] font-black border tracking-wide"></span>
+            <span id="modal-card-set-badge" class="hidden px-2 py-1 rounded-lg text-[10px] font-mono bg-white/5 text-gray-200 border border-white/15"></span>
+          </div>
           <span id="modal-card-id" class="text-xs font-mono text-gray-400">
             ID #0
           </span>
@@ -1631,6 +1700,29 @@
       return Number(val) < 0 ? '?' : String(val);
     }
 
+    function getRarityMeta(rarity) {
+      const raw = String(rarity || '').trim();
+      if (!raw) return null;
+      const r = raw.toLowerCase();
+      if (r.includes('quarter century') || r.includes('qcsr')) return { tier: 'qcsr', cls: 'rar-qcsr', short: 'QCSR', weight: 100 };
+      if (r.includes('starlight')) return { tier: 'qcsr', cls: 'rar-qcsr', short: 'Starlight', weight: 98 };
+      if (r.includes('ghost')) return { tier: 'ghost', cls: 'rar-ghost', short: 'Ghost', weight: 95 };
+      if (r.includes('collector')) return { tier: 'qcsr', cls: 'rar-qcsr', short: "Collector's", weight: 92 };
+      if (r.includes('ultimate')) return { tier: 'gold', cls: 'rar-gold', short: 'Ultimate', weight: 88 };
+      if (r.includes('platinum secret')) return { tier: 'secret', cls: 'rar-secret', short: 'Plat. Secret', weight: 85 };
+      if (r.includes('prismatic')) return { tier: 'secret', cls: 'rar-secret', short: 'Prismatic', weight: 82 };
+      if (r.includes('secret')) return { tier: 'secret', cls: 'rar-secret', short: 'Secret', weight: 80 };
+      if (r.includes('gold')) return { tier: 'gold', cls: 'rar-gold', short: 'Gold', weight: 72 };
+      if (r.includes('ultra')) return { tier: 'ultra', cls: 'rar-ultra', short: 'Ultra', weight: 65 };
+      if (r.includes('super')) return { tier: 'super', cls: 'rar-super', short: 'Super', weight: 50 };
+      if (r.includes('parallel') || r.includes('shatterfoil') || r.includes('starfoil') || r.includes('mosaic')) {
+        return { tier: 'super', cls: 'rar-super', short: raw.split(' ')[0], weight: 40 };
+      }
+      if (r === 'rare' || (r.includes('rare') && !r.includes('common'))) return { tier: 'rare', cls: 'rar-rare', short: 'Rare', weight: 30 };
+      if (r.includes('common')) return { tier: 'common', cls: 'rar-common', short: 'Common', weight: 10 };
+      return { tier: 'rare', cls: 'rar-rare', short: raw, weight: 25 };
+    }
+
     // ----- SLUGS / ENLACES DE MAZOS -----
     var deckSlugMap = new Map();
     function slugify(str) {
@@ -1849,8 +1941,8 @@
       const secs = { inventory: 'section-inventory', decks: 'section-decks', builder: 'section-builder' };
       const desk = { inventory: 'tab-btn-inventory', decks: 'tab-btn-decks', builder: 'tab-btn-builder' };
       const mob  = { inventory: 'mob-tab-inv', decks: 'mob-tab-decks', builder: 'mob-tab-builder' };
-      const baseDesk = "flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap";
-      const activeDesk = "nav-tab-active flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap";
+      const baseDesk = "flex items-center gap-1.5 2xl:gap-2 px-3 2xl:px-4 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-white transition-all border border-transparent whitespace-nowrap";
+      const activeDesk = "nav-tab-active flex items-center gap-1.5 2xl:gap-2 px-3 2xl:px-4 py-2 text-xs font-bold rounded-xl transition-all border whitespace-nowrap";
       const baseMob = "flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl border border-transparent text-gray-400 transition";
       const activeMob = "mob-nav-active flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl border border-transparent text-cyan-300 transition";
 
@@ -2224,6 +2316,8 @@
       const query = document.getElementById('search-input').value.trim().toLowerCase();
       const typeFilter = document.getElementById('filter-type').value;
       const attrFilter = document.getElementById('filter-attribute').value;
+      const rarityFilterEl = document.getElementById('filter-rarity');
+      const rarityFilter = rarityFilterEl ? rarityFilterEl.value : 'all';
       const priceRange = document.getElementById('filter-price-range').value;
       const sortBy = document.getElementById('sort-by').value;
 
@@ -2254,8 +2348,10 @@
           const matchDescEs = card.desc_es && card.desc_es.toLowerCase().includes(query);
           const matchArch = card.archetype && card.archetype.toLowerCase().includes(query);
           const matchRace = card.race && card.race.toLowerCase().includes(query);
+          const matchRarity = card.rarity && card.rarity.toLowerCase().includes(query);
+          const matchSet = card.set_code && card.set_code.toLowerCase().includes(query);
           const matchId = String(card.sheet_id || '') === query;
-          if (!matchName && !matchNameEs && !matchOrig && !matchDesc && !matchDescEs && !matchArch && !matchRace && !matchId) return false;
+          if (!matchName && !matchNameEs && !matchOrig && !matchDesc && !matchDescEs && !matchArch && !matchRace && !matchRarity && !matchSet && !matchId) return false;
         }
 
         if (typeFilter !== 'all') {
@@ -2274,6 +2370,15 @@
 
         if (attrFilter !== 'all') {
           if (!card.attribute || card.attribute.toUpperCase() !== attrFilter) return false;
+        }
+
+        if (rarityFilter !== 'all') {
+          const meta = getRarityMeta(card.rarity);
+          if (rarityFilter === 'has_rarity' && !meta) return false;
+          if (rarityFilter === 'unassigned' && meta) return false;
+          if (!['has_rarity', 'unassigned'].includes(rarityFilter)) {
+            if (!meta || meta.tier !== rarityFilter) return false;
+          }
         }
 
         if (priceRange !== 'all') {
@@ -2318,6 +2423,11 @@
 
         if (sortBy === 'price_desc') return priceB - priceA;
         if (sortBy === 'price_asc') return priceA - priceB;
+        if (sortBy === 'rarity_desc') {
+          const wA = (getRarityMeta(a.rarity) || { weight: 0 }).weight;
+          const wB = (getRarityMeta(b.rarity) || { weight: 0 }).weight;
+          return (wB - wA) || (priceB - priceA);
+        }
         if (sortBy === 'id_desc') return parseInt(b.sheet_id || 0) - parseInt(a.sheet_id || 0);
         if (sortBy === 'name_asc') return a.name.localeCompare(b.name);
         if (sortBy === 'name_desc') return b.name.localeCompare(a.name);
@@ -2372,10 +2482,12 @@
           const copyCount = card._copyCount || 1;
           const priceNum = parseFloat(card.prices?.tcgplayer) || 0;
           const priceFormatted = copyCount > 1 ? `x${copyCount} $${(priceNum * copyCount).toFixed(2)}` : `$${priceNum.toFixed(2)}`;
+          const rarMeta = getRarityMeta(card.rarity);
+          const rarTierAttr = rarMeta ? `data-rarity-tier="${rarMeta.tier}"` : '';
 
           return `
             <div class="card-container group" onclick="openModal(${idx}, 'inventory')">
-              <div class="tcg-card relative bg-[#0d1424] rounded-2xl overflow-hidden border ${style.border} ${style.glow} transition-all duration-300 cursor-pointer flex flex-col h-full shadow-lg">
+              <div ${rarTierAttr} class="tcg-card relative bg-[#0d1424] rounded-2xl overflow-hidden border ${style.border} ${style.glow} transition-all duration-300 cursor-pointer flex flex-col h-full shadow-lg">
                 
                 <div class="h-1.5 w-full ${style.topBar}"></div>
                 <div class="foil-overlay absolute inset-0 z-10 pointer-events-none"></div>
@@ -2383,15 +2495,22 @@
                 <div class="relative w-full aspect-[293/427] bg-[#050811] overflow-hidden flex items-center justify-center p-2">
                   <img 
                     src="${card.image_url_small || card.image_url}" 
-                    alt="${card.name}" 
+                    alt="${escHtml(getCardDisplayName(card))}" 
                     loading="lazy" 
                     class="w-full h-full object-contain rounded-lg transition-transform duration-300 group-hover:scale-105"
                     onerror="this.src='https://images.ygoprodeck.com/images/cards_small/back.jpg'"
                   >
                   
-                  <span class="absolute top-3 left-3 max-w-[52%] truncate text-[9px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-md ${categoryBadgeColor} z-20 shadow" title="${card.category || 'TCG'}">
-                    ${card.category || 'TCG'}
-                  </span>
+                  <div class="absolute top-3 left-3 flex flex-col items-start gap-1 max-w-[58%] z-20">
+                    <span class="max-w-full truncate text-[9px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-md ${categoryBadgeColor} shadow" title="${escHtml(card.category || 'TCG')}">
+                      ${escHtml(card.category || 'TCG')}
+                    </span>
+                    ${rarMeta ? `
+                      <span class="max-w-full truncate text-[9px] font-black px-2 py-0.5 rounded-md border backdrop-blur-md ${rarMeta.cls} shadow" title="Rareza: ${escHtml(card.rarity)}${card.set_code ? ' · ' + escHtml(card.set_code) : ''}">
+                        ${escHtml(rarMeta.short)}
+                      </span>
+                    ` : ''}
+                  </div>
 
                   ${copyCount > 1 ? `
                     <span class="absolute top-3 right-3 text-xs font-black px-2 py-0.5 rounded-lg bg-cyan-400 text-black shadow-lg font-stats z-20" title="Tienes ${copyCount} copias físicas (IDs: ${(card._sheetIds || []).map(id => '#' + id).join(', ')})">
@@ -2479,6 +2598,16 @@
                   ${escHtml(getCardDisplayType(card))}
                 </span>
                 <span class="text-[10px] text-gray-400 ml-1.5">${escHtml(getCardDisplayRace(card.race))}</span>
+              </td>
+              <td class="py-2.5 px-4">
+                ${(() => {
+                  const rm = getRarityMeta(card.rarity);
+                  const badge = rm
+                    ? `<span class="inline-block px-2 py-0.5 rounded-md border text-[10px] font-black ${rm.cls}">${escHtml(card.rarity)}</span>`
+                    : `<span class="text-[10px] text-gray-600">—</span>`;
+                  const setLine = card.set_code ? `<div class="text-[10px] font-mono text-gray-400 mt-0.5">${escHtml(card.set_code)}</div>` : '';
+                  return badge + setLine;
+                })()}
               </td>
               <td class="py-2.5 px-4 text-center text-xs">
                 ${card.attribute ? `${ATTR_ICONS[card.attribute] || ''} ${getCardDisplayAttr(card.attribute)}` : '-'}
@@ -3160,11 +3289,13 @@
         const safeSection = escJsAttr(card.section || '');
         const dispName = getCardDisplayName(card);
         const tipInfo = getCardTacticalTip(card.name, activeDeck?.id);
+        const rarMeta = getRarityMeta(card.rarity || (invMatch && invMatch.rarity));
+        const rarTierAttr = rarMeta ? `data-rarity-tier="${rarMeta.tier}"` : '';
 
         if (deckViewDensity === 'compact') {
           return `
             <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')" title="${escHtml(dispName)}${tipInfo ? ' — 💡 ' + escHtml(tipInfo.role) : ''}">
-              <div class="tcg-card relative bg-[#0d1424] rounded-xl overflow-hidden border ${style.border} transition-all duration-200 cursor-pointer flex flex-col h-full shadow">
+              <div ${rarTierAttr} class="tcg-card relative bg-[#0d1424] rounded-xl overflow-hidden border ${style.border} transition-all duration-200 cursor-pointer flex flex-col h-full shadow">
                 <div class="h-1 w-full ${style.topBar}"></div>
                 <div class="relative w-full aspect-[293/427] bg-[#050811] overflow-hidden flex items-center justify-center p-1">
                   <img
@@ -3196,7 +3327,7 @@
 
         return `
           <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')">
-            <div class="tcg-card relative bg-[#0d1424] rounded-2xl overflow-hidden border ${style.border} ${style.glow} transition-all duration-300 cursor-pointer flex flex-col h-full shadow-lg">
+            <div ${rarTierAttr} class="tcg-card relative bg-[#0d1424] rounded-2xl overflow-hidden border ${style.border} ${style.glow} transition-all duration-300 cursor-pointer flex flex-col h-full shadow-lg">
               
               <div class="h-1.5 w-full ${style.topBar}"></div>
               <div class="foil-overlay absolute inset-0 z-10 pointer-events-none"></div>
@@ -3223,8 +3354,9 @@
                   </span>
                 ` : ''}
 
-                <div class="absolute top-3 left-3 z-20">
+                <div class="absolute top-3 left-3 z-20 flex flex-col items-start gap-1 max-w-[66%]">
                   ${ownedBadge}
+                  ${rarMeta ? `<span class="text-[9px] font-black px-2 py-0.5 rounded-md border backdrop-blur-md ${rarMeta.cls} shadow">${escHtml(rarMeta.short)}</span>` : ''}
                 </div>
               </div>
 
@@ -3832,6 +3964,33 @@
         altNameEl.classList.toggle('hidden', !altName);
       }
       document.getElementById('modal-card-category').innerText = resolvedCategory;
+      const resolvedRarity = card.rarity || (matchedInv && matchedInv.rarity) || '';
+      const resolvedSetCode = card.set_code || (matchedInv && matchedInv.set_code) || '';
+      const resolvedSetName = card.set_name || (matchedInv && matchedInv.set_name) || '';
+      const rarMeta = getRarityMeta(resolvedRarity);
+      const rarBadgeEl = document.getElementById('modal-card-rarity-badge');
+      if (rarBadgeEl) {
+        if (rarMeta) {
+          rarBadgeEl.innerText = resolvedRarity;
+          rarBadgeEl.className = `px-2.5 py-1 rounded-lg text-[11px] font-black border tracking-wide ${rarMeta.cls}`;
+        } else {
+          rarBadgeEl.className = 'hidden';
+        }
+      }
+      const setBadgeEl = document.getElementById('modal-card-set-badge');
+      if (setBadgeEl) {
+        if (resolvedSetCode) {
+          setBadgeEl.innerText = resolvedSetName ? `${resolvedSetCode} · ${resolvedSetName}` : resolvedSetCode;
+          setBadgeEl.classList.remove('hidden');
+        } else {
+          setBadgeEl.classList.add('hidden');
+        }
+      }
+      const modalFront = document.getElementById('modal-card-front');
+      if (modalFront) {
+        if (rarMeta) modalFront.setAttribute('data-rarity-tier', rarMeta.tier);
+        else modalFront.removeAttribute('data-rarity-tier');
+      }
       document.getElementById('modal-card-id').innerText = copyIdsText;
       document.getElementById('modal-card-type-line').innerText = `[ ${getCardDisplayType(card)} • ${getCardDisplayRace(card.race) || 'General'} ]`;
       document.getElementById('modal-card-desc').innerText = getCardDisplayDesc(card) || 'Sin descripción disponible.';
@@ -3989,6 +4148,8 @@
       document.getElementById('search-input').value = '';
       document.getElementById('filter-type').value = 'all';
       document.getElementById('filter-attribute').value = 'all';
+      const rf = document.getElementById('filter-rarity');
+      if (rf) rf.value = 'all';
       document.getElementById('filter-price-range').value = 'all';
       document.getElementById('sort-by').value = 'price_desc';
       setCategoryFilter('all');
@@ -4396,6 +4557,8 @@
             (c.archetype || '').toLowerCase().includes(q) ||
             (c.desc || '').toLowerCase().includes(q) ||
             (c.desc_es || '').toLowerCase().includes(q) ||
+            (c.rarity || '').toLowerCase().includes(q) ||
+            (c.set_code || '').toLowerCase().includes(q) ||
             String(c.sheet_id || '') === q
           )
         : allCards.slice().sort((a, b) => (parseFloat(b.prices?.tcgplayer) || 0) - (parseFloat(a.prices?.tcgplayer) || 0));
