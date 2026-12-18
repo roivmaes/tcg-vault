@@ -29,7 +29,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Alexandrite%20Dragon"
   },
@@ -63,7 +63,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Appointer%20of%20the%20Red%20Lotus"
   },
@@ -97,7 +97,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Aussa%20the%20Earth%20Charmer"
   },
@@ -165,7 +165,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Awakening%20of%20the%20Possessed%20-%20Nefariouser%20Archfiend"
   },
@@ -199,7 +199,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beckoning%20Light"
   },
@@ -233,7 +233,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beckoning%20Light"
   },
@@ -301,7 +301,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "1.14",
       "tcgplayer_base": "1.14",
       "set_price": "",
-      "cardmarket": "0.63"
+      "cardmarket": "0.65"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Black%20Stone%20of%20Legend"
   },
@@ -332,10 +332,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/23995346.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/23995346.jpg",
     "prices": {
-      "tcgplayer": "0.21",
-      "tcgplayer_base": "0.21",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blue-Eyes%20Ultimate%20Dragon"
   },
@@ -366,8 +366,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/89631139.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/89631139.jpg",
     "prices": {
-      "tcgplayer": "0.18",
-      "tcgplayer_base": "0.18",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -434,10 +434,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29401950.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29401950.jpg",
     "prices": {
-      "tcgplayer": "0.28",
-      "tcgplayer_base": "0.28",
+      "tcgplayer": "0.27",
+      "tcgplayer_base": "0.27",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Bottomless%20Trap%20Hole"
   },
@@ -468,8 +468,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78474168.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78474168.jpg",
     "prices": {
-      "tcgplayer": "0.21",
-      "tcgplayer_base": "0.21",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
       "cardmarket": "0.10"
     },
@@ -502,10 +502,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/50321796.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/50321796.jpg",
     "prices": {
-      "tcgplayer": "1.14",
-      "tcgplayer_base": "1.14",
+      "tcgplayer": "1.16",
+      "tcgplayer_base": "1.16",
       "set_price": "",
-      "cardmarket": "1.02"
+      "cardmarket": "0.97"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Brionac%2C%20Dragon%20of%20the%20Ice%20Barrier"
   },
@@ -573,7 +573,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.05",
       "tcgplayer_base": "0.05",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Burst%20Stream%20of%20Destruction"
   },
@@ -675,7 +675,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.32",
       "tcgplayer_base": "0.32",
       "set_price": "",
-      "cardmarket": "0.28"
+      "cardmarket": "0.29"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Celestia%2C%20Lightsworn%20Angel"
   },
@@ -706,10 +706,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7623640.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7623640.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ceruli%2C%20Guru%20of%20Dark%20World"
   },
@@ -777,7 +777,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.19"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Charge%20of%20the%20Light%20Brigade"
   },
@@ -808,10 +808,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/22723778.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/22723778.jpg",
     "prices": {
-      "tcgplayer": "1.73",
-      "tcgplayer_base": "1.73",
+      "tcgplayer": "1.61",
+      "tcgplayer_base": "1.61",
       "set_price": "",
-      "cardmarket": "1.07"
+      "cardmarket": "0.96"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Clorless%2C%20Chaos%20King%20of%20Dark%20World"
   },
@@ -879,7 +879,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Coral%20Dragon"
   },
@@ -910,10 +910,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/36975314.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/36975314.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.13",
+      "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crackdown"
   },
@@ -1012,10 +1012,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90807199.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90807199.jpg",
     "prices": {
-      "tcgplayer": "0.18",
-      "tcgplayer_base": "0.18",
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.23"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Danger%21%20Thunderbird%21"
   },
@@ -1049,7 +1049,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Danger%21%3F%20Tsuchinoko%3F"
   },
@@ -1182,10 +1182,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/54693926.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/54693926.jpg",
     "prices": {
-      "tcgplayer": "0.23",
-      "tcgplayer_base": "0.23",
+      "tcgplayer": "0.27",
+      "tcgplayer_base": "0.27",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Ruler%20No%20More"
   },
@@ -1284,10 +1284,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/74117290.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/74117290.jpg",
     "prices": {
-      "tcgplayer": "0.30",
-      "tcgplayer_base": "0.30",
+      "tcgplayer": "0.34",
+      "tcgplayer_base": "0.34",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Dealings"
   },
@@ -1318,8 +1318,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/93554166.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/93554166.jpg",
     "prices": {
-      "tcgplayer": "0.09",
-      "tcgplayer_base": "0.09",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
       "cardmarket": "0.09"
     },
@@ -1389,7 +1389,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.23"
+      "cardmarket": "0.26"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Puppetry"
   },
@@ -1457,7 +1457,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.26",
       "tcgplayer_base": "0.26",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dewloren%2C%20Tiger%20King%20of%20the%20Ice%20Barrier"
   },
@@ -1488,8 +1488,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/83326048.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/83326048.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
       "set_price": "",
       "cardmarket": "0.07"
     },
@@ -1590,8 +1590,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97268402.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97268402.jpg",
     "prices": {
-      "tcgplayer": "0.27",
-      "tcgplayer_base": "0.27",
+      "tcgplayer": "0.23",
+      "tcgplayer_base": "0.23",
       "set_price": "",
       "cardmarket": "0.19"
     },
@@ -1627,7 +1627,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.60",
       "tcgplayer_base": "0.60",
       "set_price": "",
-      "cardmarket": "0.43"
+      "cardmarket": "0.39"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ehren%2C%20Lightsworn%20Monk"
   },
@@ -1661,7 +1661,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eria%20the%20Water%20Charmer"
   },
@@ -1797,7 +1797,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Familiar-Possessed%20-%20Aussa"
   },
@@ -1831,7 +1831,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Familiar-Possessed%20-%20Eria"
   },
@@ -1933,7 +1933,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.22",
       "tcgplayer_base": "0.22",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fiendish%20Chain"
   },
@@ -1964,10 +1964,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/79868386.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/79868386.jpg",
     "prices": {
-      "tcgplayer": "0.39",
-      "tcgplayer_base": "0.39",
+      "tcgplayer": "0.38",
+      "tcgplayer_base": "0.38",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fist%20of%20Fate"
   },
@@ -1998,8 +1998,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81439173.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81439173.jpg",
     "prices": {
-      "tcgplayer": "0.11",
-      "tcgplayer_base": "0.11",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
       "cardmarket": "0.09"
     },
@@ -2035,7 +2035,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Freezing%20Chains%20of%20the%20Ice%20Barrier"
   },
@@ -2171,7 +2171,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=General%20Wayne%20of%20the%20Ice%20Barrier"
   },
@@ -2202,10 +2202,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/77895328.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/77895328.jpg",
     "prices": {
-      "tcgplayer": "0.34",
-      "tcgplayer_base": "0.34",
+      "tcgplayer": "0.35",
+      "tcgplayer_base": "0.35",
       "set_price": "",
-      "cardmarket": "0.28"
+      "cardmarket": "0.24"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Genta%2C%20Gateman%20of%20Dark%20World"
   },
@@ -2270,8 +2270,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78004197.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78004197.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
       "set_price": "",
       "cardmarket": "0.10"
     },
@@ -2307,7 +2307,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gragonith%2C%20Lightsworn%20Dragon"
   },
@@ -2375,7 +2375,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Grapha%2C%20Dragon%20Lord%20of%20Dark%20World"
   },
@@ -2406,10 +2406,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/39552584.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/39552584.jpg",
     "prices": {
-      "tcgplayer": "0.23",
-      "tcgplayer_base": "0.23",
+      "tcgplayer": "0.24",
+      "tcgplayer_base": "0.24",
       "set_price": "",
-      "cardmarket": "0.40"
+      "cardmarket": "0.34"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Grapha%2C%20Dragon%20Overlord%20of%20Dark%20World"
   },
@@ -2443,7 +2443,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.21",
       "tcgplayer_base": "0.21",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Awakening%20of%20the%20Possessed%20-%20Greater%20Inari%20Fire"
   },
@@ -2474,10 +2474,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/51232472.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/51232472.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.08",
+      "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gren%2C%20Tactician%20of%20Dark%20World"
   },
@@ -2508,8 +2508,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65749035.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65749035.jpg",
     "prices": {
-      "tcgplayer": "0.19",
-      "tcgplayer_base": "0.19",
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
       "set_price": "",
       "cardmarket": "0.20"
     },
@@ -2576,8 +2576,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/18144507.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/18144507.jpg",
     "prices": {
-      "tcgplayer": "1.01",
-      "tcgplayer_base": "1.01",
+      "tcgplayer": "1.02",
+      "tcgplayer_base": "1.02",
       "set_price": "",
       "cardmarket": "0.56"
     },
@@ -2613,7 +2613,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Heavy%20Storm%20Duster"
   },
@@ -2647,7 +2647,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hiita%20the%20Fire%20Charmer"
   },
@@ -2749,7 +2749,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jain%2C%20Lightsworn%20Paladin"
   },
@@ -2783,7 +2783,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jain%2C%20Lightsworn%20Paladin"
   },
@@ -2817,7 +2817,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jain%2C%20Lightsworn%20Paladin"
   },
@@ -2851,7 +2851,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.26",
       "tcgplayer_base": "0.26",
       "set_price": "",
-      "cardmarket": "0.20"
+      "cardmarket": "0.22"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jinzo"
   },
@@ -2950,10 +2950,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/25847467.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/25847467.jpg",
     "prices": {
-      "tcgplayer": "0.11",
-      "tcgplayer_base": "0.11",
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kahkki%2C%20Guerilla%20of%20Dark%20World"
   },
@@ -2987,7 +2987,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kaibaman"
   },
@@ -3021,7 +3021,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Latinum%2C%20Exarch%20of%20Dark%20World"
   },
@@ -3089,7 +3089,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lilith%2C%20Lady%20of%20Lament"
   },
@@ -3123,7 +3123,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lucent%2C%20Netherlord%20of%20Dark%20World"
   },
@@ -3157,7 +3157,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lumina%2C%20Lightsworn%20Summoner"
   },
@@ -3191,7 +3191,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.31",
       "tcgplayer_base": "0.31",
       "set_price": "",
-      "cardmarket": "0.21"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lyla%2C%20Lightsworn%20Sorceress"
   },
@@ -3225,7 +3225,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.31",
       "tcgplayer_base": "0.31",
       "set_price": "",
-      "cardmarket": "0.21"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lyla%2C%20Lightsworn%20Sorceress"
   },
@@ -3259,7 +3259,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.31",
       "tcgplayer_base": "0.31",
       "set_price": "",
-      "cardmarket": "0.21"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lyla%2C%20Lightsworn%20Sorceress"
   },
@@ -3395,7 +3395,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.15"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Melody%20of%20Awakening%20Dragon"
   },
@@ -3460,10 +3460,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15800838.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15800838.jpg",
     "prices": {
-      "tcgplayer": "0.36",
-      "tcgplayer_base": "0.36",
+      "tcgplayer": "0.34",
+      "tcgplayer_base": "0.34",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mind%20Crush"
   },
@@ -3701,7 +3701,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Monster%20Reincarnation"
   },
@@ -3735,7 +3735,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Monster%20Reincarnation"
   },
@@ -3803,7 +3803,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.21",
       "tcgplayer_base": "0.21",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Moulinglacia%20the%20Elemental%20Lord"
   },
@@ -3837,7 +3837,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mystical%20Space%20Typhoon"
   },
@@ -3871,7 +3871,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mystical%20Space%20Typhoon"
   },
@@ -3905,7 +3905,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mystical%20Space%20Typhoon"
   },
@@ -3939,7 +3939,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.43",
       "tcgplayer_base": "0.43",
       "set_price": "",
-      "cardmarket": "0.34"
+      "cardmarket": "0.44"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Necro%20Gardna"
   },
@@ -3973,7 +3973,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Nimble%20Momonga"
   },
@@ -4007,7 +4007,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.59",
       "tcgplayer_base": "0.59",
       "set_price": "",
-      "cardmarket": "0.41"
+      "cardmarket": "0.42"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Obelisk%20the%20Tormentor"
   },
@@ -4072,10 +4072,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3289027.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3289027.jpg",
     "prices": {
-      "tcgplayer": "0.19",
-      "tcgplayer_base": "0.19",
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Parl%2C%20Hermit%20of%20Dark%20World"
   },
@@ -4177,7 +4177,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Possessed%20Partnerships"
   },
@@ -4211,7 +4211,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.65",
       "tcgplayer_base": "0.65",
       "set_price": "",
-      "cardmarket": "0.32"
+      "cardmarket": "0.37"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pot%20of%20Avarice"
   },
@@ -4310,10 +4310,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12580477.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12580477.jpg",
     "prices": {
-      "tcgplayer": "0.29",
-      "tcgplayer_base": "0.29",
+      "tcgplayer": "0.25",
+      "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.26"
+      "cardmarket": "0.25"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Raigeki"
   },
@@ -4480,8 +4480,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/88264978.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/88264978.jpg",
     "prices": {
-      "tcgplayer": "0.38",
-      "tcgplayer_base": "0.38",
+      "tcgplayer": "0.37",
+      "tcgplayer_base": "0.37",
       "set_price": "",
       "cardmarket": "0.19"
     },
@@ -4517,7 +4517,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.52",
       "tcgplayer_base": "0.52",
       "set_price": "",
-      "cardmarket": "0.35"
+      "cardmarket": "0.33"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Reign-Beaux%2C%20Overking%20of%20Dark%20World"
   },
@@ -4619,7 +4619,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Revealer%20of%20the%20Ice%20Barrier"
   },
@@ -4653,7 +4653,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.24",
       "tcgplayer_base": "0.24",
       "set_price": "",
-      "cardmarket": "0.15"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ryko%2C%20Lightsworn%20Hunter"
   },
@@ -4687,7 +4687,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.24",
       "tcgplayer_base": "0.24",
       "set_price": "",
-      "cardmarket": "0.15"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ryko%2C%20Lightsworn%20Hunter"
   },
@@ -4721,7 +4721,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.24",
       "tcgplayer_base": "0.24",
       "set_price": "",
-      "cardmarket": "0.15"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ryko%2C%20Lightsworn%20Hunter"
   },
@@ -4752,8 +4752,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/60990740.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/60990740.jpg",
     "prices": {
-      "tcgplayer": "0.11",
-      "tcgplayer_base": "0.11",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
       "cardmarket": "0.07"
     },
@@ -4823,7 +4823,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.06",
       "tcgplayer_base": "0.06",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Scarr%2C%20Scout%20of%20Dark%20World"
   },
@@ -4922,8 +4922,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/82732705.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82732705.jpg",
     "prices": {
-      "tcgplayer": "0.23",
-      "tcgplayer_base": "0.23",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
       "cardmarket": "0.21"
     },
@@ -4956,10 +4956,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10000020.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10000020.jpg",
     "prices": {
-      "tcgplayer": "0.59",
-      "tcgplayer_base": "0.59",
+      "tcgplayer": "0.60",
+      "tcgplayer_base": "0.60",
       "set_price": "",
-      "cardmarket": "0.43"
+      "cardmarket": "0.40"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Slifer%20the%20Sky%20Dragon"
   },
@@ -4993,7 +4993,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.32"
+      "cardmarket": "0.31"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Snoww%2C%20Unlight%20of%20Dark%20World"
   },
@@ -5129,7 +5129,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.34",
       "tcgplayer_base": "0.34",
       "set_price": "",
-      "cardmarket": "0.21"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solemn%20Warning"
   },
@@ -5163,7 +5163,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.38",
       "tcgplayer_base": "0.38",
       "set_price": "",
-      "cardmarket": "0.31"
+      "cardmarket": "0.25"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Soul%20Crossing"
   },
@@ -5228,10 +5228,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/91530236.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/91530236.jpg",
     "prices": {
-      "tcgplayer": "0.18",
-      "tcgplayer_base": "0.18",
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spirit%20Charmers"
   },
@@ -5330,8 +5330,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33057951.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33057951.jpg",
     "prices": {
-      "tcgplayer": "0.20",
-      "tcgplayer_base": "0.20",
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
       "set_price": "",
       "cardmarket": "0.16"
     },
@@ -5401,7 +5401,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "3.26",
       "tcgplayer_base": "3.26",
       "set_price": "",
-      "cardmarket": "0.72"
+      "cardmarket": "0.77"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Eye%20of%20Timaeus"
   },
@@ -5432,10 +5432,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29826127.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29826127.jpg",
     "prices": {
-      "tcgplayer": "0.08",
-      "tcgplayer_base": "0.08",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Forces%20of%20Darkness"
   },
@@ -5469,7 +5469,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.23"
+      "cardmarket": "0.24"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Gates%20of%20Dark%20World"
   },
@@ -5537,7 +5537,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Torrential%20Tribute"
   },
@@ -5571,7 +5571,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Torrential%20Tribute"
   },
@@ -5605,7 +5605,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.03"
+      "cardmarket": "0.02"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trade-In"
   },
@@ -5639,7 +5639,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trishula%2C%20Dragon%20of%20the%20Ice%20Barrier"
   },
@@ -5670,10 +5670,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70980824.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70980824.jpg",
     "prices": {
-      "tcgplayer": "2.59",
-      "tcgplayer_base": "2.59",
+      "tcgplayer": "2.60",
+      "tcgplayer_base": "2.60",
       "set_price": "",
-      "cardmarket": "1.19"
+      "cardmarket": "1.30"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trishula%2C%20Zero%20Dragon%20of%20the%20Ice%20Barrier"
   },
@@ -5738,8 +5738,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/25704359.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/25704359.jpg",
     "prices": {
-      "tcgplayer": "0.07",
-      "tcgplayer_base": "0.07",
+      "tcgplayer": "0.08",
+      "tcgplayer_base": "0.08",
       "set_price": "",
       "cardmarket": "0.05"
     },
@@ -5843,7 +5843,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "1.14",
       "tcgplayer_base": "1.14",
       "set_price": "",
-      "cardmarket": "1.59"
+      "cardmarket": "1.54"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wulf%2C%20Lightsworn%20Beast"
   },
@@ -5908,8 +5908,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7459013.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7459013.jpg",
     "prices": {
-      "tcgplayer": "0.11",
-      "tcgplayer_base": "0.11",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
       "cardmarket": "0.05"
     },
@@ -5945,7 +5945,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.63",
       "tcgplayer_base": "0.63",
       "set_price": "",
-      "cardmarket": "0.61"
+      "cardmarket": "0.55"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Aurkus%2C%20Lightsworn%20Druid"
   },
@@ -5976,10 +5976,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2420921.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2420921.jpg",
     "prices": {
-      "tcgplayer": "0.32",
-      "tcgplayer_base": "0.32",
+      "tcgplayer": "0.33",
+      "tcgplayer_base": "0.33",
       "set_price": "",
-      "cardmarket": "0.28"
+      "cardmarket": "0.23"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shire%2C%20Lightsworn%20Spirit"
   },
@@ -6044,8 +6044,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10131855.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10131855.jpg",
     "prices": {
-      "tcgplayer": "0.11",
-      "tcgplayer_base": "0.11",
+      "tcgplayer": "0.13",
+      "tcgplayer_base": "0.13",
       "set_price": "",
       "cardmarket": "0.03"
     },
@@ -6146,10 +6146,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65956182.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65956182.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.23"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20World%20Accession"
   },
@@ -6180,8 +6180,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/38737148.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/38737148.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.08",
+      "tcgplayer_base": "0.08",
       "set_price": "",
       "cardmarket": "0.11"
     },
@@ -6251,7 +6251,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Fabled%20Cerburrel"
   },
@@ -6282,8 +6282,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14785765.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14785765.jpg",
     "prices": {
-      "tcgplayer": "0.11",
-      "tcgplayer_base": "0.11",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
       "cardmarket": "0.10"
     },
@@ -6387,7 +6387,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Skill%20Successor"
   },
@@ -6523,7 +6523,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Reinforcement%20of%20the%20Army"
   },
@@ -6554,10 +6554,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98777036.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98777036.jpg",
     "prices": {
-      "tcgplayer": "0.22",
-      "tcgplayer_base": "0.22",
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tragoedia"
   },
@@ -6591,7 +6591,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.21"
+      "cardmarket": "0.22"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super-Nimble%20Mega%20Hamster"
   },
@@ -6622,10 +6622,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/26593852.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/26593852.jpg",
     "prices": {
-      "tcgplayer": "2.01",
-      "tcgplayer_base": "2.01",
+      "tcgplayer": "1.97",
+      "tcgplayer_base": "1.97",
       "set_price": "",
-      "cardmarket": "0.93"
+      "cardmarket": "0.65"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ally%20of%20Justice%20Catastor"
   },
@@ -6659,7 +6659,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Black%20Rose%20Dragon"
   },
@@ -6690,10 +6690,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7391448.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7391448.jpg",
     "prices": {
-      "tcgplayer": "2.74",
-      "tcgplayer_base": "2.74",
+      "tcgplayer": "2.71",
+      "tcgplayer_base": "2.71",
       "set_price": "",
-      "cardmarket": "2.14"
+      "cardmarket": "2.19"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Goyo%20Guardian"
   },
@@ -6724,8 +6724,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27780618.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27780618.jpg",
     "prices": {
-      "tcgplayer": "0.28",
-      "tcgplayer_base": "0.28",
+      "tcgplayer": "0.27",
+      "tcgplayer_base": "0.27",
       "set_price": "",
       "cardmarket": "0.22"
     },
@@ -6758,10 +6758,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/16605586.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16605586.jpg",
     "prices": {
-      "tcgplayer": "0.22",
-      "tcgplayer_base": "0.22",
+      "tcgplayer": "0.21",
+      "tcgplayer_base": "0.21",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Destiny%20HERO%20-%20Denier"
   },
@@ -6792,8 +6792,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/63060238.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/63060238.jpg",
     "prices": {
-      "tcgplayer": "0.62",
-      "tcgplayer_base": "0.62",
+      "tcgplayer": "0.61",
+      "tcgplayer_base": "0.61",
       "set_price": "",
       "cardmarket": "0.24"
     },
@@ -6826,10 +6826,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/89943723.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/89943723.jpg",
     "prices": {
-      "tcgplayer": "0.18",
-      "tcgplayer_base": "0.18",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.15"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Neos"
   },
@@ -6894,10 +6894,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86282581.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86282581.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Darkest%20Knight"
   },
@@ -6928,8 +6928,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/35095329.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/35095329.jpg",
     "prices": {
-      "tcgplayer": "0.27",
-      "tcgplayer_base": "0.27",
+      "tcgplayer": "0.29",
+      "tcgplayer_base": "0.29",
       "set_price": "",
       "cardmarket": "0.19"
     },
@@ -6962,8 +6962,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/35095329.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/35095329.jpg",
     "prices": {
-      "tcgplayer": "0.27",
-      "tcgplayer_base": "0.27",
+      "tcgplayer": "0.29",
+      "tcgplayer_base": "0.29",
       "set_price": "",
       "cardmarket": "0.19"
     },
@@ -6999,7 +6999,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Winged%20Kuriboh"
   },
@@ -7033,7 +7033,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Winged%20Kuriboh"
   },
@@ -7067,7 +7067,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=A%20Hero%20Lives"
   },
@@ -7101,7 +7101,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=A%20Hero%20Lives"
   },
@@ -7132,10 +7132,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3519195.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3519195.jpg",
     "prices": {
-      "tcgplayer": "0.63",
-      "tcgplayer_base": "0.63",
+      "tcgplayer": "0.67",
+      "tcgplayer_base": "0.67",
       "set_price": "",
-      "cardmarket": "1.09"
+      "cardmarket": "1.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20Assault"
   },
@@ -7169,7 +7169,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.08",
       "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Flash%21%21"
   },
@@ -7237,7 +7237,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Soul%20Union"
   },
@@ -7268,8 +7268,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/58004362.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58004362.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.06"
     },
@@ -7302,8 +7302,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/58004362.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58004362.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.06"
     },
@@ -7370,8 +7370,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/63813056.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/63813056.jpg",
     "prices": {
-      "tcgplayer": "0.35",
-      "tcgplayer_base": "0.35",
+      "tcgplayer": "0.32",
+      "tcgplayer_base": "0.32",
       "set_price": "",
       "cardmarket": "0.15"
     },
@@ -7407,7 +7407,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.20"
+      "cardmarket": "0.18"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Nova%20Master"
   },
@@ -7441,7 +7441,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.33",
       "tcgplayer_base": "0.33",
       "set_price": "",
-      "cardmarket": "0.22"
+      "cardmarket": "0.21"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Escuridao"
   },
@@ -7472,8 +7472,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/72926163.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/72926163.jpg",
     "prices": {
-      "tcgplayer": "0.26",
-      "tcgplayer_base": "0.26",
+      "tcgplayer": "0.27",
+      "tcgplayer_base": "0.27",
       "set_price": "",
       "cardmarket": "0.17"
     },
@@ -7506,10 +7506,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86282581.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86282581.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Darkest%20Knight"
   },
@@ -7540,8 +7540,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13332685.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13332685.jpg",
     "prices": {
-      "tcgplayer": "0.19",
-      "tcgplayer_base": "0.19",
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
       "set_price": "",
       "cardmarket": "0.11"
     },
@@ -7577,7 +7577,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Angry%20Burger"
   },
@@ -7645,7 +7645,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Arcana%20Force%20III%20-%20The%20Empress"
   },
@@ -7679,7 +7679,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Arcana%20Force%20IV%20-%20The%20Emperor"
   },
@@ -7812,10 +7812,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/21720439.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/21720439.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Artmage%20Movement%20-Pedigree-"
   },
@@ -7849,7 +7849,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Artmage%20Peripeteia%20-Turmoil-"
   },
@@ -7914,10 +7914,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/74011784.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/74011784.jpg",
     "prices": {
-      "tcgplayer": "0.89",
-      "tcgplayer_base": "0.89",
+      "tcgplayer": "1.02",
+      "tcgplayer_base": "1.02",
       "set_price": "",
-      "cardmarket": "1.43"
+      "cardmarket": "1.45"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Artmage%20Varnish%20-Alteration-"
   },
@@ -7948,10 +7948,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44376395.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44376395.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=ASHLAN%20U1000"
   },
@@ -7985,7 +7985,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Aspischool"
   },
@@ -8019,7 +8019,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.08",
       "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beast%20of%20Talwar%20-%20The%20Sword%20Summit"
   },
@@ -8087,7 +8087,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Chevreuil%2C%20Hunting%20Scout%20of%20the%20Deep%20Forest"
   },
@@ -8118,10 +8118,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13474291.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13474291.jpg",
     "prices": {
-      "tcgplayer": "0.08",
-      "tcgplayer_base": "0.08",
+      "tcgplayer": "0.09",
+      "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cloudian%20-%20Storm%20Dragon"
   },
@@ -8186,10 +8186,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/875572.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/875572.jpg",
     "prices": {
-      "tcgplayer": "0.29",
-      "tcgplayer_base": "0.29",
+      "tcgplayer": "0.26",
+      "tcgplayer_base": "0.26",
       "set_price": "",
-      "cardmarket": "0.44"
+      "cardmarket": "0.41"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crowley%2C%20the%20Gifted%20Magistus"
   },
@@ -8257,7 +8257,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Valkyria"
   },
@@ -8288,10 +8288,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12500059.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12500059.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dawn%20Angel%20Kambi"
   },
@@ -8322,8 +8322,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/28593363.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/28593363.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.10"
     },
@@ -8356,10 +8356,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3129133.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3129133.jpg",
     "prices": {
-      "tcgplayer": "0.21",
-      "tcgplayer_base": "0.21",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Delta%20of%20Invitation"
   },
@@ -8424,10 +8424,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/80208225.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/80208225.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.19"
+      "cardmarket": "0.18"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dracotail%20Sting"
   },
@@ -8458,8 +8458,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/55763552.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/55763552.jpg",
     "prices": {
-      "tcgplayer": "0.21",
-      "tcgplayer_base": "0.21",
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
       "set_price": "",
       "cardmarket": "0.07"
     },
@@ -8495,7 +8495,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragon%27s%20Mind"
   },
@@ -8526,10 +8526,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98248208.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98248208.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.13",
+      "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Driangle%2C%20Dragon%20of%20the%20Dark%20Deep"
   },
@@ -8628,10 +8628,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15237615.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15237615.jpg",
     "prices": {
-      "tcgplayer": "0.24",
-      "tcgplayer_base": "0.24",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Empress%20Judge"
   },
@@ -8696,8 +8696,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78293584.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78293584.jpg",
     "prices": {
-      "tcgplayer": "0.22",
-      "tcgplayer_base": "0.22",
+      "tcgplayer": "0.21",
+      "tcgplayer_base": "0.21",
       "set_price": "",
       "cardmarket": "0.17"
     },
@@ -8730,10 +8730,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/91152455.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/91152455.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Flame%20Coating%20Metalmorph"
   },
@@ -8767,7 +8767,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.08",
       "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Flash%21%21"
   },
@@ -8801,7 +8801,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Flavian%20-%20Colosseum%20of%20the%20Gladiator%20Beasts"
   },
@@ -8835,7 +8835,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fleeting%20Flower%20of%20the%20Magician"
   },
@@ -8866,10 +8866,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/25833572.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/25833572.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gate%20Guardian"
   },
@@ -8934,8 +8934,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/69453825.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/69453825.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.05"
     },
@@ -8971,7 +8971,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Grand%20Knight%20of%20the%20Red%20Lotus"
   },
@@ -9036,10 +9036,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/4575541.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/4575541.jpg",
     "prices": {
-      "tcgplayer": "0.21",
-      "tcgplayer_base": "0.21",
+      "tcgplayer": "0.23",
+      "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Here%20There%20Be%20Dragons"
   },
@@ -9073,7 +9073,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Heroic%20Champion%20-%20Magnum%20Excalibur"
   },
@@ -9138,10 +9138,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90315086.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90315086.jpg",
     "prices": {
-      "tcgplayer": "0.24",
-      "tcgplayer_base": "0.24",
+      "tcgplayer": "0.26",
+      "tcgplayer_base": "0.26",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hydrojet%20Shark"
   },
@@ -9172,8 +9172,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/28653611.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/28653611.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.03"
     },
@@ -9206,10 +9206,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/94503794.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94503794.jpg",
     "prices": {
-      "tcgplayer": "0.25",
-      "tcgplayer_base": "0.25",
+      "tcgplayer": "0.23",
+      "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.19"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kerzebs%2C%20the%20Gaoled%20Glutton"
   },
@@ -9274,8 +9274,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/34873741.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/34873741.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.05"
     },
@@ -9311,7 +9311,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Leo%20Wizard%20the%20Dark%20Fiend"
   },
@@ -9342,10 +9342,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10515412.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10515412.jpg",
     "prices": {
-      "tcgplayer": "0.28",
-      "tcgplayer_base": "0.28",
+      "tcgplayer": "0.29",
+      "tcgplayer_base": "0.29",
       "set_price": "",
-      "cardmarket": "0.15"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lightstorm%20Dragon"
   },
@@ -9376,8 +9376,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65289956.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65289956.jpg",
     "prices": {
-      "tcgplayer": "0.07",
-      "tcgplayer_base": "0.07",
+      "tcgplayer": "0.09",
+      "tcgplayer_base": "0.09",
       "set_price": "",
       "cardmarket": "0.09"
     },
@@ -9444,10 +9444,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/28279543.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/28279543.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.02"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Curse%20of%20Dragon"
   },
@@ -9481,7 +9481,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Marincess%20Blue%20Tang"
   },
@@ -9512,8 +9512,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/28933734.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/28933734.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.06"
     },
@@ -9583,7 +9583,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Materiactor%20Meltthrough"
   },
@@ -9617,7 +9617,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Minimalian"
   },
@@ -9682,10 +9682,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/17954937.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/17954937.jpg",
     "prices": {
-      "tcgplayer": "0.15",
-      "tcgplayer_base": "0.15",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mitsurugi%20Great%20Purification"
   },
@@ -9719,7 +9719,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.03"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mitsurugi%20no%20Mikoto%2C%20Kusanagi"
   },
@@ -9787,7 +9787,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Moissa%20Wight"
   },
@@ -9818,8 +9818,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/99150062.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/99150062.jpg",
     "prices": {
-      "tcgplayer": "0.20",
-      "tcgplayer_base": "0.20",
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
       "set_price": "",
       "cardmarket": "0.13"
     },
@@ -9852,10 +9852,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2956282.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2956282.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Barkion"
   },
@@ -9889,7 +9889,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Beast"
   },
@@ -9923,7 +9923,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Beetle"
   },
@@ -9954,8 +9954,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/42110434.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/42110434.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.12"
     },
@@ -10025,7 +10025,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Cosmobeet"
   },
@@ -10059,7 +10059,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Dragonfly"
   },
@@ -10093,7 +10093,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Fruitfly"
   },
@@ -10124,10 +10124,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/84905691.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/84905691.jpg",
     "prices": {
-      "tcgplayer": "0.26",
-      "tcgplayer_base": "0.26",
+      "tcgplayer": "0.25",
+      "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Horneedle"
   },
@@ -10161,7 +10161,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Ladybug"
   },
@@ -10195,7 +10195,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Leodrake"
   },
@@ -10229,7 +10229,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Mantis"
   },
@@ -10297,7 +10297,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Pumpkin"
   },
@@ -10365,7 +10365,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Spiderfang"
   },
@@ -10501,7 +10501,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20White%20Oak"
   },
@@ -10532,8 +10532,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/61944066.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/61944066.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
       "cardmarket": "0.07"
     },
@@ -10566,10 +10566,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/39881252.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/39881252.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Play%20the%20Diabell"
   },
@@ -10603,7 +10603,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Prototype%20Psychic%20Blaster"
   },
@@ -10634,10 +10634,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/88139289.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/88139289.jpg",
     "prices": {
-      "tcgplayer": "0.33",
-      "tcgplayer_base": "0.33",
+      "tcgplayer": "0.35",
+      "tcgplayer_base": "0.35",
       "set_price": "",
-      "cardmarket": "0.35"
+      "cardmarket": "0.34"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Psychic%20Blaster%20Mk-II"
   },
@@ -10736,10 +10736,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/17188206.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/17188206.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=R.B.%20Lambda%20Blade"
   },
@@ -10773,7 +10773,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=R.B.%20Last%20Stand"
   },
@@ -10807,7 +10807,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Regenesis%20Birth"
   },
@@ -10841,7 +10841,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.24"
+      "cardmarket": "0.28"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Regenesis%20Code"
   },
@@ -10875,7 +10875,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Regenesis%20Dragon"
   },
@@ -10909,7 +10909,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Regenesis%20Warrior"
   },
@@ -10974,10 +10974,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/91509824.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/91509824.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=SA.I.dekick"
   },
@@ -11045,7 +11045,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.06",
       "tcgplayer_base": "0.06",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shadow%20Severing%20Strike"
   },
@@ -11076,10 +11076,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3496543.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3496543.jpg",
     "prices": {
-      "tcgplayer": "0.29",
-      "tcgplayer_base": "0.29",
+      "tcgplayer": "0.28",
+      "tcgplayer_base": "0.28",
       "set_price": "",
-      "cardmarket": "0.15"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Sinful%20Spoils%20of%20the%20White%20Forest"
   },
@@ -11147,7 +11147,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solfachord%20Solfegia"
   },
@@ -11181,7 +11181,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solfachord%20Primoa"
   },
@@ -11212,8 +11212,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65155517.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65155517.jpg",
     "prices": {
-      "tcgplayer": "0.37",
-      "tcgplayer_base": "0.37",
+      "tcgplayer": "0.39",
+      "tcgplayer_base": "0.39",
       "set_price": "",
       "cardmarket": "0.11"
     },
@@ -11246,10 +11246,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98888032.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98888032.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spore%20the%20Fairy%20Seed"
   },
@@ -11280,10 +11280,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/92034192.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/92034192.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super%20Quantum%20Black%20Layer"
   },
@@ -11385,7 +11385,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.19"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tensei%20Ryu-Ge%20Anva"
   },
@@ -11450,10 +11450,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15123983.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15123983.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=THE%20Star%20Ham"
   },
@@ -11487,7 +11487,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Theorealize"
   },
@@ -11521,7 +11521,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.07",
       "tcgplayer_base": "0.07",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tragic%20Twin%20Twined%20Jewels"
   },
@@ -11620,10 +11620,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/40673853.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/40673853.jpg",
     "prices": {
-      "tcgplayer": "0.20",
-      "tcgplayer_base": "0.20",
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vallon%2C%20the%20Super%20Psy%20Skyblaster"
   },
@@ -11657,7 +11657,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vanquish%20Soul%2C%20Start%21"
   },
@@ -11691,7 +11691,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vingolf%27s%20Blessing"
   },
@@ -11722,8 +11722,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/91818544.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/91818544.jpg",
     "prices": {
-      "tcgplayer": "0.15",
-      "tcgplayer_base": "0.15",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.14"
     },
@@ -11756,10 +11756,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81005500.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81005500.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.13",
+      "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.19"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ween%2C%20the%20Spirit%20of%20Treats"
   },
@@ -11793,7 +11793,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wetlands"
   },
@@ -11827,7 +11827,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dharc%20the%20Dark%20Charmer%2C%20Gloomy"
   },
@@ -11861,7 +11861,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Chaos%20Neos"
   },
@@ -11895,7 +11895,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mitsurugi%20no%20Miko%2C%20Wousu"
   },
@@ -11929,7 +11929,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mitsurugi%20no%20Miko%2C%20Wousu"
   },
@@ -11963,7 +11963,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ice%20Doll"
   },
@@ -11997,7 +11997,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ice%20Doll"
   },
@@ -12031,7 +12031,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ice%20Doll"
   },
@@ -12065,7 +12065,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.21",
       "tcgplayer_base": "0.21",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ice%20Doll%20Mirror"
   },
@@ -12099,7 +12099,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.21",
       "tcgplayer_base": "0.21",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ice%20Doll%20Mirror"
   },
@@ -12232,8 +12232,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/39613288.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/39613288.jpg",
     "prices": {
-      "tcgplayer": "0.24",
-      "tcgplayer_base": "0.24",
+      "tcgplayer": "0.23",
+      "tcgplayer_base": "0.23",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -12269,7 +12269,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dandy%20Whitelion"
   },
@@ -12303,7 +12303,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Beast"
   },
@@ -12334,10 +12334,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33995387.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33995387.jpg",
     "prices": {
-      "tcgplayer": "0.18",
-      "tcgplayer_base": "0.18",
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%27s%20Rule%201%3A%20Five%20Freedoms"
   },
@@ -12368,8 +12368,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/47432275.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/47432275.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -12402,10 +12402,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15123983.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15123983.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=THE%20Star%20Ham"
   },
@@ -12436,10 +12436,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15123983.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15123983.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=THE%20Star%20Ham"
   },
@@ -12470,10 +12470,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15123983.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15123983.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=THE%20Star%20Ham"
   },
@@ -12504,8 +12504,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/47432275.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/47432275.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -12538,10 +12538,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2956282.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2956282.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Barkion"
   },
@@ -12572,10 +12572,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65785782.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65785782.jpg",
     "prices": {
-      "tcgplayer": "0.90",
-      "tcgplayer_base": "0.90",
+      "tcgplayer": "0.86",
+      "tcgplayer_base": "0.86",
       "set_price": "",
-      "cardmarket": "1.31"
+      "cardmarket": "1.43"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Call%20of%20Atlantis"
   },
@@ -12609,7 +12609,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ars%20Magna%20%22Philosophorum%22"
   },
@@ -12643,7 +12643,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Daedalus%20Maelstrom"
   },
@@ -12674,8 +12674,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/37839434.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/37839434.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.14"
     },
@@ -12708,8 +12708,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/1710647.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/1710647.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
       "set_price": "",
       "cardmarket": "0.11"
     },
@@ -12742,8 +12742,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3129527.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3129527.jpg",
     "prices": {
-      "tcgplayer": "0.22",
-      "tcgplayer_base": "0.22",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.12"
     },
@@ -12776,10 +12776,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15185344.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15185344.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crowned%20Siclavee"
   },
@@ -12813,7 +12813,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Father%20Grizzly"
   },
@@ -12844,10 +12844,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24780790.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24780790.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Chaospawn%20Bishop"
   },
@@ -12915,7 +12915,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Inpachi"
   },
@@ -13017,7 +13017,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ryu-Ran"
   },
@@ -13048,8 +13048,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12482652.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12482652.jpg",
     "prices": {
-      "tcgplayer": "0.23",
-      "tcgplayer_base": "0.23",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
       "cardmarket": "0.19"
     },
@@ -13085,7 +13085,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gil%20Garth"
   },
@@ -13221,7 +13221,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.22",
       "tcgplayer_base": "0.22",
       "set_price": "",
-      "cardmarket": "0.30"
+      "cardmarket": "0.28"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Storming%20Mirror%20Force"
   },
@@ -13286,8 +13286,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45812361.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45812361.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.08"
     },
@@ -13323,7 +13323,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=One-Time%20Passcode"
   },
@@ -13388,8 +13388,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98806751.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98806751.jpg",
     "prices": {
-      "tcgplayer": "0.21",
-      "tcgplayer_base": "0.21",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
       "cardmarket": "0.06"
     },
@@ -13422,8 +13422,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/56099748.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/56099748.jpg",
     "prices": {
-      "tcgplayer": "0.23",
-      "tcgplayer_base": "0.23",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
       "cardmarket": "0.18"
     },
@@ -13493,7 +13493,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Barrier%20Resonator"
   },
@@ -13558,8 +13558,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/28933734.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/28933734.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.06"
     },
@@ -13592,10 +13592,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/37390589.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/37390589.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.09",
+      "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kunai%20with%20Chain"
   },
@@ -13697,7 +13697,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mage%20Power"
   },
@@ -13731,7 +13731,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.37",
       "tcgplayer_base": "0.37",
       "set_price": "",
-      "cardmarket": "0.44"
+      "cardmarket": "0.45"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mobius%20the%20Frost%20Monarch"
   },
@@ -13765,7 +13765,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Card%20Trooper"
   },
@@ -13799,7 +13799,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.03"
+      "cardmarket": "0.02"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Quillbolt%20Hedgehog"
   },
@@ -13867,7 +13867,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Power%20Frame"
   },
@@ -14034,8 +14034,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/5133471.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/5133471.jpg",
     "prices": {
-      "tcgplayer": "0.20",
-      "tcgplayer_base": "0.20",
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
       "set_price": "",
       "cardmarket": "0.15"
     },
@@ -14105,7 +14105,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Back%20to%20the%20Front"
   },
@@ -14204,10 +14204,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90465153.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90465153.jpg",
     "prices": {
-      "tcgplayer": "0.36",
-      "tcgplayer_base": "0.36",
+      "tcgplayer": "0.34",
+      "tcgplayer_base": "0.34",
       "set_price": "",
-      "cardmarket": "0.22"
+      "cardmarket": "0.23"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mannadium%20Prime-Heart"
   },
@@ -14241,7 +14241,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.08",
       "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Queen%27s%20Knight"
   },
@@ -14306,8 +14306,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97590747.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97590747.jpg",
     "prices": {
-      "tcgplayer": "0.07",
-      "tcgplayer_base": "0.07",
+      "tcgplayer": "0.08",
+      "tcgplayer_base": "0.08",
       "set_price": "",
       "cardmarket": "0.06"
     },
@@ -14343,7 +14343,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.03",
       "tcgplayer_base": "0.03",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Rabidragon"
   },
@@ -14479,7 +14479,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.03"
+      "cardmarket": "0.02"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trade-In"
   },
@@ -14513,7 +14513,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.62",
       "tcgplayer_base": "0.62",
       "set_price": "",
-      "cardmarket": "0.29"
+      "cardmarket": "0.30"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Needle%20Ceiling"
   },
@@ -14547,7 +14547,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.21",
       "tcgplayer_base": "0.21",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Draining%20Shield"
   },
@@ -14683,7 +14683,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Call%20of%20the%20Haunted"
   },
@@ -14785,7 +14785,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eldlich%20the%20Golden%20Lord"
   },
@@ -14819,7 +14819,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Skill%20Successor"
   },
@@ -14853,7 +14853,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crane%20Crane"
   },
@@ -14955,7 +14955,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.08",
       "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Chiron%20the%20Mage"
   },
@@ -14986,8 +14986,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/31560081.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/31560081.jpg",
     "prices": {
-      "tcgplayer": "0.54",
-      "tcgplayer_base": "0.54",
+      "tcgplayer": "0.53",
+      "tcgplayer_base": "0.53",
       "set_price": "",
       "cardmarket": "0.12"
     },
@@ -15057,7 +15057,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.62",
       "tcgplayer_base": "0.62",
       "set_price": "",
-      "cardmarket": "0.29"
+      "cardmarket": "0.30"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Needle%20Ceiling"
   },
@@ -15091,7 +15091,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gravity%20Axe%20-%20Grarl"
   },
@@ -15193,7 +15193,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.03"
+      "cardmarket": "0.02"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Swing%20of%20Memories"
   },
@@ -15227,7 +15227,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beast%20King%20Barbaros"
   },
@@ -15329,7 +15329,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gagaga%20Magician"
   },
@@ -15397,7 +15397,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.02"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Attraffic%20Control"
   },
@@ -15462,8 +15462,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24610207.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24610207.jpg",
     "prices": {
-      "tcgplayer": "0.07",
-      "tcgplayer_base": "0.07",
+      "tcgplayer": "0.08",
+      "tcgplayer_base": "0.08",
       "set_price": "",
       "cardmarket": "0.05"
     },
@@ -15564,10 +15564,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/581014.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/581014.jpg",
     "prices": {
-      "tcgplayer": "0.40",
-      "tcgplayer_base": "0.40",
+      "tcgplayer": "0.37",
+      "tcgplayer_base": "0.37",
       "set_price": "",
-      "cardmarket": "0.33"
+      "cardmarket": "0.39"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Daigusto%20Emeral"
   },
@@ -15598,8 +15598,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/47805931.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/47805931.jpg",
     "prices": {
-      "tcgplayer": "0.26",
-      "tcgplayer_base": "0.26",
+      "tcgplayer": "0.28",
+      "tcgplayer_base": "0.28",
       "set_price": "",
       "cardmarket": "0.24"
     },
@@ -15635,7 +15635,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Castel%2C%20the%20Skyblaster%20Musketeer"
   },
@@ -15666,10 +15666,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90448279.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90448279.jpg",
     "prices": {
-      "tcgplayer": "0.36",
-      "tcgplayer_base": "0.36",
+      "tcgplayer": "0.41",
+      "tcgplayer_base": "0.41",
       "set_price": "",
-      "cardmarket": "0.43"
+      "cardmarket": "0.42"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Divine%20Arsenal%20AA-ZEUS%20-%20Sky%20Thunder"
   },
@@ -15703,7 +15703,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.22",
       "tcgplayer_base": "0.22",
       "set_price": "",
-      "cardmarket": "0.21"
+      "cardmarket": "0.20"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Tempest"
   },
@@ -15873,7 +15873,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Wildheart"
   },
@@ -15907,7 +15907,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Bubbleman"
   },
@@ -15938,8 +15938,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/63035430.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/63035430.jpg",
     "prices": {
-      "tcgplayer": "0.19",
-      "tcgplayer_base": "0.19",
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
       "set_price": "",
       "cardmarket": "0.08"
     },
@@ -16077,7 +16077,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.08",
       "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=R%20-%20Righteous%20Justice"
   },
@@ -16111,7 +16111,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20Recharge"
   },
@@ -16145,7 +16145,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Signal"
   },
@@ -16213,7 +16213,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Feather%20Wind"
   },
@@ -16244,10 +16244,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/36256625.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/36256625.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super%20Vehicroid%20Jumbo%20Drill"
   },
@@ -16281,7 +16281,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super%20Vehicroid%20-%20Stealth%20Union"
   },
@@ -16349,7 +16349,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.15"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Submarineroid"
   },
@@ -16380,8 +16380,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/36378213.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/36378213.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
       "cardmarket": "0.15"
     },
@@ -16417,7 +16417,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Rescueroid"
   },
@@ -16451,7 +16451,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.03"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Expressroid"
   },
@@ -16621,7 +16621,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.21"
+      "cardmarket": "0.20"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jetroid"
   },
@@ -16655,7 +16655,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Decoyroid"
   },
@@ -16757,7 +16757,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.05",
       "tcgplayer_base": "0.05",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cyber%20Phoenix"
   },
@@ -16791,7 +16791,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Power%20Bond"
   },
@@ -16859,7 +16859,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Supercharge"
   },
@@ -17026,8 +17026,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/85066822.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/85066822.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
       "set_price": "",
       "cardmarket": "0.09"
     },
@@ -17094,8 +17094,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/58071123.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58071123.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.09",
+      "tcgplayer_base": "0.09",
       "set_price": "",
       "cardmarket": "0.07"
     },
@@ -17128,10 +17128,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43017476.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43017476.jpg",
     "prices": {
-      "tcgplayer": "1.09",
-      "tcgplayer_base": "1.09",
+      "tcgplayer": "0.90",
+      "tcgplayer_base": "0.90",
       "set_price": "",
-      "cardmarket": "0.71"
+      "cardmarket": "0.65"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Duoterion"
   },
@@ -17165,7 +17165,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.57",
       "tcgplayer_base": "0.57",
       "set_price": "",
-      "cardmarket": "0.78"
+      "cardmarket": "0.71"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dynatherium"
   },
@@ -17264,8 +17264,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45898858.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45898858.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.09",
+      "tcgplayer_base": "0.09",
       "set_price": "",
       "cardmarket": "0.07"
     },
@@ -17369,7 +17369,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fossil%20Dig"
   },
@@ -17536,10 +17536,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/25833572.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/25833572.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gate%20Guardian"
   },
@@ -17573,7 +17573,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Sanga%20of%20the%20Thunder"
   },
@@ -17604,10 +17604,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/62340868.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/62340868.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kazejin"
   },
@@ -17740,10 +17740,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97612389.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97612389.jpg",
     "prices": {
-      "tcgplayer": "3.66",
-      "tcgplayer_base": "3.66",
+      "tcgplayer": "3.59",
+      "tcgplayer_base": "3.59",
       "set_price": "",
-      "cardmarket": "3.41"
+      "cardmarket": "3.37"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Monster%20Tamer"
   },
@@ -17777,7 +17777,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Labyrinth%20Wall"
   },
@@ -17879,7 +17879,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Labyrinth%20Wall"
   },
@@ -17910,10 +17910,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/99551425.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/99551425.jpg",
     "prices": {
-      "tcgplayer": "0.26",
-      "tcgplayer_base": "0.26",
+      "tcgplayer": "0.25",
+      "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.27"
+      "cardmarket": "0.19"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Labyrinth%20Tank"
   },
@@ -18004,10 +18004,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/37390589.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/37390589.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.09",
+      "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Kunai%20with%20Chain"
   },
@@ -18140,8 +18140,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/93332803.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/93332803.jpg",
     "prices": {
-      "tcgplayer": "0.21",
-      "tcgplayer_base": "0.21",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
       "cardmarket": "0.14"
     },
@@ -18211,7 +18211,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Call%20of%20the%20Haunted"
   },
@@ -18305,7 +18305,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Power%20Bond"
   },
@@ -18581,7 +18581,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Card%20Trooper"
   },
@@ -18615,7 +18615,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.34",
       "tcgplayer_base": "0.34",
       "set_price": "",
-      "cardmarket": "0.20"
+      "cardmarket": "0.18"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Witchcrafter%20Golem%20Aruru"
   },
@@ -18680,8 +18680,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44656450.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44656450.jpg",
     "prices": {
-      "tcgplayer": "0.20",
-      "tcgplayer_base": "0.20",
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
       "set_price": "",
       "cardmarket": "0.10"
     },
@@ -18717,7 +18717,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Steam%20Gyroid"
   },
@@ -18785,7 +18785,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ryu-Kishin%20Clown"
   },
@@ -18918,8 +18918,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/36378213.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/36378213.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
       "cardmarket": "0.15"
     },
@@ -18952,10 +18952,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10000010.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10000010.jpg",
     "prices": {
-      "tcgplayer": "0.73",
-      "tcgplayer_base": "0.73",
+      "tcgplayer": "0.74",
+      "tcgplayer_base": "0.74",
       "set_price": "",
-      "cardmarket": "0.76"
+      "cardmarket": "0.71"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Winged%20Dragon%20of%20Ra"
   },
@@ -19023,7 +19023,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.67"
+      "cardmarket": "0.64"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magician%27s%20Valkyria"
   },
@@ -19091,7 +19091,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Silent%20Magician%20LV4"
   },
@@ -19122,8 +19122,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70903634.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70903634.jpg",
     "prices": {
-      "tcgplayer": "3.25",
-      "tcgplayer_base": "3.25",
+      "tcgplayer": "3.26",
+      "tcgplayer_base": "3.26",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -19193,7 +19193,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "2.86",
       "tcgplayer_base": "2.86",
       "set_price": "",
-      "cardmarket": "1.44"
+      "cardmarket": "1.47"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Right%20Leg%20of%20the%20Forbidden%20One"
   },
@@ -19224,10 +19224,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44519536.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44519536.jpg",
     "prices": {
-      "tcgplayer": "3.01",
-      "tcgplayer_base": "3.01",
+      "tcgplayer": "3.02",
+      "tcgplayer_base": "3.02",
       "set_price": "",
-      "cardmarket": "0.99"
+      "cardmarket": "0.89"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Left%20Leg%20of%20the%20Forbidden%20One"
   },
@@ -19258,10 +19258,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12600382.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12600382.jpg",
     "prices": {
-      "tcgplayer": "0.18",
-      "tcgplayer_base": "0.18",
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.45"
+      "cardmarket": "0.44"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Exodia%20Necross"
   },
@@ -19295,7 +19295,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Tricky"
   },
@@ -19326,8 +19326,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65240384.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65240384.jpg",
     "prices": {
-      "tcgplayer": "0.06",
-      "tcgplayer_base": "0.06",
+      "tcgplayer": "0.07",
+      "tcgplayer_base": "0.07",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -19397,7 +19397,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Latinum%2C%20Exarch%20of%20Dark%20World"
   },
@@ -19737,7 +19737,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Stealthroid"
   },
@@ -19771,7 +19771,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hexa%20Spirit%20of%20the%20Ice%20Barrier"
   },
@@ -19839,7 +19839,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.27",
       "tcgplayer_base": "0.27",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ronintoadin"
   },
@@ -19870,10 +19870,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/46239604.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/46239604.jpg",
     "prices": {
-      "tcgplayer": "0.66",
-      "tcgplayer_base": "0.66",
+      "tcgplayer": "0.67",
+      "tcgplayer_base": "0.67",
       "set_price": "",
-      "cardmarket": "0.30"
+      "cardmarket": "0.49"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dupe%20Frog"
   },
@@ -19941,7 +19941,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Genex%20Undine"
   },
@@ -19975,7 +19975,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Genex%20Controller"
   },
@@ -20043,7 +20043,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=General%20Gantala%20of%20the%20Ice%20Barrier"
   },
@@ -20077,7 +20077,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Medium%20of%20the%20Ice%20Barrier"
   },
@@ -20247,7 +20247,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Warlock%20of%20the%20Ice%20Barrier"
   },
@@ -20278,8 +20278,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/23950192.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/23950192.jpg",
     "prices": {
-      "tcgplayer": "0.14",
-      "tcgplayer_base": "0.14",
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
       "set_price": "",
       "cardmarket": "0.03"
     },
@@ -20349,7 +20349,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Keeper%20of%20the%20Shrine"
   },
@@ -20417,7 +20417,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Command%20Knight"
   },
@@ -20448,8 +20448,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45349196.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45349196.jpg",
     "prices": {
-      "tcgplayer": "0.34",
-      "tcgplayer_base": "0.34",
+      "tcgplayer": "0.35",
+      "tcgplayer_base": "0.35",
       "set_price": "",
       "cardmarket": "0.07"
     },
@@ -20519,7 +20519,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.13"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blazewing%20Butterfly"
   },
@@ -20553,7 +20553,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.05",
       "tcgplayer_base": "0.05",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gemini%20Summoner"
   },
@@ -20655,7 +20655,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.20"
+      "cardmarket": "0.18"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blue%20Flame%20Swordsman"
   },
@@ -20856,10 +20856,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44405066.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44405066.jpg",
     "prices": {
-      "tcgplayer": "0.35",
-      "tcgplayer_base": "0.35",
+      "tcgplayer": "0.34",
+      "tcgplayer_base": "0.34",
       "set_price": "",
-      "cardmarket": "0.27"
+      "cardmarket": "0.24"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Flare%20Metal%20Dragon"
   },
@@ -20927,7 +20927,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "1.14",
       "tcgplayer_base": "1.14",
       "set_price": "",
-      "cardmarket": "0.63"
+      "cardmarket": "0.65"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Black%20Stone%20of%20Legend"
   },
@@ -20961,7 +20961,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.21",
       "tcgplayer_base": "0.21",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Black%20Metal%20Dragon"
   },
@@ -20992,10 +20992,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/39357122.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/39357122.jpg",
     "prices": {
-      "tcgplayer": "0.38",
-      "tcgplayer_base": "0.38",
+      "tcgplayer": "0.40",
+      "tcgplayer_base": "0.40",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Archfiend%20of%20Lightning"
   },
@@ -21165,7 +21165,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.05",
       "tcgplayer_base": "0.05",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tiger%20Dragon"
   },
@@ -21264,10 +21264,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14898066.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14898066.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vorse%20Raider"
   },
@@ -21335,7 +21335,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.07",
       "tcgplayer_base": "0.07",
       "set_price": "",
-      "cardmarket": "0.03"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Master%20with%20Eyes%20of%20Blue"
   },
@@ -21400,8 +21400,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/71039903.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/71039903.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -21437,7 +21437,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragon%20Spirit%20of%20White"
   },
@@ -21505,7 +21505,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.18"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=First%20of%20the%20Dragons"
   },
@@ -21539,7 +21539,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Azure-Eyes%20Silver%20Dragon"
   },
@@ -21607,7 +21607,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.22",
       "tcgplayer_base": "0.22",
       "set_price": "",
-      "cardmarket": "0.19"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=King%20of%20the%20Swamp"
   },
@@ -21638,8 +21638,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/28653611.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/28653611.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.03"
     },
@@ -21743,7 +21743,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Marshmallon"
   },
@@ -21879,7 +21879,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Frost%20and%20Flame%20Dragon"
   },
@@ -21910,10 +21910,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/9637706.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/9637706.jpg",
     "prices": {
-      "tcgplayer": "0.33",
-      "tcgplayer_base": "0.33",
+      "tcgplayer": "0.32",
+      "tcgplayer_base": "0.32",
       "set_price": "",
-      "cardmarket": "0.22"
+      "cardmarket": "0.21"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Des%20Wombat"
   },
@@ -21978,10 +21978,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43017476.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43017476.jpg",
     "prices": {
-      "tcgplayer": "1.09",
-      "tcgplayer_base": "1.09",
+      "tcgplayer": "0.90",
+      "tcgplayer_base": "0.90",
       "set_price": "",
-      "cardmarket": "0.71"
+      "cardmarket": "0.65"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Duoterion"
   },
@@ -22012,10 +22012,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43017476.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43017476.jpg",
     "prices": {
-      "tcgplayer": "1.09",
-      "tcgplayer_base": "1.09",
+      "tcgplayer": "0.90",
+      "tcgplayer_base": "0.90",
       "set_price": "",
-      "cardmarket": "0.71"
+      "cardmarket": "0.65"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Duoterion"
   },
@@ -22046,8 +22046,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/62397231.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/62397231.jpg",
     "prices": {
-      "tcgplayer": "0.09",
-      "tcgplayer_base": "0.09",
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
       "set_price": "",
       "cardmarket": "0.08"
     },
@@ -22083,7 +22083,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Catapulter"
   },
@@ -22216,8 +22216,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/52022648.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/52022648.jpg",
     "prices": {
-      "tcgplayer": "0.19",
-      "tcgplayer_base": "0.19",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -22250,8 +22250,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/42921475.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/42921475.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
       "cardmarket": "0.07"
     },
@@ -22593,7 +22593,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Angel%20O1"
   },
@@ -22729,7 +22729,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.22",
       "tcgplayer_base": "0.22",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Denko%20Sekka"
   },
@@ -22760,8 +22760,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/87910978.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/87910978.jpg",
     "prices": {
-      "tcgplayer": "0.31",
-      "tcgplayer_base": "0.31",
+      "tcgplayer": "0.32",
+      "tcgplayer_base": "0.32",
       "set_price": "",
       "cardmarket": "0.02"
     },
@@ -22797,7 +22797,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spellbook%20of%20Knowledge"
   },
@@ -22828,10 +22828,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/35480699.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/35480699.jpg",
     "prices": {
-      "tcgplayer": "0.24",
-      "tcgplayer_base": "0.24",
+      "tcgplayer": "0.23",
+      "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Book%20of%20Eclipse"
   },
@@ -22930,10 +22930,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/49702428.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/49702428.jpg",
     "prices": {
-      "tcgplayer": "0.31",
-      "tcgplayer_base": "0.31",
+      "tcgplayer": "0.29",
+      "tcgplayer_base": "0.29",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Burning%20Attack"
   },
@@ -22964,8 +22964,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/75190122.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/75190122.jpg",
     "prices": {
-      "tcgplayer": "0.57",
-      "tcgplayer_base": "0.57",
+      "tcgplayer": "0.56",
+      "tcgplayer_base": "0.56",
       "set_price": "",
       "cardmarket": "0.35"
     },
@@ -22998,10 +22998,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/80831721.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/80831721.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Sabatiel%20-%20The%20Philosopher%27s%20Stone"
   },
@@ -23103,7 +23103,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shield%20Crush"
   },
@@ -23137,7 +23137,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.26",
       "tcgplayer_base": "0.26",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Double%20Summon"
   },
@@ -23239,7 +23239,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fusion%20Substitute"
   },
@@ -23273,7 +23273,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.06",
       "tcgplayer_base": "0.06",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magical%20Dimension"
   },
@@ -23409,7 +23409,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Where%20Arf%20Thou%3F"
   },
@@ -23511,7 +23511,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shrink"
   },
@@ -23613,7 +23613,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.07",
       "tcgplayer_base": "0.07",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Beacon%20of%20White"
   },
@@ -23647,7 +23647,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.05",
       "tcgplayer_base": "0.05",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Symbols%20of%20Duty"
   },
@@ -23681,7 +23681,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Supervise"
   },
@@ -23783,7 +23783,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.20"
+      "cardmarket": "0.18"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Cards%20of%20the%20Red%20Stone"
   },
@@ -23814,10 +23814,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/6172122.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/6172122.jpg",
     "prices": {
-      "tcgplayer": "0.68",
-      "tcgplayer_base": "0.68",
+      "tcgplayer": "0.62",
+      "tcgplayer_base": "0.62",
       "set_price": "",
-      "cardmarket": "0.34"
+      "cardmarket": "0.29"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Fusion"
   },
@@ -23919,7 +23919,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.19"
+      "cardmarket": "0.20"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Pot%20of%20Duality"
   },
@@ -23953,7 +23953,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.44",
       "tcgplayer_base": "0.44",
       "set_price": "",
-      "cardmarket": "0.78"
+      "cardmarket": "0.57"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Messenger%20of%20Peace"
   },
@@ -23984,10 +23984,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33244944.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33244944.jpg",
     "prices": {
-      "tcgplayer": "0.19",
-      "tcgplayer_base": "0.19",
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.19"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Contract%20with%20Exodia"
   },
@@ -24055,7 +24055,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Where%20Arf%20Thou%3F"
   },
@@ -24089,7 +24089,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magic%20Triangle%20of%20the%20Ice%20Barrier"
   },
@@ -24157,7 +24157,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=A%20Legendary%20Ocean"
   },
@@ -24259,7 +24259,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.28",
       "tcgplayer_base": "0.28",
       "set_price": "",
-      "cardmarket": "0.23"
+      "cardmarket": "0.22"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Divine%20Evolution"
   },
@@ -24293,7 +24293,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.26",
       "tcgplayer_base": "0.26",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Double%20Summon"
   },
@@ -24327,7 +24327,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.24",
       "tcgplayer_base": "0.24",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Lance"
   },
@@ -24429,7 +24429,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Monarchs%20Stormforth"
   },
@@ -24463,7 +24463,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Different%20Dimension%20Capsule"
   },
@@ -24531,7 +24531,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.03"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Terraforming"
   },
@@ -24698,10 +24698,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/54059040.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/54059040.jpg",
     "prices": {
-      "tcgplayer": "0.15",
-      "tcgplayer_base": "0.15",
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eisbahn"
   },
@@ -24837,7 +24837,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.03"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spiritual%20Wind%20Art%20-%20Miyabi"
   },
@@ -25007,7 +25007,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragon%27s%20Mind"
   },
@@ -25041,7 +25041,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magical%20Hats"
   },
@@ -25143,7 +25143,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.21",
       "tcgplayer_base": "0.21",
       "set_price": "",
-      "cardmarket": "0.16"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gravity%20Bind"
   },
@@ -25177,7 +25177,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Red-Eyes%20Spirit"
   },
@@ -25381,7 +25381,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Final%20Attack%20Orders"
   },
@@ -25483,7 +25483,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fusion%20Reserve"
   },
@@ -25517,7 +25517,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.11"
+      "cardmarket": "0.10"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Jar%20of%20Avarice"
   },
@@ -25585,7 +25585,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.56",
       "tcgplayer_base": "0.56",
       "set_price": "",
-      "cardmarket": "0.20"
+      "cardmarket": "0.23"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eternal%20Soul"
   },
@@ -25650,8 +25650,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/55256016.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/55256016.jpg",
     "prices": {
-      "tcgplayer": "0.16",
-      "tcgplayer_base": "0.16",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.14"
     },
@@ -25684,10 +25684,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/66526672.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/66526672.jpg",
     "prices": {
-      "tcgplayer": "0.11",
-      "tcgplayer_base": "0.11",
+      "tcgplayer": "0.07",
+      "tcgplayer_base": "0.07",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Labyrinth%20of%20Nightmare"
   },
@@ -25789,7 +25789,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "1.14",
       "tcgplayer_base": "1.14",
       "set_price": "",
-      "cardmarket": "1.59"
+      "cardmarket": "1.54"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Wulf%2C%20Lightsworn%20Beast"
   },
@@ -25820,10 +25820,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/213326.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/213326.jpg",
     "prices": {
-      "tcgplayer": "0.42",
-      "tcgplayer_base": "0.42",
+      "tcgplayer": "0.40",
+      "tcgplayer_base": "0.40",
       "set_price": "",
-      "cardmarket": "0.36"
+      "cardmarket": "0.53"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=E%20-%20Emergency%20Call"
   },
@@ -25857,7 +25857,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Signal"
   },
@@ -25888,8 +25888,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14386013.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14386013.jpg",
     "prices": {
-      "tcgplayer": "0.63",
-      "tcgplayer_base": "0.63",
+      "tcgplayer": "0.62",
+      "tcgplayer_base": "0.62",
       "set_price": "",
       "cardmarket": "0.30"
     },
@@ -25959,7 +25959,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Sanctuary"
   },
@@ -25993,7 +25993,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.23"
+      "cardmarket": "0.22"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Earthbound%20Immortal%20Uru"
   },
@@ -26061,7 +26061,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.18",
       "tcgplayer_base": "0.18",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Earthbound%20Immortal%20Ccarayhua"
   },
@@ -26095,7 +26095,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.19"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Earthbound%20Immortal%20Ccapac%20Apu"
   },
@@ -26126,10 +26126,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/69931927.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/69931927.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Earthbound%20Immortal%20Chacu%20Challhua"
   },
@@ -26160,8 +26160,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86509711.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86509711.jpg",
     "prices": {
-      "tcgplayer": "0.54",
-      "tcgplayer_base": "0.54",
+      "tcgplayer": "0.56",
+      "tcgplayer_base": "0.56",
       "set_price": "",
       "cardmarket": "0.48"
     },
@@ -26173,10 +26173,10 @@ var TCG_INITIAL_CARDS = [
     "name_es": "HÉROE Malvado Lightning Gólem",
     "original_name": "Evil HERO Lightning Golem",
     "category": "Adquisición Nueva",
-    "rarity": "",
-    "set_code": "",
-    "set_name": "",
-    "card_language": "",
+    "rarity": "Ultra Rare",
+    "set_code": "LDS3-SP028",
+    "set_name": "Legendary Duelists: Season 3",
+    "card_language": "Español",
     "type": "Fusion Monster",
     "humanReadableCardType": "Fusion Effect Monster",
     "frameType": "fusion",
@@ -26228,10 +26228,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/47222536.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/47222536.jpg",
     "prices": {
-      "tcgplayer": "0.25",
-      "tcgplayer_base": "0.25",
+      "tcgplayer": "0.24",
+      "tcgplayer_base": "0.24",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Magical%20Circle"
   },
@@ -26262,10 +26262,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/23720856.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/23720856.jpg",
     "prices": {
-      "tcgplayer": "0.42",
-      "tcgplayer_base": "0.42",
+      "tcgplayer": "0.41",
+      "tcgplayer_base": "0.41",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.12"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Zubababancho%20Gagagacoat"
   },
@@ -26299,7 +26299,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=O%20-%20Oversoul"
   },
@@ -26367,7 +26367,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.08",
       "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=R%20-%20Righteous%20Justice"
   },
@@ -26401,7 +26401,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Synchro%20Chase"
   },
@@ -26435,7 +26435,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.20",
       "tcgplayer_base": "0.20",
       "set_price": "",
-      "cardmarket": "0.37"
+      "cardmarket": "0.35"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Droll%20%26%20Lock%20Bird"
   },
@@ -26469,7 +26469,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.37",
       "tcgplayer_base": "0.37",
       "set_price": "",
-      "cardmarket": "0.24"
+      "cardmarket": "0.33"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Chaos%20Sorcerer"
   },
@@ -26503,7 +26503,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.37",
       "tcgplayer_base": "0.37",
       "set_price": "",
-      "cardmarket": "0.21"
+      "cardmarket": "0.26"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Armed%20Dragon"
   },
@@ -26534,10 +26534,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44508094.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44508094.jpg",
     "prices": {
-      "tcgplayer": "0.63",
-      "tcgplayer_base": "0.63",
+      "tcgplayer": "0.64",
+      "tcgplayer_base": "0.64",
       "set_price": "",
-      "cardmarket": "0.60"
+      "cardmarket": "0.64"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Stardust%20Dragon"
   },
@@ -26568,10 +26568,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27315304.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27315304.jpg",
     "prices": {
-      "tcgplayer": "0.33",
-      "tcgplayer_base": "0.33",
+      "tcgplayer": "0.32",
+      "tcgplayer_base": "0.32",
       "set_price": "",
-      "cardmarket": "0.25"
+      "cardmarket": "0.23"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mist%20Wurm"
   },
@@ -26602,8 +26602,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/82732705.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82732705.jpg",
     "prices": {
-      "tcgplayer": "0.23",
-      "tcgplayer_base": "0.23",
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
       "set_price": "",
       "cardmarket": "0.21"
     },
@@ -26639,7 +26639,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.49",
       "tcgplayer_base": "0.49",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.33"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Flame%20Wingman"
   },
@@ -26649,10 +26649,10 @@ var TCG_INITIAL_CARDS = [
     "name_es": "HÉROE Elemental Stratos",
     "original_name": "Elemental HERO Stratos",
     "category": "Adquisición Nueva",
-    "rarity": "",
+    "rarity": "Common",
     "set_code": "",
     "set_name": "",
-    "card_language": "",
+    "card_language": "Español",
     "type": "Effect Monster",
     "humanReadableCardType": "Effect Monster",
     "frameType": "effect",
@@ -26673,7 +26673,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "3.36",
       "tcgplayer_base": "3.36",
       "set_price": "",
-      "cardmarket": "1.80"
+      "cardmarket": "1.96"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Stratos"
   },
@@ -26741,7 +26741,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.16",
       "tcgplayer_base": "0.16",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Winged%20Kuriboh"
   },
@@ -26775,7 +26775,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Predaprime%20Fusion"
   },
@@ -26809,7 +26809,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.08",
       "tcgplayer_base": "0.08",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.09"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%20Flash%21%21"
   },
@@ -26877,7 +26877,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.38"
+      "cardmarket": "0.71"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Number%20C15%3A%20Gimmick%20Puppet%20Giant%20Hunter"
   },
@@ -26908,10 +26908,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7922915.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7922915.jpg",
     "prices": {
-      "tcgplayer": "0.22",
-      "tcgplayer_base": "0.22",
+      "tcgplayer": "0.23",
+      "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.18"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Magician%20Navigation"
   },
@@ -27013,7 +27013,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.17",
       "tcgplayer_base": "0.17",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Inferno%20Wing"
   },
@@ -27044,8 +27044,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86509711.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86509711.jpg",
     "prices": {
-      "tcgplayer": "0.54",
-      "tcgplayer_base": "0.54",
+      "tcgplayer": "0.56",
+      "tcgplayer_base": "0.56",
       "set_price": "",
       "cardmarket": "0.48"
     },
@@ -27078,8 +27078,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/25586143.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/25586143.jpg",
     "prices": {
-      "tcgplayer": "0.18",
-      "tcgplayer_base": "0.18",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.26"
     },
@@ -27149,7 +27149,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.28",
       "tcgplayer_base": "0.28",
       "set_price": "",
-      "cardmarket": "0.13"
+      "cardmarket": "0.16"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Fusion"
   },
@@ -27217,7 +27217,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.22"
+      "cardmarket": "0.19"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Infernal%20Sniper"
   },
@@ -27248,10 +27248,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33537328.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33537328.jpg",
     "prices": {
-      "tcgplayer": "0.15",
-      "tcgplayer_base": "0.15",
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.20"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Earthbound%20Immortal%20Cusillu"
   },
@@ -27316,10 +27316,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/69931927.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/69931927.jpg",
     "prices": {
-      "tcgplayer": "0.12",
-      "tcgplayer_base": "0.12",
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.18"
+      "cardmarket": "0.17"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Earthbound%20Immortal%20Chacu%20Challhua"
   },
@@ -27353,7 +27353,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Leodrake"
   },
@@ -27387,7 +27387,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Landoise"
   },
@@ -27418,8 +27418,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/61049315.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/61049315.jpg",
     "prices": {
-      "tcgplayer": "1.04",
-      "tcgplayer_base": "1.04",
+      "tcgplayer": "1.06",
+      "tcgplayer_base": "1.06",
       "set_price": "",
       "cardmarket": "0.17"
     },
@@ -27455,7 +27455,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Guardian"
   },
@@ -27557,7 +27557,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.12"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Fabled%20Nozoochee"
   },
@@ -27625,7 +27625,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.25",
       "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.04"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mystical%20Space%20Typhoon"
   },
@@ -27659,7 +27659,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.11"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Fabled%20Grimro"
   },
@@ -27792,8 +27792,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27927359.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27927359.jpg",
     "prices": {
-      "tcgplayer": "0.13",
-      "tcgplayer_base": "0.13",
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
       "set_price": "",
       "cardmarket": "0.06"
     },
@@ -27826,8 +27826,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/89310929.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/89310929.jpg",
     "prices": {
-      "tcgplayer": "0.07",
-      "tcgplayer_base": "0.07",
+      "tcgplayer": "0.08",
+      "tcgplayer_base": "0.08",
       "set_price": "",
       "cardmarket": "0.04"
     },
@@ -27996,8 +27996,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44155002.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44155002.jpg",
     "prices": {
-      "tcgplayer": "0.23",
-      "tcgplayer_base": "0.23",
+      "tcgplayer": "0.21",
+      "tcgplayer_base": "0.21",
       "set_price": "",
       "cardmarket": "0.08"
     },
@@ -28067,7 +28067,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.12",
       "tcgplayer_base": "0.12",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Mantis"
   },
@@ -28101,7 +28101,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Hydrangea"
   },
@@ -28203,7 +28203,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.10",
       "tcgplayer_base": "0.10",
       "set_price": "",
-      "cardmarket": "0.06"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Card%20Trooper"
   },
@@ -28237,7 +28237,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.23",
       "tcgplayer_base": "0.23",
       "set_price": "",
-      "cardmarket": "0.44"
+      "cardmarket": "0.41"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragunity%20Knight%20-%20Barcha"
   },
@@ -28370,8 +28370,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/88264978.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/88264978.jpg",
     "prices": {
-      "tcgplayer": "0.38",
-      "tcgplayer_base": "0.38",
+      "tcgplayer": "0.37",
+      "tcgplayer_base": "0.37",
       "set_price": "",
       "cardmarket": "0.19"
     },
@@ -28543,7 +28543,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.11",
       "tcgplayer_base": "0.11",
       "set_price": "",
-      "cardmarket": "0.14"
+      "cardmarket": "0.15"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Medium%20of%20the%20Ice%20Barrier"
   },
@@ -28574,10 +28574,10 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/84905691.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/84905691.jpg",
     "prices": {
-      "tcgplayer": "0.26",
-      "tcgplayer_base": "0.26",
+      "tcgplayer": "0.25",
+      "tcgplayer_base": "0.25",
       "set_price": "",
-      "cardmarket": "0.09"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Horneedle"
   },
@@ -28608,8 +28608,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/42110434.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/42110434.jpg",
     "prices": {
-      "tcgplayer": "0.17",
-      "tcgplayer_base": "0.17",
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
       "set_price": "",
       "cardmarket": "0.12"
     },
@@ -28679,7 +28679,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.17"
+      "cardmarket": "0.14"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Spiderfang"
   },
@@ -28781,7 +28781,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.09",
       "tcgplayer_base": "0.09",
       "set_price": "",
-      "cardmarket": "0.05"
+      "cardmarket": "0.04"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trishula%2C%20Dragon%20of%20the%20Ice%20Barrier"
   },
@@ -28883,7 +28883,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.14",
       "tcgplayer_base": "0.14",
       "set_price": "",
-      "cardmarket": "0.07"
+      "cardmarket": "0.06"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Flamvell%20Baby"
   },
@@ -29087,7 +29087,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.15",
       "tcgplayer_base": "0.15",
       "set_price": "",
-      "cardmarket": "0.08"
+      "cardmarket": "0.07"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Fruitfly"
   },
@@ -29118,8 +29118,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/61049315.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/61049315.jpg",
     "prices": {
-      "tcgplayer": "1.04",
-      "tcgplayer_base": "1.04",
+      "tcgplayer": "1.06",
+      "tcgplayer_base": "1.06",
       "set_price": "",
       "cardmarket": "0.17"
     },
@@ -29155,7 +29155,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.10"
+      "cardmarket": "0.08"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Ladybug"
   },
@@ -29223,7 +29223,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.13",
       "tcgplayer_base": "0.13",
       "set_price": "",
-      "cardmarket": "0.02"
+      "cardmarket": "0.05"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Naturia%20Leodrake"
   },
@@ -29254,8 +29254,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/39477584.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/39477584.jpg",
     "prices": {
-      "tcgplayer": "0.18",
-      "tcgplayer_base": "0.18",
+      "tcgplayer": "0.17",
+      "tcgplayer_base": "0.17",
       "set_price": "",
       "cardmarket": "0.12"
     },
@@ -29325,7 +29325,7 @@ var TCG_INITIAL_CARDS = [
       "tcgplayer": "0.19",
       "tcgplayer_base": "0.19",
       "set_price": "",
-      "cardmarket": "0.26"
+      "cardmarket": "0.22"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ally%20of%20Justice%20Decisive%20Armor"
   },
@@ -29424,8 +29424,8 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/96565487.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96565487.jpg",
     "prices": {
-      "tcgplayer": "0.10",
-      "tcgplayer_base": "0.10",
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
       "set_price": "",
       "cardmarket": "0.06"
     },
@@ -29594,12 +29594,2052 @@ var TCG_INITIAL_CARDS = [
     "image_url_small": "https://images.ygoprodeck.com/images/cards_small/1948619.jpg",
     "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/1948619.jpg",
     "prices": {
-      "tcgplayer": "1.65",
-      "tcgplayer_base": "1.65",
+      "tcgplayer": "1.67",
+      "tcgplayer_base": "1.67",
       "set_price": "",
-      "cardmarket": "0.64"
+      "cardmarket": "0.61"
     },
     "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Xtra%20HERO%20Wonder%20Driver"
+  },
+  {
+    "sheet_id": "874",
+    "name": "Blackwing - Gale the Whirlwind",
+    "name_es": "Alanegra - Gale el Remolino",
+    "original_name": "Blackwing - Gale the Whirlwind",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "If you control a \"Blackwing\" monster other than \"Blackwing - Gale the Whirlwind\", you can Special Summon this card (from your hand). Once per turn: You can target 1 face-up monster your opponent controls; that target's ATK and DEF become half its current ATK and DEF.",
+    "desc_es": "Si controlas un monstruo \"Alanegra\" que no sea \"Alanegra - Gale el Remolino\", puedes Invocar esta carta de Modo Especial (desde tu mano). Una vez por turno: puedes seleccionar 1 monstruo boca arriba que controle tu adversario; el ATK/DEF de ese objetivo se convierten en la mitad de su ATK/DEF en este momento.",
+    "race": "Winged Beast",
+    "archetype": "Blackwing",
+    "atk": 1300,
+    "def": 400,
+    "level": 3,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/2009101.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2009101.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2009101.jpg",
+    "prices": {
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
+      "set_price": "",
+      "cardmarket": "0.09"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Blackwing%20-%20Gale%20the%20Whirlwind"
+  },
+  {
+    "sheet_id": "875",
+    "name": "Tornado Dragon",
+    "name_es": "Dragón Tornado",
+    "original_name": "Tornado Dragon",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "XYZ Monster",
+    "humanReadableCardType": "Xyz Effect Monster",
+    "frameType": "xyz",
+    "desc": "2 Level 4 monsters\nOnce per turn (Quick Effect): You can detach 1 material from this card, then target 1 Spell/Trap on the field; destroy it.",
+    "desc_es": "2 monstruos de Nivel 4\nUna vez por turno (Efecto Rápido): puedes desacoplar 1 material de esta carta, y después seleccionar 1 Mágica/Trampa en el Campo; destrúyela.",
+    "race": "Wyrm",
+    "archetype": "",
+    "atk": 2100,
+    "def": 2000,
+    "level": 4,
+    "attribute": "WIND",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/6983839.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/6983839.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/6983839.jpg",
+    "prices": {
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
+      "set_price": "",
+      "cardmarket": "0.08"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tornado%20Dragon"
+  },
+  {
+    "sheet_id": "876",
+    "name": "Swordsoul Supreme Sovereign - Chengying",
+    "name_es": "Soberano Supremo Almaespada - Chengying",
+    "original_name": "Swordsoul Supreme Sovereign - Chengying",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Synchro Monster",
+    "humanReadableCardType": "Synchro Effect Monster",
+    "frameType": "synchro",
+    "desc": "1 Tuner + 1+ non-Tuner monsters\r\nFor each banished card, this card gains 100 ATK/DEF and monsters your opponent controls lose 100 ATK/DEF. If this card would be destroyed by card effect, you can banish 1 card from your GY instead. If a card(s) is banished (except during the Damage Step): You can banish 1 card each from both your opponent's field and GY. You can only use this effect of \"Swordsoul Supreme Sovereign - Chengying\" once per turn.",
+    "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nPor cada carta desterrada, esta carta gana 100 ATK/DEF y los monstruos que controla tu adversario pierden 100 ATK/DEF. Si esta carta fuera a ser destruida por el efecto de una carta, puedes desterrar 1 carta en tu Cementerio en su lugar. Si una o más cartas son desterradas (excepto durante el Damage Step): puedes desterrar 1 carta del Campo de tu adversario y 1 carta del Cementerio de tu adversario. Sólo puedes usar este efecto de \"Soberano Supremo Almaespada - Chengying\" una vez por turno.",
+    "race": "Wyrm",
+    "archetype": "Swordsoul",
+    "atk": 3000,
+    "def": 3000,
+    "level": 10,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/96633955.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/96633955.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96633955.jpg",
+    "prices": {
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
+      "set_price": "",
+      "cardmarket": "0.17"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Swordsoul%20Supreme%20Sovereign%20-%20Chengying"
+  },
+  {
+    "sheet_id": "877",
+    "name": "Ravenous Crocodragon Archethys",
+    "name_es": "Crocodragón Voraz Archethys",
+    "original_name": "Ravenous Crocodragon Archethys",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Synchro Monster",
+    "humanReadableCardType": "Synchro Effect Monster",
+    "frameType": "synchro",
+    "desc": "1 Tuner + 1+ non-Tuner monsters\r\nGains 500 ATK/DEF for each card in your hand. You can only use each of the following effects of \"Ravenous Crocodragon Archethys\" once per turn.\r\n● If this card is Synchro Summoned: You can draw cards equal to the number of non-Tuners used for its Synchro Summon.\r\n● (Quick Effect): You can discard 2 cards, then target 1 card on the field; destroy it.",
+    "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nGana 500 ATK/DEF por cada carta en tu mano. Sólo puedes usar cada uno de los siguientes efectos de \"Crocodragón Voraz Archethys\" una vez por turno.\n● Si esta carta es Invocada por Sincronía: puedes robar tantas cartas como el número de no Cantantes usados para su Invocación por Sincronía.\n● (Efecto Rápido): puedes descartar 2 cartas, y después seleccionar 1 carta en el Campo; destrúyela.",
+    "race": "Fish",
+    "archetype": "",
+    "atk": 1000,
+    "def": 1000,
+    "level": 9,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/87188910.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/87188910.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/87188910.jpg",
+    "prices": {
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
+      "set_price": "",
+      "cardmarket": "0.12"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ravenous%20Crocodragon%20Archethys"
+  },
+  {
+    "sheet_id": "878",
+    "name": "One for One",
+    "name_es": "Uno por uno",
+    "original_name": "One for One",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "Send 1 monster from your hand to the GY; Special Summon 1 Level 1 monster from your hand or Deck.",
+    "desc_es": "Manda al Cementerio 1 monstruo en tu mano; Invoca de Modo Especial, desde tu mano o Deck, 1 monstruo de Nivel 1.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/2295440.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2295440.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2295440.jpg",
+    "prices": {
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
+      "set_price": "",
+      "cardmarket": "0.15"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=One%20for%20One"
+  },
+  {
+    "sheet_id": "879",
+    "name": "Effect Veiler",
+    "name_es": "Ocultador de Efectos",
+    "original_name": "Effect Veiler",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "During your opponent's Main Phase (Quick Effect): You can send this card from your hand to the GY, then target 1 Effect Monster your opponent controls; negate the effects of that face-up monster your opponent controls, until the end of this turn.",
+    "desc_es": "Durante la Main Phase de tu adversario (Efecto Rápido): puedes mandar al Cementerio esta carta en tu mano, y después seleccionar 1 Monstruo de Efecto que controle tu adversario; hasta el final de este turno, niega los efectos de ese monstruo boca arriba que controla tu adversario.",
+    "race": "Spellcaster",
+    "archetype": "",
+    "atk": 0,
+    "def": 0,
+    "level": 1,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/97268402.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97268402.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97268402.jpg",
+    "prices": {
+      "tcgplayer": "0.23",
+      "tcgplayer_base": "0.23",
+      "set_price": "",
+      "cardmarket": "0.19"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Effect%20Veiler"
+  },
+  {
+    "sheet_id": "880",
+    "name": "Effect Veiler",
+    "name_es": "Ocultador de Efectos",
+    "original_name": "Effect Veiler",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "During your opponent's Main Phase (Quick Effect): You can send this card from your hand to the GY, then target 1 Effect Monster your opponent controls; negate the effects of that face-up monster your opponent controls, until the end of this turn.",
+    "desc_es": "Durante la Main Phase de tu adversario (Efecto Rápido): puedes mandar al Cementerio esta carta en tu mano, y después seleccionar 1 Monstruo de Efecto que controle tu adversario; hasta el final de este turno, niega los efectos de ese monstruo boca arriba que controla tu adversario.",
+    "race": "Spellcaster",
+    "archetype": "",
+    "atk": 0,
+    "def": 0,
+    "level": 1,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/97268402.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97268402.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97268402.jpg",
+    "prices": {
+      "tcgplayer": "0.23",
+      "tcgplayer_base": "0.23",
+      "set_price": "",
+      "cardmarket": "0.19"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Effect%20Veiler"
+  },
+  {
+    "sheet_id": "881",
+    "name": "S:P Little Knight",
+    "name_es": "S:P Pequeña Caballera",
+    "original_name": "S:P Little Knight",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "2 Effect Monsters\r\nIf this card is Link Summoned using a Fusion, Synchro, Xyz, or Link Monster as material: You can target 1 card on the field or in either GY; banish it, also your monsters cannot attack directly this turn. When your opponent activates a card or effect (Quick Effect): You can target 2 face-up monsters on the field, including a monster you control; banish both until the End Phase. You can only use each effect of \"S:P Little Knight\" once per turn.",
+    "desc_es": "2 Monstruos de Efecto\nSi esta carta es Invocada por Enlace usando un Monstruo de Fusión, Sincronía, Xyz o Enlace como material: puedes seleccionar 1 carta en el Campo o en cualquier Cementerio; destiérrala, y además tus monstruos no pueden atacar directamente este turno. Cuando tu adversario activa una carta o efecto (Efecto Rápido): puedes seleccionar 2 monstruos boca arriba en el Campo, incluyendo un monstruo que controles; destierra ambos hasta la End Phase. Sólo puedes usar cada efecto de \"S:P Pequeña Caballera\" una vez por turno.",
+    "race": "Warrior",
+    "archetype": "",
+    "atk": 1600,
+    "def": null,
+    "level": null,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": 2,
+    "image_url": "https://images.ygoprodeck.com/images/cards/29301450.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29301450.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29301450.jpg",
+    "prices": {
+      "tcgplayer": "0.21",
+      "tcgplayer_base": "0.21",
+      "set_price": "",
+      "cardmarket": "0.31"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=S%3AP%20Little%20Knight"
+  },
+  {
+    "sheet_id": "882",
+    "name": "S:P Little Knight",
+    "name_es": "S:P Pequeña Caballera",
+    "original_name": "S:P Little Knight",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "2 Effect Monsters\r\nIf this card is Link Summoned using a Fusion, Synchro, Xyz, or Link Monster as material: You can target 1 card on the field or in either GY; banish it, also your monsters cannot attack directly this turn. When your opponent activates a card or effect (Quick Effect): You can target 2 face-up monsters on the field, including a monster you control; banish both until the End Phase. You can only use each effect of \"S:P Little Knight\" once per turn.",
+    "desc_es": "2 Monstruos de Efecto\nSi esta carta es Invocada por Enlace usando un Monstruo de Fusión, Sincronía, Xyz o Enlace como material: puedes seleccionar 1 carta en el Campo o en cualquier Cementerio; destiérrala, y además tus monstruos no pueden atacar directamente este turno. Cuando tu adversario activa una carta o efecto (Efecto Rápido): puedes seleccionar 2 monstruos boca arriba en el Campo, incluyendo un monstruo que controles; destierra ambos hasta la End Phase. Sólo puedes usar cada efecto de \"S:P Pequeña Caballera\" una vez por turno.",
+    "race": "Warrior",
+    "archetype": "",
+    "atk": 1600,
+    "def": null,
+    "level": null,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": 2,
+    "image_url": "https://images.ygoprodeck.com/images/cards/29301450.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29301450.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29301450.jpg",
+    "prices": {
+      "tcgplayer": "0.21",
+      "tcgplayer_base": "0.21",
+      "set_price": "",
+      "cardmarket": "0.31"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=S%3AP%20Little%20Knight"
+  },
+  {
+    "sheet_id": "883",
+    "name": "Super Starslayer TY-PHON - Sky Crisis",
+    "name_es": "Súper Asesino Estelar TY-PHON - Crisis Celeste",
+    "original_name": "Super Starslayer TY-PHON - Sky Crisis",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "XYZ Monster",
+    "humanReadableCardType": "Xyz Effect Monster",
+    "frameType": "xyz",
+    "desc": "2 Level 12 monsters\r\nDuring the turn, or turn after, your opponent Special Summoned 2 or more monsters from the Extra Deck, you can also Xyz Summon this card by using 1 monster you control with the highest ATK (your choice, if tied). (Transfer its materials to this card.) If you do, you cannot Normal or Special Summon monsters for the rest of this turn. While this Xyz Summoned monster is on the field, neither player can activate the effects of monsters with 3000 or more ATK. Once per turn: You can detach 1 material from this card; return 1 monster from the field to the hand.",
+    "desc_es": "2 monstruos de Nivel 12\nDurante el turno, o el turno después, en el que tu adversario Invocó de Modo Especial 2 o más monstruos desde el Deck Extra, también puedes Invocar Xyz esta carta usando 1 monstruo que controles con el mayor ATK (si hay empate, eliges tú). (Transfiere sus materiales a esta carta). Si lo haces, no puedes Invocar monstruos de Modo Normal o Especial por el resto de este turno. Mientras este monstruo Invocado Xyz está en el Campo, ningún jugador puede activar los efectos de monstruos con 3000 ATK o más. Una vez por turno: puedes desacoplar 1 material de esta carta; devuelve 1 monstruo del Campo a la mano.",
+    "race": "Fiend",
+    "archetype": "",
+    "atk": 2900,
+    "def": 2900,
+    "level": 12,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/93039339.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/93039339.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/93039339.jpg",
+    "prices": {
+      "tcgplayer": "0.18",
+      "tcgplayer_base": "0.18",
+      "set_price": "",
+      "cardmarket": "0.16"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Super%20Starslayer%20TY-PHON%20-%20Sky%20Crisis"
+  },
+  {
+    "sheet_id": "884",
+    "name": "Lightning Storm",
+    "name_es": "Tormenta de Relámpagos",
+    "original_name": "Lightning Storm",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "If you control no face-up cards: Activate 1 of these effects;\r\n● Destroy all Attack Position monsters your opponent controls.\r\n● Destroy all Spells and Traps your opponent controls.\r\nYou can only activate 1 \"Lightning Storm\" per turn.",
+    "desc_es": "Si no controlas cartas boca arriba: activa 1 de estos efectos;\n● Destruye todos los monstruos en Posición de Ataque que controle tu adversario.\n● Destruye todas las Mágicas y Trampas que controle tu adversario.\nSólo puedes activar 1 \"Tormenta de Relámpagos\" por turno.",
+    "race": "Normal",
+    "archetype": "Cyclone",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/14532163.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14532163.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14532163.jpg",
+    "prices": {
+      "tcgplayer": "0.40",
+      "tcgplayer_base": "0.40",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lightning%20Storm"
+  },
+  {
+    "sheet_id": "885",
+    "name": "Lightning Storm",
+    "name_es": "Tormenta de Relámpagos",
+    "original_name": "Lightning Storm",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "If you control no face-up cards: Activate 1 of these effects;\r\n● Destroy all Attack Position monsters your opponent controls.\r\n● Destroy all Spells and Traps your opponent controls.\r\nYou can only activate 1 \"Lightning Storm\" per turn.",
+    "desc_es": "Si no controlas cartas boca arriba: activa 1 de estos efectos;\n● Destruye todos los monstruos en Posición de Ataque que controle tu adversario.\n● Destruye todas las Mágicas y Trampas que controle tu adversario.\nSólo puedes activar 1 \"Tormenta de Relámpagos\" por turno.",
+    "race": "Normal",
+    "archetype": "Cyclone",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/14532163.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14532163.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14532163.jpg",
+    "prices": {
+      "tcgplayer": "0.40",
+      "tcgplayer_base": "0.40",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lightning%20Storm"
+  },
+  {
+    "sheet_id": "886",
+    "name": "Ultimate Slayer",
+    "name_es": "Asesina Definitiva",
+    "original_name": "Ultimate Slayer",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "Your opponent cannot activate monster effects in response to this card's activation. Send 1 monster from your Extra Deck to the GY, then target 1 monster your opponent controls with the same card type (Fusion, Synchro, Xyz, Pendulum, or Link); shuffle it into the Deck.",
+    "desc_es": "Tu adversario no puede activar efectos de monstruos en respuesta a la activación de esta carta. Manda al Cementerio 1 monstruo en tu Deck Extra, y después selecciona 1 monstruo que controle tu adversario con el mismo tipo de carta (Fusión, Sincronía, Xyz, Péndulo o Enlace); barájalo al Deck.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/2263869.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2263869.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2263869.jpg",
+    "prices": {
+      "tcgplayer": "0.30",
+      "tcgplayer_base": "0.30",
+      "set_price": "",
+      "cardmarket": "0.17"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ultimate%20Slayer"
+  },
+  {
+    "sheet_id": "887",
+    "name": "Ash Blossom & Joyous Spring",
+    "name_es": "Flor de Ceniza & Primavera Feliz",
+    "original_name": "Ash Blossom & Joyous Spring",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "When a card or effect is activated that includes any of these effects (Quick Effect): You can discard this card; negate that effect.\r\n● Add a card from the Deck to the hand.\r\n● Special Summon from the Deck.\r\n● Send a card from the Deck to the GY.\r\nYou can only use this effect of \"Ash Blossom & Joyous Spring\" once per turn.",
+    "desc_es": "Cuando es activada una carta o efecto que incluya cualquiera de estos efectos (Efecto Rápido): puedes descartar esta carta; niega ese efecto.\n● Añadir a la mano una o más cartas en el Deck.\n● Invocar de Modo Especial, desde el Deck, una o más Cartas de Monstruo.\n● Mandar al Cementerio una o más cartas en el Deck.\nSólo puedes usar este efecto de \"Flor de Ceniza & Primavera Feliz\" una vez por turno.\n\n* El texto anterior no es oficial y describe la funcionalidad de la carta en el OCG.",
+    "race": "Zombie",
+    "archetype": "Yo-kai Girl",
+    "atk": 0,
+    "def": 1800,
+    "level": 3,
+    "attribute": "FIRE",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/14558127.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14558127.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14558127.jpg",
+    "prices": {
+      "tcgplayer": "0.41",
+      "tcgplayer_base": "0.41",
+      "set_price": "",
+      "cardmarket": "0.48"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ash%20Blossom%20%26%20Joyous%20Spring"
+  },
+  {
+    "sheet_id": "888",
+    "name": "Ash Blossom & Joyous Spring",
+    "name_es": "Flor de Ceniza & Primavera Feliz",
+    "original_name": "Ash Blossom & Joyous Spring",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "When a card or effect is activated that includes any of these effects (Quick Effect): You can discard this card; negate that effect.\r\n● Add a card from the Deck to the hand.\r\n● Special Summon from the Deck.\r\n● Send a card from the Deck to the GY.\r\nYou can only use this effect of \"Ash Blossom & Joyous Spring\" once per turn.",
+    "desc_es": "Cuando es activada una carta o efecto que incluya cualquiera de estos efectos (Efecto Rápido): puedes descartar esta carta; niega ese efecto.\n● Añadir a la mano una o más cartas en el Deck.\n● Invocar de Modo Especial, desde el Deck, una o más Cartas de Monstruo.\n● Mandar al Cementerio una o más cartas en el Deck.\nSólo puedes usar este efecto de \"Flor de Ceniza & Primavera Feliz\" una vez por turno.\n\n* El texto anterior no es oficial y describe la funcionalidad de la carta en el OCG.",
+    "race": "Zombie",
+    "archetype": "Yo-kai Girl",
+    "atk": 0,
+    "def": 1800,
+    "level": 3,
+    "attribute": "FIRE",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/14558127.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14558127.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14558127.jpg",
+    "prices": {
+      "tcgplayer": "0.41",
+      "tcgplayer_base": "0.41",
+      "set_price": "",
+      "cardmarket": "0.48"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ash%20Blossom%20%26%20Joyous%20Spring"
+  },
+  {
+    "sheet_id": "889",
+    "name": "Ash Blossom & Joyous Spring",
+    "name_es": "Flor de Ceniza & Primavera Feliz",
+    "original_name": "Ash Blossom & Joyous Spring",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "When a card or effect is activated that includes any of these effects (Quick Effect): You can discard this card; negate that effect.\r\n● Add a card from the Deck to the hand.\r\n● Special Summon from the Deck.\r\n● Send a card from the Deck to the GY.\r\nYou can only use this effect of \"Ash Blossom & Joyous Spring\" once per turn.",
+    "desc_es": "Cuando es activada una carta o efecto que incluya cualquiera de estos efectos (Efecto Rápido): puedes descartar esta carta; niega ese efecto.\n● Añadir a la mano una o más cartas en el Deck.\n● Invocar de Modo Especial, desde el Deck, una o más Cartas de Monstruo.\n● Mandar al Cementerio una o más cartas en el Deck.\nSólo puedes usar este efecto de \"Flor de Ceniza & Primavera Feliz\" una vez por turno.\n\n* El texto anterior no es oficial y describe la funcionalidad de la carta en el OCG.",
+    "race": "Zombie",
+    "archetype": "Yo-kai Girl",
+    "atk": 0,
+    "def": 1800,
+    "level": 3,
+    "attribute": "FIRE",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/14558127.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14558127.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14558127.jpg",
+    "prices": {
+      "tcgplayer": "0.41",
+      "tcgplayer_base": "0.41",
+      "set_price": "",
+      "cardmarket": "0.48"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ash%20Blossom%20%26%20Joyous%20Spring"
+  },
+  {
+    "sheet_id": "890",
+    "name": "Infinite Impermanence",
+    "name_es": "Infinito Temporal",
+    "original_name": "Infinite Impermanence",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "Target 1 face-up monster your opponent controls; negate its effects (until the end of this turn), then, if this card was Set before activation and is on the field at resolution, for the rest of this turn all other Spell/Trap effects in this column are negated. If you control no cards, you can activate this card from your hand.",
+    "desc_es": "Selecciona 1 monstruo boca arriba que controle tu adversario; niega sus efectos (hasta el final de este turno) y después, si esta carta fue Colocada antes de la activación y está en el Campo cuando se resuelva, por el resto de este turno todos los demás efectos de Mágicas/Trampas en esta columna son negados. Si no controlas cartas, puedes activar esta carta desde tu mano.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/10045474.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10045474.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10045474.jpg",
+    "prices": {
+      "tcgplayer": "0.35",
+      "tcgplayer_base": "0.35",
+      "set_price": "",
+      "cardmarket": "0.38"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Infinite%20Impermanence"
+  },
+  {
+    "sheet_id": "891",
+    "name": "Infinite Impermanence",
+    "name_es": "Infinito Temporal",
+    "original_name": "Infinite Impermanence",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "Target 1 face-up monster your opponent controls; negate its effects (until the end of this turn), then, if this card was Set before activation and is on the field at resolution, for the rest of this turn all other Spell/Trap effects in this column are negated. If you control no cards, you can activate this card from your hand.",
+    "desc_es": "Selecciona 1 monstruo boca arriba que controle tu adversario; niega sus efectos (hasta el final de este turno) y después, si esta carta fue Colocada antes de la activación y está en el Campo cuando se resuelva, por el resto de este turno todos los demás efectos de Mágicas/Trampas en esta columna son negados. Si no controlas cartas, puedes activar esta carta desde tu mano.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/10045474.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10045474.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10045474.jpg",
+    "prices": {
+      "tcgplayer": "0.35",
+      "tcgplayer_base": "0.35",
+      "set_price": "",
+      "cardmarket": "0.38"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Infinite%20Impermanence"
+  },
+  {
+    "sheet_id": "892",
+    "name": "Infinite Impermanence",
+    "name_es": "Infinito Temporal",
+    "original_name": "Infinite Impermanence",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "Target 1 face-up monster your opponent controls; negate its effects (until the end of this turn), then, if this card was Set before activation and is on the field at resolution, for the rest of this turn all other Spell/Trap effects in this column are negated. If you control no cards, you can activate this card from your hand.",
+    "desc_es": "Selecciona 1 monstruo boca arriba que controle tu adversario; niega sus efectos (hasta el final de este turno) y después, si esta carta fue Colocada antes de la activación y está en el Campo cuando se resuelva, por el resto de este turno todos los demás efectos de Mágicas/Trampas en esta columna son negados. Si no controlas cartas, puedes activar esta carta desde tu mano.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/10045474.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10045474.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10045474.jpg",
+    "prices": {
+      "tcgplayer": "0.35",
+      "tcgplayer_base": "0.35",
+      "set_price": "",
+      "cardmarket": "0.38"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Infinite%20Impermanence"
+  },
+  {
+    "sheet_id": "893",
+    "name": "Forbidden Droplet",
+    "name_es": "Gotas Prohibidas",
+    "original_name": "Forbidden Droplet",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Quick-Play Spell",
+    "frameType": "spell",
+    "desc": "Send any number of other cards from your hand and/or field to the GY; choose that many Effect Monsters your opponent controls, and until the end of this turn, their ATK is halved, also their effects are negated. In response to this card's activation, your opponent cannot activate cards, or the effects of cards, with the same original type (Monster/Spell/Trap) as the cards sent to the GY to activate this card. You can only activate 1 \"Forbidden Droplet\" per turn.",
+    "desc_es": "Manda al Cementerio cualquier número de otras cartas en tu mano y/o Campo; elige ese mismo número de Monstruos de Efecto que controle tu adversario y, hasta el final de este turno, su ATK se divide a la mitad, y además sus efectos son negados. En respuesta a la activación de esta carta, tu adversario no puede activar cartas, o efectos de cartas, con el mismo tipo original (Monstruo/Mágica/Trampa) que las cartas mandadas al Cementerio para activar esta carta. Sólo puedes activar 1 \"Gotas Prohibidas\" por turno.",
+    "race": "Quick-Play",
+    "archetype": "Forbidden",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/24299458.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24299458.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24299458.jpg",
+    "prices": {
+      "tcgplayer": "0.92",
+      "tcgplayer_base": "0.92",
+      "set_price": "",
+      "cardmarket": "0.96"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Droplet"
+  },
+  {
+    "sheet_id": "894",
+    "name": "Forbidden Droplet",
+    "name_es": "Gotas Prohibidas",
+    "original_name": "Forbidden Droplet",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Quick-Play Spell",
+    "frameType": "spell",
+    "desc": "Send any number of other cards from your hand and/or field to the GY; choose that many Effect Monsters your opponent controls, and until the end of this turn, their ATK is halved, also their effects are negated. In response to this card's activation, your opponent cannot activate cards, or the effects of cards, with the same original type (Monster/Spell/Trap) as the cards sent to the GY to activate this card. You can only activate 1 \"Forbidden Droplet\" per turn.",
+    "desc_es": "Manda al Cementerio cualquier número de otras cartas en tu mano y/o Campo; elige ese mismo número de Monstruos de Efecto que controle tu adversario y, hasta el final de este turno, su ATK se divide a la mitad, y además sus efectos son negados. En respuesta a la activación de esta carta, tu adversario no puede activar cartas, o efectos de cartas, con el mismo tipo original (Monstruo/Mágica/Trampa) que las cartas mandadas al Cementerio para activar esta carta. Sólo puedes activar 1 \"Gotas Prohibidas\" por turno.",
+    "race": "Quick-Play",
+    "archetype": "Forbidden",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/24299458.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24299458.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24299458.jpg",
+    "prices": {
+      "tcgplayer": "0.92",
+      "tcgplayer_base": "0.92",
+      "set_price": "",
+      "cardmarket": "0.96"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Droplet"
+  },
+  {
+    "sheet_id": "895",
+    "name": "Dust Tornado",
+    "name_es": "Tornado de Polvo",
+    "original_name": "Dust Tornado",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "Target 1 Spell/Trap your opponent controls; destroy that target, then you can Set 1 Spell/Trap from your hand.",
+    "desc_es": "Selecciona 1 Mágica/Trampa que controle tu adversario; destruye ese objetivo, y después puedes Colocar 1 Mágica/Trampa en tu mano.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/60082869.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/60082869.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/60082869.jpg",
+    "prices": {
+      "tcgplayer": "0.38",
+      "tcgplayer_base": "0.38",
+      "set_price": "",
+      "cardmarket": "0.10"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dust%20Tornado"
+  },
+  {
+    "sheet_id": "896",
+    "name": "Dust Tornado",
+    "name_es": "Tornado de Polvo",
+    "original_name": "Dust Tornado",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "Target 1 Spell/Trap your opponent controls; destroy that target, then you can Set 1 Spell/Trap from your hand.",
+    "desc_es": "Selecciona 1 Mágica/Trampa que controle tu adversario; destruye ese objetivo, y después puedes Colocar 1 Mágica/Trampa en tu mano.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/60082869.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/60082869.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/60082869.jpg",
+    "prices": {
+      "tcgplayer": "0.38",
+      "tcgplayer_base": "0.38",
+      "set_price": "",
+      "cardmarket": "0.10"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dust%20Tornado"
+  },
+  {
+    "sheet_id": "897",
+    "name": "Bottomless Trap Hole",
+    "name_es": "Agujero Trampa Sin Fondo",
+    "original_name": "Bottomless Trap Hole",
+    "category": "Adquisición Nueva",
+    "rarity": "Common",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "When your opponent Summons a monster(s) with 1500 or more ATK: Destroy that monster(s) with 1500 or more ATK, and if you do, banish it.",
+    "desc_es": "Cuando tu adversario Invoca uno o más monstruos con 1500 ATK o más: destruye ese o esos monstruos con 1500 ATK o más y, si lo haces, destiérralos.",
+    "race": "Normal",
+    "archetype": "Hole",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/29401950.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29401950.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29401950.jpg",
+    "prices": {
+      "tcgplayer": "0.27",
+      "tcgplayer_base": "0.27",
+      "set_price": "",
+      "cardmarket": "0.13"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Bottomless%20Trap%20Hole"
+  },
+  {
+    "sheet_id": "898",
+    "name": "Accesscode Talker",
+    "name_es": "Accescodificador Hablador",
+    "original_name": "Accesscode Talker",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "2+ Effect Monsters\r\nYour opponent cannot activate cards or effects in response to this card's effect activations. If this card is Link Summoned: You can target 1 Link Monster that was used as material for its Link Summon; this card gains ATK equal to that monster's Link Rating x 1000. You can banish 1 Link Monster from your field or GY; destroy 1 card your opponent controls, also for the rest of this turn, you cannot banish monsters with that same Attribute to activate this effect of \"Accesscode Talker\".",
+    "desc_es": "2+ Monstruos de Efecto\nTu adversario no puede activar cartas o efectos en respuesta a la activación del efecto de esta carta. Si esta carta es Invocada por Enlace: puedes seleccionar 1 Monstruo de Enlace que fue usado como material para su Invocación por Enlace; esta carta gana ATK igual al Rating de Enlace x 1000 de ese monstruo. Puedes desterrar 1 Monstruo de Enlace en tu Campo o Cementerio; destruye 1 carta que controle tu adversario, y además, por el resto de este turno no puedes desterrar monstruos con ese mismo Atributo para activar este efecto de \"Accescodificador Hablador\".",
+    "race": "Cyberse",
+    "archetype": "Code Talker",
+    "atk": 2300,
+    "def": null,
+    "level": null,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": 4,
+    "image_url": "https://images.ygoprodeck.com/images/cards/86066372.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86066372.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86066372.jpg",
+    "prices": {
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Accesscode%20Talker"
+  },
+  {
+    "sheet_id": "899",
+    "name": "Hiita the Fire Charmer, Ablaze",
+    "name_es": "Hiita la Encantadora del Fuego, Encendida",
+    "original_name": "Hiita the Fire Charmer, Ablaze",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "2 monsters, including a FIRE monster\r\n(This card is always treated as a \"Familiar-Possessed\" card.)\r\nYou can target 1 FIRE monster in your opponent's GY; Special Summon it to your zone this card points to. If this Link Summoned card is destroyed by battle, or is destroyed by an opponent's card effect while in its owner's Monster Zone: You can add 1 FIRE monster with 1500 or less DEF from your Deck to your hand. You can only use each effect of \"Hiita the Fire Charmer, Ablaze\" once per turn.",
+    "desc_es": "2 monstruos, incluyendo un monstruo de FUEGO\n(Esta carta se trata siempre como una carta \"Familiar Poseído\").\nPuedes seleccionar 1 monstruo de FUEGO en el Cementerio de tu adversario; Invócalo de Modo Especial a tu zona a la que apunte esta carta. Si esta carta Invocada por Enlace es destruida en batalla, o es destruida por el efecto de una carta del adversario mientras esté en la Zona de Monstruos de su dueño: puedes añadir a tu mano 1 monstruo de FUEGO con 1500 DEF o menos en tu Deck. Sólo puedes usar cada efecto de \"Hiita la Encantadora del Fuego, Encendida\" una vez por turno.",
+    "race": "Spellcaster",
+    "archetype": "Charmer",
+    "atk": 1850,
+    "def": null,
+    "level": null,
+    "attribute": "FIRE",
+    "scale": null,
+    "linkval": 2,
+    "image_url": "https://images.ygoprodeck.com/images/cards/48815792.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/48815792.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/48815792.jpg",
+    "prices": {
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hiita%20the%20Fire%20Charmer%2C%20Ablaze"
+  },
+  {
+    "sheet_id": "900",
+    "name": "Eria the Water Channeler",
+    "name_es": "Eria la Canalizadora del Agua",
+    "original_name": "Eria the Water Channeler",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "(This card is always treated as a \"Charmer\" card.)\r\nYou can discard this card and 1 other WATER monster; add 1 WATER monster from your Deck to your hand with an equal or higher Level than the other discarded monster, also you cannot activate non-WATER monster effects for the rest of this turn. When your WATER monster is destroyed by battle: You can Special Summon this card from your hand. You can only use each effect of \"Eria the Water Channeler\" once per turn.",
+    "desc_es": "(Esta carta se trata siempre como una carta \"el/la Encantador/a\").\nPuedes descartar esta carta y otro monstruo de AGUA; añade a tu mano 1 monstruo de AGUA en tu Deck con un Nivel igual o mayor que el del otro monstruo descartado, y además no puedes activar efectos de monstruos que no sean de AGUA por el resto de este turno. Cuando tu monstruo de AGUA es destruido en batalla: puedes Invocar esta carta de Modo Especial desde tu mano. Sólo puedes usar cada efecto de \"Eria la Canalizadora del Agua\" una vez por turno.",
+    "race": "Spellcaster",
+    "archetype": "Charmer",
+    "atk": 1850,
+    "def": 1500,
+    "level": 5,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/15746348.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15746348.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15746348.jpg",
+    "prices": {
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eria%20the%20Water%20Channeler"
+  },
+  {
+    "sheet_id": "901",
+    "name": "Eria the Water Channeler",
+    "name_es": "Eria la Canalizadora del Agua",
+    "original_name": "Eria the Water Channeler",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "(This card is always treated as a \"Charmer\" card.)\r\nYou can discard this card and 1 other WATER monster; add 1 WATER monster from your Deck to your hand with an equal or higher Level than the other discarded monster, also you cannot activate non-WATER monster effects for the rest of this turn. When your WATER monster is destroyed by battle: You can Special Summon this card from your hand. You can only use each effect of \"Eria the Water Channeler\" once per turn.",
+    "desc_es": "(Esta carta se trata siempre como una carta \"el/la Encantador/a\").\nPuedes descartar esta carta y otro monstruo de AGUA; añade a tu mano 1 monstruo de AGUA en tu Deck con un Nivel igual o mayor que el del otro monstruo descartado, y además no puedes activar efectos de monstruos que no sean de AGUA por el resto de este turno. Cuando tu monstruo de AGUA es destruido en batalla: puedes Invocar esta carta de Modo Especial desde tu mano. Sólo puedes usar cada efecto de \"Eria la Canalizadora del Agua\" una vez por turno.",
+    "race": "Spellcaster",
+    "archetype": "Charmer",
+    "atk": 1850,
+    "def": 1500,
+    "level": 5,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/15746348.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15746348.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15746348.jpg",
+    "prices": {
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eria%20the%20Water%20Channeler"
+  },
+  {
+    "sheet_id": "902",
+    "name": "Eria the Water Charmer, Gentle",
+    "name_es": "Eria la Encantadora del Agua, Amable",
+    "original_name": "Eria the Water Charmer, Gentle",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "2 monsters, including a WATER monster\r\n(This card is always treated as a \"Familiar-Possessed\" card.)\r\nYou can target 1 WATER monster in your opponent's GY; Special Summon it to your zone this card points to. If this Link Summoned card is destroyed by battle, or is destroyed by an opponent's card effect while in its owner's Monster Zone: You can add 1 WATER monster with 1500 or less DEF from your Deck to your hand. You can only use each effect of \"Eria the Water Charmer, Gentle\" once per turn.",
+    "desc_es": "2 monstruos, incluyendo un monstruo de AGUA\n(Esta carta se trata siempre como una carta \"Familiar Poseído\").\nPuedes seleccionar 1 monstruo de AGUA en el Cementerio de tu adversario; Invócalo de Modo Especial a tu zona a la que apunte esta carta. Si esta carta Invocada por Enlace es destruida en batalla, o es destruida por el efecto de una carta del adversario mientras está en la Zona de Monstruos de su dueño: puedes añadir a tu mano 1 monstruo de AGUA con 1500 DEF o menos en tu Deck. Sólo puedes usar cada efecto de \"Eria la Encantadora del Agua, Amable\" una vez por turno.",
+    "race": "Spellcaster",
+    "archetype": "Charmer",
+    "atk": 1850,
+    "def": null,
+    "level": null,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": 2,
+    "image_url": "https://images.ygoprodeck.com/images/cards/73309655.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/73309655.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/73309655.jpg",
+    "prices": {
+      "tcgplayer": "0.13",
+      "tcgplayer_base": "0.13",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Eria%20the%20Water%20Charmer%2C%20Gentle"
+  },
+  {
+    "sheet_id": "903",
+    "name": "Foolish Burial",
+    "name_es": "Entierro Insensato",
+    "original_name": "Foolish Burial",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "Send 1 monster from your Deck to the GY.",
+    "desc_es": "Manda al Cementerio 1 monstruo en tu Deck.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/81439173.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81439173.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81439173.jpg",
+    "prices": {
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
+      "set_price": "",
+      "cardmarket": "0.09"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Foolish%20Burial"
+  },
+  {
+    "sheet_id": "904",
+    "name": "Foolish Burial",
+    "name_es": "Entierro Insensato",
+    "original_name": "Foolish Burial",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "Send 1 monster from your Deck to the GY.",
+    "desc_es": "Manda al Cementerio 1 monstruo en tu Deck.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/81439173.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81439173.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81439173.jpg",
+    "prices": {
+      "tcgplayer": "0.10",
+      "tcgplayer_base": "0.10",
+      "set_price": "",
+      "cardmarket": "0.09"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Foolish%20Burial"
+  },
+  {
+    "sheet_id": "905",
+    "name": "Revealer of the Ice Barrier",
+    "name_es": "Develador de la Barrera de Hielo",
+    "original_name": "Revealer of the Ice Barrier",
+    "category": "Adquisición Nueva",
+    "rarity": "Super Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "While you control another \"Ice Barrier\" monster, your opponent cannot Tribute Summon. You can only use each of the following effects of \"Revealer of the Ice Barrier\" once per turn. You can discard 1 card; Special Summon 1 \"Ice Barrier\" Tuner from your Deck, also you cannot Special Summon monsters for the rest of this turn, except WATER monsters. If you would discard, or send a card(s) from your hand to the GY, to activate an \"Ice Barrier\" monster's effect, you can banish this card from your GY instead of 1 of those cards.",
+    "desc_es": "Mientras controles otro monstruo \"Barrera de Hielo\", tu adversario no puede Invocar por Sacrificio. Sólo puedes usar cada uno de los siguientes efectos de \"Develador de la Barrera de Hielo\" una vez por turno. Puedes descartar 1 carta; Invoca de Modo Especial, desde tu Deck, 1 Cantante \"Barrera de Hielo\" y además, por el resto de este turno, no puedes Invocar monstruos de Modo Especial, excepto monstruos de AGUA. Si para activar el efecto de un monstruo \"Barrera de Hielo\" fueras a descartar, o mandar al Cementerio una o más cartas en tu mano, puedes desterrar esta carta en tu Cementerio en lugar de 1 de esas cartas.",
+    "race": "Spellcaster",
+    "archetype": "Ice Barrier",
+    "atk": 1700,
+    "def": 1000,
+    "level": 4,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/18319762.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/18319762.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/18319762.jpg",
+    "prices": {
+      "tcgplayer": "0.12",
+      "tcgplayer_base": "0.12",
+      "set_price": "",
+      "cardmarket": "0.11"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Revealer%20of%20the%20Ice%20Barrier"
+  },
+  {
+    "sheet_id": "906",
+    "name": "Lancea, Ancestral Dragon of the Ice Mountain",
+    "name_es": "Lancea, Dragón Ancestral de la Montaña de Hielo",
+    "original_name": "Lancea, Ancestral Dragon of the Ice Mountain",
+    "category": "Adquisición Nueva",
+    "rarity": "Super Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Synchro Monster",
+    "humanReadableCardType": "Synchro Effect Monster",
+    "frameType": "synchro",
+    "desc": "1 WATER Tuner + 1+ non-Tuner monsters\r\nOnce per Chain, if your opponent Special Summons a monster(s) (except during the Damage Step): You can Special Summon 1 \"Ice Barrier\" monster from your hand, Deck, Extra Deck, or GY, then you can change 1 Attack Position monster your opponent controls to Defense Position. You can only use this effect of \"Lancea, Ancestral Dragon of the Ice Mountain\" twice per turn. If this face-up Synchro Summoned card in its owner's control leaves the field because of an opponent's card: You can Special Summon 1 \"Ice Barrier\" Synchro Monster from your Extra Deck. (This is treated as a Synchro Summon.)",
+    "desc_es": "1 Cantante de AGUA + 1+ monstruos que no sean Cantantes\nUna vez por Cadena, si tu adversario Invoca uno o más monstruos de Modo Especial (excepto durante el Damage Step): puedes Invocar de Modo Especial, desde tu mano, Deck, Deck Extra o Cementerio, 1 monstruo \"Barrera de Hielo\", y después puedes cambiar a Posición de Defensa 1 monstruo en Posición de Ataque que controle tu adversario. Sólo puedes usar este efecto de \"Lancea, Dragón Ancestral de la Montaña de Hielo\" dos veces por turno. Si esta carta boca arriba Invocada por Sincronía controlada por su dueño deja el Campo por una carta del adversario: puedes Invocar de Modo Especial, desde tu Deck Extra, 1 Monstruo de Sincronía \"Barrera de Hielo\". (Esto se trata como una Invocación por Sincronía).",
+    "race": "Dragon",
+    "archetype": "",
+    "atk": 3300,
+    "def": 2700,
+    "level": 10,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/96402918.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/96402918.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96402918.jpg",
+    "prices": {
+      "tcgplayer": "0.13",
+      "tcgplayer_base": "0.13",
+      "set_price": "",
+      "cardmarket": "0.21"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lancea%2C%20Ancestral%20Dragon%20of%20the%20Ice%20Mountain"
+  },
+  {
+    "sheet_id": "907",
+    "name": "Destructive Daruma Karma Cannon",
+    "name_es": "Cañón Daruma Karma Destructivo",
+    "original_name": "Destructive Daruma Karma Cannon",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "Change as many monsters on the field as possible to face-down Defense Position, then, if either player controls a face-up monster(s), they must send all face-up monsters they control to the GY.",
+    "desc_es": "Cambia tantos monstruos en el Campo como sea posible a Posición de Defensa boca abajo y después, si algún jugador controla uno o más monstruos boca arriba, debe mandar al Cementerio todos los monstruos boca arriba que controle.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/30748475.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/30748475.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30748475.jpg",
+    "prices": {
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
+      "set_price": "",
+      "cardmarket": "0.10"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Destructive%20Daruma%20Karma%20Cannon"
+  },
+  {
+    "sheet_id": "908",
+    "name": "Destructive Daruma Karma Cannon",
+    "name_es": "Cañón Daruma Karma Destructivo",
+    "original_name": "Destructive Daruma Karma Cannon",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "Change as many monsters on the field as possible to face-down Defense Position, then, if either player controls a face-up monster(s), they must send all face-up monsters they control to the GY.",
+    "desc_es": "Cambia tantos monstruos en el Campo como sea posible a Posición de Defensa boca abajo y después, si algún jugador controla uno o más monstruos boca arriba, debe mandar al Cementerio todos los monstruos boca arriba que controle.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/30748475.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/30748475.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30748475.jpg",
+    "prices": {
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
+      "set_price": "",
+      "cardmarket": "0.10"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Destructive%20Daruma%20Karma%20Cannon"
+  },
+  {
+    "sheet_id": "909",
+    "name": "Knightmare Unicorn",
+    "name_es": "Caballero de Pesadilla Unicornio",
+    "original_name": "Knightmare Unicorn",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "2+ monsters with different names\r\nIf this card is Link Summoned: You can discard 1 card, then target 1 card on the field; shuffle it into the Deck, then, if this card was co-linked when this effect was activated, you can draw 1 card. You can only use this effect of \"Knightmare Unicorn\" once per turn. While any co-linked \"Knightmare\" monsters are on the field, for your normal draw in your Draw Phase, draw 1 card for each different card name among those co-linked \"Knightmare\" monsters, instead of drawing just 1 card.",
+    "desc_es": "2+ monstruos con nombres diferentes\nSi esta carta es Invocada por Enlace: puedes descartar 1 carta, y después seleccionar 1 carta en el Campo; barájala al Deck y después, si esta carta estaba co-enlazada cuando este efecto fue activado, puedes robar 1 carta. Sólo puedes usar este efecto de \"Caballero de Pesadilla Unicornio\" una vez por turno. Mientras haya monstruos \"Caballero de Pesadilla\" co-enlazados en el Campo, en tu robo normal de tu Draw Phase roba 1 carta por cada nombre de carta diferente entre esos monstruos \"Caballero de Pesadilla\" co-enlazados, en lugar de robar sólo 1 carta.",
+    "race": "Fiend",
+    "archetype": "Knightmare",
+    "atk": 2200,
+    "def": null,
+    "level": 0,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": 3,
+    "image_url": "https://images.ygoprodeck.com/images/cards/38342335.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/38342335.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/38342335.jpg",
+    "prices": {
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
+      "set_price": "",
+      "cardmarket": "0.15"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Knightmare%20Unicorn"
+  },
+  {
+    "sheet_id": "910",
+    "name": "Underworld Goddess of the Closed World",
+    "name_es": "Diosa del Inframundo del Mundo Cerrado",
+    "original_name": "Underworld Goddess of the Closed World",
+    "category": "Adquisición Nueva",
+    "rarity": "Super Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "4+ Effect Monsters\r\nYou can also use 1 monster your opponent controls as material to Link Summon this card. If this card is Link Summoned: You can negate the effects of all face-up monsters your opponent currently controls. This Link Summoned card is unaffected by your opponent's activated effects, unless they target this card. Once per turn, when your opponent activates a card or effect that Special Summons a monster(s) from the GY (Quick Effect): You can negate the activation.",
+    "desc_es": "4+ Monstruos de Efecto\nTambién puedes usar 1 monstruo que controle tu adversario como material para Invocar esta carta por Enlace. Si esta carta es Invocada por Enlace: puedes negar los efectos de todos los monstruos boca arriba que tu adversario controle en este momento. Esta carta Invocada por Enlace no es afectada por los efectos activados de tu adversario, a menos que seleccionen esta carta. Una vez por turno, cuando tu adversario active una carta o efecto que incluya un efecto que Invoque de Modo Especial uno o más monstruos desde el Cementerio (Efecto Rápido): puedes negar la activación.\n\n* El texto anterior no es oficial y describe la funcionalidad de la carta en el OCG.",
+    "race": "Fiend",
+    "archetype": "",
+    "atk": 3000,
+    "def": null,
+    "level": null,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": 5,
+    "image_url": "https://images.ygoprodeck.com/images/cards/98127546.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98127546.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98127546.jpg",
+    "prices": {
+      "tcgplayer": "0.38",
+      "tcgplayer_base": "0.38",
+      "set_price": "",
+      "cardmarket": "0.74"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Underworld%20Goddess%20of%20the%20Closed%20World"
+  },
+  {
+    "sheet_id": "911",
+    "name": "A Hero Lives",
+    "name_es": "Un Héroe Vive",
+    "original_name": "A Hero Lives",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "If you control no face-up monsters: Pay half your LP; Special Summon 1 Level 4 or lower \"Elemental HERO\" monster from your Deck.",
+    "desc_es": "Si no controlas monstruos boca arriba: paga la mitad de tus LP; Invoca de Modo Especial, desde tu Deck, 1 monstruo \"HÉROE Elemental\" de Nivel 4 o menor.",
+    "race": "Normal",
+    "archetype": "Elemental HERO",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/8949584.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/8949584.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/8949584.jpg",
+    "prices": {
+      "tcgplayer": "0.11",
+      "tcgplayer_base": "0.11",
+      "set_price": "",
+      "cardmarket": "0.09"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=A%20Hero%20Lives"
+  },
+  {
+    "sheet_id": "912",
+    "name": "Reinforcement of the Army",
+    "name_es": "Refuerzo del Ejército",
+    "original_name": "Reinforcement of the Army",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "Add 1 Level 4 or lower Warrior monster from your Deck to your hand.",
+    "desc_es": "Añade a tu mano 1 monstruo Guerrero de Nivel 4 o menor en tu Deck.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/32807846.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/32807846.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/32807846.jpg",
+    "prices": {
+      "tcgplayer": "0.16",
+      "tcgplayer_base": "0.16",
+      "set_price": "",
+      "cardmarket": "0.05"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Reinforcement%20of%20the%20Army"
+  },
+  {
+    "sheet_id": "913",
+    "name": "Elemental HERO Liquid Soldier",
+    "name_es": "HÉROE Elemental Soldado Líquido",
+    "original_name": "Elemental HERO Liquid Soldier",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "When this card is Normal Summoned: You can target 1 Level 4 or lower \"HERO\" monster in your GY, except \"Elemental HERO Liquid Soldier\"; Special Summon it. If this card is used as Fusion Material for a \"HERO\" monster, and sent to the GY or banished: You can draw 2 cards, then discard 1 card. You can only use 1 \"Elemental HERO Liquid Soldier\" effect per turn, and only once that turn.",
+    "desc_es": "Cuando esta carta es Invocada de Modo Normal: puedes seleccionar 1 monstruo \"HÉROE\" de Nivel 4 o menor en tu Cementerio, excepto \"HÉROE Elemental Soldado Líquido\"; Invócalo de Modo Especial. Si esta carta es mandada al Cementerio, o desterrada, como material para la Invocación por Fusión de un monstruo \"HÉROE\": puedes robar 2 cartas, y después descartar 1 carta. Sólo puedes usar 1 efecto de \"HÉROE Elemental Soldado Líquido\" por turno, y sólo una vez ese turno.\n\n* El texto anterior no es oficial y describe la funcionalidad de la carta en el OCG.",
+    "race": "Warrior",
+    "archetype": "Elemental HERO",
+    "atk": 1400,
+    "def": 1300,
+    "level": 4,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/59392529.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/59392529.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/59392529.jpg",
+    "prices": {
+      "tcgplayer": "0.31",
+      "tcgplayer_base": "0.31",
+      "set_price": "",
+      "cardmarket": "0.34"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Liquid%20Soldier"
+  },
+  {
+    "sheet_id": "914",
+    "name": "Elemental HERO Spirit of Neos",
+    "name_es": "HÉROE Elemental Espíritu de Neos",
+    "original_name": "Elemental HERO Spirit of Neos",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "When an opponent's monster declares an attack: You can Special Summon this card from your hand in Defense Position, and if you do, it cannot be destroyed by battle. If this card is Special Summoned: You can add from your Deck to your hand 1 \"Polymerization\" or 1 Spell/Trap that mentions an \"Elemental HERO\" monster's card name. During your Main Phase: You can shuffle this card into the Deck, and if you do, Special Summon 1 \"Elemental HERO\" Normal Monster from your Deck. You can only use each effect of \"Elemental HERO Spirit of Neos\" once per turn.",
+    "desc_es": "Cuando un monstruo del adversario declara un ataque: puedes Invocar esta carta de Modo Especial, desde tu mano, en Posición de Defensa y, si lo haces, ésta no puede ser destruida en batalla. Si esta carta es Invocada de Modo Especial: puedes añadir a tu mano, desde tu Deck, 1 \"Polimerización\" o 1 Mágica/Trampa que mencione un nombre de carta de monstruo \"HÉROE Elemental\". Durante tu Main Phase: puedes barajar esta carta al Deck y, si lo haces, Invoca de Modo Especial 1 Monstruo Normal \"HÉROE Elemental\" desde tu Deck. Sólo puedes usar cada efecto de \"HÉROE Elemental Espíritu de Neos\" una vez por turno.",
+    "race": "Warrior",
+    "archetype": "Elemental HERO",
+    "atk": 2500,
+    "def": 2000,
+    "level": 7,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/13256226.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13256226.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13256226.jpg",
+    "prices": {
+      "tcgplayer": "0.20",
+      "tcgplayer_base": "0.20",
+      "set_price": "",
+      "cardmarket": "0.21"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Spirit%20of%20Neos"
+  },
+  {
+    "sheet_id": "915",
+    "name": "Evil HERO Adusted Gold",
+    "name_es": "HÉROE Malvado Colérico Gold",
+    "original_name": "Evil HERO Adusted Gold",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "You can discard this card; add 1 \"Dark Fusion\", or 1 card that specifically lists \"Dark Fusion\" in its text, from your Deck to your hand, except \"Evil HERO Adusted Gold\". You can only use this effect of \"Evil HERO Adusted Gold\" once per turn. Cannot attack unless you control a Fusion Monster.",
+    "desc_es": "Puedes descartar esta carta; añade a tu mano 1 \"Fusión Oscura\" en tu Deck, o 1 carta en tu Deck que la mencione, excepto \"HÉROE Malvado Colérico Gold\". Sólo puedes usar este efecto de \"HÉROE Malvado Colérico Gold\" una vez por turno. No puede atacar a menos que controles un Monstruo de Fusión.",
+    "race": "Fiend",
+    "archetype": "Evil HERO",
+    "atk": 2100,
+    "def": 800,
+    "level": 4,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/13650422.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13650422.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13650422.jpg",
+    "prices": {
+      "tcgplayer": "0.25",
+      "tcgplayer_base": "0.25",
+      "set_price": "",
+      "cardmarket": "0.20"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Adusted%20Gold"
+  },
+  {
+    "sheet_id": "916",
+    "name": "Evil HERO Neos Lord",
+    "name_es": "HÉROE Malvado Señor Neos",
+    "original_name": "Evil HERO Neos Lord",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Fusion Monster",
+    "humanReadableCardType": "Fusion Effect Monster",
+    "frameType": "fusion",
+    "desc": "\"Elemental HERO Neos\" (or 1 Fusion Monster that mentions it) + 1 Effect Monster on the field\r\nMust be Special Summoned with \"Dark Fusion\". Cannot be destroyed by battle or card effects. If this card is Special Summoned, or a monster(s) is sent to your opponent's GY while this card is on the field: You can target 1 face-up monster your opponent controls; take control of it. You can only use this effect of \"Evil HERO Neos Lord\" once per turn.",
+    "desc_es": "\"HÉROE Elemental Neos\" (o 1 Monstruo de Fusión que lo mencione) + 1 Monstruo de Efecto en el Campo\nDebe ser Invocado de Modo Especial con \"Fusión Oscura\". No puede ser destruido en batalla o por efectos de cartas. Si esta carta es Invocada de Modo Especial, o uno o más monstruos son mandados al Cementerio de tu adversario mientras esta carta está en el Campo: puedes seleccionar 1 monstruo boca arriba que controle tu adversario; toma su control. Sólo puedes usar este efecto de \"HÉROE Malvado Señor Neos\" una vez por turno.",
+    "race": "Fiend",
+    "archetype": "Evil HERO",
+    "atk": 2500,
+    "def": 2000,
+    "level": 10,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/13708888.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13708888.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13708888.jpg",
+    "prices": {
+      "tcgplayer": "0.24",
+      "tcgplayer_base": "0.24",
+      "set_price": "",
+      "cardmarket": "0.17"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Neos%20Lord"
+  },
+  {
+    "sheet_id": "917",
+    "name": "Evil HERO Dead-End Prison",
+    "name_es": "HÉROE Malvado Prisión Sin Salida",
+    "original_name": "Evil HERO Dead-End Prison",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "If you control a Fusion Monster that must be Special Summoned with \"Dark Fusion\", you can Special Summon this card (from your hand). You can only Special Summon \"Evil HERO Dead-End Prison\" once per turn this way. You can send 1 \"HERO\" monster from your Deck to the GY; if you Fusion Summon a \"HERO\" monster this turn, this face-up card can be used as a substitute for 1 material mentioned by name, but all other Fusion Materials must be correct. You can only use this effect of \"Evil HERO Dead-End Prison\" once per turn.",
+    "desc_es": "Si controlas un Monstruo de Fusión que debe ser Invocado de Modo Especial con \"Fusión Oscura\", puedes Invocar esta carta de Modo Especial (desde tu mano). Sólo puedes Invocar de Modo Especial \"HÉROE Malvado Prisión Sin Salida\" una vez por turno de esta forma. Puedes mandar al Cementerio 1 monstruo \"HÉROE\" en tu Deck; si Invocas por Fusión un monstruo \"HÉROE\" este turno, esta carta boca arriba puede ser usada como sustituto de 1 material mencionado por nombre, pero todos los demás Materiales de Fusión deben ser correctos. Sólo puedes usar este efecto de \"HÉROE Malvado Prisión Sin Salida\" una vez por turno.",
+    "race": "Rock",
+    "archetype": "Evil HERO",
+    "atk": 1700,
+    "def": 1100,
+    "level": 4,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/30583090.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/30583090.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30583090.jpg",
+    "prices": {
+      "tcgplayer": "0.28",
+      "tcgplayer_base": "0.28",
+      "set_price": "",
+      "cardmarket": "0.15"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Dead-End%20Prison"
+  },
+  {
+    "sheet_id": "918",
+    "name": "Guardian Chimera",
+    "name_es": "Quimera Guardián",
+    "original_name": "Guardian Chimera",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Fusion Monster",
+    "humanReadableCardType": "Fusion Effect Monster",
+    "frameType": "fusion",
+    "desc": "3 monsters with different names\r\nMust first be Fusion Summoned using only Fusion Materials from your hand and field, with at least 1 monster from each. If this card is Fusion Summoned by a Spell Card or effect: You can draw cards equal to the number of cards used as material from the hand, and if you do, destroy cards your opponent controls equal to the number of cards used as material from the field. You can only use this effect of \"Guardian Chimera\" once per turn. While \"Polymerization\" is in your GY, your opponent cannot target this card with card effects.",
+    "desc_es": "3 monstruos con nombres diferentes\nDebe ser primero Invocado por Fusión usando sólo Materiales de Fusión de tu mano y Campo con al menos 1 monstruo de cada lugar. Si esta carta es Invocada por Fusión por una Carta Mágica o su efecto: puedes robar cartas igual al número de cartas usadas como material de la mano y, si lo haces, destruye cartas que controle tu adversario igual al número de cartas usadas como material del Campo. Sólo puedes usar este efecto de \"Quimera Guardián\" una vez por turno. Mientras \"Polimerización\" está en tu Cementerio, tu adversario no puede seleccionar esta carta con efectos de cartas.",
+    "race": "Beast",
+    "archetype": "Guardian",
+    "atk": 3300,
+    "def": 3300,
+    "level": 9,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/11321089.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/11321089.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/11321089.jpg",
+    "prices": {
+      "tcgplayer": "0.31",
+      "tcgplayer_base": "0.31",
+      "set_price": "",
+      "cardmarket": "0.45"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Guardian%20Chimera"
+  },
+  {
+    "sheet_id": "919",
+    "name": "Icejade Gymir Aegirine",
+    "name_es": "Hielojade Gymir Aegirine",
+    "original_name": "Icejade Gymir Aegirine",
+    "category": "Adquisición Nueva",
+    "rarity": "Prismatic Secret Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Synchro Monster",
+    "humanReadableCardType": "Synchro Effect Monster",
+    "frameType": "synchro",
+    "desc": "1 WATER Tuner + 1+ non-Tuner monsters\r\n(Quick Effect): You can activate this effect; face-up monsters you control cannot be destroyed, or banished, by your opponent's card effects this turn. Then, if you activated this effect in response to your opponent's card or effect activation, and your opponent has a card(s) with that name on their field and/or GY, you can banish those cards. If a card(s) is banished by your opponent's card effect, while this card is in your GY (except during the Damage Step): You can Special Summon this card. You can only use each effect of \"Icejade Gymir Aegirine\" once per turn.",
+    "desc_es": "1 Cantante de AGUA + 1+ monstruos que no sean Cantantes\n(Efecto Rápido): puedes activar este efecto; los monstruos boca arriba que controles no pueden ser destruidos, o desterrados, por efectos de cartas de tu adversario este turno. Después, si activaste este efecto en respuesta a la activación de una carta o efecto de tu adversario, y tu adversario tiene una o más cartas con ese nombre en su Campo y/o Cementerio, puedes desterrar esas cartas. Si una o más cartas son desterradas por efecto de una carta de tu adversario, mientras esta carta esté en tu Cementerio (excepto durante el Damage Step): puedes Invocar esta carta de Modo Especial. Sólo puedes usar cada efecto de \"Hielojade Gymir Aegirine\" una vez por turno.",
+    "race": "Aqua",
+    "archetype": "Icejade",
+    "atk": 3000,
+    "def": 1500,
+    "level": 10,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/86682165.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86682165.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86682165.jpg",
+    "prices": {
+      "tcgplayer": "0.72",
+      "tcgplayer_base": "0.72",
+      "set_price": "",
+      "cardmarket": "0.48"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Icejade%20Gymir%20Aegirine"
+  },
+  {
+    "sheet_id": "920",
+    "name": "Worldsea Dragon Zealantis",
+    "name_es": "Dragón Zealantis Mar Mundial",
+    "original_name": "Worldsea Dragon Zealantis",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "1+ Effect Monsters\r\nYou can only control 1 \"Worldsea Dragon Zealantis\". You can only use each of the following effects of \"Worldsea Dragon Zealantis\" once per turn. During your Main Phase: You can banish all monsters on the field, then Special Summon as many monsters as possible that were banished by this effect, to their owners' fields, face-up, or in face-down Defense Position. During the Battle Phase (Quick Effect): You can destroy cards on the field up to the number of co-linked monsters on the field.",
+    "desc_es": "1+ Monstruos de Efecto\nSólo puedes controlar 1 \"Dragón Zealantis Mar Mundial\". Sólo puedes usar cada uno de los siguientes efectos de \"Dragón Zealantis Mar Mundial\" una vez por turno. Durante tu Main Phase: puedes desterrar todos los monstruos en el Campo, y después Invoca de Modo Especial tantos monstruos como sea posible que fueran desterrados por este efecto, a los Campos de sus propietarios, boca arriba o en Posición de Defensa boca abajo. Durante la Battle Phase (Efecto Rápido): puedes destruir cartas en el Campo hasta el número de monstruos co-enlazados en el Campo.",
+    "race": "Sea Serpent",
+    "archetype": "",
+    "atk": 2500,
+    "def": null,
+    "level": null,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": 4,
+    "image_url": "https://images.ygoprodeck.com/images/cards/45112597.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45112597.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45112597.jpg",
+    "prices": {
+      "tcgplayer": "0.14",
+      "tcgplayer_base": "0.14",
+      "set_price": "",
+      "cardmarket": "0.21"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Worldsea%20Dragon%20Zealantis"
+  },
+  {
+    "sheet_id": "921",
+    "name": "Deep Sea Diva",
+    "name_es": "Diva del Océano Profundo",
+    "original_name": "Deep Sea Diva",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "When this card is Normal Summoned: You can Special Summon 1 Level 3 or lower Sea Serpent monster from your Deck.",
+    "desc_es": "Cuando esta carta es Invocada de Modo Normal: puedes Invocar de Modo Especial, desde tu Deck, 1 monstruo Serpiente Marina de Nivel 3 o menor.",
+    "race": "Sea Serpent",
+    "archetype": "Deep Sea",
+    "atk": 200,
+    "def": 400,
+    "level": 2,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/78868119.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78868119.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78868119.jpg",
+    "prices": {
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Deep%20Sea%20Diva"
+  },
+  {
+    "sheet_id": "922",
+    "name": "Deep Sea Diva",
+    "name_es": "Diva del Océano Profundo",
+    "original_name": "Deep Sea Diva",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "When this card is Normal Summoned: You can Special Summon 1 Level 3 or lower Sea Serpent monster from your Deck.",
+    "desc_es": "Cuando esta carta es Invocada de Modo Normal: puedes Invocar de Modo Especial, desde tu Deck, 1 monstruo Serpiente Marina de Nivel 3 o menor.",
+    "race": "Sea Serpent",
+    "archetype": "Deep Sea",
+    "atk": 200,
+    "def": 400,
+    "level": 2,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/78868119.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78868119.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78868119.jpg",
+    "prices": {
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
+      "set_price": "",
+      "cardmarket": "0.02"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Deep%20Sea%20Diva"
+  },
+  {
+    "sheet_id": "923",
+    "name": "Swap Frog",
+    "name_es": "RANA de Intercambio",
+    "original_name": "Swap Frog",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "You can Special Summon this card (from your hand) by discarding 1 other WATER monster. When this card is Summoned: You can send 1 Level 2 or lower WATER Aqua monster from your Deck or face-up field to the GY. Once per turn: You can return 1 monster you control to the hand; you can Normal Summon 1 \"Frog\" monster during your Main Phase this turn, except \"Swap Frog\", in addition to your Normal Summon/Set. (You can only gain this effect once per turn.)",
+    "desc_es": "Puedes Invocar esta carta de Modo Especial (desde tu mano) descartando otro monstruo de AGUA. Cuando esta carta es Invocada: puedes mandar al Cementerio, desde tu Deck o Campo boca arriba, 1 monstruo Aqua de AGUA de Nivel 2 o menor. Una vez por turno: puedes devolver a la mano 1 monstruo que controles; puedes Invocar de Modo Normal 1 monstruo \"RANA\" durante tu Main Phase este turno, excepto \"RANA de Intercambio\", además de tu Invocación Normal/Colocación. (Sólo puedes ganar este efecto una vez por turno).",
+    "race": "Aqua",
+    "archetype": "Frog",
+    "atk": 1000,
+    "def": 500,
+    "level": 2,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/9126351.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/9126351.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/9126351.jpg",
+    "prices": {
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
+      "set_price": "",
+      "cardmarket": "0.35"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Swap%20Frog"
+  },
+  {
+    "sheet_id": "924",
+    "name": "Toadally Awesome",
+    "name_es": "Sapiamente Genial",
+    "original_name": "Toadally Awesome",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "XYZ Monster",
+    "humanReadableCardType": "Xyz Effect Monster",
+    "frameType": "xyz",
+    "desc": "2 Level 2 Aqua-Type monsters\nOnce per turn, during the Standby Phase: You can detach 1 Xyz Material from this card; Special Summon 1 \"Frog\" monster from your Deck. Once per turn, during either player's turn, when your opponent activates a Spell/Trap Card, or monster effect: You can send 1 Aqua-Type monster from your hand or face-up from your field to the Graveyard; negate the activation, and if you do, destroy that card, then you can Set it to your field. If this card is sent to the Graveyard: You can target 1 WATER monster in your Graveyard; add it to your hand.",
+    "desc_es": "2 monstruos Aqua de Nivel 2\nUna vez por turno, durante la Standby Phase: puedes desacoplar 1 material de esta carta; Invoca de Modo Especial, desde tu Deck, 1 monstruo \"RANA\". Una vez por turno, cuando tu adversario activa una Carta Mágica/de Trampa, o el efecto de un monstruo (Efecto Rápido): puedes mandar al Cementerio 1 monstruo Aqua en tu mano o Campo boca arriba; niega la activación y, si lo haces, destruye esa carta, y después puedes Colocarla en tu Campo. Si esta carta es mandada al Cementerio: puedes seleccionar 1 monstruo de AGUA en tu Cementerio; añádelo a tu mano.",
+    "race": "Aqua",
+    "archetype": "Frog",
+    "atk": 2200,
+    "def": 0,
+    "level": 2,
+    "attribute": "WATER",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/90809975.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90809975.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90809975.jpg",
+    "prices": {
+      "tcgplayer": "0.28",
+      "tcgplayer_base": "0.28",
+      "set_price": "",
+      "cardmarket": "0.32"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Toadally%20Awesome"
+  },
+  {
+    "sheet_id": "925",
+    "name": "Solemn Judgment",
+    "name_es": "Juicio Solemne",
+    "original_name": "Solemn Judgment",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Counter Trap",
+    "frameType": "trap",
+    "desc": "When a monster(s) would be Summoned, OR a Spell/Trap Card is activated: Pay half your LP; negate the Summon or activation, and if you do, destroy that card.",
+    "desc_es": "Cuando uno o más monstruos fueran a ser Invocados O una Carta Mágica/de Trampa es activada: paga la mitad de tus LP; niega la Invocación o activación y, si lo haces, destruye esa carta.",
+    "race": "Counter",
+    "archetype": "Solemn",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/41420027.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/41420027.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/41420027.jpg",
+    "prices": {
+      "tcgplayer": "1.11",
+      "tcgplayer_base": "1.11",
+      "set_price": "",
+      "cardmarket": "0.70"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solemn%20Judgment"
+  },
+  {
+    "sheet_id": "926",
+    "name": "Book of Moon",
+    "name_es": "Libro de la Luna",
+    "original_name": "Book of Moon",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Quick-Play Spell",
+    "frameType": "spell",
+    "desc": "Target 1 face-up monster on the field; change that target to face-down Defense Position.",
+    "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; cambia ese objetivo a Posición de Defensa boca abajo.",
+    "race": "Quick-Play",
+    "archetype": "Book of",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/14087893.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14087893.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14087893.jpg",
+    "prices": {
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
+      "set_price": "",
+      "cardmarket": "0.08"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Book%20of%20Moon"
+  },
+  {
+    "sheet_id": "927",
+    "name": "Book of Moon",
+    "name_es": "Libro de la Luna",
+    "original_name": "Book of Moon",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Quick-Play Spell",
+    "frameType": "spell",
+    "desc": "Target 1 face-up monster on the field; change that target to face-down Defense Position.",
+    "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; cambia ese objetivo a Posición de Defensa boca abajo.",
+    "race": "Quick-Play",
+    "archetype": "Book of",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/14087893.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14087893.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14087893.jpg",
+    "prices": {
+      "tcgplayer": "0.19",
+      "tcgplayer_base": "0.19",
+      "set_price": "",
+      "cardmarket": "0.08"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Book%20of%20Moon"
+  },
+  {
+    "sheet_id": "928",
+    "name": "Mind Control",
+    "name_es": "Control de la Mente",
+    "original_name": "Mind Control",
+    "category": "Adquisición Nueva",
+    "rarity": "Super Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Spell Card",
+    "humanReadableCardType": "Normal Spell",
+    "frameType": "spell",
+    "desc": "Target 1 monster your opponent controls; until the End Phase, take control of that target, but it cannot declare an attack or be Tributed.",
+    "desc_es": "Selecciona 1 monstruo que controle tu adversario; hasta la End Phase, toma el control de ese objetivo, pero éste no puede declarar un ataque o ser Sacrificado.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/37520316.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/37520316.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/37520316.jpg",
+    "prices": {
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
+      "set_price": "",
+      "cardmarket": "0.10"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mind%20Control"
+  },
+  {
+    "sheet_id": "929",
+    "name": "Trap Dustshoot",
+    "name_es": "Trampa de Tobogán",
+    "original_name": "Trap Dustshoot",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Trap Card",
+    "humanReadableCardType": "Normal Trap",
+    "frameType": "trap",
+    "desc": "Activate only if your opponent has 4 or more cards in their hand. Look at your opponent's hand, select 1 Monster Card in it, and return that card to its owner's Deck.",
+    "desc_es": "Sólo puedes activar esta carta cuando tu adversario tiene 4 o más cartas en su mano. Mira la mano de tu adversario, selecciona 1 Carta de Monstruo y devuélvela al Deck de su propietario. Luego baraja el Deck.",
+    "race": "Normal",
+    "archetype": "",
+    "atk": null,
+    "def": null,
+    "level": null,
+    "attribute": null,
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/64697231.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/64697231.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/64697231.jpg",
+    "prices": {
+      "tcgplayer": "1.10",
+      "tcgplayer_base": "1.10",
+      "set_price": "",
+      "cardmarket": "2.93"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trap%20Dustshoot"
+  },
+  {
+    "sheet_id": "930",
+    "name": "Ancient Fairy Dragon",
+    "name_es": "Dragón Hada Antiguo",
+    "original_name": "Ancient Fairy Dragon",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Synchro Monster",
+    "humanReadableCardType": "Synchro Effect Monster",
+    "frameType": "synchro",
+    "desc": "1 Tuner + 1+ non-Tuner monsters\r\nDuring your Main Phase: You can Special Summon 1 Level 4 or lower monster from your hand. You cannot conduct your Battle Phase the turn you activate this effect. During your Main Phase: You can destroy as many cards in the Field Zones as possible (min. 1), and if you do, gain 1000 LP, then you can add 1 Field Spell with a different name than the destroyed card(s), from your Deck to your hand. You can only use each effect of \"Ancient Fairy Dragon\" once per turn.",
+    "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nDurante tu Main Phase: puedes Invocar de Modo Especial, desde tu mano, 1 monstruo de Nivel 4 o menor. No puedes realizar tu Battle Phase en el turno en el que activas este efecto. Durante tu Main Phase: puedes destruir tantas cartas en las Zonas del Campo como sea posible (mín. 1) y, si lo haces, gana 1000 LP, y después puedes añadir a tu mano 1 Mágica de Campo en tu Deck con un nombre diferente que el de la o las cartas destruidas. Sólo puedes usar cada efecto de \"Dragón Hada Antiguo\" una vez por turno.",
+    "race": "Dragon",
+    "archetype": "",
+    "atk": 2100,
+    "def": 3000,
+    "level": 7,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/25862681.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/25862681.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/25862681.jpg",
+    "prices": {
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
+      "set_price": "",
+      "cardmarket": "0.11"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ancient%20Fairy%20Dragon"
+  },
+  {
+    "sheet_id": "931",
+    "name": "Nibiru, the Primal Being",
+    "name_es": "Nibiru, el Ser Primitivo",
+    "original_name": "Nibiru, the Primal Being",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 \"Primal Being Token\" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field. (This Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters.) You can only use this effect of \"Nibiru, the Primal Being\" once per turn.",
+    "desc_es": "Durante la Main Phase, si este turno tu adversario Invocó 5 o más monstruos de Modo Normal o Especial (Efecto Rápido): puedes Sacrificar tantos monstruos boca arriba en el Campo como sea posible y, si lo haces, Invoca esta carta de Modo Especial desde tu mano, y después Invoca de Modo Especial 1 \"Ficha Ser Primitivo\" (Roca/LUZ/Nivel 11/ATK ?/DEF ?) al Campo de tu adversario. (El ATK/DEF de esta Ficha se convierten en el ATK/DEF originales combinados de los monstruos Sacrificados). Sólo puedes usar este efecto de \"Nibiru, el Ser Primitivo\" una vez por turno.",
+    "race": "Rock",
+    "archetype": "",
+    "atk": 3000,
+    "def": 600,
+    "level": 11,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/27204311.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27204311.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27204311.jpg",
+    "prices": {
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
+      "set_price": "",
+      "cardmarket": "0.16"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Nibiru%2C%20the%20Primal%20Being"
+  },
+  {
+    "sheet_id": "932",
+    "name": "Nibiru, the Primal Being",
+    "name_es": "Nibiru, el Ser Primitivo",
+    "original_name": "Nibiru, the Primal Being",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 \"Primal Being Token\" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field. (This Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters.) You can only use this effect of \"Nibiru, the Primal Being\" once per turn.",
+    "desc_es": "Durante la Main Phase, si este turno tu adversario Invocó 5 o más monstruos de Modo Normal o Especial (Efecto Rápido): puedes Sacrificar tantos monstruos boca arriba en el Campo como sea posible y, si lo haces, Invoca esta carta de Modo Especial desde tu mano, y después Invoca de Modo Especial 1 \"Ficha Ser Primitivo\" (Roca/LUZ/Nivel 11/ATK ?/DEF ?) al Campo de tu adversario. (El ATK/DEF de esta Ficha se convierten en el ATK/DEF originales combinados de los monstruos Sacrificados). Sólo puedes usar este efecto de \"Nibiru, el Ser Primitivo\" una vez por turno.",
+    "race": "Rock",
+    "archetype": "",
+    "atk": 3000,
+    "def": 600,
+    "level": 11,
+    "attribute": "LIGHT",
+    "scale": null,
+    "linkval": null,
+    "image_url": "https://images.ygoprodeck.com/images/cards/27204311.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27204311.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27204311.jpg",
+    "prices": {
+      "tcgplayer": "0.22",
+      "tcgplayer_base": "0.22",
+      "set_price": "",
+      "cardmarket": "0.16"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Nibiru%2C%20the%20Primal%20Being"
+  },
+  {
+    "sheet_id": "933",
+    "name": "I:P Masquerena",
+    "name_es": "I:P Enmascarada",
+    "original_name": "I:P Masquerena",
+    "category": "Adquisición Nueva",
+    "rarity": "Ultra Rare",
+    "set_code": "",
+    "set_name": "",
+    "card_language": "",
+    "type": "Link Monster",
+    "humanReadableCardType": "Link Effect Monster",
+    "frameType": "link",
+    "desc": "2 non-Link Monsters\r\nDuring your opponent's Main Phase, you can (Quick Effect): Immediately after this effect resolves, Link Summon 1 Link Monster using materials you control, including this card. You can only use this effect of \"I:P Masquerena\" once per turn. A Link Monster that used this card as material cannot be destroyed by your opponent's card effects.",
+    "desc_es": "2 Monstruos que no sean de Enlace\nDurante la Main Phase de tu adversario, puedes (Efecto Rápido): inmediatamente después de que se resuelva este efecto, Invocar por Enlace 1 Monstruo de Enlace usando materiales que controlas, incluida esta carta. Sólo puedes usar este efecto de \"I:P Enmascarada\" una vez por turno. Un Monstruo de Enlace que usó esta carta como material no puede ser destruido por efectos de cartas de tu adversario.",
+    "race": "Cyberse",
+    "archetype": "",
+    "atk": 800,
+    "def": null,
+    "level": null,
+    "attribute": "DARK",
+    "scale": null,
+    "linkval": 2,
+    "image_url": "https://images.ygoprodeck.com/images/cards/65741786.jpg",
+    "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65741786.jpg",
+    "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65741786.jpg",
+    "prices": {
+      "tcgplayer": "0.15",
+      "tcgplayer_base": "0.15",
+      "set_price": "",
+      "cardmarket": "0.12"
+    },
+    "ygoprodeck_url": "https://ygoprodeck.com/card/?search=I%3AP%20Masquerena"
   }
 ];
 if (typeof window !== 'undefined') { window.TCG_INITIAL_CARDS = TCG_INITIAL_CARDS; }
