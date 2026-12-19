@@ -1,6 +1,6 @@
 var TCG_DECK_GUIDES = {
   "lightsworn_edison_2010": {
-    "tagline": "Prioridad Edison 2010 nivel torneo (40+7+15): Prioridad de Ignición, 10 nombres Lightsworn, 2x Book of Moon, Solemn Judgment, Magic Cylinder, Blackwing - Gale, 7 Sincronías, Side con Twister y OTK con Judgment Dragon.",
+    "tagline": "Prioridad Edison 2010 nivel torneo (40+7+15): Prioridad de Ignición, Chaos Sorcerer, 2x Book of Moon, Solemn Judgment, Magic Cylinder, Blackwing - Gale, 7 Sincronías, Side con Twister y OTK con Judgment Dragon.",
     "golden_rule": {
       "title": "Regla #1 de Edison: Prioridad de Efecto de Ignición al Invocar",
       "body": "En Abril 2010, al Invocar con éxito un monstruo puedes declarar prioridad para activar su efecto de Ignición ANTES de que el rival responda con Bottomless Trap Hole o Torrential Tribute. Si invocas a Judgment Dragon y pagas 1000 LP (Cadena 1), aunque encadenen Bottomless (Cadena 2), el campo entero igual se destruye. Lo mismo aplica a Card Trooper (muele 3 como costo) y Blackwing - Gale the Whirlwind (parte a la mitad el ATK rival antes de Bottomless)."
@@ -10,7 +10,7 @@ var TCG_DECK_GUIDES = {
         "title": "Fase 1 · Turnos 1–2 (Control Temprano y Molienda)",
         "points": [
           "Yendo 1.º, Solemn Judgment + 2x Book of Moon + Magic Cylinder te dan control sólido mientras Ryko/Lyla/Jain empiezan a moler.",
-          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres distintos (10 disponibles con Shire y Aurkus) y robar defensas (Honest, Tragoedia, Book of Moon).",
+          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres distintos (9 disponibles con Aurkus) y enviar un DARK (Necro Gardna/Plaguespreader/Gale/Tragoedia) para Chaos Sorcerer.",
           "Usa Book of Moon para resetear tu propio Ryko, proteger a Lyla/Lumina o cortar las Sincronías del oponente."
         ]
       },
@@ -19,7 +19,7 @@ var TCG_DECK_GUIDES = {
         "points": [
           "Fuerza trampas rivales con 3x Lyla y Ryko ANTES de comprometer tus jugadas grandes.",
           "Con tus 2 Cantantes (Plaguespreader Zombie Nv. 2 y Blackwing - Gale Nv. 3) accedes a tus 7 Sincronías legales Edison: Catastor (5), Goyo/Brionac (6), Black Rose/Ancient Fairy (7), Stardust (8) y Mist Wurm (9).",
-          "Mantén a Necro Gardna en Cementerio, Honest/Tragoedia en mano y Solemn Judgment / Magic Cylinder listas para frenar Starlight Road, Royal Oppression o ataques letales."
+          "Mantén a Necro Gardna en Cementerio, Honest/Tragoedia en mano y aprovecha Chaos Sorcerer (Nv. 6) para desterrar jefes rivales sin activarlos."
         ]
       },
       {
@@ -115,7 +115,6 @@ var TCG_DECK_GUIDES = {
           "Brain Control"
         ],
         "out": [
-          "Shire",
           "Aurkus",
           "Magic Cylinder",
           "1x Monster Reincarnation",
@@ -131,10 +130,10 @@ var TCG_DECK_GUIDES = {
           "Brain Control"
         ],
         "out": [
-          "Shire",
           "Ehren",
           "Aurkus",
-          "1x Book of Moon"
+          "1x Book of Moon",
+          "1x Monster Reincarnation"
         ]
       },
       {
@@ -146,10 +145,10 @@ var TCG_DECK_GUIDES = {
           "Call of the Haunted"
         ],
         "out": [
-          "Shire",
           "Aurkus",
           "1x Bottomless",
-          "Magic Cylinder"
+          "Magic Cylinder",
+          "1x Monster Reincarnation"
         ]
       },
       {
@@ -162,11 +161,11 @@ var TCG_DECK_GUIDES = {
           "Mind Crush"
         ],
         "out": [
-          "Shire",
           "Aurkus",
           "1x Bottomless",
           "Torrential Tribute",
-          "Magic Cylinder"
+          "Magic Cylinder",
+          "1x Monster Reincarnation"
         ]
       }
     ],
@@ -241,10 +240,10 @@ var TCG_DECK_GUIDES = {
         "what": "Al recibir daño de batalla, puedes Invocarlo Especial de la mano. Gana 600 ATK/DEF por cada carta en tu mano. Puede enviar 1 monstruo de tu mano al GY para robar 1 monstruo rival del mismo Nivel, o copiar el Nivel de 1 monstruo en tu GY.",
         "tip": "Frena OTKs y roba jefes rivales descartando Nv. 4 (Lyla/Wulf) o Nv. 8 (JD). Copia Nv. 4 en GY para hacer Sincronía Nv. 6 con Plaguespreader."
       },
-      "shire, lightsworn spirit": {
-        "role": "Nombre Extra / Escalador",
-        "what": "Gana +300 ATK por cada monstruo 'Lightsworn' con nombre distinto en tu Cementerio (llega fácil a 2200–3000 ATK). Muele 2 en End Phase.",
-        "tip": "Aporta el 10.º nombre Lightsworn para Judgment Dragon, es Hada Nv. 3 para Catastor y en juego tardío pega fortísimo."
+      "chaos sorcerer": {
+        "role": "Chaos / Destierro (Limitada a 1)",
+        "what": "No puede Invocarse Normal. Se Invoca Especial desde la mano desterrando 1 monstruo LUZ y 1 OSCURIDAD de tu Cementerio. Una vez por turno destierra 1 monstruo boca arriba en el campo (no puede atacar el turno que usa este efecto).",
+        "tip": "Tus DARK del Main son Necro Gardna, Plaguespreader Zombie, Gale y Tragoedia. Ignora efectos de destrucción como Stardust Dragon o Colossal Fighter y además es Nv. 6 para tributar/Sincronía."
       },
       "plaguespreader zombie": {
         "role": "Cantante Nv. 2",
@@ -314,7 +313,7 @@ var TCG_DECK_GUIDES = {
       "ally of justice catastor": {
         "role": "Sincronía Nv. 5",
         "what": "1 Cantante + 1+ no-Cantantes. Al inicio del Damage Step, si batalla contra un monstruo que NO sea OSCURIDAD, lo destruye sin cálculo de daño.",
-        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Aurkus/Shire). Borra Stardust Dragon o Colossal Fighter."
+        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Aurkus). Borra Stardust Dragon o Colossal Fighter."
       },
       "goyo guardian": {
         "role": "Sincronía Nv. 6",

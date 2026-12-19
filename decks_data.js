@@ -5243,7 +5243,7 @@ var TCG_DECKS_DATA = [
     "format": "Edison (Abril 2010)",
     "tag": "Lightsworn / Edison Retro",
     "tag_color": "amber",
-    "description": "Baraja Lightsworn de nivel torneo 100% legal en Formato Edison (Abril 2010) y 100% física: 10 nombres Lightsworn distintos (3x Lyla, 3x Ryko, 2x Wulf, Shire, Aurkus, Lumina, Celestia, Jain, Ehren, Garoth), 2x Judgment Dragon, 2x Honest, Tragoedia, 3x Solar Recharge, Charge, Foolish, ROTA, Blackwing - Gale the Whirlwind, Plaguespreader Zombie, 2x Book of Moon (UR), Solemn Judgment y Magic Cylinder. Extra Deck de 7 Sincronías (Catastor, Goyo, Brionac, Black Rose, Ancient Fairy, Stardust, Mist Wurm). Side Deck de 15 cartas con 2x Cyber Dragon, D.D. Crow, Mobius, Twister, Brain Control, Mind Control, Fissure, Compulsory Evacuation Device, 2x Dust Tornado, Bottomless, Mirror Force, Mind Crush y Call of the Haunted.",
+    "description": "Baraja Lightsworn de nivel torneo 100% legal en Formato Edison (Abril 2010) y 100% física: 9 nombres Lightsworn distintos (3x Lyla, 3x Ryko, 2x Wulf, Aurkus, Lumina, Celestia, Jain, Ehren, Garoth), 2x Judgment Dragon, Chaos Sorcerer, 2x Honest, Tragoedia, 3x Solar Recharge, Charge, Foolish, ROTA, Blackwing - Gale the Whirlwind, Plaguespreader Zombie, 2x Book of Moon (UR), Solemn Judgment y Magic Cylinder. Extra Deck de 7 Sincronías (Catastor, Goyo, Brionac, Black Rose, Ancient Fairy, Stardust, Mist Wurm). Side Deck de 15 cartas con 2x Cyber Dragon, D.D. Crow, Mobius, Twister, Brain Control, Mind Control, Fissure, Compulsory Evacuation Device, 2x Dust Tornado, Bottomless, Mirror Force, Mind Crush y Call of the Haunted.",
     "stats": {
       "main_total": 40,
       "extra_total": 7,
@@ -5252,7 +5252,7 @@ var TCG_DECKS_DATA = [
       "spells": 10,
       "traps": 6,
       "owned_count": 62,
-      "total_cost": 33.07
+      "total_cost": 33.11
     },
     "cards": [
       {
@@ -5682,42 +5682,42 @@ var TCG_DECKS_DATA = [
         "card_language": ""
       },
       {
-        "name": "Shire, Lightsworn Spirit",
-        "original_name": "Shire, Lightsworn Spirit",
+        "name": "Chaos Sorcerer",
+        "original_name": "Chaos Sorcerer",
         "section": "monsters",
         "count": 1,
-        "note": "Nombre #10 de Lightsworn — Gana +300 ATK por cada nombre Lightsworn distinto en GY (alcanza 2200–3100 ATK) y muele 2",
+        "note": "Limitada a 1 en Edison — Baja desterrando 1 LIGHT y 1 DARK (Necro Gardna/Plaguespreader/Gale/Tragoedia) del GY; destierra 1 monstruo boca arriba por turno",
         "owned": true,
-        "sheet_id": "176",
+        "sheet_id": "781",
         "sheet_ids": [
-          "176"
+          "781"
         ],
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Decks y Cajas",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
-        "desc": "This card gains 300 ATK for each \"Lightsworn\" monster with a different name in your Graveyard. During each of your End Phases: Send the top 2 cards of your Deck to the Graveyard.",
-        "race": "Fairy",
-        "archetype": "Lightsworn",
-        "atk": 400,
-        "def": 1400,
-        "level": 3,
-        "attribute": "LIGHT",
+        "desc": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 LIGHT and 1 DARK monster from your GY. Once per turn: You can target 1 face-up monster on the field; banish that target. This card cannot attack the turn you activate this effect.",
+        "race": "Spellcaster",
+        "archetype": "Chaos",
+        "atk": 2300,
+        "def": 2000,
+        "level": 6,
+        "attribute": "DARK",
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/2420921.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2420921.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2420921.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/9596126.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/9596126.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/9596126.jpg",
         "prices": {
-          "tcgplayer": "0.33",
-          "tcgplayer_base": "0.33",
+          "tcgplayer": "0.37",
+          "tcgplayer_base": "0.37",
           "set_price": "",
-          "cardmarket": "0.23"
+          "cardmarket": "0.33"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Shire%2C%20Lightsworn%20Spirit",
-        "name_es": "Shire, Espíritu Luminoso",
-        "desc_es": "Esta carta gana 300 ATK por cada monstruo \"Luminoso/a\" de nombre diferente en tu Cementerio. Durante cada una de tus End Phases: manda al Cementerio las 2 cartas de la parte superior de tu Deck.",
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Chaos%20Sorcerer",
+        "name_es": "Hechicero del Caos",
+        "desc_es": "No puede ser Invocado de Modo Normal/Colocado. Debe ser primero Invocado de Modo Especial (desde tu mano) desterrando 1 monstruo de LUZ y 1 monstruo de OSCURIDAD en tu Cementerio. Una vez por turno: puedes seleccionar 1 monstruo boca arriba en el Campo; destierra ese objetivo. El turno en el que activas este efecto, esta carta no puede atacar.",
         "rarity": "",
         "set_code": "",
         "set_name": "",
