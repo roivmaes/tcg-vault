@@ -1,6 +1,6 @@
 var TCG_DECK_GUIDES = {
   "lightsworn_edison_2010": {
-    "tagline": "Prioridad Edison 2010 nivel torneo (40+7+15): Prioridad de Ignición, 2x Book of Moon, Solemn Judgment, Trap Dustshoot, Blackwing - Gale, 7 Sincronías y OTK con Judgment Dragon.",
+    "tagline": "Prioridad Edison 2010 nivel torneo (40+7+15): Prioridad de Ignición, 3x Jain, 2x Book of Moon, Solemn Judgment, Magic Cylinder, Blackwing - Gale, 7 Sincronías, Side con Twister y OTK con Judgment Dragon.",
     "golden_rule": {
       "title": "Regla #1 de Edison: Prioridad de Efecto de Ignición al Invocar",
       "body": "En Abril 2010, al Invocar con éxito un monstruo puedes declarar prioridad para activar su efecto de Ignición ANTES de que el rival responda con Bottomless Trap Hole o Torrential Tribute. Si invocas a Judgment Dragon y pagas 1000 LP (Cadena 1), aunque encadenen Bottomless (Cadena 2), el campo entero igual se destruye. Lo mismo aplica a Card Trooper (muele 3 como costo) y Blackwing - Gale the Whirlwind (parte a la mitad el ATK rival antes de Bottomless)."
@@ -9,8 +9,8 @@ var TCG_DECK_GUIDES = {
       {
         "title": "Fase 1 · Turnos 1–2 (Control Temprano y Molienda)",
         "points": [
-          "Yendo 1.º, Trap Dustshoot + Solemn Judgment + 2x Book of Moon te dan un arranque digno de Top 8 en Edison mientras Ryko/Lyla/Jain empiezan a moler.",
-          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres distintos (10 disponibles con Shire) y robar defensas (Honest, Tragoedia, Book of Moon).",
+          "Yendo 1.º, Solemn Judgment + 2x Book of Moon + Magic Cylinder te dan control sólido mientras Ryko/Lyla/3x Jain empiezan a moler.",
+          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres distintos (9 disponibles con 3x Jain y Shire) y robar defensas (Honest, Book of Moon).",
           "Usa Book of Moon para resetear tu propio Ryko, proteger a Lyla/Lumina o cortar las Sincronías del oponente."
         ]
       },
@@ -19,7 +19,7 @@ var TCG_DECK_GUIDES = {
         "points": [
           "Fuerza trampas rivales con 3x Lyla y Ryko ANTES de comprometer tus jugadas grandes.",
           "Con tus 2 Cantantes (Plaguespreader Zombie Nv. 2 y Blackwing - Gale Nv. 3) accedes a tus 7 Sincronías legales Edison: Catastor (5), Goyo/Brionac (6), Black Rose/Ancient Fairy (7), Stardust (8) y Mist Wurm (9).",
-          "Mantén a Necro Gardna en Cementerio, Honest/Tragoedia en mano y Solemn Judgment lista para frenar Starlight Road o Royal Oppression."
+          "Mantén a Necro Gardna en Cementerio, Honest en mano y Solemn Judgment / Magic Cylinder listas para frenar Starlight Road, Royal Oppression o ataques letales."
         ]
       },
       {
@@ -70,13 +70,13 @@ var TCG_DECK_GUIDES = {
         "result": "Conviertes una carta muerta en Cantante Nv. 2 + atacante de 2100 ATK."
       },
       {
-        "name": "5. Apertura Lock Edison: Trap Dustshoot + Book of Moon / Solemn",
-        "req": "Yendo 1.º con Trap Dustshoot (+ Mind Crush tras Side) + Book of Moon / Solemn",
+        "name": "5. Presión y Control de Batalla: 3x Jain + Honest / Magic Cylinder",
+        "req": "Jain en campo + Honest en mano o Magic Cylinder / Book of Moon colocada",
         "steps": [
-          "En la Standby/Main Phase rival (cuando tenga 4+ cartas), activa Trap Dustshoot: miras TODA su mano y barajas su mejor monstruo al Deck.",
-          "Con información perfecta de su mano (si metiste Mind Crush del Side, le arrancas otra carta clave) y Book of Moon / Solemn Judgment neutralizas su siguiente jugada."
+          "Con 3 copias de Jain (buscable con ROTA y Charge), presionas con 2100 ATK al atacar mientras mueles 2 por turno para llenar el Cementerio.",
+          "Si el rival saca un jefe mayor, defiéndete con Honest en Damage Step o castiga su ataque directo con Magic Cylinder (niega el ataque y devuelve todo el daño)."
         ],
-        "result": "Ventaja aplastante desde Turno 1 sin dejar respirar al oponente."
+        "result": "Presión constante de combate que acelera el remate con Judgment Dragon."
       }
     ],
     "mistakes": [
@@ -85,12 +85,12 @@ var TCG_DECK_GUIDES = {
         "fix": "Fuerza primero esas trampas con Lyla, Ryko, MST, Dust Tornado o Celestia para evitar Starlight Road o Solemn Judgment rival."
       },
       {
-        "bad": "Dejar Trap Dustshoot en el Main Deck cuando sabes que vas 2.º en Game 2/3",
-        "fix": "Trap Dustshoot es brutal yendo 1.º, pero muerta si vas 2.º con el rival ya descargando su mano: cámbiala por Dust Tornado, Mind Control o Cyber Dragon yendo 2.º."
+        "bad": "Guardar Magic Cylinder para demasiado tarde o activarla contra monstruos pequeños",
+        "fix": "Úsala para frenar ataques fuertes o asegurar letal; ten en cuenta que no destruye al monstruo, así que combínala con presión de 3x Jain y Honest."
       },
       {
-        "bad": "Olvidar que Aurkus bloquea tu propia Lumina, Reincarnation y Book of Moon sobre tus LS",
-        "fix": "Usa Lumina, Monster Reincarnation o Book of Moon ANTES de invocar a Aurkus (o sincroniza/tributa a Aurkus primero)."
+        "bad": "Desgastar Book of Moon en amenazas menores sin guardar una para tus propias jugadas",
+        "fix": "Book of Moon te sirve tanto para cortar Sincronías rivales como para resetear el Flip de tu propio Ryko o proteger a Lyla/Lumina."
       },
       {
         "bad": "Descartar a Wulf con Solar Recharge esperando invocarlo",
@@ -102,22 +102,22 @@ var TCG_DECK_GUIDES = {
       },
       {
         "bad": "Perder por Deck-Out al final de la partida",
-        "fix": "Cuenta las cartas restantes en tu Mazo antes de invocar a Celestia (4) o 2x JD (8 en End Phase). Mete Pot of Avarice y Gold Sarcophagus del Side en duelos lentos."
+        "fix": "Cuenta las cartas restantes en tu Mazo antes de invocar a Celestia (4) o 2x JD (8 en End Phase). Si ves que el duelo se alarga, deja de moler con efectos opcionales y cierra rápido."
       }
     ],
     "side_guide": [
       {
-        "matchup": "Trampas / Floodgates (Royal Oppression, Macro, Skill Drain, Blackwing)",
+        "matchup": "Trampas / Floodgates (Light-Imprisoning Mirror, Oppression, Macro, Skill Drain, Blackwing)",
         "in": [
           "2x Dust Tornado",
-          "Jinzo",
+          "Twister",
           "Mobius the Frost Monarch",
           "Brain Control"
         ],
         "out": [
-          "Trap Dustshoot (si vas 2.º)",
           "Shire",
-          "Aurkus",
+          "1x Jain",
+          "Magic Cylinder",
           "1x Monster Reincarnation",
           "1x Bottomless"
         ]
@@ -131,10 +131,9 @@ var TCG_DECK_GUIDES = {
           "Brain Control"
         ],
         "out": [
-          "Trap Dustshoot (si vas 2.º)",
           "Shire",
           "Ehren",
-          "Aurkus",
+          "1x Jain",
           "1x Book of Moon"
         ]
       },
@@ -148,9 +147,9 @@ var TCG_DECK_GUIDES = {
         ],
         "out": [
           "Shire",
-          "Aurkus",
+          "1x Jain",
           "1x Bottomless",
-          "Trap Dustshoot (si vas 2.º)"
+          "Magic Cylinder"
         ]
       },
       {
@@ -158,16 +157,16 @@ var TCG_DECK_GUIDES = {
         "in": [
           "Mind Control",
           "2x Dust Tornado",
-          "Gold Sarcophagus",
-          "Pot of Avarice",
+          "Compulsory Evacuation Device",
+          "Fissure",
           "Mind Crush"
         ],
         "out": [
           "Shire",
-          "Aurkus",
+          "1x Jain",
           "1x Bottomless",
           "Torrential Tribute",
-          "Trap Dustshoot (si vas 2.º)"
+          "Magic Cylinder"
         ]
       }
     ],
@@ -213,9 +212,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Buscable con ROTA y Charge. Destroza muros boca abajo de Edison como Ryko, Gravekeeper's Spy, Dandylion o Marshmallon."
       },
       "jain, lightsworn paladin": {
-        "role": "Atacante 2100",
+        "role": "Atacante 2100 (x3)",
         "what": "Si ataca a un monstruo rival, gana +300 ATK (llega a 2100) solo durante el Damage Step. Muele 2 en End Phase.",
-        "tip": "Buscable con ROTA y Charge. Tu mejor atacante Nv. 4 de Invocación Normal para pasar por encima de Thunder King Rai-Oh, Cyber Dragon o Gadget/Blackwing."
+        "tip": "Sin restricción en Edison (3 copias). Buscable con ROTA y Charge. Tu mejor atacante Nv. 4 de Invocación Normal para pasar por encima de Thunder King Rai-Oh, Cyber Dragon o Gadget/Blackwing."
       },
       "garoth, lightsworn warrior": {
         "role": "Motor de Robo",
@@ -244,8 +243,8 @@ var TCG_DECK_GUIDES = {
       },
       "shire, lightsworn spirit": {
         "role": "Nombre Extra / Escalador",
-        "what": "Gana +300 ATK por cada monstruo 'Lightsworn' con nombre distinto en tu Cementerio (llega fácil a 2200–3100 ATK). Muele 2 en End Phase.",
-        "tip": "Aporta un 10.º nombre Lightsworn para Judgment Dragon, es Hada Nv. 3 para Catastor y en juego tardío pega fortísimo."
+        "what": "Gana +300 ATK por cada monstruo 'Lightsworn' con nombre distinto en tu Cementerio (llega fácil a 2200–2700 ATK). Muele 2 en End Phase.",
+        "tip": "Aporta el 9.º nombre Lightsworn para Judgment Dragon, es Hada Nv. 3 para Catastor y en juego tardío pega fortísimo."
       },
       "plaguespreader zombie": {
         "role": "Cantante Nv. 2",
@@ -303,9 +302,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Úsala cuando el rival sobre-extienda su mesa o para disparar el robo de Card Trooper."
       },
       "compulsory evacuation device": {
-        "role": "Rebote Rápido",
+        "role": "Side · Rebote Rápido",
         "what": "Selecciona 1 monstruo en el campo y devuélvelo a la mano.",
-        "tip": "Devuelve Sincronías rivales al Extra Deck o salva tu propio monstruo de ser destruido/robado."
+        "tip": "Devuelve Sincronías rivales al Extra Deck sin destruirlas (Stardust, Black Rose) o reutiliza el efecto Flip de tu propio Ryko."
       },
       "mirror force": {
         "role": "Castigo de Batalla",
@@ -315,7 +314,7 @@ var TCG_DECK_GUIDES = {
       "ally of justice catastor": {
         "role": "Sincronía Nv. 5",
         "what": "1 Cantante + 1+ no-Cantantes. Al inicio del Damage Step, si batalla contra un monstruo que NO sea OSCURIDAD, lo destruye sin cálculo de daño.",
-        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Aurkus/Shire). Borra Stardust Dragon o Colossal Fighter."
+        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Shire). Borra Stardust Dragon o Colossal Fighter."
       },
       "goyo guardian": {
         "role": "Sincronía Nv. 6",
@@ -370,12 +369,17 @@ var TCG_DECK_GUIDES = {
       "brain control": {
         "role": "Side · Robo Temporal",
         "what": "Paga 800 LP; toma el control de 1 monstruo rival boca arriba hasta la End Phase.",
-        "tip": "Úsalo para hacer Sincronía con Plaguespreader o tributarlo por Celestia/Jinzo/Mobius."
+        "tip": "Úsalo para hacer Sincronía con Plaguespreader o tributarlo por Celestia/Mobius."
       },
-      "jinzo": {
-        "role": "Side · Anti-Trampas",
-        "what": "2400 ATK (1 Tributo). No se pueden activar Cartas de Trampa y todos sus efectos en campo quedan negados.",
-        "tip": "Apaga Royal Oppression, Skill Drain, Bottomless y Mirror Force."
+      "twister": {
+        "role": "Side · Anti-Floodgate",
+        "what": "Magia de Juego Rápido: paga 500 LP y selecciona 1 Mágica o Trampa boca arriba en el campo para destruirla.",
+        "tip": "Reemplaza a Jinzo sin bloquear tus propias trampas ni gastar Normal Summon. Destruye al instante Light-Imprisoning Mirror, Royal Oppression, Skill Drain, Black Whirlwind, Dimensional Fissure o Macro Cosmos."
+      },
+      "magic cylinder": {
+        "role": "Trampa · Daño / Freno",
+        "what": "Cuando un monstruo rival declara un ataque: niega ese ataque e inflige daño al rival igual al ATK del monstruo atacante.",
+        "tip": "Frena ataques pesados y castiga al rival cuando cree tener ventaja; útil para rematar en duelos apretados."
       },
       "vanquishing light": {
         "role": "Side · Contraefecto",
@@ -450,7 +454,7 @@ var TCG_DECK_GUIDES = {
       "mind crush": {
         "role": "Side · Control Mano (Limitada a 1)",
         "what": "Declara 1 nombre de carta: si el rival la tiene en mano, descarta todas sus copias (si fallas, descartas 1 al azar).",
-        "tip": "Combo brutal con Trap Dustshoot (ya viste toda su mano) y castiga cualquier búsqueda rival (Black Whirlwind, Sangan, Stratos, Charge, Gadgets, Beckoning Light)."
+        "tip": "Castiga cualquier búsqueda rival en Edison (Black Whirlwind, Sangan, Stratos, Charge, Gadgets, Beckoning Light)."
       }
     }
   },
