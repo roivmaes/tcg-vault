@@ -209,17 +209,17 @@ var TCG_DECK_GUIDES = {
       "ehren, lightsworn monk": {
         "role": "Anti-Defensa",
         "what": "Si ataca un monstruo en Posición de Defensa, antes del cálculo de daño baraja ese monstruo al Mazo (sin voltearlo ni disparar efectos Flip). Muele 3 en End Phase.",
-        "tip": "Buscable con ROTA y Charge. Destroza muros boca abajo de Edison como Ryko, Gravekeeper's Spy, Dandylion o Marshmallon."
+        "tip": "Buscable con Charge of the Light Brigade. Destroza muros boca abajo de Edison como Ryko, Gravekeeper's Spy, Dandylion o Marshmallon."
       },
       "jain, lightsworn paladin": {
         "role": "Atacante 2100",
         "what": "Si ataca a un monstruo rival, gana +300 ATK (llega a 2100) solo durante el Damage Step. Muele 2 en End Phase.",
-        "tip": "Buscable con ROTA y Charge. Tu mejor atacante Nv. 4 de Invocación Normal para pasar por encima de Thunder King Rai-Oh, Cyber Dragon o Gadget/Blackwing."
+        "tip": "Buscable con Charge of the Light Brigade. Tu mejor atacante Nv. 4 de Invocación Normal para pasar por encima de Thunder King Rai-Oh, Cyber Dragon o Gadget/Blackwing."
       },
       "garoth, lightsworn warrior": {
         "role": "Motor de Robo",
         "what": "Cada vez que cartas son enviadas del Mazo al GY por efecto de OTRO 'Lightsworn' que controles: muele 2 cartas más y roba 1 carta por cada 'Lightsworn' enviado por este efecto.",
-        "tip": "En End Phase resuelve primero a Lyla/Lumina/Jain para disparar a Garoth tras cada uno. Buscable con ROTA."
+        "tip": "En End Phase resuelve primero a Lyla/Lumina/Jain para disparar a Garoth tras cada uno. Buscable con Charge of the Light Brigade."
       },
       "aurkus, lightsworn druid": {
         "role": "Escudo Anti-Target",
@@ -261,11 +261,6 @@ var TCG_DECK_GUIDES = {
         "what": "Descarta 1 monstruo 'Lightsworn'; roba 2 cartas y luego muele las 2 cartas del tope de tu Mazo.",
         "tip": "La mejor magia de robo del mazo. Ideal descartar a Wulf atrapado en mano o copias repetidas."
       },
-      "gold sarcophagus": {
-        "role": "Buscador Diferido",
-        "what": "Destierra 1 carta de tu Mazo boca arriba; en tu 2.ª Standby Phase después de activarla, añádela a tu mano.",
-        "tip": "En Turno 1–2 busca casi siempre a Judgment Dragon; si tu mano está trabada busca Charge of the Light Brigade o Honest."
-      },
       "monster reincarnation": {
         "role": "Recuperación x2 (Twilight)",
         "what": "Descarta 1 carta y selecciona 1 monstruo en tu GY para añadirlo a tu mano.",
@@ -280,11 +275,6 @@ var TCG_DECK_GUIDES = {
         "role": "Entierro Preciso",
         "what": "Envía 1 monstruo cualquiera de tu Mazo al Cementerio.",
         "tip": "Envía a Wulf (2100 ATK inmediato), Plaguespreader Zombie (Sincronía) o Necro Gardna (protección)."
-      },
-      "reinforcement of the army": {
-        "role": "Buscador Guerrero",
-        "what": "Añade 1 monstruo Guerrero de Nivel 4 o menor de tu Mazo a tu mano.",
-        "tip": "Tus objetivos son Ehren (anti-defensa), Jain (2100 ATK) y Garoth (motor de robo)."
       },
       "mystical space typhoon": {
         "role": "Side · Destrucción Rápida",
@@ -366,11 +356,6 @@ var TCG_DECK_GUIDES = {
         "what": "Trampa Continua: revive 1 monstruo de tu GY en Posición de Ataque.",
         "tip": "Revive a Lyla en End Phase rival, o a Goyo/Judgment Dragon (si ya fue invocado antes) en juego tardío."
       },
-      "shrink": {
-        "role": "Side · Combate",
-        "what": "Magia Rápida: reduce a la mitad el ATK original de 1 monstruo en campo hasta el final del turno.",
-        "tip": "Úsala en Damage Step para salvar a Lyla en Defensa o dejar que Goyo/Jain pasen sobre jefes grandes."
-      },
       "brain control": {
         "role": "Side · Robo Temporal",
         "what": "Paga 800 LP; toma el control de 1 monstruo rival boca arriba hasta la End Phase.",
@@ -380,31 +365,6 @@ var TCG_DECK_GUIDES = {
         "role": "Side · Anti-Floodgate",
         "what": "Magia de Juego Rápido: paga 500 LP y selecciona 1 Mágica o Trampa boca arriba en el campo para destruirla.",
         "tip": "No bloquea tus propias trampas ni gasta Normal Summon. Destruye al instante Light-Imprisoning Mirror, Royal Oppression, Skill Drain, Black Whirlwind, Dimensional Fissure o Macro Cosmos."
-      },
-      "vanquishing light": {
-        "role": "Side · Contraefecto",
-        "what": "Contraefecto: cuando se Invoca monstruo(s), tributa 1 'Lightsworn' para negar la Invocación y destruirlos.",
-        "tip": "Brutal yendo 1.º contra Blackwing, Gladiator Beast o jugadas de jefe."
-      },
-      "glorious illusion": {
-        "role": "Side · Resurrección LS",
-        "what": "Trampa Continua: revive 1 'Lightsworn' de tu GY en Ataque. Muele 2 en tu End Phase.",
-        "tip": "Revive a Lyla en turno rival para romper backrow al inicio del tuyo o suma presión constante."
-      },
-      "needle ceiling": {
-        "role": "Side · Limpieza Masiva",
-        "what": "Cuando hay 4 o más monstruos en el campo: destruye todos los monstruos boca arriba.",
-        "tip": "Corta en seco enjambres de Blackwing, X-Saber o Infernity."
-      },
-      "shield crush": {
-        "role": "Side · Anti-Defensa",
-        "what": "Selecciona 1 monstruo en Posición de Defensa y destrúyelo.",
-        "tip": "Quita Gravekeeper's Spy, Ryko, Dandylion o muros boca abajo sin activar batalla."
-      },
-      "cursed seal of the forbidden spell": {
-        "role": "Side · Bloqueo Total",
-        "what": "Contraefecto: descarta 1 Mágica para negar 1 Mágica rival, destruirla y prohibir que active copias con ese nombre todo el duelo.",
-        "tip": "Apaga Miracle Fusion, Future Fusion, Black Whirlwind o Charge rival por toda la partida."
       },
       "blackwing - gale the whirlwind": {
         "role": "Cantante Nv. 3 (Limitada a 1)",
