@@ -1,6 +1,6 @@
 var TCG_DECK_GUIDES = {
   "lightsworn_edison_2010": {
-    "tagline": "Prioridad Edison 2010 nivel torneo (40+7+15): Prioridad de Ignición, 3x Jain, 2x Book of Moon, Solemn Judgment, Magic Cylinder, Blackwing - Gale, 7 Sincronías, Side con Twister y OTK con Judgment Dragon.",
+    "tagline": "Prioridad Edison 2010 nivel torneo (40+7+15): Prioridad de Ignición, 10 nombres Lightsworn, 2x Book of Moon, Solemn Judgment, Magic Cylinder, Blackwing - Gale, 7 Sincronías, Side con Twister y OTK con Judgment Dragon.",
     "golden_rule": {
       "title": "Regla #1 de Edison: Prioridad de Efecto de Ignición al Invocar",
       "body": "En Abril 2010, al Invocar con éxito un monstruo puedes declarar prioridad para activar su efecto de Ignición ANTES de que el rival responda con Bottomless Trap Hole o Torrential Tribute. Si invocas a Judgment Dragon y pagas 1000 LP (Cadena 1), aunque encadenen Bottomless (Cadena 2), el campo entero igual se destruye. Lo mismo aplica a Card Trooper (muele 3 como costo) y Blackwing - Gale the Whirlwind (parte a la mitad el ATK rival antes de Bottomless)."
@@ -9,8 +9,8 @@ var TCG_DECK_GUIDES = {
       {
         "title": "Fase 1 · Turnos 1–2 (Control Temprano y Molienda)",
         "points": [
-          "Yendo 1.º, Solemn Judgment + 2x Book of Moon + Magic Cylinder te dan control sólido mientras Ryko/Lyla/3x Jain empiezan a moler.",
-          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres distintos (9 disponibles con 3x Jain y Shire) y robar defensas (Honest, Book of Moon).",
+          "Yendo 1.º, Solemn Judgment + 2x Book of Moon + Magic Cylinder te dan control sólido mientras Ryko/Lyla/Jain empiezan a moler.",
+          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres distintos (10 disponibles con Shire y Aurkus) y robar defensas (Honest, Tragoedia, Book of Moon).",
           "Usa Book of Moon para resetear tu propio Ryko, proteger a Lyla/Lumina o cortar las Sincronías del oponente."
         ]
       },
@@ -19,7 +19,7 @@ var TCG_DECK_GUIDES = {
         "points": [
           "Fuerza trampas rivales con 3x Lyla y Ryko ANTES de comprometer tus jugadas grandes.",
           "Con tus 2 Cantantes (Plaguespreader Zombie Nv. 2 y Blackwing - Gale Nv. 3) accedes a tus 7 Sincronías legales Edison: Catastor (5), Goyo/Brionac (6), Black Rose/Ancient Fairy (7), Stardust (8) y Mist Wurm (9).",
-          "Mantén a Necro Gardna en Cementerio, Honest en mano y Solemn Judgment / Magic Cylinder listas para frenar Starlight Road, Royal Oppression o ataques letales."
+          "Mantén a Necro Gardna en Cementerio, Honest/Tragoedia en mano y Solemn Judgment / Magic Cylinder listas para frenar Starlight Road, Royal Oppression o ataques letales."
         ]
       },
       {
@@ -70,13 +70,13 @@ var TCG_DECK_GUIDES = {
         "result": "Conviertes una carta muerta en Cantante Nv. 2 + atacante de 2100 ATK."
       },
       {
-        "name": "5. Presión y Control de Batalla: 3x Jain + Honest / Magic Cylinder",
+        "name": "5. Presión y Control de Batalla: Jain + Honest / Magic Cylinder",
         "req": "Jain en campo + Honest en mano o Magic Cylinder / Book of Moon colocada",
         "steps": [
-          "Con 3 copias de Jain (buscable con ROTA y Charge), presionas con 2100 ATK al atacar mientras mueles 2 por turno para llenar el Cementerio.",
-          "Si el rival saca un jefe mayor, defiéndete con Honest en Damage Step o castiga su ataque directo con Magic Cylinder (niega el ataque y devuelve todo el daño)."
+          "Con Jain (buscable con ROTA y Charge), presionas con 2100 ATK al atacar mientras mueles 2 por turno para llenar el Cementerio.",
+          "Si el rival saca un jefe mayor, defiéndete con Honest en Damage Step, baja a Tragoedia si te hacen daño o castiga su ataque directo con Magic Cylinder (niega el ataque y devuelve todo el daño)."
         ],
-        "result": "Presión constante de combate que acelera el remate con Judgment Dragon."
+        "result": "Presión constante de combate y protección extra para rematar con Judgment Dragon."
       }
     ],
     "mistakes": [
@@ -86,7 +86,7 @@ var TCG_DECK_GUIDES = {
       },
       {
         "bad": "Guardar Magic Cylinder para demasiado tarde o activarla contra monstruos pequeños",
-        "fix": "Úsala para frenar ataques fuertes o asegurar letal; ten en cuenta que no destruye al monstruo, así que combínala con presión de 3x Jain y Honest."
+        "fix": "Úsala para frenar ataques fuertes o asegurar letal; ten en cuenta que no destruye al monstruo, así que combínala con presión de tus Lightsworn y Honest."
       },
       {
         "bad": "Desgastar Book of Moon en amenazas menores sin guardar una para tus propias jugadas",
@@ -116,7 +116,7 @@ var TCG_DECK_GUIDES = {
         ],
         "out": [
           "Shire",
-          "1x Jain",
+          "Aurkus",
           "Magic Cylinder",
           "1x Monster Reincarnation",
           "1x Bottomless"
@@ -133,7 +133,7 @@ var TCG_DECK_GUIDES = {
         "out": [
           "Shire",
           "Ehren",
-          "1x Jain",
+          "Aurkus",
           "1x Book of Moon"
         ]
       },
@@ -147,7 +147,7 @@ var TCG_DECK_GUIDES = {
         ],
         "out": [
           "Shire",
-          "1x Jain",
+          "Aurkus",
           "1x Bottomless",
           "Magic Cylinder"
         ]
@@ -163,7 +163,7 @@ var TCG_DECK_GUIDES = {
         ],
         "out": [
           "Shire",
-          "1x Jain",
+          "Aurkus",
           "1x Bottomless",
           "Torrential Tribute",
           "Magic Cylinder"
@@ -212,9 +212,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Buscable con ROTA y Charge. Destroza muros boca abajo de Edison como Ryko, Gravekeeper's Spy, Dandylion o Marshmallon."
       },
       "jain, lightsworn paladin": {
-        "role": "Atacante 2100 (x3)",
+        "role": "Atacante 2100",
         "what": "Si ataca a un monstruo rival, gana +300 ATK (llega a 2100) solo durante el Damage Step. Muele 2 en End Phase.",
-        "tip": "Sin restricción en Edison (3 copias). Buscable con ROTA y Charge. Tu mejor atacante Nv. 4 de Invocación Normal para pasar por encima de Thunder King Rai-Oh, Cyber Dragon o Gadget/Blackwing."
+        "tip": "Buscable con ROTA y Charge. Tu mejor atacante Nv. 4 de Invocación Normal para pasar por encima de Thunder King Rai-Oh, Cyber Dragon o Gadget/Blackwing."
       },
       "garoth, lightsworn warrior": {
         "role": "Motor de Robo",
@@ -243,8 +243,8 @@ var TCG_DECK_GUIDES = {
       },
       "shire, lightsworn spirit": {
         "role": "Nombre Extra / Escalador",
-        "what": "Gana +300 ATK por cada monstruo 'Lightsworn' con nombre distinto en tu Cementerio (llega fácil a 2200–2700 ATK). Muele 2 en End Phase.",
-        "tip": "Aporta el 9.º nombre Lightsworn para Judgment Dragon, es Hada Nv. 3 para Catastor y en juego tardío pega fortísimo."
+        "what": "Gana +300 ATK por cada monstruo 'Lightsworn' con nombre distinto en tu Cementerio (llega fácil a 2200–3000 ATK). Muele 2 en End Phase.",
+        "tip": "Aporta el 10.º nombre Lightsworn para Judgment Dragon, es Hada Nv. 3 para Catastor y en juego tardío pega fortísimo."
       },
       "plaguespreader zombie": {
         "role": "Cantante Nv. 2",
@@ -314,7 +314,7 @@ var TCG_DECK_GUIDES = {
       "ally of justice catastor": {
         "role": "Sincronía Nv. 5",
         "what": "1 Cantante + 1+ no-Cantantes. Al inicio del Damage Step, si batalla contra un monstruo que NO sea OSCURIDAD, lo destruye sin cálculo de daño.",
-        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Shire). Borra Stardust Dragon o Colossal Fighter."
+        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Aurkus/Shire). Borra Stardust Dragon o Colossal Fighter."
       },
       "goyo guardian": {
         "role": "Sincronía Nv. 6",
