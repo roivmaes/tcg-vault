@@ -1,6 +1,6 @@
 var TCG_DECK_GUIDES = {
   "lightsworn_edison_2010": {
-    "tagline": "Prioridad Edison 2010 nivel torneo (40+7+15): Prioridad de Ignición, Chaos Sorcerer, 2x Book of Moon, Solemn Judgment, Magic Cylinder, Blackwing - Gale, 7 Sincronías, Side con Twister y OTK con Judgment Dragon.",
+    "tagline": "Lightsworn Twilight Edison 2010 (40+7+15): 2x Judgment Dragon, Dark Armed Dragon, Chaos Sorcerer, 7 DARK, 2x Monster Reincarnation, Pot of Avarice, Mirror Force, Trap Dustshoot y Side con Twister + 2x Bottomless.",
     "golden_rule": {
       "title": "Regla #1 de Edison: Prioridad de Efecto de Ignición al Invocar",
       "body": "En Abril 2010, al Invocar con éxito un monstruo puedes declarar prioridad para activar su efecto de Ignición ANTES de que el rival responda con Bottomless Trap Hole o Torrential Tribute. Si invocas a Judgment Dragon y pagas 1000 LP (Cadena 1), aunque encadenen Bottomless (Cadena 2), el campo entero igual se destruye. Lo mismo aplica a Card Trooper (muele 3 como costo) y Blackwing - Gale the Whirlwind (parte a la mitad el ATK rival antes de Bottomless)."
@@ -9,9 +9,9 @@ var TCG_DECK_GUIDES = {
       {
         "title": "Fase 1 · Turnos 1–2 (Control Temprano y Molienda)",
         "points": [
-          "Yendo 1.º, Solemn Judgment + 2x Book of Moon + Magic Cylinder te dan control sólido mientras Ryko/Lyla/Jain empiezan a moler.",
-          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres distintos (9 disponibles con Aurkus) y enviar un DARK (Necro Gardna/Plaguespreader/Gale/Tragoedia) para Chaos Sorcerer.",
-          "Usa Book of Moon para resetear tu propio Ryko, proteger a Lyla/Lumina o cortar las Sincronías del oponente."
+          "Yendo 1.º, Trap Dustshoot + Solemn Judgment + Mirror Force / Book of Moon te dan un arranque muy sólido mientras Ryko/Lyla/Jain muelen.",
+          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres Lightsworn (9 disponibles con Aurkus) y alimentar tus 7 OSCURIDAD para Chaos Sorcerer y Dark Armed Dragon.",
+          "Usa D.D. Crow en Main para cortar el Cementerio rival (Vayu, Zombies, Frogs, Mirror) y de paso cargar tu propio DARK."
         ]
       },
       {
@@ -19,7 +19,7 @@ var TCG_DECK_GUIDES = {
         "points": [
           "Fuerza trampas rivales con 3x Lyla y Ryko ANTES de comprometer tus jugadas grandes.",
           "Con tus 2 Cantantes (Plaguespreader Zombie Nv. 2 y Blackwing - Gale Nv. 3) accedes a tus 7 Sincronías legales Edison: Catastor (5), Goyo/Brionac (6), Black Rose/Ancient Fairy (7), Stardust (8) y Mist Wurm (9).",
-          "Mantén a Necro Gardna en Cementerio, Honest/Tragoedia en mano y aprovecha Chaos Sorcerer (Nv. 6) para desterrar jefes rivales sin activarlos."
+          "Ajusta tu Cementerio con Necro Gardna, Plaguespreader Zombie, Pot of Avarice y Chaos Sorcerer para clavar exactamente 3 OSCURIDAD y bajar a Dark Armed Dragon."
         ]
       },
       {
@@ -70,13 +70,14 @@ var TCG_DECK_GUIDES = {
         "result": "Conviertes una carta muerta en Cantante Nv. 2 + atacante de 2100 ATK."
       },
       {
-        "name": "5. Presión y Control de Batalla: Jain + Honest / Magic Cylinder",
-        "req": "Jain en campo + Honest en mano o Magic Cylinder / Book of Moon colocada",
+        "name": "5. Giro Twilight: Chaos Sorcerer + Dark Armed Dragon",
+        "req": "3 OSCURIDAD en GY (de tus 7 DARK en Main) o Pot of Avarice / Necro Gardna para ajustar",
         "steps": [
-          "Con Jain (buscable con ROTA y Charge), presionas con 2100 ATK al atacar mientras mueles 2 por turno para llenar el Cementerio.",
-          "Si el rival saca un jefe mayor, defiéndete con Honest en Damage Step, baja a Tragoedia si te hacen daño o castiga su ataque directo con Magic Cylinder (niega el ataque y devuelve todo el daño)."
+          "Muele con Lightsworn y usa D.D. Crow, Tragoedia o Plaguespreader para acumular OSCURIDAD en el Cementerio.",
+          "Si tienes exactamente 3 DARK, baja a Dark Armed Dragon (2800 ATK) y destierra hasta 3 para limpiar el campo entero; si tienes 4+, recorta con Chaos Sorcerer, Necro Gardna o Pot of Avarice.",
+          "Con 2x Monster Reincarnation recuperas a JD, DAD o Chaos Sorcerer que cayeron por molienda."
         ],
-        "result": "Presión constante de combate y protección extra para rematar con Judgment Dragon."
+        "result": "Doble condición de victoria (Judgment Dragon + Dark Armed Dragon) digna de Twilight Edison."
       }
     ],
     "mistakes": [
@@ -85,12 +86,12 @@ var TCG_DECK_GUIDES = {
         "fix": "Fuerza primero esas trampas con Lyla, Ryko, MST, Dust Tornado o Celestia para evitar Starlight Road o Solemn Judgment rival."
       },
       {
-        "bad": "Guardar Magic Cylinder para demasiado tarde o activarla contra monstruos pequeños",
-        "fix": "Úsala para frenar ataques fuertes o asegurar letal; ten en cuenta que no destruye al monstruo, así que combínala con presión de tus Lightsworn y Honest."
+        "bad": "Perder el conteo de OSCURIDAD en GY y dejar a Dark Armed Dragon atascado en mano",
+        "fix": "Cuenta tus DARK antes de moler; recuerda que puedes ajustar el GY desterrando Necro Gardna, reviviendo Plaguespreader o usando Chaos Sorcerer y Pot of Avarice."
       },
       {
-        "bad": "Desgastar Book of Moon en amenazas menores sin guardar una para tus propias jugadas",
-        "fix": "Book of Moon te sirve tanto para cortar Sincronías rivales como para resetear el Flip de tu propio Ryko o proteger a Lyla/Lumina."
+        "bad": "Dejar Trap Dustshoot en el Main Deck cuando sabes que vas 2.º en Game 2/3",
+        "fix": "Trap Dustshoot es brutal yendo 1.º, pero débil si vas 2.º: cámbiala por Dust Tornado, MST, Mind Control o Cyber Dragon."
       },
       {
         "bad": "Descartar a Wulf con Solar Recharge esperando invocarlo",
@@ -102,7 +103,7 @@ var TCG_DECK_GUIDES = {
       },
       {
         "bad": "Perder por Deck-Out al final de la partida",
-        "fix": "Cuenta las cartas restantes en tu Mazo antes de invocar a Celestia (4) o 2x JD (8 en End Phase). Si ves que el duelo se alarga, deja de moler con efectos opcionales y cierra rápido."
+        "fix": "Cuenta las cartas restantes en tu Mazo antes de invocar a Celestia (4) o 2x JD (8 en End Phase). Usa Pot of Avarice para reciclar 5 monstruos y evitar Deck-Out."
       }
     ],
     "side_guide": [
@@ -110,45 +111,45 @@ var TCG_DECK_GUIDES = {
         "matchup": "Trampas / Floodgates (Light-Imprisoning Mirror, Oppression, Macro, Skill Drain, Blackwing)",
         "in": [
           "2x Dust Tornado",
+          "Mystical Space Typhoon",
           "Twister",
-          "Mobius the Frost Monarch",
-          "Brain Control"
+          "Mobius the Frost Monarch"
         ],
         "out": [
+          "Trap Dustshoot (si vas 2.º)",
           "Aurkus",
-          "Magic Cylinder",
           "1x Monster Reincarnation",
-          "1x Bottomless"
+          "1x Beckoning Light"
         ]
       },
       {
         "matchup": "Máquinas / Machina / Frog Monarch / Beatdown",
         "in": [
           "2x Cyber Dragon",
-          "Bottomless Trap Hole (2.ª copia)",
-          "Mirror Force",
+          "2x Bottomless Trap Hole",
           "Brain Control"
         ],
         "out": [
+          "Trap Dustshoot (si vas 2.º)",
           "Ehren",
           "Aurkus",
-          "1x Book of Moon",
-          "1x Monster Reincarnation"
+          "1x Monster Reincarnation",
+          "1x D.D. Crow"
         ]
       },
       {
         "matchup": "Cementerio / Mirror (Vayu, Zombies, Lightsworn, Frogs)",
         "in": [
-          "D.D. Crow",
           "Mind Control",
           "Mind Crush",
-          "Call of the Haunted"
+          "Call of the Haunted",
+          "2x Bottomless Trap Hole"
         ],
         "out": [
           "Aurkus",
-          "1x Bottomless",
-          "Magic Cylinder",
-          "1x Monster Reincarnation"
+          "Trap Dustshoot (si vas 2.º)",
+          "1x Book of Moon",
+          "1x Beckoning Light"
         ]
       },
       {
@@ -156,16 +157,16 @@ var TCG_DECK_GUIDES = {
         "in": [
           "Mind Control",
           "2x Dust Tornado",
+          "Mystical Space Typhoon",
           "Compulsory Evacuation Device",
-          "Fissure",
-          "Mind Crush"
+          "Fissure"
         ],
         "out": [
           "Aurkus",
-          "1x Bottomless",
           "Torrential Tribute",
-          "Magic Cylinder",
-          "1x Monster Reincarnation"
+          "Trap Dustshoot (si vas 2.º)",
+          "1x D.D. Crow",
+          "1x Beckoning Light"
         ]
       }
     ],
@@ -240,10 +241,15 @@ var TCG_DECK_GUIDES = {
         "what": "Al recibir daño de batalla, puedes Invocarlo Especial de la mano. Gana 600 ATK/DEF por cada carta en tu mano. Puede enviar 1 monstruo de tu mano al GY para robar 1 monstruo rival del mismo Nivel, o copiar el Nivel de 1 monstruo en tu GY.",
         "tip": "Frena OTKs y roba jefes rivales descartando Nv. 4 (Lyla/Wulf) o Nv. 8 (JD). Copia Nv. 4 en GY para hacer Sincronía Nv. 6 con Plaguespreader."
       },
+      "dark armed dragon": {
+        "role": "Jefe Twilight (Limitada a 1)",
+        "what": "No puede Invocarse Normal/Colocarse. Se Invoca Especial desde la mano si tienes EXACTAMENTE 3 monstruos OSCURIDAD en tu Cementerio. Destierra 1 OSCURIDAD de tu GY para seleccionar y destruir 1 carta en el campo (NO es una vez por turno).",
+        "tip": "Con 7 OSCURIDAD en Main (DAD, Chaos Sorcerer, D.D. Crow, Necro Gardna, Tragoedia, Plaguespreader, Gale) y Pot of Avarice / Chaos para ajustar el número exacto, destroza mesas enteras."
+      },
       "chaos sorcerer": {
         "role": "Chaos / Destierro (Limitada a 1)",
         "what": "No puede Invocarse Normal. Se Invoca Especial desde la mano desterrando 1 monstruo LUZ y 1 OSCURIDAD de tu Cementerio. Una vez por turno destierra 1 monstruo boca arriba en el campo (no puede atacar el turno que usa este efecto).",
-        "tip": "Tus DARK del Main son Necro Gardna, Plaguespreader Zombie, Gale y Tragoedia. Ignora efectos de destrucción como Stardust Dragon o Colossal Fighter y además es Nv. 6 para tributar/Sincronía."
+        "tip": "Con 7 OSCURIDAD en Main sale muy seguido. Ignora efectos de destrucción como Stardust Dragon o Colossal Fighter y ayuda a ajustar los 3 DARK exactos para Dark Armed Dragon."
       },
       "plaguespreader zombie": {
         "role": "Cantante Nv. 2",
@@ -261,9 +267,9 @@ var TCG_DECK_GUIDES = {
         "tip": "En Turno 1–2 busca casi siempre a Judgment Dragon; si tu mano está trabada busca Charge of the Light Brigade o Honest."
       },
       "monster reincarnation": {
-        "role": "Recuperación",
+        "role": "Recuperación x2 (Twilight)",
         "what": "Descarta 1 carta y selecciona 1 monstruo en tu GY para añadirlo a tu mano.",
-        "tip": "Recupera a Judgment Dragon u Honest que cayeron por molienda, descartando a Wulf, Necro Gardna o Plaguespreader."
+        "tip": "Con 2 copias recuperas a Judgment Dragon, Dark Armed Dragon, Chaos Sorcerer u Honest que cayeron por molienda, descartando Wulf, Necro Gardna o Plaguespreader."
       },
       "charge of the light brigade": {
         "role": "Buscador Maestro",
@@ -281,9 +287,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Tus objetivos son Ehren (anti-defensa), Jain (2100 ATK) y Garoth (motor de robo)."
       },
       "mystical space typhoon": {
-        "role": "Destrucción Rápida",
+        "role": "Side · Destrucción Rápida",
         "what": "Magia de Juego Rápido: selecciona 1 Mágica o Trampa en el campo y destrúyela.",
-        "tip": "Limpia cartas colocadas en la End Phase rival o rompe cartas continuas molestas (Royal Oppression, Skill Drain, Black Whirlwind)."
+        "tip": "En Twilight va en el Side (igual que en listas de torneo): entra contra Royal Oppression, Skill Drain, Macro Cosmos, Dimensional Fissure y Black Whirlwind."
       },
       "beckoning light": {
         "role": "Remate OTK",
@@ -291,9 +297,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Actívala en la End Phase del rival para evitar destrucción y recuperar 2x Judgment Dragon + Honest/Lumina de golpe."
       },
       "bottomless trap hole": {
-        "role": "Trampa de Invocación",
+        "role": "Side · Trampa de Invocación x2",
         "what": "Cuando el rival Invoca monstruo(s) con 1500+ ATK: destrúyelos y destiérralos.",
-        "tip": "Frena jefes rivales sin dejarlos tocar el Cementerio."
+        "tip": "Ambas copias van en el Side (estilo Twilight): entran en Game 2/3 contra Blackwing, Machina, Gladiator Beast y Sincros pesados."
       },
       "torrential tribute": {
         "role": "Limpieza Masiva",
@@ -341,9 +347,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Sacrifica a Ryko o Wulf para limpiar las trampas de Gladiator Beast o Gadgets."
       },
       "d.d. crow": {
-        "role": "Side · Anti-Cementerio",
+        "role": "Main · Anti-Cementerio / DARK",
         "what": "Efecto Rápido: descártalo de la mano para desterrar 1 carta del Cementerio rival.",
-        "tip": "Corta en seco a Treeborn Frog, Vayu, Plaguespreader, Mezuki o el objetivo de Call of the Haunted/Lumina."
+        "tip": "En Twilight va en el Main: corta en seco a Treeborn Frog, Vayu, Plaguespreader, Mezuki o el objetivo de Lumina/Call, y además suma un monstruo OSCURIDAD en tu GY para DAD y Chaos Sorcerer."
       },
       "fissure": {
         "role": "Side · Destrucción",
@@ -351,9 +357,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Útil contra monstruos molestos como Thunder King Rai-Oh, Fossil Dyna o Stardust."
       },
       "pot of avarice": {
-        "role": "Side · Reciclaje",
+        "role": "Main · Reciclaje y Ajuste DARK",
         "what": "Selecciona 5 monstruos en tu GY, barájalos al Mazo y roba 2 cartas.",
-        "tip": "Evita perder por Deck-Out en duelos largos y recicla a Lumina, Honest y Sincronías."
+        "tip": "Evita perder por Deck-Out, recicla tus Sincronías/Honest y además te permite bajar el conteo de OSCURIDAD exactamente a 3 para invocar a Dark Armed Dragon."
       },
       "call of the haunted": {
         "role": "Side · Resurrección",
@@ -373,12 +379,7 @@ var TCG_DECK_GUIDES = {
       "twister": {
         "role": "Side · Anti-Floodgate",
         "what": "Magia de Juego Rápido: paga 500 LP y selecciona 1 Mágica o Trampa boca arriba en el campo para destruirla.",
-        "tip": "Reemplaza a Jinzo sin bloquear tus propias trampas ni gastar Normal Summon. Destruye al instante Light-Imprisoning Mirror, Royal Oppression, Skill Drain, Black Whirlwind, Dimensional Fissure o Macro Cosmos."
-      },
-      "magic cylinder": {
-        "role": "Trampa · Daño / Freno",
-        "what": "Cuando un monstruo rival declara un ataque: niega ese ataque e inflige daño al rival igual al ATK del monstruo atacante.",
-        "tip": "Frena ataques pesados y castiga al rival cuando cree tener ventaja; útil para rematar en duelos apretados."
+        "tip": "No bloquea tus propias trampas ni gasta Normal Summon. Destruye al instante Light-Imprisoning Mirror, Royal Oppression, Skill Drain, Black Whirlwind, Dimensional Fissure o Macro Cosmos."
       },
       "vanquishing light": {
         "role": "Side · Contraefecto",
