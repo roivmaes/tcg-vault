@@ -1,31 +1,31 @@
 var TCG_DECK_GUIDES = {
   "lightsworn_edison_2010": {
-    "tagline": "Molienda acelerada, Prioridad de Ignición (Edison 2010) y remate OTK con Judgment Dragon + Beckoning Light.",
+    "tagline": "Prioridad Edison 2010 nivel torneo (40+7+15): Prioridad de Ignición, 2x Book of Moon, Solemn Judgment, Trap Dustshoot, Blackwing - Gale, 7 Sincronías y OTK con Judgment Dragon.",
     "golden_rule": {
       "title": "Regla #1 de Edison: Prioridad de Efecto de Ignición al Invocar",
-      "body": "En Abril 2010, al Invocar con éxito un monstruo puedes declarar prioridad para activar su efecto de Ignición ANTES de que el rival responda con Bottomless Trap Hole o Torrential Tribute. Si invocas a Judgment Dragon y pagas 1000 LP (Cadena 1), aunque encadenen Bottomless (Cadena 2), el campo entero igual se destruye. Lo mismo aplica a Card Trooper (muele 3 como costo)."
+      "body": "En Abril 2010, al Invocar con éxito un monstruo puedes declarar prioridad para activar su efecto de Ignición ANTES de que el rival responda con Bottomless Trap Hole o Torrential Tribute. Si invocas a Judgment Dragon y pagas 1000 LP (Cadena 1), aunque encadenen Bottomless (Cadena 2), el campo entero igual se destruye. Lo mismo aplica a Card Trooper (muele 3 como costo) y Blackwing - Gale the Whirlwind (parte a la mitad el ATK rival antes de Bottomless)."
     },
     "phases": [
       {
-        "title": "Fase 1 · Turnos 1–2 (Preparar y Moler)",
+        "title": "Fase 1 · Turnos 1–2 (Control Temprano y Molienda)",
         "points": [
-          "Coloca a Ryko boca abajo o abre con Lyla/Jain para moler rápido y limpiar la primera amenaza.",
-          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acelerar 4 nombres distintos y robar defensas (Honest, Tragoedia, trampas).",
-          "Con Gold Sarcophagus en Turno 1, busca casi siempre a Judgment Dragon (o Charge si tu mano está lenta)."
+          "Yendo 1.º, Trap Dustshoot + Solemn Judgment + 2x Book of Moon te dan un arranque digno de Top 8 en Edison mientras Ryko/Lyla/Jain empiezan a moler.",
+          "Activa Charge of the Light Brigade y Solar Recharge cuanto antes para acumular 4 nombres distintos (10 disponibles con Shire) y robar defensas (Honest, Tragoedia, Book of Moon).",
+          "Usa Book of Moon para resetear tu propio Ryko, proteger a Lyla/Lumina o cortar las Sincronías del oponente."
         ]
       },
       {
-        "title": "Fase 2 · Turnos 3–4 (Desgaste y Control)",
+        "title": "Fase 2 · Turnos 3–4 (Desgaste y 7 Sincronías)",
         "points": [
-          "Fuerza las trampas rivales con 3x Lyla y Ryko ANTES de comprometer tus jugadas grandes.",
-          "Presiona con 2x Wulf (2100), Jain (2100), Garoth y tus Sincronías de Plaguespreader Zombie (Goyo Guardian, Brionac, Catastor).",
-          "Mantén a Necro Gardna en Cementerio y a Honest/Tragoedia en mano para castigar ataques enemigos."
+          "Fuerza trampas rivales con 3x Lyla y Ryko ANTES de comprometer tus jugadas grandes.",
+          "Con tus 2 Cantantes (Plaguespreader Zombie Nv. 2 y Blackwing - Gale Nv. 3) accedes a tus 7 Sincronías legales Edison: Catastor (5), Goyo/Brionac (6), Black Rose/Ancient Fairy (7), Stardust (8) y Mist Wurm (9).",
+          "Mantén a Necro Gardna en Cementerio, Honest/Tragoedia en mano y Solemn Judgment lista para frenar Starlight Road o Royal Oppression."
         ]
       },
       {
         "title": "Fase 3 · Remate OTK (Judgment Dragon)",
         "points": [
-          "Al juntar 4 nombres Lightsworn distintos en GY (recuerda: Judgment Dragon NO cuenta como nombre), baja a Judgment Dragon (3000 ATK), paga 1000 LP y barre todo.",
+          "Al juntar 4 nombres Lightsworn distintos en GY (recuerda: Judgment Dragon NO cuenta como nombre), baja a Judgment Dragon (3000 ATK), paga 1000 LP y barre todo — respaldado por Solemn Judgment contra Starlight Road.",
           "Su efecto de destruir todo NO es una vez por turno: si te lo niegan o algo sobrevive, puedes volver a pagar 1000 LP.",
           "Judgment Dragon + Beckoning Light (recuperando el 2.º JD + Honest en End Phase rival) gana en un solo turno."
         ]
@@ -36,9 +36,9 @@ var TCG_DECK_GUIDES = {
         "name": "1. Beckoning Light OTK (Tu Jugada Ganadora)",
         "req": "Beckoning Light colocada + 2–3 cartas en mano + JD y Honest en GY",
         "steps": [
-          "En la End Phase del rival (para evitar MST/Lyla), activa Beckoning Light.",
+          "En la End Phase del rival (para evitar MST/Dust Tornado/Lyla), activa Beckoning Light.",
           "Descarta tu mano (ideal si descartas Necro Gardna o Plaguespreader) y recupera 2x Judgment Dragon + Honest.",
-          "En tu turno invoca a JD, usa Prioridad para limpiar la mesa (1000 LP), baja el 2.º JD y ataca con respaldo de Honest."
+          "En tu turno invoca a JD, usa Prioridad para limpiar la mesa (1000 LP, con Solemn Judgment cubriendo Starlight Road), baja el 2.º JD y ataca con respaldo de Honest."
         ],
         "result": "Limpieza total de tablero + 6000 a 8000+ de daño directo en 1 turno."
       },
@@ -52,42 +52,45 @@ var TCG_DECK_GUIDES = {
         "result": "5 cartas molidas, hasta +2 robos y alto chance de sacar Wulf gratis."
       },
       {
-        "name": "3. Foolish Burial + Wulf → Celestia / Sincronía",
-        "req": "Foolish Burial + (Celestia en mano O Plaguespreader en GY)",
+        "name": "3. Blackwing - Gale + Cualquier Lightsworn → Sincronías 5 a 9",
+        "req": "Blackwing - Gale the Whirlwind + (Lyla/Wulf/Jain/Ryko/Celestia)",
         "steps": [
-          "Activa Foolish Burial y envía a Wulf del Mazo al GY → Wulf entra gratis (2100 ATK) sin usar Normal Summon.",
-          "Opción A: Tribútalo por Celestia (muele 4 y destruye 2 cartas rivales).",
-          "Opción B: Revive a Plaguespreader (2) + Wulf (4) = Goyo Guardian (2800) o Brionac."
+          "Invoca a Gale (Nv. 3) y declara Prioridad para partir a la MITAD de forma permanente el ATK/DEF del jefe rival (Stardust, Goyo, Machina Fortress, Kristya).",
+          "Combina Gale (3) + Nv. 4 = Black Rose Dragon / Ancient Fairy Dragon (7); Gale (3) + Nv. 3 = Goyo / Brionac (6); Gale (3) + Celestia/Cyber Dragon (5) = Stardust Dragon (8); Gale (3) + Nv. 4 + Ryko (2) = Mist Wurm (9, devuelve 3 cartas)."
         ],
-        "result": "Presión inmediata y ventaja de tablero sin perder tu mano."
+        "result": "Resuelves cualquier jefe enemigo y accedes a todo tu Extra Deck de 7 cartas."
       },
       {
         "name": "4. Truco Plaguespreader + Wulf al Tope (¡Cero Ladrillos!)",
         "req": "Plaguespreader en GY + Wulf en mano + cualquier moledor",
         "steps": [
           "Activa a Plaguespreader Zombie en el GY devolviendo el Wulf atascado al tope del Mazo.",
-          "Muele con Card Trooper, Charge, Ryko, Celestia o en tu End Phase → Wulf cae del tope e ingresa Especial gratis (2100 ATK)."
+          "Muele con Card Trooper, Charge, Ryko, Celestia o tu End Phase → Wulf cae del tope e ingresa Especial gratis (2100 ATK) para hacer Goyo/Brionac (6) o Mist Wurm (9)."
         ],
         "result": "Conviertes una carta muerta en Cantante Nv. 2 + atacante de 2100 ATK."
       },
       {
-        "name": "5. Lyla «Cazatrampas» Antes del Jefe",
-        "req": "Lyla + Judgment Dragon o Sincronía en mano",
+        "name": "5. Apertura Lock Edison: Trap Dustshoot + Book of Moon / Solemn",
+        "req": "Yendo 1.º con Trap Dustshoot (+ Mind Crush tras Side) + Book of Moon / Solemn",
         "steps": [
-          "Invoca Normal a Lyla y declara Prioridad apuntando a la carta colocada más peligrosa.",
-          "Si responden con Bottomless o Torrential, ya gastaron su mejor trampa en un Nv. 4 reciclable y tu JD entra despejado."
+          "En la Standby/Main Phase rival (cuando tenga 4+ cartas), activa Trap Dustshoot: miras TODA su mano y barajas su mejor monstruo al Deck.",
+          "Con información perfecta de su mano (si metiste Mind Crush del Side, le arrancas otra carta clave) y Book of Moon / Solemn Judgment neutralizas su siguiente jugada."
         ],
-        "result": "Proteges tus condiciones de victoria forzando las interrupciones rivales."
+        "result": "Ventaja aplastante desde Turno 1 sin dejar respirar al oponente."
       }
     ],
     "mistakes": [
       {
-        "bad": "Bajar a Judgment Dragon a ciegas contra 2+ colocadas",
-        "fix": "Fuerza primero esas trampas con Lyla, Ryko, MST o Celestia para evitar Starlight Road o Solemn Judgment."
+        "bad": "Bajar a Judgment Dragon a ciegas contra 2+ colocadas sin Solemn Judgment",
+        "fix": "Fuerza primero esas trampas con Lyla, Ryko, MST, Dust Tornado o Celestia para evitar Starlight Road o Solemn Judgment rival."
       },
       {
-        "bad": "Olvidar que Aurkus bloquea tu propia Lumina y Reincarnation",
-        "fix": "Usa Lumina o Monster Reincarnation ANTES de invocar a Aurkus (o sincroniza/tributa a Aurkus primero)."
+        "bad": "Dejar Trap Dustshoot en el Main Deck cuando sabes que vas 2.º en Game 2/3",
+        "fix": "Trap Dustshoot es brutal yendo 1.º, pero muerta si vas 2.º con el rival ya descargando su mano: cámbiala por Dust Tornado, Mind Control o Cyber Dragon yendo 2.º."
+      },
+      {
+        "bad": "Olvidar que Aurkus bloquea tu propia Lumina, Reincarnation y Book of Moon sobre tus LS",
+        "fix": "Usa Lumina, Monster Reincarnation o Book of Moon ANTES de invocar a Aurkus (o sincroniza/tributa a Aurkus primero)."
       },
       {
         "bad": "Descartar a Wulf con Solar Recharge esperando invocarlo",
@@ -95,87 +98,76 @@ var TCG_DECK_GUIDES = {
       },
       {
         "bad": "Activar Honest antes del Damage Step o Necro Gardna tarde",
-        "fix": "Activa Honest en Cálculo de Daño (evita Book of Moon/Compulsory) y destierra a Necro Gardna al declarar ataque o iniciar Battle Phase."
+        "fix": "Activa Honest en Cálculo de Daño (evita Book of Moon rival) y destierra a Necro Gardna al declarar ataque o iniciar Battle Phase."
       },
       {
         "bad": "Perder por Deck-Out al final de la partida",
-        "fix": "Cuenta las cartas restantes en tu Mazo antes de invocar a Celestia (4) o 2x JD (8 en End Phase). Mete Pot of Avarice del Side en duelos lentos."
+        "fix": "Cuenta las cartas restantes en tu Mazo antes de invocar a Celestia (4) o 2x JD (8 en End Phase). Mete Pot of Avarice y Gold Sarcophagus del Side en duelos lentos."
       }
     ],
     "side_guide": [
       {
-        "matchup": "Trampas / Control (Blackwing, GB, Gadgets, Oppression)",
+        "matchup": "Trampas / Floodgates (Royal Oppression, Macro, Skill Drain, Blackwing)",
         "in": [
+          "2x Dust Tornado",
           "Jinzo",
           "Mobius the Frost Monarch",
-          "Brain Control",
-          "Vanquishing Light (1.º)"
+          "Brain Control"
         ],
         "out": [
+          "Trap Dustshoot (si vas 2.º)",
           "Shire",
           "Aurkus",
           "1x Monster Reincarnation",
-          "Compulsory"
+          "1x Bottomless"
         ]
       },
       {
-        "matchup": "Máquinas / Machina / Cyber",
+        "matchup": "Máquinas / Machina / Frog Monarch / Beatdown",
         "in": [
           "2x Cyber Dragon",
-          "Fissure",
-          "Brain Control",
-          "Shrink"
+          "Bottomless Trap Hole (2.ª copia)",
+          "Mirror Force",
+          "Brain Control"
         ],
         "out": [
+          "Trap Dustshoot (si vas 2.º)",
           "Shire",
           "Ehren",
-          "1x Gold Sarcophagus",
-          "1x Monster Reincarnation",
-          "Mirror Force"
+          "Aurkus",
+          "1x Book of Moon"
         ]
       },
       {
-        "matchup": "Cementerio / Mirror (Vayu, Zombies, Lightsworn)",
+        "matchup": "Cementerio / Mirror (Vayu, Zombies, Lightsworn, Frogs)",
         "in": [
           "D.D. Crow",
-          "Needle Ceiling",
-          "Call of the Haunted",
-          "Glorious Illusion"
+          "Mind Control",
+          "Mind Crush",
+          "Call of the Haunted"
         ],
         "out": [
           "Shire",
           "Aurkus",
-          "1x Gold Sarcophagus",
-          "Compulsory"
+          "1x Bottomless",
+          "Trap Dustshoot (si vas 2.º)"
         ]
       },
       {
-        "matchup": "Defensa / Flip (Frog Monarch, Diva, Gravekeeper's)",
+        "matchup": "Defensa / Flip / Control Lento (Gravekeeper's, Diva, Gadgets)",
         "in": [
-          "Shield Crush",
-          "D.D. Crow",
-          "Brain Control",
-          "2x Cyber Dragon"
+          "Mind Control",
+          "2x Dust Tornado",
+          "Gold Sarcophagus",
+          "Pot of Avarice",
+          "Mind Crush"
         ],
         "out": [
           "Shire",
-          "Mirror Force",
-          "Bottomless",
-          "1x Reincarnation",
-          "Aurkus"
-        ]
-      },
-      {
-        "matchup": "Mágicas Clave / Duelos Largos (HERO, Black Whirlwind)",
-        "in": [
-          "Cursed Seal of the Forbidden Spell",
-          "Vanquishing Light",
-          "Pot of Avarice"
-        ],
-        "out": [
-          "Shire",
-          "1x Gold Sarcophagus",
-          "Ehren"
+          "Aurkus",
+          "1x Bottomless",
+          "Torrential Tribute",
+          "Trap Dustshoot (si vas 2.º)"
         ]
       }
     ],
@@ -409,6 +401,56 @@ var TCG_DECK_GUIDES = {
         "role": "Side · Bloqueo Total",
         "what": "Contraefecto: descarta 1 Mágica para negar 1 Mágica rival, destruirla y prohibir que active copias con ese nombre todo el duelo.",
         "tip": "Apaga Miracle Fusion, Future Fusion, Black Whirlwind o Charge rival por toda la partida."
+      },
+      "blackwing - gale the whirlwind": {
+        "role": "Cantante Nv. 3 (Limitada a 1)",
+        "what": "Cantante Nv. 3 OSCURIDAD (1300/400). Una vez por turno reduce a la MITAD de forma permanente el ATK y DEF de 1 monstruo boca arriba rival (en Edison puedes declararlo con Prioridad al Invocar!).",
+        "tip": "Resuelve jefes gigantes (Stardust, Goyo, Machina Fortress, Kristya, Judgment Dragon) y abre las 7 Sincronías de tu Extra Deck (Nv. 5–9) junto a Ryko, Lumina, Lyla, Wulf y Celestia."
+      },
+      "book of moon": {
+        "role": "Ultra Rare x2 · Control Edison",
+        "what": "Magia Rápida (Ilimitada a 3 en Edison): voltea 1 monstruo boca arriba a Posición de Defensa boca abajo.",
+        "tip": "Una de las mejores cartas del formato: frena Sincronías, salva a Lyla/Lumina de Bottomless o Mirror Force, apaga Thunder King/Fossil Dyna/Stardust y resetea a tu propio Ryko."
+      },
+      "solemn judgment": {
+        "role": "Ultra Rare · Contraefecto (Limitada a 1)",
+        "what": "Paga la mitad de tus LP: niega la activación de cualquier Mágica/Trampa o una Invocación Normal/Especial y destrúyela.",
+        "tip": "Siempre es pagable incluso tras usar Judgment Dragon: frena Starlight Road, Royal Oppression, Macro Cosmos, Dimensional Fissure, Heavy Storm o Bottomless."
+      },
+      "trap dustshoot": {
+        "role": "Ultra Rare · Control Mano (Limitada a 1)",
+        "what": "Cuando el rival tiene 4 o más cartas en mano: mira TODA su mano y baraja 1 monstruo de su mano de vuelta al Deck.",
+        "tip": "Top 3 cartas más fuertes yendo 1.º en Edison: quitas su mejor jugada en Turno 1, conoces toda su mano (ideal para Mind Crush y Honests) y sácasela yendo 2.º en Game 2/3."
+      },
+      "ancient fairy dragon": {
+        "role": "Extra · Sincronía 7 (Ultra Rare)",
+        "what": "1 Cantante + 1+ no-Cantantes (2100/3000). Destruye todas las Mágicas de Campo y gana 1000 LP (+ busca otro Campo). O Invoca Especial 1 monstruo Nv. 4- de tu mano (pierdes Battle Phase).",
+        "tip": "Bájala con Gale (3) + Nv.4 o Plaguespreader (2) + Celestia/Cyber Dragon (5): rompe Necrovalley, Geartown o Black Garden y deja un muro insuperable de 3000 DEF."
+      },
+      "stardust dragon": {
+        "role": "Extra · Sincronía 8",
+        "what": "1 Cantante + 1+ no-Cantantes (2500/2000). Cuando se activa un efecto que destruiría carta(s) en campo: tribútalo para negar y destruir; regresa gratis en la End Phase.",
+        "tip": "Sale con Gale (3) + Celestia/Cyber Dragon (5) o Plaguespreader (2) + Nv.4 + Ryko (2). Blinda tu mesa contra Mirror Force, Torrential, Black Rose y Judgment Dragon rival."
+      },
+      "mist wurm": {
+        "role": "Extra · Sincronía 9",
+        "what": "1 Cantante + 2+ no-Cantantes (2500/1500). Al ser Invocado por Sincronía: devuelve hasta 3 cartas que controle el rival a su mano.",
+        "tip": "Invócalo con Plaguespreader (2) + Nv.4 + Nv.3 o Gale (3) + Nv.4 + Ryko (2) para vaciar toda la mesa rival sin activar efectos de destrucción ni Starlight Road."
+      },
+      "mind control": {
+        "role": "Side · Super Rare (Limitada a 1)",
+        "what": "Toma el control de 1 monstruo rival hasta la End Phase (no puede atacar ni ser tributado, pero SÍ sirve como material de Sincronía o para voltearlo).",
+        "tip": "Roba Ryko, Spy o Hamster boca abajo del rival, o úsalo con Plaguespreader / Gale para bajar Goyo, Brionac, Black Rose o Stardust usando su monstruo."
+      },
+      "dust tornado": {
+        "role": "Side · Anti-Floodgate x2",
+        "what": "Destruye 1 Mágica o Trampa rival, y luego puedes Colocar 1 Mágica o Trampa de tu mano.",
+        "tip": "LA carta #1 de Side Deck en Edison: entra contra Royal Oppression, Macro Cosmos, Dimensional Fissure, Skill Drain, Black Whirlwind y mazos llenos de trampas."
+      },
+      "mind crush": {
+        "role": "Side · Control Mano (Limitada a 1)",
+        "what": "Declara 1 nombre de carta: si el rival la tiene en mano, descarta todas sus copias (si fallas, descartas 1 al azar).",
+        "tip": "Combo brutal con Trap Dustshoot (ya viste toda su mano) y castiga cualquier búsqueda rival (Black Whirlwind, Sangan, Stratos, Charge, Gadgets, Beckoning Light)."
       }
     }
   },
@@ -1035,7 +1077,7 @@ var TCG_DECK_GUIDES = {
         "title": "Fase 1 · Turno 1 (Tablero de Hierro: Lancea + Gymir / Toadally / I:P)",
         "points": [
           "Arranca con cualquiera de tus 12+ starters: 2x Revealer, 2x Medallion, 3x Ice Doll, 2x Eria the Water Channeler, 2x Deep Sea Diva, One for One o Swap Frog.",
-          "Tu meta Turno 1 es terminar en Lancea, Ancestral Dragon of the Ice Mountain (3300 ATK) acompañada de Icejade Gymir Aegirine (protección contra destrucción y destierro), Toadally Awesome (omninegador) o I:P Masquerena + respaldos (2x Infinite Impermanence, 2x Destructive Daruma Karma Cannon, Solemn Judgment).",
+          "Tu meta Turno 1 es terminar en Lancea, Ancestral Dragon of the Ice Mountain (3300 ATK) acompañada de Icejade Gymir Aegirine (protección contra destrucción y destierro), Toadally Awesome (omninegador) o I:P Masquerena + respaldos (2x Infinite Impermanence, 2x Destructive Daruma Karma Cannon, Back to the Front).",
           "Cuando el rival Invoca Especial, Lancea trae directo del Deck o mano a General Raiho (1.ª invocación: obliga a descartar) y Medium (2.ª invocación: máx. 1 M/T) mientras gira atacantes a Defensa."
         ]
       },
@@ -1137,12 +1179,12 @@ var TCG_DECK_GUIDES = {
         "matchup": "Yendo 2.º / Contra Tableros Establecidos",
         "in": [
           "Lightning Storm",
-          "Mind Control (roba material para Link/Sincronía)",
-          "Book of Moon",
-          "2x Mystical Space Typhoon"
+          "Enemy Controller (tributa Ice Doll/Ficha y roba jefe rival!)",
+          "2x Mystical Space Typhoon",
+          "Surface"
         ],
         "out": [
-          "Solemn Judgment",
+          "Back to the Front",
           "1x Destructive Daruma Karma Cannon",
           "Torrential Tribute",
           "Defender of the Ice Barrier",
@@ -1150,10 +1192,10 @@ var TCG_DECK_GUIDES = {
         ]
       },
       {
-        "matchup": "Yendo 1.º / Combos y Búsquedas",
+        "matchup": "Yendo 1.º / Combos y Control",
         "in": [
           "Spiritual Water Art - Aoi (¡tributa Ice Doll y dispara Mirror!)",
-          "Mind Crush",
+          "Crackdown (roba material de Enlace en turno rival)",
           "Terror of Trishula",
           "General Gantala"
         ],
@@ -1560,7 +1602,12 @@ var TCG_DECK_GUIDES = {
       "enemy controller": {
         "role": "Side · Versátil",
         "what": "Magia Rápida: cambia posición de batalla de 1 monstruo rival, O tributa 1 monstruo tuyo para robar 1 rival hasta la End Phase.",
-        "tip": "Tributa una ficha o Ice Doll para robar un jefe rival y usarlo en Sincronía."
+        "tip": "Tributa a Ice Doll (¡y además busca Ice Doll Mirror!) o la Ficha de Speaker para robar un jefe rival y usarlo en Enlace o Sincronía."
+      },
+      "crackdown": {
+        "role": "Side · Robo de Material",
+        "what": "Trampa Continua: toma control de 1 monstruo rival (no ataca ni activa efectos, pero SÍ sirve como material de Enlace o Sincronía).",
+        "tip": "Interrumpe en turno rival robando su pieza clave y en tu turno conviértelo en I:P Masquerena, S:P Little Knight, Eria Gentle o Knightmare Unicorn."
       }
     }
   }
