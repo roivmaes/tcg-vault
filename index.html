@@ -4474,15 +4474,9 @@
         if (hasMillStarter && wulfBricks === 0) verdict = "🔥 Apertura Lightsworn Explosiva";
         else if (hasMillStarter) verdict = "⚡ Jugable (usa Wulf de descarte)";
         else if (lowMonsters === 0) verdict = "⚠️ Mano Lenta (sin moledor Nv.4-)";
-      } else if (deckId.includes('hero')) {
-        const hasStarter = handNames.some(n => ['a hero lives', 'vision hero vyon', 'elemental hero blazeman', 'unexpected dai', 'king of the swamp'].includes(n));
-        const hasPoly = handNames.some(n => n.includes('polymerization') || n.includes('fusion substitute'));
-        if (hasStarter && hasPoly) verdict = "🔥 Combo Fusión / Xyz Garantizado";
-        else if (hasStarter) verdict = "⚡ Buen Arranque HÉROE";
-        else if (monsters === 0) verdict = "⚠️ Sin Monstruos (Ladrillo)";
       } else if (deckId.includes('ice_barrier')) {
-        const hasStarter = handNames.some(n => ['ice doll', 'revealer of the ice barrier', 'medallion of the ice barrier', 'spellbook of knowledge'].includes(n));
-        if (hasStarter) verdict = "❄️ Motor AGUA / Sincronía Listo";
+        const hasStarter = handNames.some(n => ['ice doll', 'revealer of the ice barrier', 'medallion of the ice barrier', 'deep sea diva', 'swap frog'].includes(n));
+        if (hasStarter) verdict = "❄️ Motor AGUA / Torneo Listo";
         else if (lowMonsters === 0) verdict = "⚠️ Mano Pesada (niveles altos)";
       } else {
         if (monsters === 0) verdict = "⚠️ Sin Monstruos (Ladrillo)";

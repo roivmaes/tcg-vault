@@ -418,927 +418,427 @@ var TCG_DECK_GUIDES = {
       }
     }
   },
-  "hero_deck": {
-    "tagline": "Consolidado 100% Legal TCG Avanzado (Oct 2026) · 19M / 19S / 2T: 2x Stratos, 2x E-Call, Honest Neos, 2x Dark Fusion, 9 Hand Traps, 2x Book of Moon y 2x Cross Crusader.",
-    "golden_rule": {
-      "title": "Regla #1 de HÉROE: Controla los Locks de Cross Crusader y Evil Assault",
-      "body": "1) El turno que activas Xtra HERO Cross Crusader (x2) NO puedes Invocar Especial monstruos no-HERO en TODO el turno (antes ni después). 2) Evil Assault solo restringe el Extra Deck a 'HERO' DESPUÉS de resolver. Decide al empezar tu turno: Ruta Evil/HÉROE Pura (2x Cross Crusader / Evil Assault → Evil HERO Neos Lord + Wonder Driver + Honest Neos / Darkest Knight / Trinity) O Ruta Extra Meta (Guardian Chimera, S:P Little Knight, Accesscode Talker, Tornado Dragon → AA-ZEUS o TY-PHON)."
-    },
-    "phases": [
-      {
-        "title": "Fase 1 · Si Vas 1.º (Neos Lord + Interacción Rápida)",
-        "points": [
-          "Con 3x A Hero Lives, 2x Stratos, 2x E - Emergency Call y ROTA llegas casi siempre a Stratos → Adusted Gold → Evil Assault → Dead-End Prison → Evil HERO Neos Lord (2500 ATK, indestructible).",
-          "Acompaña tu mesa con Dark Supremacy (buscable por Adusted Gold), 2x Book of Moon, Forbidden Lance, Enemy Controller, Infinite Impermanence y tus 8 Hand Traps monstruo en mano (3x Ash, 3x Veiler, 2x Nibiru).",
-          "En Game 2/3 yendo 1.º, mete 2x Dragon's Mind (7 activadores de 2500 ATK/DEF!), Solemn Warning y Hero's Rule 1 desde el Side Deck."
-        ]
-      },
-      {
-        "title": "Fase 2 · Si Vas 2.º (9 Hand Traps + Magias Rápidas)",
-        "points": [
-          "Frena al rival desde Turno 0 con tus 9 Hand Traps (3x Ash Blossom, 3x Effect Veiler, 2x Nibiru, 1x Imperm).",
-          "Esquiva negadores sobre Stratos o Vyon con 2x Book of Moon, Forbidden Lance y Enemy Controller (robando un jefe enemigo para fusionarlo en Neos Lord o enlazarlo!), y apaga tableros con Forbidden Droplet.",
-          "Si te cortan el combo, cae con TY-PHON o sube a AA-ZEUS tras atacar con Tornado Dragon; en Game 2/3 yendo 2.º entran tus 10 rompecampos/anti-backrow del Side."
-        ]
-      },
-      {
-        "title": "Fase 3 · Remate OTK (Honest Neos + Neos Lord / Darkest Knight / Trinity)",
-        "points": [
-          "Elemental HERO Honest Neos (+2500 ATK en Damage Step) dispara a Vision HERO Trinity a 7500 ATK × 3 ataques, a Neos Lord a 5000 ATK y a Darkest Knight a un doble golpe letal.",
-          "Con 2x Xtra HERO Cross Crusader y 2x Dark Fusion tienes seguimiento garantizado en Turno 3, más reciclaje infinito con Xtra HERO Wonder Driver y Dark Supremacy."
-        ]
-      }
-    ],
-    "combos": [
-      {
-        "name": "1. Combo 1.5 Cartas: A Hero Lives → Evil HERO Neos Lord",
-        "req": "A Hero Lives (o E-Call/ROTA/Stratos) + 1 descarte + Dark Fusion / Adusted Gold",
-        "steps": [
-          "Activa A Hero Lives (sin monstruos boca arriba) → Invoca Especial a Stratos → busca Evil HERO Adusted Gold.",
-          "Descarta Adusted Gold → busca Evil Assault (si ya tienes una de tus 2x Dark Fusion) o Supreme King's Castle.",
-          "Activa Evil Assault descartando 1 carta (ideal Denier o Vicious Claws) → baja del Deck a Evil HERO Dead-End Prison.",
-          "Dead-End Prison envía 1 HÉROE al GY y sustituye a 'Elemental HERO Neos' → Dark Fusion (usando Dead-End Prison + Stratos en campo) → ¡Evil HERO Neos Lord indestructible e intargeteable que roba 1 monstruo rival!"
-        ],
-        "result": "Evil HERO Neos Lord + robo permanente de 1 jefe rival sin gastar tu Normal Summon."
-      },
-      {
-        "name": "2. Liquid Soldier + Wonder Driver + Honest Neos (Doble Fusión OTK)",
-        "req": "Liquid Soldier + Stratos / Vyon + Poly / Dark Fusion",
-        "steps": [
-          "Haz Link-2 en Xtra HERO Wonder Driver con 2 HÉROES y fusiona usando a Liquid Soldier hacia su flecha (Neos Lord, Trinity, Escuridao o Nova Master).",
-          "Cadena 1 Liquid Soldier (robas 2, descartas 1) + Cadena 2 Wonder Driver (recoloca Dark Fusion o Polymerization desde el GY).",
-          "En Damage Step descarta a Elemental HERO Honest Neos (buscable con Stratos/E-Call) → +2500 ATK para cerrar el duelo."
-        ],
-        "result": "Doble Fusión + mano llena de Hand Traps + OTK imparable en Battle Phase."
-      },
-      {
-        "name": "3. Motor Vyon + Denier → 2x Cross Crusader (Seguimiento Turno 1 y Turno 3)",
-        "req": "Vision HERO Vyon (o Foolish Burial) + 1 Guerrero extra",
-        "steps": [
-          "Invoca a Vyon → envía a Destiny HERO - Denier al GY y destierra otro HÉROE del GY para buscar Polymerization.",
-          "Haz Link-2 → Cross Crusader #1 → revive y tributa a Denier para buscar cualquier HÉROE (Adusted Gold, Honest Neos, Stratos o Liquid Soldier).",
-          "En Turno 3, Cross Crusader #2 vuelve a revivir y tributar a Denier del GY para reiniciar el combo al instante."
-        ],
-        "result": "Consistencia total en Turno 1 y recuperación inmediata en juego medio."
-      },
-      {
-        "name": "4. Esquive Táctico: Enemy Controller / Book of Moon / Forbidden Lance",
-        "req": "Stratos o Vyon en campo + Enemy Controller / Book of Moon / Forbidden Lance",
-        "steps": [
-          "Si el rival lanza Effect Veiler o Infinite Impermanence a tu Stratos/Vyon, encadena Book of Moon (resuelve boca abajo), Forbidden Lance (inmune a Imperm) o Enemy Controller (tributa tu monstruo, roba su jefe y Stratos/Vyon igual resuelve!).",
-          "Usa el monstruo robado con Enemy Controller como material de Enlace (S:P / Accesscode) o como 'Monstruo de Efecto en campo' para Evil HERO Neos Lord!"
-        ],
-        "result": "Conviertes interrupciones rivales en ventaja directa y materiales gratis."
-      },
-      {
-        "name": "5. Ruta Meta Sin Lock: Guardian Chimera / S:P / Accesscode / AA-ZEUS",
-        "req": "Turno sin activar Cross Crusader ni Evil Assault",
-        "steps": [
-          "Con Polymerization (mano + campo) baja a Guardian Chimera (3300 ATK, roba + destruye sin seleccionar, intargeteable con Poly en GY).",
-          "Con 2 Nv. 4 haz Tornado Dragon → ataca → AA-ZEUS; o escala Wonder Driver / Dread Decimator / S:P → Accesscode Talker (4300–5300 ATK); si te frenan, cae con TY-PHON."
-        ],
-        "result": "Herramientas de torneo listas para responder a cualquier tablero moderno."
-      }
-    ],
-    "mistakes": [
-      {
-        "bad": "Activar Cross Crusader e intentar bajar S:P Little Knight, Guardian Chimera, Accesscode, Tornado Dragon o ZEUS",
-        "fix": "Cross Crusader te bloquea a 'HERO' TODO el turno. Decide al empezar si juegas Ruta HÉROE o Ruta Extra Meta."
-      },
-      {
-        "bad": "Usar a Honest Neos antes del Damage Step contra Book of Moon o S:P",
-        "fix": "Activa Honest Neos en el Damage Step donde el rival casi nunca puede responder con interrupciones."
-      },
-      {
-        "bad": "Activar ambos efectos de Liquid Soldier en el mismo turno",
-        "fix": "Elige 1 solo efecto por turno: revivir Nv.4- al bajar Normal O robar 2 / descartar 1 al fusionarse."
-      },
-      {
-        "bad": "Hacer Invocación Normal antes de activar A Hero Lives",
-        "fix": "A Hero Lives exige NO controlar monstruos boca arriba; actívala siempre primero."
-      },
-      {
-        "bad": "Intentar bajar a Vision HERO Trinity o Escuridao con Dark Fusion",
-        "fix": "Dark Fusion solo invoca Fusiones Demonio (Neos Lord y Darkest Knight). Usa Polymerization para Guerreros (y bajo Castle, Poly también baja Evil HEROs)."
-      },
-      {
-        "bad": "Olvidar que sin King of the Swamp necesitas a Neos o Dead-End Prison para Neos Lord",
-        "fix": "Cuida tus copias de Elemental HERO Neos y Evil HERO Dead-End Prison (reciclables con Dark Supremacy desde el GY si se gastan)."
-      }
-    ],
-    "side_guide": [
-      {
-        "matchup": "Vs. Backrow / Trampas / Floodgates",
-        "in": [
-          "Harpie's Feather Duster",
-          "Lightning Storm",
-          "Twin Twisters",
-          "Denko Sekka"
-        ],
-        "out": [
-          "2x Nibiru",
-          "1x Effect Veiler",
-          "1x Dark Fusion"
-        ]
-      },
-      {
-        "matchup": "Yendo 2.º / Rompecampos",
-        "in": [
-          "Dark Ruler No More",
-          "Raigeki",
-          "Dark Hole",
-          "Book of Eclipse",
-          "Book of Moon (3.ª)",
-          "Dogoran Kaiju"
-        ],
-        "out": [
-          "Dark Supremacy",
-          "Forbidden Lance",
-          "1x Dark Fusion",
-          "Evil HERO Vicious Claws",
-          "Monster Reborn",
-          "Enemy Controller"
-        ]
-      },
-      {
-        "matchup": "Vs. Combo / Búsquedas Múltiples",
-        "in": [
-          "Droll & Lock Bird (Limitada a 1)",
-          "Dark Ruler No More",
-          "Book of Eclipse"
-        ],
-        "out": [
-          "Forbidden Lance",
-          "Monster Reborn",
-          "Enemy Controller"
-        ]
-      },
-      {
-        "matchup": "Yendo 1.º (Blindar Tablero)",
-        "in": [
-          "2x Dragon's Mind (7 activadores 2500 ATK/DEF!)",
-          "Hero's Rule 1: Five Freedoms (Anti-GY legal TCG)",
-          "Solemn Warning"
-        ],
-        "out": [
-          "2x Nibiru",
-          "Forbidden Droplet",
-          "1x Effect Veiler"
-        ]
-      }
-    ],
-    "card_tips": {
-      "elemental hero stratos": {
-        "role": "Buscador Estrella x2",
-        "what": "Al ser Invocado Normal o Especial: busca 1 monstruo 'HERO' cualquiera del Mazo, O destruye Mágicas/Trampas hasta el número de otros 'HERO' que controles.",
-        "tip": "Blanco #1 de 3x A Hero Lives, 2x E-Call y ROTA: busca a Honest Neos, Adusted Gold, Dead-End Prison, Liquid Soldier, Vyon o Vicious Claws."
-      },
-      "vision hero vyon": {
-        "role": "Starter Principal",
-        "what": "Al ser Invocado, envía 1 'HERO' del Mazo al GY (1/turno). Una vez por turno, destierra 1 'HERO' del GY para añadir 1 'Polymerization' del Mazo.",
-        "tip": "Envía a Denier (para Cross Crusader) o Evil HERO Vicious Claws al GY, y luego destierra 1 HÉROE sobrante para buscar Polymerization o Fusion Substitute."
-      },
-      "elemental hero liquid soldier": {
-        "role": "Ultra Rare · Extender / +2 Robo",
-        "what": "Al ser Invocado Normal revive 1 'HERO' Nv. 4 o menor de tu GY. Si se usa como material de Fusión de un 'HERO' y va al GY o destierro: roba 2 cartas y descarta 1 (1 efecto/turno).",
-        "tip": "Revive a Stratos, Vyon, Blazeman o Dead-End Prison para Xyz/Link, o úsalo para fusionar a Neos Lord/Trinity/Escuridao y acelerar tu mano (+2 robos)."
-      },
-      "elemental hero blazeman": {
-        "role": "Buscador de Poly",
-        "what": "Al Invocarse, añade 1 'Polymerization' del Mazo. O bien envía 1 E-HERO del Mazo al GY y copia su Atributo/ATK/DEF (solo Fusiones el resto del turno; 1 efecto por turno).",
-        "tip": "Tu mejor blanco para A Hero Lives cuando buscas Polymerization rápido, además de ser material FUEGO para Nova Master."
-      },
-      "elemental hero honest neos": {
-        "role": "Hand Trap ATK (+2500)",
-        "what": "Nv. 7 LUZ Guerrero (2500/2000). Efecto Rápido: descártalo para dar +2500 ATK a 1 'HERO' en campo hasta End Phase. O descarta 1 'HERO' para sumar su ATK (1/turno cada efecto).",
-        "tip": "Buscable por 2x Stratos, 2x E-Call y 2x Cross Crusader. Sube a Trinity a 7500 ATK (×3 ataques) o a Neos Lord a 5000 ATK en Damage Step."
-      },
-      "elemental hero neos": {
-        "role": "Material de Neos Lord (2500 ATK)",
-        "what": "Monstruo Normal Nv. 7 (2500/2000, Guerrero LUZ).",
-        "tip": "Bájalo gratis desde el Deck con Spirit of Neos o úsalo desde la mano con Dark Fusion / Polymerization (bajo Supreme King's Castle) para invocar a Evil HERO Neos Lord. También activa Dragon's Mind."
-      },
-      "destiny hero - denier": {
-        "role": "Material de Cross Crusader",
-        "what": "Al Invocarse, puedes poner 1 'Destiny HERO' en el tope del Mazo. Su auto-resurrección de GY (1/duelo) exige tener OTRO 'Destiny HERO' en campo o GY.",
-        "tip": "Como es tu único Destiny HERO, no revive solo: envíalo con Vyon, Dead-End Prison o Foolish Burial para que Xtra HERO Cross Crusader lo reviva y lo tribute buscando cualquier HÉROE (Stratos, Adusted Gold, Liquid Soldier)."
-      },
-      "evil hero adusted gold": {
-        "role": "Ultra Rare · Buscador Evil",
-        "what": "Nv. 4 (2100/800, Demonio LUZ). Descártalo de la mano para añadir 1 'Dark Fusion' o cualquier carta que mencione 'Dark Fusion' (Supreme King's Castle, Evil Assault o Dark Supremacy).",
-        "tip": "Buscable con Stratos y Cross Crusader. Con 1 solo descarte eliges si buscar Evil Assault (combo completo), Dark Fusion (Neos Lord/Darkest Knight), Castle o Dark Supremacy (negación)."
-      },
-      "evil hero dead-end prison": {
-        "role": "Ultra Rare · Sustituto de Neos",
-        "what": "Nv. 4 (1700/1100, Roca LUZ). Envía 1 'HERO' del Mazo al GY y, si fusionas un 'HERO' este turno, esta carta boca arriba sustituye a 1 material nombrado (como 'Elemental HERO Neos').",
-        "tip": "Tráelo directo del Mazo con Evil Assault: envía a Denier o Vicious Claws al GY y fusiónalo junto a cualquier Monstruo de Efecto en campo para bajar a Evil HERO Neos Lord sin necesitar a Neos en mano."
-      },
-      "evil hero vicious claws": {
-        "role": "Extender 2500/2500",
-        "what": "Nv. 7 (2500/2500, OSCURIDAD Demonio). Selecciona 1 'HERO' en campo: se Invoca Especial de la mano en Defensa y le da +300 ATK. Si un monstruo tuyo es destruido en batalla/efecto mientras está en GY, puede revivir (1/duelo).",
-        "tip": "Sus 2500 ATK/DEF originales activan Dragon's Mind al instante, protege combos en mano, sirve para Escuridao y se descarta fácil con Twin Twisters."
-      },
-      "ash blossom & joyous spring": {
-        "role": "Hand Trap x3 / FUEGO",
-        "what": "Cantante Nv. 3 (FUEGO). Descarta para negar un efecto que añada del Mazo a la mano, Invoca Especial desde el Mazo o envíe del Mazo al GY.",
-        "tip": "Tu principal interrupción yendo 2.º; además, como es atributo FUEGO, en caso de apuro incluso sirve en mano como material para Elemental HERO Nova Master."
-      },
-      "effect veiler": {
-        "role": "Hand Trap x3",
-        "what": "En la Main Phase rival, envíalo de la mano al GY para negar los efectos de 1 Monstruo de Efecto rival hasta el final del turno.",
-        "tip": "A 3 copias junto a 3x Ash, 2x Nibiru y 1x Imperm completa tu paquete de 9 Hand Traps para frenar cualquier combo yendo 2.º."
-      },
-      "nibiru, the primal being": {
-        "role": "Hand Trap x2 (Ultra Rare)",
-        "what": "En Main Phase tras 5+ invocaciones rivales: tributa TODOS los monstruos boca arriba en campo, baja Nibiru (3000 ATK) y da una Ficha al rival.",
-        "tip": "Con 2 copias en Main castigas de forma consistente mazos de combo largo; recuerda que puedes usarla también como material para Guardian Chimera o Droplet."
-      },
-      "a hero lives": {
-        "role": "Starter Explosivo",
-        "what": "Sin monstruos boca arriba en campo: paga la mitad de tus LP para Invocar Especial 1 'Elemental HERO' Nv. 4 o menor del Mazo.",
-        "tip": "Actívala como primera carta del turno para traer a Blazeman (busca Poly) o un Nv. 4 sin gastar tu Normal Summon."
-      },
-      "e - emergency call": {
-        "role": "Buscador Elemental HERO x2",
-        "what": "Añade 1 monstruo 'Elemental HERO' desde tu Deck a tu mano (sin límite de una vez por turno).",
-        "tip": "A 2 copias garantiza acceso constante a Stratos, Liquid Soldier, Honest Neos o Blazeman."
-      },
-      "reinforcement of the army": {
-        "role": "Ultra Rare · Buscador Guerrero",
-        "what": "Limitada a 1. Añade 1 monstruo Guerrero de Nivel 4 o menor desde tu Deck a tu mano.",
-        "tip": "Busca a Stratos, Vyon, Liquid Soldier, Blazeman o Denier según lo que falte para tu combo."
-      },
-      "polymerization": {
-        "role": "Fusión Principal",
-        "what": "Invoca por Fusión 1 Monstruo de Fusión usando materiales de tu mano o campo.",
-        "tip": "Tu vía directa para bajar a Vision HERO Trinity, Nova Master, Escuridao, Neos Knight, Tempest o First of the Dragons."
-      },
-      "dark fusion": {
-        "role": "Fusión Evil x2 + Escudo",
-        "what": "Invoca por Fusión 1 Monstruo de Fusión Demonio usando mano o campo. Ese turno el rival NO puede seleccionarlo con efectos.",
-        "tip": "A 2 copias facilita bajar a Evil HERO Neos Lord o Darkest Knight sin depender solo de Adusted Gold; reciclable con Evil Assault y Wonder Driver."
-      },
-      "supreme king's castle": {
-        "role": "Campo · Fusión y +ATK",
-        "what": "Permite Invocar por Fusión monstruos que exijan 'Dark Fusion' usando otras cartas (Polymerization/Fusion Substitute). En batalla de tu Demonio, envía 1 Evil HERO del Deck/Extra al GY para sumar Nivel × 200 ATK.",
-        "tip": "Buscable con Adusted Gold. Te deja bajar a Neos Lord/Darkest Knight con Polymerization y suma +1600 a +2000 ATK en cálculo de daño enviando un Evil HERO del Extra o Deck."
-      },
-      "evil assault": {
-        "role": "Buscador/Invocador Evil",
-        "what": "Descarta 1 carta: añade o Invoca Especial 1 'Evil HERO' Nv. 4 o menor del Deck (restringe el Extra Deck a 'HERO' el resto del turno). En GY (turno siguiente), destiérrala para recuperar 'Dark Fusion'.",
-        "tip": "Descarta Denier o Vicious Claws para traer directo del Deck a Dead-End Prison → Neos Lord instantáneo, y al turno siguiente recicla Dark Fusion desde el Cementerio."
-      },
-      "foolish burial": {
-        "role": "Ultra Rare · Molino Preciso",
-        "what": "Limitada a 1. Envía 1 monstruo cualquiera desde tu Deck al Cementerio.",
-        "tip": "Envía a Denier (para Cross Crusader), Vicious Claws (para su resurrección + destrucción) o Liquid Soldier (para Monster Reborn)."
-      },
-      "monster reborn": {
-        "role": "Resurrección Universal",
-        "what": "Invoca Especial 1 monstruo desde cualquiera de los dos Cementerios.",
-        "tip": "Revive un jefe tuyo ya invocado legalmente, a Vyon/Blazeman o al mejor jefe del GY rival."
-      },
-      "forbidden droplet": {
-        "role": "Rompe-Campos Rápido",
-        "what": "Magia Rápida: envía cartas de tu mano/campo al GY; niega sin seleccionar y reduce a la mitad el ATK de esa misma cantidad de monstruos rivales (no pueden responder con el mismo tipo enviado).",
-        "tip": "Envía a Denier, Vicious Claws, Evil Assault o una Mágica ya activada para apagar jefes inafectables y atravesar campos imposibles."
-      },
-      "book of moon": {
-        "role": "Magia Rápida x2 (+1 Side)",
-        "what": "Voltea 1 monstruo boca arriba a Posición de Defensa boca abajo.",
-        "tip": "Esquiva Effect Veiler / Infinite Impermanence rivales sobre Stratos o Vyon, frena Sincronías/Xyz/Enlaces yendo 1.º y apaga jefes yendo 2.º."
-      },
-      "forbidden lance": {
-        "role": "Escudo Mágico",
-        "what": "Magia Rápida: el monstruo pierde 800 ATK pero es inmune a otras Mágicas/Trampas todo el turno.",
-        "tip": "Salva a Trinity (queda en 4200 ATK) de Mirror Force, Bottomless o Impermanence, o debilita un atacante rival."
-      },
-      "enemy controller": {
-        "role": "Magia Rápida Versátil",
-        "what": "Cambia la posición de batalla de 1 monstruo rival, O tributa 1 monstruo tuyo para robar 1 monstruo rival boca arriba hasta la End Phase.",
-        "tip": "Tributa un HÉROE que iba a recibir Veiler/Imperm para robar el mejor jefe enemigo y usarlo directo como material de Fusión (Neos Lord) o Enlace."
-      },
-      "dark supremacy": {
-        "role": "Negación + Reciclaje Evil",
-        "what": "Niega efectos de cartas boca arriba rivales hasta la cantidad de 'Dark Fusion' y Mágicas que la mencionen en tu GY. En GY (turno siguiente), destiérrala para barajar hasta 5 'HERO' al Deck/Extra.",
-        "tip": "Buscable con Adusted Gold para Turno 1: niega 1–3 amenazas rivales y al turno siguiente recicla tu Cross Crusader, Wonder Driver y fusiones gastadas."
-      },
-      "infinite impermanence": {
-        "role": "Hand Trap / Negación Columna",
-        "what": "Niega los efectos de 1 monstruo boca arriba rival (activable desde la mano si no controlas cartas). Si estaba colocada, también niega Mágicas/Trampas en su columna ese turno.",
-        "tip": "Interrupción limpia yendo 2.º y protección extra yendo 1.º."
-      },
-      "evil hero neos lord": {
-        "role": "Extra · Jefe Supremo (Ultra Rare)",
-        "what": "'Elemental HERO Neos' + 1 Monstruo de Efecto en campo (con Dark Fusion o bajo Supreme King's Castle). 2500/2000. Indestructible por batalla/efectos. Al entrar o cuando un monstruo va al GY rival: toma control PERMANENTE de 1 monstruo rival (1/turno).",
-        "tip": "Tu nueva estrella del mazo: sale fácil con Dead-End Prison + cualquier monstruo en campo, roba jefes enemigos sin devolverlos y sus 2500 ATK activan Dragon's Mind."
-      },
-      "evil hero darkest knight": {
-        "role": "Extra · Fusión OTK",
-        "what": "1 Demonio + 1 Guerrero (con Dark Fusion o bajo Castle). Reduce el ATK de TODOS los monstruos rivales en la suma del ATK original de sus materiales y ataca 2 veces por Battle Phase. Si sale del campo por el rival, revive 1 Demonio o Guerrero.",
-        "tip": "Usando Vicious Claws (2500) + Stratos/Neos (1800–2500) deja el campo rival en 0 ATK para pegar dos veces por daño masivo y flota al morir."
-      },
-      "vision hero trinity": {
-        "role": "Extra · Fusión 8",
-        "what": "3 monstruos 'HERO'. Al Invocarse por Fusión duplica su ATK a 5000 ese turno y puede hacer hasta 3 ataques a monstruos (no ataca directo).",
-        "tip": "Tu rematador absoluto cuando hay monstruos rivales en Ataque. Protegido con Forbidden Lance gana duelos solo."
-      },
-      "elemental hero nova master": {
-        "role": "Extra · Fusión 8",
-        "what": "1 E-HERO + 1 FUEGO (Blazeman, Burstinatrix, Blue Flame, Dogoran). 2600 ATK. Si destruye un monstruo en batalla, roba 1 carta.",
-        "tip": "Fácil de bajar y te mantiene con cartas en mano en partidas largas."
-      },
-      "elemental hero escuridao": {
-        "role": "Extra · Fusión 8",
-        "what": "1 E-HERO + 1 OSCURIDAD (Vyon, Denier, Vicious Claws, Sangan). 2500 ATK (+100 por cada E-HERO en GY).",
-        "tip": "Fusión muy accesible con Vyon/Vicious Claws que además activa Dragon's Mind."
-      },
-      "xtra hero cross crusader": {
-        "role": "Extra · Enlace-2 (x2)",
-        "what": "2 Guerreros. Al Invocarse revive 1 'Destiny HERO' del GY; luego tributa 1 'Destiny HERO' para buscar cualquier 'HERO' del Mazo (bloquea Invocaciones Especiales no-HERO todo el turno).",
-        "tip": "Llevar 2 copias te asegura seguimiento explosivo en Turno 3 reviviendo otra vez a Denier incluso antes de reciclar con Dark Supremacy."
-      },
-      "xtra hero wonder driver": {
-        "role": "Extra · Enlace-2 Reciclador",
-        "what": "2 'HERO' (1900 ATK). Cuando un 'HERO' es Invocado a una zona a la que apunta: coloca desde tu GY 1 'Polymerization', 'Fusion' (Dark Fusion / Fusion Substitute) o 'Change'. Al destruirse invoca 1 'HERO' de tu mano.",
-        "tip": "Invoca a Neos Lord, Trinity o Escuridao en su flecha para recuperar inmediatamente Dark Fusion o Polymerization gratis y hacer una 2.ª Fusión."
-      },
-      "xtra hero dread decimator": {
-        "role": "Extra · Enlace-3",
-        "what": "2+ monstruos 'HERO'. 2500 ATK. Él y los HERO a los que apunta ganan +100 ATK por cada HERO distinto en GY, y hace daño de penetración.",
-        "tip": "Potencia toda la mesa, remata contra Defensa y activa Dragon's Mind."
-      },
-      "guardian chimera": {
-        "role": "Extra · Fusión 9 (Ultra Rare)",
-        "what": "3 monstruos con nombres distintos (mín. 1 de mano y 1 de campo). Al fusionarse con Mágica: roba igual a los de mano y destruye sin seleccionar igual a los de campo. Intargeteable mientras 'Polymerization' esté en GY.",
-        "tip": "Tu mejor fusión genérica con Polymerization cuando NO usaste el lock de Cross Crusader/Evil Assault: rompe 1–2 cartas sin seleccionar y te recarga la mano."
-      },
-      "s:p little knight": {
-        "role": "Extra · Enlace-2 Meta",
-        "what": "2 Monstruos de Efecto. Si usa un monstruo del Extra Deck como material, destierra 1 carta en campo o GY al entrar. Efecto Rápido: si el rival activa un efecto, destierra 2 monstruos (incl. 1 tuyo) hasta la End Phase.",
-        "tip": "La mejor interrupción genérica del juego: protege a tus jefes, destierra cartas molestas y escala hacia Accesscode Talker (cuando no activas Cross Crusader/Evil Assault)."
-      },
-      "accesscode talker": {
-        "role": "Extra · Enlace-4 (Ultra Rare)",
-        "what": "2+ Monstruos de Efecto. El rival NO puede encadenar a sus efectos. Gana Enlace × 1000 ATK (4300 o 5300) y destierra Enlaces distintos en tu GY para destruir cartas rivales sin límite de una vez por turno.",
-        "tip": "Sube desde Dread Decimator (5300 ATK) o Wonder Driver/S:P (4300 ATK) en turnos sin lock de Cross Crusader para barrer el campo y cerrar el duelo."
-      },
-      "tornado dragon": {
-        "role": "Extra · Xyz Rango 4",
-        "what": "2 monstruos Nv. 4 (2100 ATK). Efecto Rápido: desacopla 1 material para destruir 1 Mágica o Trampa en el campo.",
-        "tip": "Excelente jugada Turno 1 con Stratos + Liquid/Blazeman (sin lock HÉROE) para destruir Campos/Floodgates en turno rival y luego escalar a AA-ZEUS."
-      },
-      "divine arsenal aa-zeus - sky thunder": {
-        "role": "Extra · Xyz Rango 12",
-        "what": "3000/3000. Si un Xyz batalló este turno, se Invoca sobre él transfiriendo materiales. Efecto Rápido: desacopla 2 para enviar todas las demás cartas del campo al GY.",
-        "tip": "Botón de reinicio en turno rival tras pegar con Castel, Emeral o Excalibur."
-      },
-      "super starslayer ty-phon - sky crisis": {
-        "role": "Extra · Xyz Rango 12",
-        "what": "En el turno en que el rival Invocó 2+ del Extra Deck, se Invoca sobre tu monstruo con mayor ATK (no puedes Invocar más ese turno). Ningún jugador activa efectos de monstruos con ≥3000 ATK y devuelve 1 monstruo a la mano sin seleccionar.",
-        "tip": "Tu salvavidas yendo 2.º si te frenan los combos: cae encima de cualquier HÉROE, apaga los jefes gigantes del rival y limpia su mejor amenaza."
-      },
-      "harpie's feather duster": {
-        "role": "Limpieza Backrow",
-        "what": "Destruye todas las Cartas Mágicas y de Trampa del rival.",
-        "tip": "Elimina toda la defensa de trampas antes de fusionar a Vision HERO Trinity."
-      },
-      "lightning storm": {
-        "role": "Limpieza Flexible",
-        "what": "Si no controlas cartas boca arriba: destruye todos los monstruos rivales en Posición de Ataque O todas sus Mágicas/Trampas.",
-        "tip": "Abridor brutal yendo 2.º para forzar negadores antes de bajar tu motor HÉROE."
-      },
-      "twin twisters": {
-        "role": "Destrucción Rápida",
-        "what": "Magia Rápida: descarta 1 carta para destruir hasta 2 Mágicas/Trampas en el campo.",
-        "tip": "Limpia backrow en End Phase rival descartando a Denier, Breakthrough Skill o Galaxy Cyclone."
-      },
-      "denko sekka": {
-        "role": "Side · Anti-Backrow",
-        "what": "1700 ATK. Mientras no controles M/T colocadas, ningún jugador puede colocar ni activar M/T colocadas.",
-        "tip": "Apaga mazos llenos de trampas yendo 2.º (no coloques tus M/T antes)."
-      },
-      "dark ruler no more": {
-        "role": "Apagón de Tablero",
-        "what": "Niega los efectos de todos los monstruos boca arriba rivales todo el turno (no pueden responder con efectos de monstruos). El rival no recibe daño de batalla ese turno.",
-        "tip": "Rompe campos llenos de negaciones y termina con Castel/Excalibur → AA-ZEUS o First of the Dragons."
-      },
-      "raigeki": {
-        "role": "Limpieza Monstruos",
-        "what": "Destruye todos los monstruos que controla el oponente.",
-        "tip": "Despeja el camino antes de atacar o para forzar negaciones rivales."
-      },
-      "dark hole": {
-        "role": "Limpieza Total",
-        "what": "Destruye todos los monstruos en el campo.",
-        "tip": "Abridor yendo 2.º cuando la mesa rival está llena y la tuya vacía."
-      },
-      "book of eclipse": {
-        "role": "Side · Rompe-Tablero",
-        "what": "Voltea todos los monstruos boca arriba a Defensa boca abajo. En End Phase voltea los del rival boca arriba y roba 1 por cada uno.",
-        "tip": "Apaga tableros enteros con negaciones para barrerlos antes de la End Phase."
-      },
-      "dogoran, the mad flame kaiju": {
-        "role": "Side · Kaiju / FUEGO",
-        "what": "3000 ATK. Se Invoca Especial en el campo rival tributando 1 monstruo suyo (sin que pueda responder).",
-        "tip": "Elimina jefes inmunes o con múltiples negaciones, y en mano sirve como FUEGO para Nova Master."
-      },
-      "droll & lock bird": {
-        "role": "Side · Anti-Buscadores",
-        "what": "Efecto Rápido: cuando el rival añade una carta del Mazo a su mano fuera de la Draw Phase, descarta a Droll para impedir que ambos añadan más cartas del Mazo ese turno.",
-        "tip": "Paraliza por completo mazos de combo con múltiples búsquedas por turno."
-      },
-      "dragon's mind": {
-        "role": "Side Yendo 1.º · Omninegación x2",
-        "what": "Si controlas un monstruo con 2500 ATK o DEF originales: niega la activación de Mágica, Trampa o efecto de monstruo y destrúyelo. En GY, paga 2500 LP para re-colocarla.",
-        "tip": "Entra en Game 2/3 cuando sabes que vas 1.º; se activa con 7 cartas de tu mazo (Neos Lord, Trinity, Escuridao, Dread Decimator, Honest Neos, Neos y Vicious Claws)."
-      },
-      "hero's rule 1: five freedoms": {
-        "role": "Side Yendo 1.º · Anti-GY (Legal TCG)",
-        "what": "Destierra hasta 5 cartas de cualquier Cementerio(s). En tu GY (turno posterior), destiérrala para Invocar Especial 1 'Elemental HERO' desterrado ignorando condiciones.",
-        "tip": "Reemplaza a Dimensional Barrier (Prohibida en TCG Avanzado Oct 2026): apaga mazos de Cementerio yendo 1.º y revive un E-HERO desterrado por Vyon o S:P."
-      },
-      "solemn warning": {
-        "role": "Contraefecto",
-        "what": "Paga 2000 LP para negar una Invocación o una carta/efecto que Invoca Especial y destruirlo.",
-        "tip": "Corta en seco las jugadas más peligrosas del rival."
-      }
-    }
-  },
   "ice_barrier_water": {
-    "tagline": "100% Legal TCG Avanzado (Oct 2026 — sin Trishula prohibida, con Brionac y 3x Medallion) · Main 24/24 AGUA: Lancea, Gymir, Chengying, Toadally Awesome y Combo Zealantis.",
+    "tagline": "Modo Torneo 40+15+15 (100% Legal TCG Oct 2026) · 12 Hand Traps/Interrupciones + Motor AGUA sin bricks: Lancea, Gymir, Chengying, Toadally, Zealantis, Accesscode y TY-PHON.",
     "golden_rule": {
-      "title": "Regla #1 de Ice Barrier: El Lock AGUA Es Tu Arma Letal (Combo Zealantis) — Cuida Prior y Silent Angler",
-      "body": "Tu Main y Side tienen monstruos 100% AGUA (Fishborg Launcher y Eria Channeler siempre activos) y el Extra Deck es 100% legal en TCG Avanzado Oct 2026 (Brionac reemplaza a Trishula prohibida; Toadally Awesome sigue Ilimitada!). 1) Con el lock AGUA de Revealer/Ice Doll activo, Worldsea Dragon Zealantis destierra TODO el campo rival no-AGUA PARA SIEMPRE. 2) Prior (efecto propio) bloquea Nv.5+, pero NO bloquea Xyz (Toadally Awesome) ni Enlaces (Eria/I:P/S:P/Zealantis). 3) Baja siempre a Silent Angler como tu última Invocación Especial desde la mano."
+      "title": "Regla #1 de Ice Barrier Torneo: Controla el Lock AGUA (Zealantis vs. S:P/Accesscode) y Cuida tus Recursos",
+      "body": "Al añadir 7 Hand Traps monstruo (Ash, Veiler, Nibiru, Droll) salen Fishborg, Moulinglacia y One for One: ahora tu Cementerio ya no necesita ser 100% AGUA y tu mano tiene interacción inmediata tanto yendo 1.º como 2.º. 1) Con el lock AGUA de Revealer/Ice Doll activo, Worldsea Dragon Zealantis destierra TODO el campo rival no-AGUA PARA SIEMPRE. 2) Sin lock AGUA (abriendo con Diva, Swap Frog o Twin Pillars), tienes acceso a S:P Little Knight, Accesscode Talker y TY-PHON. 3) Baja siempre a Silent Angler como tu última Invocación Especial desde la mano y cuida tu única copia física de Coral Dragon."
     },
     "phases": [
       {
-        "title": "Fase 1 · Turno 1 (Tablero de Hierro: Lancea + Gymir / Toadally / I:P)",
+        "title": "Fase 1 · Turno 1 (Tablero de Hierro + Hand Traps)",
         "points": [
-          "Ahora con 3x Medallion of the Ice Barrier tienes 13+ starters consistentes (3x Medallion, 2x Revealer, 3x Ice Doll, 2x Eria Channeler, 2x Deep Sea Diva, One for One, Swap Frog).",
-          "Tu meta Turno 1 es terminar en Lancea, Ancestral Dragon of the Ice Mountain (3300 ATK) acompañada de Icejade Gymir Aegirine (protección contra destrucción y destierro), Toadally Awesome (omninegador legal TCG) o I:P Masquerena + respaldos (2x Infinite Impermanence, 2x Destructive Daruma Karma Cannon, Torrential).",
-          "Cuando el rival Invoca Especial, Lancea baja directo del Deck o mano a General Raiho (1.º: obliga a descartar) y Medium (2.º: máx. 1 M/T) mientras gira atacantes a Defensa."
+          "Tienes 11 starters directos (3x Medallion, 2x Revealer, 3x Ice Doll, 2x Deep Sea Diva, 1x Swap Frog) más Foolish Burial y Monster Reborn para extender.",
+          "Tu meta Turno 1 es terminar en Lancea, Ancestral Dragon of the Ice Mountain (3300 ATK) junto a Icejade Gymir Aegirine, Chengying o Toadally Awesome, respaldados por 3x Infinite Impermanence, 2x Destructive Daruma Karma Cannon y tus Hand Traps en mano.",
+          "Al primer Special Summon rival, Lancea baja del Deck o mano a General Raiho (obliga a descartar por cada efecto de monstruo); al segundo, baja a Medium (máx. 1 M/T por turno)."
         ]
       },
       {
-        "title": "Fase 2 · Turno 2–3 (Destierro, Brionac y Reciclaje)",
+        "title": "Fase 2 · Turno 2–3 (Rompecampos, Reciclaje y Escalada)",
         "points": [
-          "Si el rival quita a Lancea, su efecto flotante Invoca por Sincronía gratis a Trishula, Zero Dragon (destierra 3 sin seleccionar), Gungnir o Brionac, Dragon of the Ice Barrier (devuelve amenazas a la mano).",
-          "Usa Destructive Daruma Karma Cannon para barrer monstruos Enlace e inafectados, y dispara a Chengying cada vez que destierres a Speaker, Revealer, Aqua Spirit o S:P Little Knight.",
-          "Recarga mano con Spellbook of Knowledge (10 Spellcasters: +2 + Ice Doll Mirror), Coral Dragon (+1), Ravenous Crocodragon Archethys (+2) y Salvage."
+          "Yendo 2.º, frena al rival con Ash/Veiler/Nibiru/Droll/Imperm y rompe su mesa con 2x Forbidden Droplet (enviando Ice Doll, Zuijin, Speaker o Revealer al GY para doble valor), Brionac, Gungnir o Super Starslayer TY-PHON.",
+          "Si el rival elimina a Lancea, su efecto flotante Invoca por Sincronía gratis a Trishula, Zero Dragon (destierra 3 sin seleccionar), Gungnir o Brionac.",
+          "Usa Dewloren para reciclar Freezing Chains, Twin Pillars of Ice para generar 2 Fichas Aqua Nv. 1 + Normal extra de AGUA, y dispara a Chengying al desterrar a Speaker, Revealer, Aqua Spirit o S:P."
         ]
       },
       {
-        "title": "Fase 3 · Remate Letal (Combo Zealantis + Moulinglacia)",
+        "title": "Fase 3 · Remate Letal (Zealantis Lock o Accesscode Plan B)",
         "points": [
-          "Con el lock de AGUA activo (tras Revealer o Ice Doll), haz Link-4 → Worldsea Dragon Zealantis: destierra todo el campo rival no-AGUA permanentemente y ataca con mesa despejada.",
-          "Cuadra EXACTAMENTE 5 AGUA en el GY (Aqua Spirit, Salvage, Fishborg, Freezing Chains) para bajar gratis a Moulinglacia y vaciar 2 cartas de la mano rival antes del golpe final."
+          "Con el lock AGUA activo (tras Revealer o Ice Doll), escala vía Eria the Water Charmer, Gentle → Worldsea Dragon Zealantis: destierra todo el campo rival no-AGUA permanentemente sin seleccionar ni destruir.",
+          "En turnos sin lock AGUA (arrancando con Deep Sea Diva, Swap Frog o Monster Reborn), remata directo con S:P Little Knight + Eria → Accesscode Talker (5300 ATK + múltiples destrucciones) o barre la mesa con Trishula Zero + Chengying."
         ]
       }
     ],
     "combos": [
       {
-        "name": "1. Combo Maestro Turno 1: 3x Medallion / Revealer → Lancea + Bloqueo Doble",
-        "req": "Medallion / Revealer (o Eria / Ice Doll) + 1 descarte + Extender Nv.4",
+        "name": "1. Combo Maestro Turno 1: Medallion / Revealer + Zuijin → Lancea + Bloqueo Doble",
+        "req": "Revealer (o Medallion/Ice Doll) + cualquier descarte (ideal Zuijin o Speaker) + Extensor Nv. 4",
         "steps": [
-          "Invoca a Revealer (Nv. 4), descarta 1 (ideal Fishborg Launcher o Speaker) → Invoca del Deck a Hexa Spirit (Nv. 1).",
-          "Hexa Spirit envía a Cryomancer (2) al GY y se vuelve Nv. 2 → Revealer (4) + Hexa Spirit (2) = Coral Dragon (Cantante Nv. 6) — o Brionac (6) si vas 2.º para limpiar.",
-          "Suma Speaker, Silent Angler o Aqua Spirit (Nv. 4) → Coral Dragon (6) + Nv. 4 = Lancea, Ancestral Dragon (Nv. 10) + robas 1 carta por Coral Dragon.",
-          "En turno rival, ante sus Invocaciones Especiales, Lancea invoca del Deck/mano a General Raiho (1.º) y Medium (2.º). Si quitan a Lancea, entra Trishula Zero (100% legal TCG) y destierra 3 cartas rivales."
+          "Invoca a Revealer (Nv. 4), descarta 1 carta (incluso una Hand Trap repetida o Zuijin/Speaker) → Invoca del Deck a Hexa Spirit (Nv. 1).",
+          "Hexa Spirit envía a Zuijin (si no lo descartaste) o Cryomancer (Nv. 2) al GY para volverse Nivel 2 → Revealer (4) + Hexa Spirit (2) = Coral Dragon (Cantante Nv. 6).",
+          "Revive a Zuijin (o suma Speaker/Silent Angler/Aqua Spirit Nv. 4) → Coral Dragon (6) + Nv. 4 = Lancea, Ancestral Dragon (Nv. 10) + robas 1 carta por Coral Dragon.",
+          "En turno rival, Lancea baja gratis del Deck/mano a General Raiho (1.º) y Medium (2.º). Si eliminan a Lancea, cae Trishula Zero y destierra 3 cartas rivales."
         ],
-        "result": "Lancea (3300 ATK) + robo extra + doble bloqueo en turno rival + seguro automático de Trishula Zero."
+        "result": "Lancea (3300 ATK) + robo extra + doble floodgate en turno rival + flotante de Trishula Zero."
       },
       {
         "name": "2. Combo Competitivo YCS: Lock AGUA + Worldsea Dragon Zealantis",
         "req": "Revealer o Ice Doll activados este turno + cuerpos para Enlace-4",
         "steps": [
-          "Activa primero el efecto de Revealer of the Ice Barrier o Ice Doll: ahora NO puedes Invocar Especial monstruos no-AGUA el resto del turno.",
-          "Escala mediante Eria the Water Charmer, Gentle (Enlace-2 AGUA) + 2 cuerpos hacia Worldsea Dragon Zealantis (Enlace-4 AGUA).",
-          "Activa el efecto de Zealantis en Main Phase: destierra TODOS los monstruos en ambos campos y luego TÚ intentas devolverlos. Tus monstruos AGUA regresan listos para atacar, pero ¡TODOS los monstruos no-AGUA del rival quedan DESTERRADOS PERMANENTEMENTE (sin seleccionar ni destruir)!"
+          "Activa primero Revealer of the Ice Barrier o Ice Doll: quedas bajo restricción de Invocar Especial solo monstruos AGUA el resto del turno.",
+          "Escala usando Eria the Water Charmer, Gentle (Enlace-2 AGUA) + 2 cuerpos hacia Worldsea Dragon Zealantis (Enlace-4 AGUA).",
+          "Activa Zealantis en Main Phase: destierra TODOS los monstruos en ambos campos y luego TÚ intentas devolverlos. Tus AGUA regresan listos para pegar, pero TODOS los monstruos no-AGUA rivales quedan DESTERRADOS PARA SIEMPRE."
         ],
-        "result": "Borrado total e ineludible del tablero rival + dispara a Chengying si estaba en campo."
+        "result": "Borrado total e ineludible del campo rival + dispara a Chengying si estaba en mesa."
       },
       {
-        "name": "3. Motor Deep Sea Diva / Swap Frog → Toadally Awesome o Gymir Aegirine",
-        "req": "(Swap Frog + Prior / Cryomancer / Dupe Frog) O (Deep Sea Diva + Extender)",
+        "name": "3. Motor Swap Frog + Cryomancer → Toadally Awesome (Omninegador)",
+        "req": "Swap Frog + 1 AGUA para descartar (Zuijin/Speaker/Revealer) + forma de bajar Cryomancer (Revealer/Freezing Chains/Monster Reborn)",
         "steps": [
-          "Línea Toadally (100% legal TCG): Invoca a Swap Frog (descarta AGUA) → envía a Dupe Frog o Prior al GY; junta otro Aqua Nv. 2 (Prior, Cryomancer o Dupe Frog) → Toadally Awesome (omninegador que roba la carta negada).",
-          "Línea Diva: Invoca Normal a Deep Sea Diva (Nv. 2) → trae directo del Deck a Hexa Spirit (Nv. 1) → Hexa envía a Defender (3) o Prior (2) al GY → sube directo a Brionac / Coral Dragon / Icejade Gymir Aegirine o Eria Gentle / I:P Masquerena."
+          "Descarta Zuijin/Speaker/Revealer para Invocar Especial a Swap Frog (Nv. 2 Aqua) → envía a Cryomancer of the Ice Barrier (Nv. 2 Aqua) del Deck al GY.",
+          "Revive a Cryomancer con Freezing Chains o Monster Reborn (o baja a Cryomancer desde Deck con Revealer) junto a Swap Frog.",
+          "Superpone Swap Frog (2) + Cryomancer (2) → Toadally Awesome (Rango 2): omninega y roba 1 carta rival, y al ir al GY recicla a Revealer o Deep Sea Diva."
         ],
-        "result": "Omninegación directa (Toadally) o escudo indestructible contra todo efecto (Gymir Aegirine) desde Turno 1."
+        "result": "Omninegación directa que roba cartas + reciclaje de tu mejor starter al salir del campo."
       },
       {
-        "name": "4. Motor Ice Doll + Spellbook of Knowledge + Eria Channeler (+3 de Ventaja)",
-        "req": "Ice Doll + Spellbook of Knowledge O Eria the Water Channeler + Fishborg/Hexa",
+        "name": "4. Línea Deep Sea Diva + Twin Pillars of Ice → Gymir Aegirine / Chengying / Trishula Zero",
+        "req": "Deep Sea Diva (Nv. 2) + Twin Pillars of Ice o Extensor Nv. 4",
         "steps": [
-          "Descarta Eria the Water Channeler + Fishborg Launcher (Nv. 1) → buscas CUALQUIER monstruo AGUA del Deck (Revealer, Diva, Swap Frog, Moulinglacia) y Fishborg revive gratis del GY.",
-          "Invoca a Ice Doll → busca a Revealer, Speaker o Medium → activa Spellbook of Knowledge (10 Spellcasters en Main!) enviando a Ice Doll al GY → robas 2 cartas e Ice Doll busca gratis Ice Doll Mirror."
+          "Invoca Normal a Deep Sea Diva → Invoca Especial directo del Deck a Hexa Spirit (Nv. 1).",
+          "Hexa Spirit envía a Defender (3) al GY y copia Nivel 3 (o envía Zuijin para revivirlo) → combina Diva (2) + Hexa/Zuijin/Fichas de Twin Pillars (Nv. 1 x2) + Nv. 4 para cuadrar Sincronía Nv. 9 (Crocodragon), Nv. 10 (Icejade Gymir Aegirine / Chengying / Lancea) o Nv. 11 (Trishula Zero).",
+          "Al turno siguiente, destierra Twin Pillars del GY para ganar una Invocación Normal extra de un monstruo AGUA."
         ],
-        "result": "Mano explotada de recursos y Cementerio 100% AGUA listo para Fishborg y Moulinglacia."
+        "result": "Escalada flexible a Sincronías Nv. 9–11 sin depender de Revealer ni bloquear enlaces genéricos."
       },
       {
-        "name": "5. Chengying + I:P Masquerena → S:P Little Knight / Karma Cannon / Brionac",
-        "req": "Chengying + (I:P Masquerena / Gymir Aegirine / Karma Cannon)",
+        "name": "5. Plan B sin Lock AGUA: Eria + S:P Little Knight → Accesscode Talker / TY-PHON",
+        "req": "Turno sin efecto de Revealer/Ice Doll + cuerpos (Diva, Swap Frog, Monster Reborn, Fichas)",
         "steps": [
-          "Termina en Chengying (Nv. 10) junto a I:P Masquerena + 1 cuerpo o Icejade Gymir Aegirine.",
-          "En turno rival, I:P baja a S:P Little Knight indestructible → destierra 1 amenaza → dispara a Chengying para desterrar 1 carta del campo y 1 del Cementerio rival sin seleccionar.",
-          "Contra Enlaces o jefes inafectados activa Destructive Daruma Karma Cannon, o en tu turno limpia con Brionac (descartando Fishborg/Speaker) antes de atacar."
+          "Haz Eria the Water Charmer, Gentle (Enlace-2) para revivir un AGUA rival o S:P Little Knight (Enlace-2) para desterrar 1 amenaza del campo/GY.",
+          "Combina Eria + S:P (o cuerpos extra) → Accesscode Talker (5300 ATK al usar un Enlace-3/4 o 4300 ATK con Enlace-2 + destrucciones sin respuesta desterrando Eria AGUA y S:P OSCURIDAD).",
+          "Si vas 2.º contra una mesa con 2+ invocaciones del Extra y te frenan el arranque, cae directo Super Starslayer TY-PHON - Sky Crisis sobre tu monstruo de mayor ATK para apagar jefes de 3000+ ATK y rebotar 1 amenaza."
         ],
-        "result": "Control opresivo de campo y Cementerio con respuestas a cualquier tipo de jefe."
+        "result": "Remate OTK rápido (Accesscode) o botón de emergencia ineludible yendo segundo (TY-PHON)."
       }
     ],
     "mistakes": [
       {
-        "bad": "Usar a Revealer o Ice Doll ANTES de invocar a I:P Masquerena, S:P Little Knight o Knightmare Unicorn",
-        "fix": "Revealer e Ice Doll te bloquean a AGUA el resto del turno. Haz I:P/S:P/Unicorn ANTES de ese lock (o invócalos en turno rival con I:P); tras el lock haz Eria Gentle, Toadally, Zealantis y todas tus Sincronías AGUA."
+        "bad": "Usar Revealer o Ice Doll ANTES de intentar bajar a S:P Little Knight, Accesscode Talker o TY-PHON",
+        "fix": "Revealer e Ice Doll te bloquean a Invocaciones Especiales de AGUA el resto del turno. Si planeas usar S:P, Accesscode o TY-PHON, hazlo en turnos sin ese lock (o antes de activar Revealer/Ice Doll); con el lock activo juega Zealantis, Eria, Toadally y tus Sincronías AGUA."
       },
       {
-        "bad": "Creer que Prior (por su efecto propio) bloquea a Toadally Awesome o a los Enlaces",
-        "fix": "Prior solo bloquea monstruos de Nivel 5 o superior: Xyz (Toadally Awesome) y Enlaces (Eria, I:P, S:P, Zealantis) NO tienen Nivel y SÍ entran. Evita su efecto propio solo si vas a hacer Sincronías ese turno."
+        "bad": "Bajar a Silent Angler antes que a Speaker, Ice Doll, Swap Frog, General Wayne o Aqua Spirit",
+        "fix": "Silent Angler te impide hacer más Invocaciones Especiales desde la mano el resto del turno: bájalo SIEMPRE como tu último extensor desde mano."
       },
       {
-        "bad": "Bajar a Silent Angler antes que a Speaker, Ice Doll, Swap Frog o Moulinglacia",
-        "fix": "Silent Angler bloquea futuras Invocaciones Especiales desde la mano: bájalo siempre como tu última jugada desde mano."
+        "bad": "Gastar tu única copia física de Coral Dragon sin plan de seguimiento",
+        "fix": "En tu colección tienes 1 copia física de Coral Dragon (Accesscode Talker ocupa el slot 15). Úsalo siempre para escalar directo a Lancea/Gymir/Chengying/Crocodragon robando 1 carta, y usa Hexa Spirit + Defender o Diva para las demás Sincronías."
       },
       {
-        "bad": "Intentar bajar a Trishula Zero con solo 2 monstruos",
-        "fix": "Trishula, Zero Dragon exige 1 Cantante + 2 O MÁS no-Cantantes (ej. Coral 6 + Nv.4 + Ficha Speaker 1 = 11). Con solo 2 monstruos haz Lancea, Gymir, Chengying, Crocodragon, Gungnir o Brionac."
+        "bad": "Intentar invocar a Trishula, Zero Dragon of the Ice Barrier con solo 2 monstruos",
+        "fix": "Trishula Zero exige 1 Cantante + 2 O MÁS no-Cantantes (ej. Coral Dragon 6 + Nv.4 + Ficha de Speaker/Twin Pillars 1 = 11, o Defender 3 + Nv.4 + Nv.4). Con solo 2 monstruos haz Lancea, Gymir, Chengying, Crocodragon, Gungnir o Brionac."
+      },
+      {
+        "bad": "Usar Forbidden Droplet o Revealer descartando cartas al azar en vez de Zuijin/Speaker/Ice Doll",
+        "fix": "Enviar Zuijin (revive gratis con IB Nv.3+), Speaker (genera Ficha Nv.1 desde GY), Revealer (paga futuros descartes desde GY) o Ice Doll en campo (busca Ice Doll Mirror) convierte el costo en +1 real."
       },
       {
         "bad": "Olvidar que Lancea puede invocar a Raiho/Medium también desde tu MANO y Cementerio",
-        "fix": "Robar a General Raiho o Medium en mano inicial no es ladrillo: Lancea los invoca directo desde tu mano, Deck o GY cuando el rival Invoca Especial."
-      },
-      {
-        "bad": "Contar a Lancea como 'Ice Barrier' para Terror of Trishula",
-        "fix": "Lancea es 'Ice Mountain' (no lleva 'Ice Barrier' en el nombre). Para Terror of Trishula cuentan tus 4 Sincronías 'Ice Barrier': Trishula Zero, Gungnir, Brionac y Dewloren."
+        "fix": "Robar a General Raiho o Medium en mano inicial no arruina tu jugada: Lancea los baja igual desde tu mano, Deck o GY cuando el rival Invoca Especial."
       }
     ],
     "side_guide": [
       {
-        "matchup": "Yendo 2.º / Contra Tableros Establecidos",
+        "matchup": "Yendo 1.º (Duelo 2 o 3)",
         "in": [
-          "Lightning Storm",
-          "Book of Moon",
-          "Enemy Controller (tributa Ice Doll/Ficha y roba jefe rival!)",
-          "2x Mystical Space Typhoon"
+          "1x Torrential Tribute",
+          "1x Solemn Warning",
+          "2x Book of Moon",
+          "1x Spellbreaker of the Ice Barrier (solo vs. mazos pesados de Magias)"
         ],
         "out": [
-          "Torrential Tribute",
-          "1x Destructive Daruma Karma Cannon",
-          "Defender of the Ice Barrier",
-          "Cryomancer",
-          "Strategist"
+          "1x Nibiru, the Primal Being (si el rival no hace 5+ invocaciones)",
+          "1x General Wayne of the Ice Barrier (si el rival no deja monstruo)",
+          "1x Forbidden Droplet (o 1x Droll & Lock Bird si no buscan mucho)",
+          "1x Aqua Spirit o 1x Silent Angler (si metes Spellbreaker)"
         ]
       },
       {
-        "matchup": "Yendo 1.º / Combos y Control",
+        "matchup": "Yendo 2.º vs. Mazo de Combo",
         "in": [
-          "Spiritual Water Art - Aoi (¡tributa Ice Doll y dispara Mirror!)",
-          "Crackdown (roba material de Enlace en turno rival)",
-          "Terror of Trishula",
-          "General Gantala",
-          "Surface"
+          "1x Nibiru, the Primal Being (2.ª copia)",
+          "1x Effect Veiler (3.ª copia)",
+          "1x Dark Ruler No More",
+          "1x Book of Eclipse",
+          "1x Dogoran, the Mad Flame Kaiju (si dejan jefe inmune)"
         ],
         "out": [
-          "Forbidden Droplet",
-          "Aqua Spirit",
-          "Silent Angler",
-          "Strategist",
-          "1x Deep Sea Diva"
+          "2x Destructive Daruma Karma Cannon",
+          "1x Twin Pillars of Ice",
+          "1x Medium of the Ice Barrier",
+          "1x Freezing Chains (si metes Dogoran)"
         ]
       },
       {
-        "matchup": "Mazos de Mágicas / Backrow Pesado",
+        "matchup": "Yendo 2.º vs. Mazo de Trampas / Control",
         "in": [
-          "Spellbreaker of the Ice Barrier",
-          "2x Mystical Space Typhoon",
-          "Lightning Storm",
-          "Book of Moon"
+          "1x Harpie's Feather Duster",
+          "2x Lightning Storm",
+          "1x Twin Twisters"
         ],
         "out": [
-          "Torrential Tribute",
-          "1x Destructive Daruma Karma Cannon",
-          "Defender",
-          "Cryomancer",
-          "Aqua Spirit"
-        ]
-      },
-      {
-        "matchup": "Agresivos no-AGUA / Floodgates / Destierro",
-        "in": [
-          "Eisbahn",
-          "Skill Drain (Limitada a 1)",
-          "Paleozoic Dinomischus (¡material Aqua Nv.2 para Toadally!)",
-          "Mirror of the Ice Barrier"
-        ],
-        "out": [
-          "Spellbook of Knowledge",
-          "Strategist",
-          "Silent Angler",
-          "1x Deep Sea Diva"
+          "1x Nibiru, the Primal Being",
+          "1x Droll & Lock Bird",
+          "2x Effect Veiler"
         ]
       }
     ],
     "card_tips": {
       "revealer of the ice barrier": {
-        "role": "Starter Principal",
-        "what": "Nv. 4 (1700/1000). Si controlas otro Ice Barrier, el rival no puede Invocar por Tributo. Descarta 1 para Invocar Especial 1 Cantante Ice Barrier del Mazo (solo AGUA el resto del turno). En GY puede desterrarse para pagar 1 descarte de efecto Ice Barrier.",
-        "tip": "Tu mejor apertura: descarta Fishborg o Zuijin y trae a Hexa Spirit o Defender para Sincronizar al instante."
+        "role": "Starter #1 (x2)",
+        "what": "Nv. 4 (1700/1000). Si controlas otro Ice Barrier, el rival no puede Invocar por Tributo. Descarta 1 carta cualquiera para Invocar Especial 1 Cantante Ice Barrier del Deck (solo AGUA el resto del turno). En GY puede desterrarse para pagar 1 descarte de efecto Ice Barrier.",
+        "tip": "Su descarte acepta CUALQUIER carta (incluso Hand Traps repetidas, Zuijin o Speaker). Trae a Hexa Spirit, Cryomancer o Defender para armar Lancea al instante."
       },
       "speaker for the ice barriers": {
-        "role": "Extender / Ficha",
-        "what": "Nv. 4 (1000/1800). Si controlas un Ice Barrier, baja Especial gratis de mano. En GY, destiérralo si controlas un Ice Barrier para crear 1 Ficha Nv. 1 AGUA Aqua.",
-        "tip": "Extender clave para Trishula Zero y material gratuito para tributar con Winds Over o Spiritual Water Art - Aoi."
+        "role": "Extensor Nv. 4 + Ficha",
+        "what": "Nv. 4 Aqua (1000/1800). Si controlas un Ice Barrier, entra Especial gratis desde mano. En GY, destiérralo si controlas un Ice Barrier para crear 1 Ficha Nv. 1 AGUA Aqua.",
+        "tip": "Cuerpo Nv. 4 clave para Coral/Lancea y generador de Ficha Nv. 1 para cuadrar Trishula Zero y disparar a Chengying al desterrarse."
       },
       "hexa spirit of the ice barrier": {
-        "role": "Cantante Modulador",
-        "what": "Cantante Nv. 1. Monstruos rivales pierden 500 ATK/DEF si controlas otro Ice Barrier. Envía 1 Ice Barrier Nv. 3- del Mazo al GY para copiar su Nivel ese turno.",
-        "tip": "Envía a Cryomancer (2) o Defender (3) al GY para convertirlo en Cantante Nv. 2 o 3 y hacer Coral Dragon, Dewloren o Gungnir."
+        "role": "Cantante Modulador Nv. 1",
+        "what": "Cantante Nv. 1 Serpiente Marina. Monstruos rivales pierden 500 ATK/DEF con otro Ice Barrier en campo. Envía 1 Ice Barrier Nv. 3- del Deck al GY para copiar su Nivel ese turno.",
+        "tip": "Objetivo directo de Deep Sea Diva y Revealer: tira a Zuijin (Nv. 2, revive gratis) o Defender (Nv. 3) para modular tus Sincronías Nv. 6, 7, 9 o 10."
       },
       "general wayne of the ice barrier": {
-        "role": "Buscador / Anti-Backrow",
-        "what": "Nv. 5 (2100/400). M/T enviadas del campo al GY rival se destierran. Baja Especial si el rival tiene monstruo y tú un Ice Barrier. Al Invocarse busca 1 M/T Ice Barrier.",
-        "tip": "Busca Medallion, Freezing Chains o Winds Over y castiga decks que reciclan Mágicas/Trampas."
+        "role": "Extensor Nv. 5 / Buscador",
+        "what": "Nv. 5 Guerrero (2100/400). M/T enviadas del campo al GY rival se destierran. Baja Especial si el rival controla monstruo y tú un Ice Barrier. Al entrar busca 1 M/T Ice Barrier.",
+        "tip": "Brilla yendo 2.º buscando Medallion o Freezing Chains; sácalo en el Side cuando sepas que vas 1.º."
       },
       "general raiho of the ice barrier": {
-        "role": "Bloqueo de Efectos",
-        "what": "Nv. 6 (2100/2300). Al resolver un efecto de monstruo activado en el campo rival, debe descartar 1 carta o el efecto se niega.",
-        "tip": "Vacía la mano rival rapidísimo. Bájalo sin tributos con Zuijin, Call of the Haunted o Back to the Front."
+        "role": "Objetivo #1 de Lancea",
+        "what": "Nv. 6 Guerrero (2100/2300). Al resolver un efecto de monstruo activado en el campo rival, el rival debe descartar 1 carta o el efecto se niega.",
+        "tip": "Tu primer objetivo al disparar Lancea en turno rival: vacía la mano enemiga o apaga todo su turno."
       },
       "medium of the ice barrier": {
-        "role": "Freno M/T",
-        "what": "Nv. 7 (2200/1600). Baja Especial si el rival controla 4+ cartas más que tú. El rival solo puede activar 1 Mágica o Trampa por turno.",
-        "tip": "Corta mazos de combo basados en múltiples Mágicas/Trampas."
+        "role": "Objetivo #2 de Lancea",
+        "what": "Nv. 7 Lanzador de Conjuros (2200/1600). Baja Especial si el rival controla 4+ cartas más que tú. El rival solo puede activar 1 Mágica o Trampa por turno.",
+        "tip": "Segundo objetivo de Lancea (y buscable por Ice Doll al ser Spellcaster AGUA) para asfixiar mazos de Mágicas/Trampas."
       },
-      "prior of the ice barrier": {
-        "role": "Aqua Lv2 · Resurrección / Toadally",
-        "what": "Nv. 2 Aqua (1000/400). Baja Especial si controlas Ice Barrier (bloquea Invocaciones Especiales Nv. 5+ ese turno, PERO NO bloquea Xyz ni Enlaces!). Tribútalo para revivir 1 Ice Barrier de tu GY.",
-        "tip": "Incluso tras bajarlo por su efecto propio puedes hacer Toadally Awesome (Rango 2) o Eria/I:P/S:P/Zealantis (Enlaces). Si vas a Sincronizar ese turno, bájalo por Normal o Freezing Chains."
-      },
-      "strategist of the ice barrier": {
-        "role": "Ciclo de Mano",
-        "what": "Nv. 4 (1600/1600). Una vez por turno envía 1 Ice Barrier de mano al GY para robar 1 carta.",
-        "tip": "Baja al GY Generales atascados (Gantala, Raiho) para revivirlos luego mientras robas."
-      },
-      "defender of the ice barrier": {
-        "role": "Cantante Muro Nv. 3",
-        "what": "Cantante Nv. 3 (200/1600). Con otro Ice Barrier en campo, monstruos rivales con ≥1600 ATK no pueden atacar.",
-        "tip": "Frena ataques grandes y es tu Cantante Nv. 3 para Gungnir (3+4) y Trishula Zero (3+4+4)."
+      "zuijin of the ice barrier": {
+        "role": "Descarte Premium / Extensor",
+        "what": "Nv. 2 Guerrero (400/900). Tribútalo para bajar Especial un Ice Barrier Nv. 5+ de la mano. Si está en tu GY y controlas un Ice Barrier Nv. 3+: puedes revivirlo gratis (se destierra al salir del campo).",
+        "tip": "Tu mejor descarte para Revealer, Ice Doll, Swap Frog o Forbidden Droplet, y el mejor envío de Hexa Spirit o Foolish Burial."
       },
       "cryomancer of the ice barrier": {
-        "role": "Cantante Bloqueo Nv. 2",
-        "what": "Cantante Nv. 2 (1300/0). Con otro Ice Barrier en campo, monstruos Nv. 4+ no pueden atacar.",
-        "tip": "Bloqueo brutal contra beatdown clásico y blanco de Hexa Spirit para volverse Nv. 2."
+        "role": "Cantante Aqua Nv. 2",
+        "what": "Cantante Nv. 2 Aqua (1300/0). Con otro Ice Barrier en campo, monstruos Nv. 4+ no pueden atacar.",
+        "tip": "Envíalo al GY con Swap Frog para armar Toadally Awesome (2 Aqua Nv. 2) o úsalo con un Nv. 4 para Coral Dragon / Brionac."
+      },
+      "defender of the ice barrier": {
+        "role": "Cantante Aqua Nv. 3",
+        "what": "Cantante Nv. 3 Aqua (200/1600). Con otro Ice Barrier en campo, monstruos rivales con 1600+ ATK no pueden atacar.",
+        "tip": "Objetivo de Revealer y Hexa Spirit para acceder a Gungnir (3+4), Crocodragon (3+4+2) y Trishula Zero (3+4+4)."
       },
       "ice doll": {
         "role": "Motor Estrella x3",
-        "what": "Nv. 2 AGUA Spellcaster. Descarta 1 AGUA para bajarla Especial. Al Invocarse busca 1 Spellcaster AGUA; al ir del campo al GY busca 'Ice Doll Mirror' (solo AGUA el turno que activas efectos).",
-        "tip": "Tu mejor carta de arranque: busca a Revealer/Speaker/Medium y al enviarse con Spellbook of Knowledge busca Ice Doll Mirror."
-      },
-      "eria the water channeler": {
-        "role": "Ultra Rare x2 · Buscador AGUA",
-        "what": "Nv. 5 AGUA Spellcaster. Descártala junto a otro monstruo AGUA para buscar del Deck 1 monstruo AGUA de Nivel igual o superior al descartado (solo efectos de monstruos AGUA el resto del turno).",
-        "tip": "Tu Main Deck es 100% AGUA, así que no tiene desventaja: descarta Fishborg o Hexa Spirit (Nv. 1) para buscar CUALQUIER monstruo del mazo (Revealer, Diva, Swap Frog, Speaker, Moulinglacia)."
+        "what": "Nv. 2 AGUA Lanzador de Conjuros. Descarta 1 AGUA para bajarla Especial. Al Invocarse busca 1 Spellcaster AGUA (Revealer, Speaker, Medium, Spellbreaker); al ir del campo al GY busca 'Ice Doll Mirror' (lock AGUA el turno que activa efectos).",
+        "tip": "Starter Nv. 2 ultra consistente; enviarla al GY por Sincronía, Enlace o Forbidden Droplet te regala Ice Doll Mirror gratis."
       },
       "deep sea diva": {
-        "role": "Ultra Rare x2 · Starter Serpiente Marina",
+        "role": "Starter Serpiente Marina x2 (Ultra Rare)",
         "what": "Cantante Nv. 2 Serpiente Marina (200/400). Al ser Invocada Normal: Invoca Especial 1 Serpiente Marina Nv. 3 o menor desde tu Deck.",
-        "tip": "Trae directo del Deck a Hexa Spirit of the Ice Barrier (o la 2.ª Diva): Hexa Spirit envía a Prior/Defender al GY, cambia su nivel y junto a un extender dispara Coral Dragon, Lancea, Gymir o Eria Gentle."
+        "tip": "Trae directo del Deck a Hexa Spirit of the Ice Barrier sin bloquear tu Extra Deck a AGUA: abre líneas tanto a Lancea/Gymir como a Eria/S:P/Accesscode."
       },
       "swap frog": {
-        "role": "Ultra Rare · Motor Rana / Toadally",
-        "what": "Nv. 2 AGUA Aqua. Descarta 1 AGUA para entrar Especial. Al entrar envía 1 Aqua AGUA Nv. 2- del Deck al GY (Dupe Frog, Prior o Cryomancer). Puede volver a la mano para darte 1 Normal adicional de Rana.",
-        "tip": "Descarta Fishborg/Speaker, envía a Dupe Frog o Prior y junto a otro Aqua Nv. 2 invoca a Toadally Awesome."
-      },
-      "dupe frog": {
-        "role": "Aqua Lv2 · Escudo / Toadally",
-        "what": "Nv. 2 AGUA Aqua (100/2000). El rival solo puede atacar a Dupe Frog. Al ir del campo al GY: busca 1 'Frog' (Swap Frog) del Deck o GY.",
-        "tip": "Target directo de Swap Frog y Toadally Awesome (en Standby Phase), además de material Aqua Nv. 2 para tu omninegador."
-      },
-      "fishborg launcher": {
-        "role": "Cantante Infinito Nv. 1",
-        "what": "Cantante Nv. 1. Si todos los monstruos en tu GY son AGUA (y hay al menos 1 más), revive gratis (se destierra al salir y solo sincroniza AGUA).",
-        "tip": "Tu descarte ideal para Revealer, Ice Doll, Strategist o Gungnir."
+        "role": "Motor Toadally (Ultra Rare)",
+        "what": "Nv. 2 AGUA Aqua. Descarta 1 AGUA para entrar Especial. Al entrar envía 1 Aqua AGUA Nv. 2- del Deck al GY (Cryomancer). Puede volver a mano para darte una Normal extra de Rana.",
+        "tip": "Descarta Zuijin/Speaker/Revealer, tira a Cryomancer al GY y junta 2 Aqua Nv. 2 para invocar a Toadally Awesome."
       },
       "silent angler": {
-        "role": "Extender Nv. 4",
-        "what": "Nv. 4 (800/1400). Si controlas un AGUA baja Especial de mano, pero no puedes Invocar Especial desde mano el resto del turno.",
-        "tip": "Bájalo SIEMPRE como tu última invocación desde la mano para completar Sincronías."
+        "role": "Extensor Nv. 4",
+        "what": "Nv. 4 Pez (800/1400). Si controlas un AGUA baja Especial desde mano, pero no puedes Invocar Especial desde mano el resto del turno.",
+        "tip": "Bájalo SIEMPRE al final de tu secuencia desde mano para completar Coral Dragon, Lancea, Gymir o Chengying."
       },
       "aqua spirit": {
-        "role": "Ajuste de GY Nv. 4",
-        "what": "Nv. 4. Baja Especial desterrando 1 AGUA de tu GY. En Standby rival cambia la posición de batalla de 1 monstruo rival.",
-        "tip": "Te permite bajar de 6 a 5 AGUA en GY para Moulinglacia y sumar nivel 4 para Sincronía."
+        "role": "Extensor Nv. 4 / Trigger Chengying",
+        "what": "Nv. 4 Aqua (1600/1200). Baja Especial desterrando 1 AGUA de tu GY. En la Standby Phase rival cambia la posición de batalla de 1 monstruo rival.",
+        "tip": "Cuerpo Nv. 4 gratis que además destierra un AGUA del GY para disparar automáticamente el destierro sin seleccionar de Chengying."
       },
-      "moulinglacia the elemental lord": {
-        "role": "Jefe 2800 / Descarte",
-        "what": "Nv. 8 (2800/2200). Solo se Invoca Especial teniendo EXACTAMENTE 5 AGUA en tu GY. Al entrar, el rival descarta 2 cartas al azar. (Si sale boca arriba del campo, saltas tu próxima Battle Phase).",
-        "tip": "Cuadra el GY a 5 usando Aqua Spirit, Salvage, Fishborg o Surface y destroza la mano rival."
+      "ash blossom & joyous spring": {
+        "role": "Hand Trap Universal x3",
+        "what": "Cantante Nv. 3 FUEGO (0/1800). Descarta para negar un efecto que añada del Deck a mano, Invoca Especial del Deck o envíe del Deck al GY.",
+        "tip": "Tu freno #1 en torneo; si robas copias extra en mano, Revealer puede descartarlas sin problema."
+      },
+      "effect veiler": {
+        "role": "Hand Trap Negadora x2 (+1 Side)",
+        "what": "Cantante Nv. 1 LUZ (0/0). En la Main Phase rival, envíala de la mano al GY para negar los efectos de 1 Monstruo de Efecto rival hasta el final del turno.",
+        "tip": "Sin restricción de una vez por turno; mete la 3.ª copia desde el Side cuando vayas 2.º contra combo."
+      },
+      "nibiru, the primal being": {
+        "role": "Hand Trap Rompe-Combo (Ultra Rare · +1 Side)",
+        "what": "Nv. 11 LUZ (3000/600). Si el rival Invocó Normal/Especial 5+ monstruos este turno: tributa todos los monstruos boca arriba en campo, baja Nibiru a tu campo y deja una Ficha al rival.",
+        "tip": "Castiga combos extensos yendo 2.º (sube a 2 copias desde Side); quítalo cuando sepas que vas 1.º o contra control."
+      },
+      "droll & lock bird": {
+        "role": "Hand Trap Anti-Búsqueda (Limitada a 1)",
+        "what": "Nv. 1 VIENTO (0/0). Si el rival añade cartas del Deck a la mano fuera de la Draw Phase: envíala al GY para impedir añadir cartas del Deck por el resto del turno.",
+        "tip": "Limitada a 1 en TCG Oct 2026; apaga mazos de búsquedas en cadena en un solo golpe."
       },
       "medallion of the ice barrier": {
         "role": "Buscador Arquetipo x3",
-        "what": "Añade 1 monstruo 'Ice Barrier' cualquiera desde tu Mazo a la mano (sin límite de una vez por turno).",
-        "tip": "¡A 3 copias máximas! Busca a Revealer (starter #1), Speaker (extender), Hexa Spirit, Wayne o cualquier bloqueo según la mano."
+        "what": "Magia Normal: añade 1 monstruo 'Ice Barrier' cualquiera desde tu Deck a la mano (sin límite de una vez por turno).",
+        "tip": "A 3 copias máximas: busca a Revealer (starter #1), Speaker (extensor), Hexa Spirit, Zuijin o Wayne según lo que necesite tu mano."
       },
       "freezing chains of the ice barrier": {
         "role": "Resurrección y Escudo",
-        "what": "Continua: al activarse revive 1 Ice Barrier Nv. 4- del GY. Con 3+ Ice Barriers en campo, los hace inmunes a efectos activados de monstruos del Extra Deck.",
-        "tip": "Se recicla con Dewloren para revivir otro Ice Barrier cada turno."
-      },
-      "winds over the ice barrier": {
-        "role": "Intercambio del Mazo",
-        "what": "Tributa cualquier cantidad de Ice Barriers; Invoca Especial del Mazo esa cantidad de Ice Barriers Nv. 4- con nombres distintos. En GY (turno posterior), recupera 1 Ice Barrier.",
-        "tip": "Cambia fichas de Speaker o monstruos débiles por Revealer + Strategist/Defender directo del Mazo."
+        "what": "Magia Continua: al activarse revive 1 Ice Barrier Nv. 4- del GY. Con 3+ Ice Barriers en campo, los hace inmunes a efectos activados de monstruos del Extra Deck.",
+        "tip": "Revive a Revealer, Hexa Spirit o Cryomancer (para Toadally) y recíclala con Dewloren para repetir el combo."
       },
       "ice doll mirror": {
-        "role": "Enjambre / Reciclaje",
-        "what": "Envía 1 AGUA de mano/campo al GY para Invocar Especial 1 copia con el mismo nombre de un AGUA en campo. Destiérrala del GY para recuperar 'Ice Doll'.",
-        "tip": "Saca otra Ice Doll o duplica un Nv. 4 AGUA para Sincronizar al instante."
+        "role": "Duplicador AGUA / Reciclaje",
+        "what": "Magia Normal: envía 1 AGUA de mano/campo al GY para Invocar Especial 1 copia con el mismo nombre de un AGUA que controles. Destiérrala del GY para recuperar 'Ice Doll'.",
+        "tip": "Buscable gratis cuando Ice Doll va del campo al GY; excelente para extender Sincronías o Enlaces AGUA."
       },
-      "spellbook of knowledge": {
-        "role": "Robo +2",
-        "what": "Envía 1 Spellcaster que controles al GY y roba 2 cartas.",
-        "tip": "Tienes 10 Spellcasters (incluyendo 3x Ice Doll, que al enviarse busca además Ice Doll Mirror!)."
-      },
-      "one for one": {
-        "role": "Starter Nv. 1 (Limitada a 1)",
-        "what": "Envía 1 monstruo de tu mano al GY: Invoca Especial 1 monstruo de Nivel 1 desde tu mano o Deck.",
-        "tip": "Envía a Fishborg Launcher, Prior o un General al GY y trae directo del Deck a Hexa Spirit of the Ice Barrier (o Fishborg Launcher) sin gastar Normal Summon."
+      "twin pillars of ice": {
+        "role": "2 Fichas Aqua Nv. 1 + Normal Extra",
+        "what": "Magia Normal: Invoca Especial 2 Fichas Aqua AGUA Nv. 1 (0/0). En turnos posteriores, destiérrala del GY para ganar 1 Invocación Normal adicional de un monstruo AGUA ese turno.",
+        "tip": "Cuadra niveles exactos para Sincronías Nv. 9, 10 y 11 (Trishula Zero) y te da una segunda Invocación Normal (Diva/Revealer) en el juego medio."
       },
       "foolish burial": {
-        "role": "Ultra Rare · Molino AGUA",
-        "what": "Limitada a 1. Envía 1 monstruo desde tu Deck al Cementerio.",
-        "tip": "Envía directo a Fishborg Launcher (Cantante gratis cada turno), Speaker (Ficha Nv. 1), Revealer (paga descartes) o Dupe Frog."
+        "role": "Entierro Preciso (Limitada a 1)",
+        "what": "Magia Normal: envía 1 monstruo cualquiera desde tu Deck al Cementerio.",
+        "tip": "Envía a Zuijin (revive gratis con IB Nv.3+), Speaker (Ficha Nv. 1), Revealer (descarte gratis desde GY) o Cryomancer (objetivo de Freezing Chains/Reborn)."
       },
-      "salvage": {
-        "role": "Recupera 2 AGUA",
-        "what": "Añade 2 monstruos AGUA con ≤1500 ATK de tu GY a tu mano.",
-        "tip": "Recupera a Ice Doll, Speaker, Hexa, Prior, Defender, Fishborg, Silent Angler, etc., y ajusta tu GY para Moulinglacia."
+      "monster reborn": {
+        "role": "Resurrección Universal (Limitada a 1)",
+        "what": "Magia Normal: Invoca Especial 1 monstruo desde cualquier Cementerio.",
+        "tip": "Superior a Surface porque revive a Lancea, Gymir Aegirine, Chengying, Revealer, Cryomancer o un jefe clave del Cementerio rival."
       },
       "forbidden droplet": {
-        "role": "Rompe-Campos Rápido",
-        "what": "Magia Rápida: envía cartas de tu mano/campo al GY para negar sin seleccionar y dividir ATK de igual cantidad de monstruos rivales.",
-        "tip": "Enviar a Fishborg Launcher, Speaker, Revealer o una Mágica activada te da valor extra mientras apagas negadores enemigos."
+        "role": "Rompe-Campos Rápido x2",
+        "what": "Magia Rápida: envía cartas de mano/campo al GY para negar sin seleccionar y dividir ATK de igual cantidad de monstruos rivales (no pueden responder con el mismo tipo de carta enviado).",
+        "tip": "Enviar a Ice Doll en campo (busca Mirror), Zuijin (revive gratis), Speaker (Ficha) o Revealer saca doble valor mientras apagas negadores."
       },
       "infinite impermanence": {
-        "role": "Hand Trap / Trampa x2",
-        "what": "Niega los efectos de 1 monstruo rival (desde la mano con campo vacío; si estaba colocada, niega la columna entera de M/T).",
-        "tip": "Tu hand trap estrella porque al ser Trampa mantiene el Cementerio 100% puro AGUA para Fishborg Launcher y Moulinglacia."
+        "role": "Hand Trap / Trampa x3",
+        "what": "Trampa Normal: niega los efectos de 1 monstruo rival hasta el final del turno (activable desde mano con campo vacío; colocada niega la columna entera de M/T).",
+        "tip": "A 3 copias máximas: sirve igual yendo 1.º colocada que yendo 2.º desde mano."
       },
       "destructive daruma karma cannon": {
-        "role": "Ultra Rare x2 · Borrador de Enlaces",
-        "what": "Voltea boca abajo en Defensa todos los monstruos posibles; luego, si algún jugador aún tiene monstruos boca arriba (Enlaces o inafectados), DEBE enviarlos al GY.",
-        "tip": "Una de las trampas más fuertes del TCG moderno: limpia Enlaces y monstruos 'inafectados por efectos' porque afecta al jugador, no al monstruo."
-      },
-      "torrential tribute": {
-        "role": "Limpieza Masiva",
-        "what": "Al Invocarse un monstruo: destruye todos los monstruos en el campo.",
-        "tip": "Corta combos rivales; además dispara el efecto en GY de Ice Doll si estaba en campo."
+        "role": "Borrador de Enlaces x2 (Ultra Rare)",
+        "what": "Trampa Normal: voltea boca abajo en Defensa todos los monstruos posibles; luego cada jugador con monstruos aún boca arriba (Enlaces o inafectados) DEBE enviarlos al GY.",
+        "tip": "Respuestas de torneo contra Enlaces y jefes inmunes; sácala en el Side cuando vayas 2.º contra combo."
       },
       "lancea, ancestral dragon of the ice mountain": {
         "role": "Extra · Sincronía 10 (Super Rare)",
-        "what": "1 Cantante AGUA + 1+ no-Cantantes (3300/2700). Hasta 2 veces por turno, si el rival Invoca Especial: Invoca Especial 1 'Ice Barrier' desde mano/Deck/Extra/GY y cambia 1 monstruo rival a Defensa. Si deja el campo por el rival: Invoca por Sincronía 1 Sincronía 'Ice Barrier' del Extra (Trishula Zero, Gungnir, Brionac o Dewloren).",
-        "tip": "Tu jefe principal: baja a General Raiho (1.ª invocación rival) y Medium (2.ª invocación rival) desde mano o Deck; si la quitan, salta Trishula Zero (100% legal TCG) y destierra 3 cartas sin seleccionar."
+        "what": "1 Cantante AGUA + 1+ no-Cantantes (3300/2700). Hasta 2 veces por turno, si el rival Invoca Especial: baja 1 'Ice Barrier' desde mano/Deck/Extra/GY y pasa 1 monstruo rival a Defensa. Si sale por el rival, Invoca por Sincronía 1 Sincronía 'Ice Barrier' del Extra.",
+        "tip": "Tu jefe #1: baja a General Raiho (1.º) y Medium (2.º) — o Spellbreaker desde el Side — y flota en Trishula Zero, Gungnir o Brionac."
       },
       "icejade gymir aegirine": {
         "role": "Extra · Sincronía 10 (Prismatic Secret)",
-        "what": "1 Cantante AGUA + 1+ no-Cantantes (3000/1500). Efecto Rápido: protege TODOS tus monstruos de destrucción y destierro por efectos rivales este turno; si la encadenas a una carta rival, destierra copias con ese nombre en su campo/GY. Si el rival destierra algo mientras está en GY, revive gratis.",
-        "tip": "Encadena su efecto a Raigeki, Lightning Storm, Torrential Tribute o S:P Little Knight para blindar todo tu campo y desterrar la amenaza enemiga."
+        "what": "1 Cantante AGUA + 1+ no-Cantantes (3000/1500). Efecto Rápido: protege TODOS tus monstruos de destrucción y destierro por efectos rivales este turno y, encadenada a una carta rival, destierra copias en su campo/GY. Si el rival destierra algo estando en GY, revive gratis.",
+        "tip": "Encadénala a Raigeki, Lightning Storm, tu propio Torrential Tribute o S:P para blindar toda tu mesa y desterrar amenazas."
       },
       "swordsoul supreme sovereign - chengying": {
         "role": "Extra · Sincronía 10 AGUA",
-        "what": "1 Cantante + 1+ no-Cantantes (3000/3000). Gana +100 ATK y resta -100 ATK al rival por cada carta desterrada. Si fuera a ser destruido, destierra 1 carta de tu GY en su lugar. Cuando cualquier carta es desterrada (1/turno): destierra 1 carta del campo y 1 del GY rival sin seleccionar.",
-        "tip": "Dispara automáticamente cuando destierras a Speaker/Revealer en GY, bajas a Aqua Spirit, activas S:P Little Knight o resuelves Worldsea Dragon Zealantis."
+        "what": "1 Cantante + 1+ no-Cantantes (3000/3000). +100 ATK por carta desterrada (-100 al rival). Se protege desterrando 1 de tu GY. Cuando cualquier carta es desterrada (1/turno): destierra 1 del campo y 1 del GY rival sin seleccionar.",
+        "tip": "Dispara con Speaker/Revealer en GY, Aqua Spirit, Twin Pillars, S:P Little Knight y Worldsea Dragon Zealantis."
       },
       "trishula, zero dragon of the ice barrier": {
         "role": "Extra · Sincronía 11",
-        "what": "1 Cantante + 2+ no-Cantantes. 2700 ATK. Al ser Invocado por Sincronía destierra hasta 3 cartas que controle el rival sin seleccionar.",
-        "tip": "Hazlo con Defender (3) + Nv.4 + Nv.4 o Coral Dragon (6) + Nv.4 + Ficha Speaker (1). Limpia cualquier mesa."
+        "what": "1 Cantante + 2+ no-Cantantes (2700/2000). Al ser Invocado por Sincronía destierra hasta 3 cartas que controle el rival sin seleccionar.",
+        "tip": "Remate brutal y objetivo flotante estrella cuando el rival destruye/quita a tu Lancea."
       },
       "ravenous crocodragon archethys": {
         "role": "Extra · Sincronía 9 AGUA",
-        "what": "1 Cantante + 1+ no-Cantantes (1000+ ATK, gana 500 por carta en mano). Al entrar por Sincronía roba 1 por cada no-Cantante usado. Efecto Rápido: descarta 2 cartas y destruye 1 carta en campo.",
-        "tip": "Ideal con Coral Dragon (6) + Cryomancer/Swap/Ice Doll/Speaker para robar +2/+3 cartas (junto al robo de Coral Dragon) y quedar con destrucción rápida."
+        "what": "1 Cantante + 1+ no-Cantantes (1000+ ATK, +500 por carta en mano). Al entrar roba 1 por cada no-Cantante usado. Efecto Rápido: descarta 2 y destruye 1 carta en campo.",
+        "tip": "Roba +2/+3 cartas con Coral Dragon + Fichas de Twin Pillars/Speaker y presiona con destrucción rápida."
       },
       "gungnir, dragon of the ice barrier": {
         "role": "Extra · Sincronía 7",
-        "what": "1 Cantante + 1+ no-Cantantes AGUA. 2500 ATK. Descarta hasta 2 cartas para destruir hasta 2 cartas del rival.",
-        "tip": "Sale fácil con Defender (3) + Revealer/Speaker (4), descartando a Fishborg/Zuijin."
+        "what": "1 Cantante + 1+ no-Cantantes AGUA (2500/1700). Descarta hasta 2 cartas para seleccionar y destruir hasta 2 cartas del rival.",
+        "tip": "Fácil con Defender (3) + Nv. 4 (o flotante de Lancea) descartando Zuijin/Speaker para limpiar 2 amenazas."
       },
       "brionac, dragon of the ice barrier": {
-        "role": "Extra · Sincronía 6 AGUA (Legal TCG)",
-        "what": "1 Cantante + 1+ no-Cantantes (2300/1400, Serpiente Marina AGUA). Una vez por turno: descarta cualquier cantidad de cartas al GY para seleccionar y devolver esa misma cantidad de cartas del rival a la mano.",
-        "tip": "Reemplaza a Trishula Nv. 9 (Prohibida en TCG Oct 2026). Es 100% legal, descarta Fishborg/Speaker/Revealer para limpiar jefes indestructibles, cuenta para Terror of Trishula y es invocable por el efecto flotante de Lancea."
+        "role": "Extra · Sincronía 6 AGUA",
+        "what": "1 Cantante + 1+ no-Cantantes (2300/1400). Una vez por turno: descarta cualquier cantidad de cartas para devolver esa cantidad de cartas rivales a la mano.",
+        "tip": "Devuelve jefes indestructibles al Extra Deck, descarta Zuijin/Speaker/Revealer y entra también por Lancea."
       },
       "dewloren, tiger king of the ice barrier": {
-        "role": "Extra · Sincronía 6",
-        "what": "1 Cantante + 1+ no-Cantantes AGUA. 2000 ATK. Devuelve cualquier número de cartas boca arriba tuyas a la mano y gana +500 ATK por cada una.",
-        "tip": "Rebota Freezing Chains, Call of the Haunted y Swords para reciclarlas y pegar por 3000+."
+        "role": "Extra · Sincronía 6 AGUA",
+        "what": "1 Cantante + 1+ no-Cantantes AGUA (2000/1400). Devuelve cualquier cantidad de otras cartas boca arriba tuyas a la mano y gana +500 ATK por cada una hasta el final del turno.",
+        "tip": "Recicla Freezing Chains para revivir otro Ice Barrier en el mismo turno y escala a 2500–3000+ ATK."
       },
       "coral dragon": {
-        "role": "Extra · Sincronía Cantante 6",
-        "what": "Cantante Nv. 6 (2400 ATK). Descarta 1 para destruir 1 carta rival. Si es enviado por Sincronía del campo al GY, roba 1 carta.",
-        "tip": "Rompe 1 amenaza, roba 1 carta al subir a Trishula Zero y es Cantante AGUA."
+        "role": "Extra · Cantante Sincronía 6 (1x físico)",
+        "what": "1 Cantante + 1+ no-Cantantes (2400/500, Cantante AGUA). Descarta 1 para destruir 1 carta rival. Si es enviado por Sincronía del campo al GY, roba 1 carta.",
+        "tip": "Tu puente estrella hacia Lancea, Gymir, Chengying y Trishula Zero (+1 robo gratis). Al tener 1 copia física, cuida cuándo lo invocas."
       },
       "toadally awesome": {
         "role": "Extra · Xyz Rango 2 (Ultra Rare)",
-        "what": "2 monstruos Aqua Nv. 2 (2200 ATK). En Standby Phase invoca 1 'Frog' del Deck. Efecto Rápido: envía 1 Aqua de mano/campo (o a sí mismo) al GY para negar CUALQUIER carta/efecto, destruirla y colocarla en TU campo. Al ir al GY recupera 1 AGUA del GY.",
-        "tip": "Ármalo con Swap Frog, Dupe Frog, Prior o Cryomancer (y Paleozoic Dinomischus desde el Side). Omninegador que roba cartas y recicla a Revealer o Diva al morir."
+        "what": "2 monstruos Aqua Nv. 2 (2200/0). Efecto Rápido: envía 1 Aqua de mano/campo (o a sí mismo) al GY para negar CUALQUIER carta/efecto, destruirla y colocarla en TU campo. Al ir al GY recupera 1 AGUA del GY.",
+        "tip": "Ármalo con Swap Frog + Cryomancer: omninegador 100% legal TCG que roba cartas y recicla a Revealer o Diva al salir."
       },
       "worldsea dragon zealantis": {
-        "role": "Extra · Enlace-4 (Ultra Rare)",
-        "what": "1+ Monstruos de Efecto (2500 ATK, AGUA). En Main Phase: destierra TODOS los monstruos en campo y luego TÚ los vuelves a Invocar Especial a los campos de sus dueños (boca arriba o Defensa boca abajo).",
-        "tip": "¡COMBO GANADOR! Activa primero Revealer o Ice Doll (te bloquea a invocar SOLO AGUA). Luego activa Zealantis: tus AGUA vuelven frescos para atacar y TODOS los monstruos no-AGUA del rival se quedan DESTERRADOS PARA SIEMPRE."
+        "role": "Extra · Enlace-4 AGUA (Ultra Rare)",
+        "what": "1+ Monstruos de Efecto (2500 ATK, AGUA). En Main Phase: destierra TODOS los monstruos en campo y luego TÚ los vuelves a Invocar Especial a los campos de sus dueños.",
+        "tip": "Con el lock AGUA de Revealer/Ice Doll activo, tus AGUA regresan frescos y TODOS los monstruos no-AGUA del rival quedan desterrados para siempre."
       },
       "eria the water charmer, gentle": {
-        "role": "Extra · Enlace-2 (Ultra Rare)",
-        "what": "2 monstruos incl. 1 AGUA (1850 ATK). Revive 1 monstruo AGUA del GY rival a su flecha. Al ser destruida por batalla o efecto rival busca 1 AGUA con ≤1500 DEF del Deck.",
-        "tip": "Puente perfecto con Deep Sea Diva + Hexa Spirit para escalar a Worldsea Dragon Zealantis o protegerte buscando a Revealer/Diva/Swap Frog si la destruyen."
-      },
-      "i:p masquerena": {
-        "role": "Extra · Enlace-2 (Ultra Rare)",
-        "what": "2 monstruos que no sean Enlace. En la Main Phase rival (Efecto Rápido): Invoca por Enlace usando esta carta y otros monstruos tuyos; el Enlace invocado no puede ser destruido por efectos rivales.",
-        "tip": "Termínala junto a un cuerpo sobrante para saltar en turno rival a S:P Little Knight o Knightmare Unicorn indestructibles."
+        "role": "Extra · Enlace-2 AGUA (Ultra Rare)",
+        "what": "2 monstruos incl. 1 AGUA (1850 ATK). Revive 1 monstruo AGUA del GY rival a su flecha. Al ser destruida por el rival busca 1 AGUA con ≤1500 DEF del Deck.",
+        "tip": "Puente natural hacia Zealantis (bajo lock AGUA) o Accesscode Talker (sin lock), y seguro de búsqueda si la destruyen."
       },
       "s:p little knight": {
-        "role": "Extra · Enlace-2 Meta",
-        "what": "2 Monstruos de Efecto. Si usa 1 del Extra Deck al entrar, destierra 1 carta en campo o GY. Efecto Rápido: destierra 2 monstruos hasta la End Phase cuando el rival activa un efecto.",
-        "tip": "Invócala desde I:P Masquerena en turno rival para desterrar 1 amenaza (¡y disparar a Chengying!) + esquivar remoción."
+        "role": "Extra · Enlace-2 Plan B",
+        "what": "2 Monstruos de Efecto (1600 ATK, OSCURIDAD). Si usó 1 del Extra Deck al entrar, destierra 1 carta en campo o GY. Efecto Rápido: destierra 2 monstruos hasta la End Phase cuando el rival activa un efecto.",
+        "tip": "Plan B letal en turnos sin bloqueo AGUA (abriendo con Diva o Swap Frog); además dispara a Chengying al desterrar."
       },
-      "knightmare unicorn": {
-        "role": "Extra · Enlace-3 (Ultra Rare)",
-        "what": "2+ monstruos con nombres distintos (2200 ATK). Al entrar por Enlace descarta 1 carta (ideal Fishborg/Speaker) para barajar 1 carta del campo al Deck.",
-        "tip": "Blanco principal de I:P Masquerena en turno rival para quitar jefes indestructibles."
+      "accesscode talker": {
+        "role": "Extra · Enlace-4 Rematador (Ultra Rare)",
+        "what": "2+ Monstruos de Efecto (2300 ATK, OSCURIDAD). Al entrar por Enlace gana +1000 ATK × Rating de 1 Enlace usado. Destierra Enlaces de distintos Atributos del campo/GY para destruir cartas rivales sin que pueda responder.",
+        "tip": "Ocupa el slot 15 físico (mientras consigues el 2.º Coral Dragon): remata en 1 turno con Eria (AGUA) + S:P (OSCURIDAD) en turnos sin lock AGUA."
       },
-      "general gantala of the ice barrier": {
-        "role": "Resurrección Continua",
-        "what": "Nv. 7 (2700/2000). En cada End Phase tuya, Invoca Especial 1 Ice Barrier de tu GY.",
-        "tip": "Genera ventaja imparable turno tras turno si lo bajas con Zuijin o trampas de resurrección."
+      "super starslayer ty-phon - sky crisis": {
+        "role": "Extra · Xyz Rango 12 Emergencia",
+        "what": "2900 ATK. Si el rival Invocó 2+ monstruos del Extra Deck este o el turno anterior, puedes Invocarlo Xyz usando 1 monstruo tuyo de mayor ATK (bloquea invocaciones ese turno). Monstruos con 3000+ ATK no activan efectos; quita 1 material para devolver 1 monstruo a la mano.",
+        "tip": "Botón de remontada yendo 2.º cuando el rival arma tableros pesados con jefes de 3000+ ATK."
       },
-      "spellbreaker of the ice barrier": {
-        "role": "Bloqueo de Mágicas",
-        "what": "Nv. 4 (1200/2000). Descarta 1 Ice Barrier: ningún jugador activa Mágicas hasta tu próxima End Phase mientras siga en campo.",
-        "tip": "Apaga Mágicas rivales en el turno clave."
+      "harpie's feather duster": {
+        "role": "Side · Vs. Backrow (Limitada a 1)",
+        "what": "Magia Normal: destruye todas las Mágicas y Trampas que controle el rival.",
+        "tip": "Entra siempre yendo 2.º contra mazos de Trampas/Control sacando Nibiru o Droll."
       },
       "lightning storm": {
-        "role": "Side · Limpieza Total",
-        "what": "Sin cartas boca arriba en tu campo: destruye todos los monstruos en Ataque O todas las Mágicas/Trampas rivales.",
-        "tip": "Tu 2.ª copia física lista para entrar en Game 2/3 cuando vas segundo."
+        "role": "Side · Limpieza Total x2",
+        "what": "Magia Normal: sin cartas boca arriba en tu campo, destruye todos los monstruos en Ataque O todas las Mágicas y Trampas rivales.",
+        "tip": "A 2 copias en Side para barrer mesas de trampas o campos agresivos yendo 2.º."
+      },
+      "twin twisters": {
+        "role": "Side · Anti-Backrow Rápido",
+        "what": "Magia Rápida: descarta 1 carta para destruir hasta 2 Mágicas/Trampas en el campo.",
+        "tip": "Descarta a Zuijin, Speaker o Revealer para convertir el costo en ventaja mientras limpias floodgates."
+      },
+      "dark ruler no more": {
+        "role": "Side · Rompecampos vs. Combo",
+        "what": "Magia Normal: niega los efectos de todos los monstruos boca arriba del rival hasta el final del turno (no puede responder con efectos de monstruos; no recibe daño este turno).",
+        "tip": "Entra yendo 2.º contra tableros de múltiples negadores para desplegar a Zealantis, Trishula Zero y Lancea con total tranquilidad."
+      },
+      "raigeki": {
+        "role": "Side · Limpieza Directa",
+        "what": "Magia Normal: destruye todos los monstruos que controle el rival.",
+        "tip": "Fuerza omninegadores rivales sin costo antes de comprometer tu Normal Summon."
+      },
+      "book of eclipse": {
+        "role": "Side · Apagón Masivo",
+        "what": "Magia Rápida: voltea boca abajo en Defensa todos los monstruos boca arriba en campo (en End Phase se voltean los rivales y roba por los que sobrevivieron).",
+        "tip": "Rompe campos enteros sin seleccionar yendo 2.º; barre los monstruos volteados antes de la End Phase con Zealantis/Brionac/Gungnir."
       },
       "book of moon": {
-        "role": "Side · Control Rápido",
+        "role": "Side · Control Flexible x2",
         "what": "Magia Rápida: voltea 1 monstruo boca arriba a Posición de Defensa boca abajo.",
-        "tip": "Apaga negadores yendo 2.º o corta Sincronías, Xyz y Enlaces rivales yendo 1.º sin ensuciar el Cementerio AGUA."
+        "tip": "Versátil: entra yendo 1.º para cortar Sincronías/Xyz/Enlaces rivales y también yendo 2.º para esquivar Imperm/Veiler o apagar un negador."
       },
-      "enemy controller": {
-        "role": "Side · Versátil",
-        "what": "Magia Rápida: cambia posición de batalla de 1 monstruo rival, O tributa 1 monstruo tuyo para robar 1 rival hasta la End Phase.",
-        "tip": "Tributa a Ice Doll (¡y además busca Ice Doll Mirror!) o la Ficha de Speaker para robar un jefe rival y usarlo en Enlace o Sincronía."
+      "dogoran, the mad flame kaiju": {
+        "role": "Side · Tributa Jefes Inmunes",
+        "what": "Nv. 8 FUEGO (3000/1200). Se Invoca Especial al campo rival tributando 1 monstruo que controle (sin activar cadena).",
+        "tip": "Respuesta limpia contra jefes inafectados o floodgates con piernas yendo 2.º."
       },
-      "mystical space typhoon": {
-        "role": "Destrucción Rápida (x2)",
-        "what": "Magia Rápida: destruye 1 Mágica o Trampa en el campo.",
-        "tip": "Limpia trampas antes de hacer Trishula Zero o rompe floodgates enemigos."
+      "torrential tribute": {
+        "role": "Side · Yendo 1.º (Combo Gymir/Lancea)",
+        "what": "Trampa Normal: cuando cualquier monstruo es Invocado, destruye todos los monstruos en el campo.",
+        "tip": "Brutal yendo 1.º: encadena Gymir Aegirine para salvar toda tu mesa mientras barres la del rival, o úsala junto a Lancea para cortar combos."
       },
-      "surface": {
-        "role": "Resurrección Pez/Aqua",
-        "what": "Invoca Especial en Defensa 1 Pez, Serpiente Marina o Aqua de Nivel 3 o menor desde tu GY.",
-        "tip": "Revive a Hexa Spirit, Prior, Defender, Cryomancer, Fishborg, Penguin Soldier o Blizzed (no Spellcasters)."
+      "solemn warning": {
+        "role": "Side · Yendo 1.º (Contraefecto)",
+        "what": "Trampa de Contraefecto: paga 2000 LP para negar una Invocación o una carta/efecto que Invoca Especial y destruirlo.",
+        "tip": "Entra en Duelo 2/3 cuando vas 1.º para cortar en seco la jugada clave del oponente."
       },
-      "spiritual water art - aoi": {
-        "role": "Side · Control de Mano",
-        "what": "Tributa 1 monstruo AGUA: mira la mano del rival y envíale 1 carta al GY.",
-        "tip": "Brutal yendo 1.º tributando a Ice Doll (¡que además busca Ice Doll Mirror!) o una Ficha de Speaker."
-      },
-      "mirror of the ice barrier": {
-        "role": "Side · Anti-Destierro",
-        "what": "Magia Rápida: si el efecto de un monstruo rival destierra cartas tuyas de mano/campo/GY este turno, destierra hasta 2 cartas de esa misma zona del rival.",
-        "tip": "Castiga efectos de destierro enemigos."
-      },
-      "terror of trishula": {
-        "role": "Side · Destierro / Protección",
-        "what": "Aplica efectos según cuántas Sincronías 'Ice Barrier' con nombres distintos controles (1+: destierra 1 campo; 2+: destierra 1 GY; 3+: destierra 1 mano). En GY niega efectos que seleccionen tus Sincronías Ice Barrier.",
-        "tip": "Tus 4 Sincronías 'Ice Barrier' legales en Extra son Trishula Zero, Gungnir, Brionac y Dewloren (ojo: Lancea es 'Ice Mountain', no 'Ice Barrier')."
-      },
-      "eisbahn": {
-        "role": "Side · Freno OTK",
-        "what": "Trampa Continua: si se Invoca un monstruo no-AGUA mientras controles un AGUA, pasa a Posición de Defensa.",
-        "tip": "Frena mazos agresivos como HÉROE o Lightsworn."
-      },
-      "skill drain": {
-        "role": "Side · Floodgate",
-        "what": "Paga 1000 LP: niega los efectos de todos los monstruos boca arriba en campo.",
-        "tip": "Limitada a 1. Tus jefes siguen pegando por 2700–2800 mientras apagas tableros rivales."
-      },
-      "crackdown": {
-        "role": "Side · Robo de Material",
-        "what": "Trampa Continua: toma control de 1 monstruo rival (no ataca ni activa efectos, pero SÍ sirve como material de Enlace o Sincronía).",
-        "tip": "Interrumpe en turno rival robando su pieza clave y en tu turno conviértelo en I:P Masquerena, S:P Little Knight, Eria Gentle o Knightmare Unicorn."
-      },
-      "paleozoic dinomischus": {
-        "role": "Side · Destierro + Aqua Nv.2",
-        "what": "Descarta 1 carta para desterrar 1 carta boca arriba en campo. Al activarse una Trampa, vuelve del GY como Monstruo Normal Nv. 2 AGUA Aqua (inmune a efectos de monstruos).",
-        "tip": "Quita floodgates, dispara a Chengying al desterrar y regresa como material Aqua Nv. 2 perfecto para Toadally Awesome."
+      "spellbreaker of the ice barrier": {
+        "role": "Side · Tech Anti-Magias (Objetivo Lancea)",
+        "what": "Nv. 4 Spellcaster AGUA (1200/2000). Descarta 1 Ice Barrier: ningún jugador puede activar Magias hasta tu próxima End Phase mientras siga boca arriba.",
+        "tip": "Invocable directo con Lancea o buscable por Ice Doll/Medallion cuando enfrentas mazos pesados de Magias."
       }
     }
   }
