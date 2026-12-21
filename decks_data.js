@@ -450,9 +450,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "2500/2500 (activa Dragon's Mind) — Entra gratis desde la mano, es Demonio para Darkest Knight y revive + destruye 1 carta (1/duelo)",
         "owned": true,
-        "sheet_id": "205",
+        "sheet_id": "204",
         "sheet_ids": [
-          "205"
+          "204"
         ],
         "sheet_category": "Cartas Sueltas",
         "box_location": "Cartas Sueltas",
@@ -534,11 +534,11 @@ var TCG_DECKS_DATA = [
         "count": 3,
         "note": "Hand Trap x3 — Frena búsquedas, Invocaciones desde el Deck y envíos al GY; además es FUEGO para Nova Master",
         "owned": true,
-        "sheet_id": "889",
+        "sheet_id": "887",
         "sheet_ids": [
-          "889",
+          "887",
           "888",
-          "887"
+          "889"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -578,10 +578,10 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Hand Trap x2 — Niega efectos de monstruos clave del rival durante su Main Phase",
         "owned": true,
-        "sheet_id": "880",
+        "sheet_id": "879",
         "sheet_ids": [
-          "880",
-          "879"
+          "879",
+          "880"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -621,9 +621,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Ultra Rare — Hand Trap masiva que tributa todo el campo rival tras 5+ invocaciones (2.ª copia en Side)",
         "owned": true,
-        "sheet_id": "932",
+        "sheet_id": "931",
         "sheet_ids": [
-          "932"
+          "931"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -666,8 +666,8 @@ var TCG_DECKS_DATA = [
         "sheet_id": "911",
         "sheet_ids": [
           "911",
-          "209",
-          "208"
+          "208",
+          "209"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -707,10 +707,10 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Buscador directo x2 (sin límite 1/turno) — Añade a Stratos, Liquid Soldier, Honest Neos, Blazeman o Spirit of Neos",
         "owned": true,
-        "sheet_id": "939",
+        "sheet_id": "762",
         "sheet_ids": [
-          "939",
-          "762"
+          "762",
+          "939"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -741,7 +741,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Reinforcement of the Army",
@@ -792,13 +792,13 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Fusión clásica x2 (junto a 1x Fusion Substitute = máx. legal 3 copias) — Invoca Trinity, Nova Master, Escuridao, Guardian Chimera y Evil HEROs con Castle",
         "owned": true,
-        "sheet_id": "122",
+        "sheet_id": "121",
         "sheet_ids": [
-          "122",
-          "121"
+          "121",
+          "122"
         ],
-        "sheet_category": "Midterm Paradox",
-        "box_location": "Midterm Paradox",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
         "frameType": "spell",
@@ -877,9 +877,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Invoca a Evil HERO Neos Lord o Darkest Knight con protección contra objetivos el turno que entra",
         "owned": true,
-        "sheet_id": "943",
+        "sheet_id": "801",
         "sheet_ids": [
-          "943"
+          "801"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -910,7 +910,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Supreme King's Castle",
@@ -1003,9 +1003,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Ultra Rare (Limitada a 1) — Envía directo al GY a Denier (para Cross Crusader), Vicious Claws o Liquid Soldier",
         "owned": true,
-        "sheet_id": "903",
+        "sheet_id": "904",
         "sheet_ids": [
-          "903"
+          "904"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -1045,12 +1045,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limitada a 1 — Extender flexible para revivir a Stratos, Liquid Soldier, Neos Lord o un jefe del GY rival",
         "owned": true,
-        "sheet_id": "108",
+        "sheet_id": "107",
         "sheet_ids": [
-          "108"
+          "107"
         ],
-        "sheet_category": "Cartas Sueltas",
-        "box_location": "Cartas Sueltas",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
         "frameType": "spell",
@@ -1087,9 +1087,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Rompe-campos rápido — Niega sin seleccionar y reduce ATK a la mitad enviando Denier/Vicious Claws/Evil Assault al GY",
         "owned": true,
-        "sheet_id": "894",
+        "sheet_id": "893",
         "sheet_ids": [
-          "894"
+          "893"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -1129,9 +1129,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limpieza total yendo segundo — Destruye todos los monstruos en Ataque o todas las Mágicas/Trampas rivales",
         "owned": true,
-        "sheet_id": "885",
+        "sheet_id": "884",
         "sheet_ids": [
-          "885"
+          "884"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -1213,13 +1213,13 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Contraefecto omninegador x2 — Activa con 8 cartas de 2500 ATK/DEF (Neos Lord, Trinity, Escuridao, Dread Decimator, Honest Neos, Spirit of Neos, Neos, Vicious Claws)",
         "owned": true,
-        "sheet_id": "738",
+        "sheet_id": "250",
         "sheet_ids": [
-          "738",
-          "250"
+          "250",
+          "738"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Carta Suelta",
+        "box_location": "Carta Suelta",
         "type": "Trap Card",
         "humanReadableCardType": "Counter Trap",
         "frameType": "trap",
@@ -1298,9 +1298,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Hand Trap / Trampa — Niega monstruos yendo segundo o apaga toda una columna de Mágicas/Trampas yendo primero",
         "owned": true,
-        "sheet_id": "892",
+        "sheet_id": "890",
         "sheet_ids": [
-          "892"
+          "890"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -1382,12 +1382,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Demonio + Guerrero — Reduce el ATK de todos los monstruos rivales por la suma de sus materiales y ataca 2 veces",
         "owned": true,
-        "sheet_id": "221",
+        "sheet_id": "203",
         "sheet_ids": [
-          "221"
+          "203"
         ],
-        "sheet_category": "Carta Suelta",
-        "box_location": "Carta Suelta",
+        "sheet_category": "Cartas Sueltas",
+        "box_location": "Cartas Sueltas",
         "type": "Fusion Monster",
         "humanReadableCardType": "Fusion Effect Monster",
         "frameType": "fusion",
@@ -1592,9 +1592,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Enlace-2 Guerrero — Revive a Denier del GY y lo tributa para buscar cualquier HÉROE del Deck (reciclable con Dark Supremacy)",
         "owned": true,
-        "sheet_id": "215",
+        "sheet_id": "214",
         "sheet_ids": [
-          "215"
+          "214"
         ],
         "sheet_category": "Cartas Sueltas",
         "box_location": "Cartas Sueltas",
@@ -1718,9 +1718,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Enlace-2 top meta — Destierra 1 carta en campo o GY al entrar y esquiva remoción como Efecto Rápido",
         "owned": true,
-        "sheet_id": "882",
+        "sheet_id": "881",
         "sheet_ids": [
-          "882"
+          "881"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -1970,9 +1970,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Ultra Rare — 2.ª copia vs mazos combo pesados",
         "owned": true,
-        "sheet_id": "931",
+        "sheet_id": "932",
         "sheet_ids": [
-          "931"
+          "932"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -2348,9 +2348,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Interrupción rápida para tapar jefes, esquivar Imperm/Veiler o frenar Sincronías/Enlaces",
         "owned": true,
-        "sheet_id": "926",
+        "sheet_id": "927",
         "sheet_ids": [
-          "926"
+          "927"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -2836,9 +2836,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Target #2 de Lancea — Restringe al rival a activar solo 1 Mágica o Trampa por turno",
         "owned": true,
-        "sheet_id": "1081",
+        "sheet_id": "593",
         "sheet_ids": [
-          "1081"
+          "593"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -2869,7 +2869,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Prior of the Ice Barrier",
@@ -2962,12 +2962,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Cantante Aqua Nv.3 — Impide ataques de monstruos con 1600+ ATK; target directo de Revealer y Hexa Spirit",
         "owned": true,
-        "sheet_id": "1054",
+        "sheet_id": "42",
         "sheet_ids": [
-          "1054"
+          "42"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Tuner Monster",
         "humanReadableCardType": "Tuner Effect Monster",
         "frameType": "effect",
@@ -2995,7 +2995,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Cryomancer of the Ice Barrier",
@@ -3004,9 +3004,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Cantante Aqua Nv.2 — Material de Toadally Awesome y Cantante versátil para Brionac, Coral Dragon, Dewloren y Lancea",
         "owned": true,
-        "sheet_id": "1079",
+        "sheet_id": "599",
         "sheet_ids": [
-          "1079"
+          "599"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -3037,7 +3037,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Ice Doll",
@@ -3046,11 +3046,11 @@ var TCG_DECKS_DATA = [
         "count": 3,
         "note": "Motor AGUA x3 — Descarta 1 AGUA para entrar gratis y buscar Revealer/Speaker/Eria/Medium; al ir al GY busca Ice Doll Mirror",
         "owned": true,
-        "sheet_id": "354",
+        "sheet_id": "352",
         "sheet_ids": [
-          "354",
+          "352",
           "353",
-          "352"
+          "354"
         ],
         "sheet_category": "Cartas Sueltas",
         "box_location": "Cartas Sueltas",
@@ -3090,10 +3090,10 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Ultra Rare x2 — Se descarta junto a 1 AGUA para buscar cualquier AGUA de Nivel igual o superior (100% compatible con Main puro AGUA)",
         "owned": true,
-        "sheet_id": "901",
+        "sheet_id": "900",
         "sheet_ids": [
-          "901",
-          "900"
+          "900",
+          "901"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -3133,10 +3133,10 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Ultra Rare x2 — Al ser Invocada Normal trae directo del Deck a Hexa Spirit (o la 2.ª Diva) para Enlaces y Sincronías rápidas",
         "owned": true,
-        "sheet_id": "922",
+        "sheet_id": "921",
         "sheet_ids": [
-          "922",
-          "921"
+          "921",
+          "922"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -3428,14 +3428,14 @@ var TCG_DECKS_DATA = [
         "count": 3,
         "note": "Buscador arquetípico x3 (NUEVA 3.ª copia!) — Añade cualquier monstruo Ice Barrier sin límite de una vez por turno",
         "owned": true,
-        "sheet_id": "947",
+        "sheet_id": "99",
         "sheet_ids": [
-          "947",
+          "99",
           "854",
-          "99"
+          "947"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
         "frameType": "spell",
@@ -3463,7 +3463,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Freezing Chains of the Ice Barrier",
@@ -3556,9 +3556,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Buscada por Ice Doll — Invoca una copia extra desde la mano/Deck o recupera un Lanzador de Conjuros AGUA",
         "owned": true,
-        "sheet_id": "356",
+        "sheet_id": "355",
         "sheet_ids": [
-          "356"
+          "355"
         ],
         "sheet_category": "Cartas Sueltas",
         "box_location": "Cartas Sueltas",
@@ -3766,9 +3766,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Interrupción rápida — Niega sin seleccionar enviando Fishborg, Speaker o Revealer al GY para valor extra",
         "owned": true,
-        "sheet_id": "893",
+        "sheet_id": "894",
         "sheet_ids": [
-          "893"
+          "894"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -3811,7 +3811,7 @@ var TCG_DECKS_DATA = [
         "sheet_id": "891",
         "sheet_ids": [
           "891",
-          "890"
+          "892"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -3851,10 +3851,10 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Ultra Rare x2 — Voltea todo boca abajo y obliga al rival a mandar al GY monstruos Enlace e inafectados",
         "owned": true,
-        "sheet_id": "908",
+        "sheet_id": "907",
         "sheet_ids": [
-          "908",
-          "907"
+          "907",
+          "908"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -3894,12 +3894,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Barre el campo rival al invocar; combina letalmente con la protección de Icejade Gymir Aegirine y el flotado de Lancea",
         "owned": true,
-        "sheet_id": "163",
+        "sheet_id": "164",
         "sheet_ids": [
-          "163"
+          "164"
         ],
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Decks y Cajas",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
         "frameType": "trap",
@@ -4482,9 +4482,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Enlace-2 top meta — Destierra 1 amenaza al entrar (disparando a Chengying) y protege tus piezas como Efecto Rápido",
         "owned": true,
-        "sheet_id": "881",
+        "sheet_id": "882",
         "sheet_ids": [
-          "881"
+          "882"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -4566,9 +4566,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Juego largo — Al final de tu turno revive un Ice Barrier del GY gratis; invocable por Lancea",
         "owned": true,
-        "sheet_id": "1069",
+        "sheet_id": "592",
         "sheet_ids": [
-          "1069"
+          "592"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -4599,7 +4599,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Spellbreaker of the Ice Barrier",
@@ -4608,9 +4608,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Bloqueo total de Mágicas durante 3 turnos contra mazos de hechizos",
         "owned": true,
-        "sheet_id": "871",
+        "sheet_id": "597",
         "sheet_ids": [
-          "871"
+          "597"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -4650,9 +4650,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limpieza masiva yendo segundo (2.ª copia de tu colección)",
         "owned": true,
-        "sheet_id": "884",
+        "sheet_id": "885",
         "sheet_ids": [
-          "884"
+          "885"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -4692,12 +4692,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "NUEVA copia de vuelta en Side — Interrupción rápida para tapar jefes, apagar negadores o cortar Sincronías/Enlaces",
         "owned": true,
-        "sheet_id": "952",
+        "sheet_id": "12",
         "sheet_ids": [
-          "952"
+          "12"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Spell Card",
         "humanReadableCardType": "Quick-Play Spell",
         "frameType": "spell",
@@ -4725,7 +4725,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Enemy Controller",
@@ -4734,9 +4734,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Magia Rápida — Tributa Ice Doll (¡dispara Ice Doll Mirror!) o Ficha de Speaker para robar un jefe rival y usarlo en Enlace/Sincronía",
         "owned": true,
-        "sheet_id": "954",
+        "sheet_id": "695",
         "sheet_ids": [
-          "954"
+          "695"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -4767,7 +4767,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Mystical Space Typhoon",
@@ -4776,13 +4776,13 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Destrucción rápida de Mágicas/Trampas y floodgates molestos",
         "owned": true,
-        "sheet_id": "115",
+        "sheet_id": "114",
         "sheet_ids": [
-          "115",
-          "114"
+          "114",
+          "115"
         ],
-        "sheet_category": "Midterm Paradox",
-        "box_location": "Midterm Paradox",
+        "sheet_category": "Set de Principiante 2 Jugadores",
+        "box_location": "Set de Principiante 2 Jugadores",
         "type": "Spell Card",
         "humanReadableCardType": "Quick-Play Spell",
         "frameType": "spell",
@@ -5029,12 +5029,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limitada a 1 — Apaga los efectos de monstruos rivales mientras tus dragones de 3000–3300 ATK dominan la mesa",
         "owned": true,
-        "sheet_id": "956",
+        "sheet_id": "145",
         "sheet_ids": [
-          "956"
+          "145"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Trap Card",
         "humanReadableCardType": "Continuous Trap",
         "frameType": "trap",
@@ -5062,7 +5062,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": "Español"
+        "card_language": ""
       },
       {
         "name": "Crackdown",
@@ -5180,13 +5180,13 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Jefe supremo (Semi-Limitada a 2) — Baja con 4 nombres Lightsworn distintos en GY y paga 1000 LP para barrer el campo (Prioridad de Ignición en Edison)",
         "owned": true,
-        "sheet_id": "86",
+        "sheet_id": "85",
         "sheet_ids": [
-          "86",
-          "85"
+          "85",
+          "86"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
@@ -5223,14 +5223,14 @@ var TCG_DECKS_DATA = [
         "count": 3,
         "note": "Cazatrampas x3 — Fuerza Bottomless/Torrential/Mirror Force con Prioridad de Ignición y muele 3 en End Phase",
         "owned": true,
-        "sheet_id": "96",
+        "sheet_id": "94",
         "sheet_ids": [
-          "96",
+          "94",
           "95",
-          "94"
+          "96"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
@@ -5267,14 +5267,14 @@ var TCG_DECKS_DATA = [
         "count": 3,
         "note": "Flip estrella x3 — Destruye 1 carta sin seleccionar y muele 3; reseteable con Book of Moon",
         "owned": true,
-        "sheet_id": "139",
+        "sheet_id": "137",
         "sheet_ids": [
-          "139",
+          "137",
           "138",
-          "137"
+          "139"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Flip Effect Monster",
         "humanReadableCardType": "Flip Effect Monster",
         "frameType": "effect",
@@ -5311,13 +5311,13 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Atacante gratis x2 (2100 ATK) — Entra Especial al caer del Deck por molienda o Foolish Burial (devuélvelo al tope con Plaguespreader si lo robas)",
         "owned": true,
-        "sheet_id": "761",
+        "sheet_id": "172",
         "sheet_ids": [
-          "761",
-          "172"
+          "172",
+          "761"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
@@ -5436,11 +5436,11 @@ var TCG_DECKS_DATA = [
         "original_name": "Jain, Lightsworn Paladin",
         "section": "monsters",
         "count": 1,
-        "note": "Guerrero 2100 ATK al atacar — Buscable con ROTA, presiona fuerte y muele 2",
+        "note": "Guerrero 2100 ATK al atacar — Presiona fuerte, aporta nombre Lightsworn y muele 2 en End Phase",
         "owned": true,
-        "sheet_id": "83",
+        "sheet_id": "81",
         "sheet_ids": [
-          "83"
+          "81"
         ],
         "sheet_category": "Decks y Cajas",
         "box_location": "Decks y Cajas",
@@ -5478,7 +5478,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Ehren, Lightsworn Monk",
         "section": "monsters",
         "count": 1,
-        "note": "Guerrero anti-Defensa — Baraja Ryko/Spy/Hamster boca abajo sin activar Flip; buscable con ROTA y muele 3",
+        "note": "Guerrero anti-Defensa — Baraja Ryko, Spy o muros boca abajo sin activar Flip y muele 3 en End Phase",
         "owned": true,
         "sheet_id": "48",
         "sheet_ids": [
@@ -5520,7 +5520,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Garoth, Lightsworn Warrior",
         "section": "monsters",
         "count": 1,
-        "note": "Motor de robo con Lumina/Lyla — Muele 2 extra por cada molienda Lightsworn y roba 1 por cada Lightsworn molido; buscable con ROTA",
+        "note": "Motor de robo con Lumina/Lyla — Muele 2 extra por cada molienda Lightsworn y roba 1 por cada Lightsworn molido",
         "owned": true,
         "sheet_id": "61",
         "sheet_ids": [
@@ -5690,13 +5690,13 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Semi-Limitada a 2 — Gana cualquier combate de tus monstruos LUZ en Cálculo de Daño (recuperable con Beckoning Light)",
         "owned": true,
-        "sheet_id": "80",
+        "sheet_id": "79",
         "sheet_ids": [
-          "80",
-          "79"
+          "79",
+          "80"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
@@ -5733,12 +5733,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limitada a 1 — Muele 3 como costo con Prioridad de Ignición (1900 ATK) y roba 1 al ser destruido",
         "owned": true,
-        "sheet_id": "832",
+        "sheet_id": "405",
         "sheet_ids": [
-          "832"
+          "405"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Set de Principiante 2 Jugadores",
+        "box_location": "Set de Principiante 2 Jugadores",
         "type": "Effect Monster",
         "humanReadableCardType": "Effect Monster",
         "frameType": "effect",
@@ -5985,14 +5985,14 @@ var TCG_DECKS_DATA = [
         "count": 3,
         "note": "Motor de aceleración x3 — Descarta 1 Lightsworn (ideal Wulf en mano) para robar 2 y moler 2",
         "owned": true,
-        "sheet_id": "150",
+        "sheet_id": "148",
         "sheet_ids": [
-          "150",
+          "148",
           "149",
-          "148"
+          "150"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Spell Card",
         "humanReadableCardType": "Normal Spell",
         "frameType": "spell",
@@ -6071,9 +6071,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limitada a 1 — Envía directo a Wulf (2100 gratis), Plaguespreader Zombie o Necro Gardna",
         "owned": true,
-        "sheet_id": "904",
+        "sheet_id": "903",
         "sheet_ids": [
-          "904"
+          "903"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -6113,10 +6113,10 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "2 copias (estilo Twilight) — Descarta 1 carta para recuperar a Judgment Dragon, DAD, Chaos Sorcerer, Honest o Lumina del GY",
         "owned": true,
-        "sheet_id": "110",
+        "sheet_id": "109",
         "sheet_ids": [
-          "110",
-          "109"
+          "109",
+          "110"
         ],
         "sheet_category": "Decks y Cajas",
         "box_location": "Decks y Cajas",
@@ -6198,9 +6198,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Ultra Rare — Frena Sincronías, protege a Lyla/Lumina, apaga amenazas y resetea tu propio Ryko",
         "owned": true,
-        "sheet_id": "927",
+        "sheet_id": "926",
         "sheet_ids": [
-          "927"
+          "926"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -6240,12 +6240,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Condición de victoria OTK — En End Phase rival descarta mano y recupera tus Judgment Dragon + Honest",
         "owned": true,
-        "sheet_id": "7",
+        "sheet_id": "6",
         "sheet_ids": [
-          "7"
+          "6"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
         "frameType": "trap",
@@ -6324,12 +6324,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limitada a 1 — Barre todo el campo al invocar monstruos para reiniciar mesas agresivas",
         "owned": true,
-        "sheet_id": "164",
+        "sheet_id": "163",
         "sheet_ids": [
-          "164"
+          "163"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
         "frameType": "trap",
@@ -6366,12 +6366,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limitada a 1 (Twilight Main) — Castiga ataques masivos mientras acumulas OSCURIDAD/LUZ en el Cementerio",
         "owned": true,
-        "sheet_id": "106",
+        "sheet_id": "105",
         "sheet_ids": [
-          "106"
+          "105"
         ],
-        "sheet_category": "Midterm Paradox",
-        "box_location": "Midterm Paradox",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
         "frameType": "trap",
@@ -6744,10 +6744,10 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Semi-Limitada a 2 — Contra Máquinas/Machina, Frog Monarch y presión gratis de 2100 ATK (Nv. 5 para Black Rose/Ancient Fairy/Stardust)",
         "owned": true,
-        "sheet_id": "434",
+        "sheet_id": "433",
         "sheet_ids": [
-          "434",
-          "433"
+          "433",
+          "434"
         ],
         "sheet_category": "Set de Principiante 2 Jugadores",
         "box_location": "Set de Principiante 2 Jugadores",
@@ -7039,10 +7039,10 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "x2 (NUEVA) — El mejor Side de Edison contra Royal Oppression, Macro Cosmos, Dimensional Fissure, Skill Drain y Black Whirlwind",
         "owned": true,
-        "sheet_id": "896",
+        "sheet_id": "895",
         "sheet_ids": [
-          "896",
-          "895"
+          "895",
+          "896"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -7082,12 +7082,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Limitada a 1 (Side, estilo Twilight) — Entra contra Royal Oppression, Macro Cosmos, Skill Drain y Black Whirlwind",
         "owned": true,
-        "sheet_id": "815",
+        "sheet_id": "113",
         "sheet_ids": [
-          "815"
+          "113"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
         "type": "Spell Card",
         "humanReadableCardType": "Quick-Play Spell",
         "frameType": "spell",
@@ -7124,13 +7124,13 @@ var TCG_DECKS_DATA = [
         "count": 2,
         "note": "Semi-Limitada a 2 (ambas copias en Side, estilo Twilight) — Entra contra Blackwing, Machina, Gladiator Beast y Syncros",
         "owned": true,
-        "sheet_id": "13",
+        "sheet_id": "897",
         "sheet_ids": [
-          "13",
-          "897"
+          "897",
+          "13"
         ],
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Decks y Cajas",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
         "type": "Trap Card",
         "humanReadableCardType": "Normal Trap",
         "frameType": "trap",
@@ -7155,7 +7155,7 @@ var TCG_DECKS_DATA = [
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Bottomless%20Trap%20Hole",
         "name_es": "Agujero Trampa Sin Fondo",
         "desc_es": "Cuando tu adversario Invoca uno o más monstruos con 1500 ATK o más: destruye ese o esos monstruos con 1500 ATK o más y, si lo haces, destiérralos.",
-        "rarity": "",
+        "rarity": "Common",
         "set_code": "",
         "set_name": "",
         "card_language": ""
@@ -7207,14 +7207,14 @@ var TCG_DECKS_DATA = [
         "original_name": "Call of the Haunted",
         "section": "side",
         "count": 1,
-        "note": "Limitada a 1 — Revive a Lumina, Lyla, Garoth, Jinzo o una Sincronía en duelos de desgaste",
+        "note": "Limitada a 1 — Revive a Lumina, Lyla, Garoth, Chaos Sorcerer o una Sincronía en duelos de desgaste",
         "owned": true,
-        "sheet_id": "536",
+        "sheet_id": "432",
         "sheet_ids": [
-          "536"
+          "432"
         ],
-        "sheet_category": "Midterm Paradox",
-        "box_location": "Midterm Paradox",
+        "sheet_category": "Set de Principiante 2 Jugadores",
+        "box_location": "Set de Principiante 2 Jugadores",
         "type": "Trap Card",
         "humanReadableCardType": "Continuous Trap",
         "frameType": "trap",
