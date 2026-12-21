@@ -144,6 +144,16 @@ def resolve_card_language(raw_lang, set_code):
         return "Español"
     if low in ("en", "eng", "inglés", "ingles", "english"):
         return "Inglés"
+    if low in ("fr", "fra", "fre", "francés", "frances", "french", "français", "francais"):
+        return "Francés"
+    if low in ("de", "ger", "deu", "alemán", "aleman", "german"):
+        return "Alemán"
+    if low in ("it", "ita", "italiano", "italian"):
+        return "Italiano"
+    if low in ("pt", "por", "portugués", "portugues", "portuguese"):
+        return "Portugués"
+    if low in ("jp", "ja", "jpn", "japonés", "japones", "japanese"):
+        return "Japonés"
     if val:
         return val
     code_up = (set_code or "").strip().upper()
@@ -151,6 +161,16 @@ def resolve_card_language(raw_lang, set_code):
         return "Español"
     if re.search(r"-EN", code_up):
         return "Inglés"
+    if re.search(r"-FR", code_up):
+        return "Francés"
+    if re.search(r"-DE", code_up):
+        return "Alemán"
+    if re.search(r"-IT", code_up):
+        return "Italiano"
+    if re.search(r"-PT", code_up):
+        return "Portugués"
+    if re.search(r"-JP", code_up):
+        return "Japonés"
     return ""
 
 def normalize_name(name):

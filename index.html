@@ -653,6 +653,7 @@
               <option value="all">Todos los idiomas</option>
               <option value="es">🇪🇸 Español</option>
               <option value="en">🇺🇸 Inglés</option>
+              <option value="fr">🇫🇷 Francés</option>
               <option value="unassigned">📝 Sin definir</option>
             </select>
           </div>
@@ -1745,6 +1746,21 @@
       if (low.includes('ingl') || low.includes('engl') || low === 'en') {
         return { code: 'en', short: '🇺🇸 EN', full: '🇺🇸 Inglés', cls: 'bg-sky-500/20 text-sky-200 border-sky-400/45' };
       }
+      if (low.includes('franc') || low.includes('fren') || low === 'fr') {
+        return { code: 'fr', short: '🇫🇷 FR', full: '🇫🇷 Francés', cls: 'bg-indigo-500/20 text-indigo-200 border-indigo-400/45' };
+      }
+      if (low.includes('alem') || low.includes('germ') || low === 'de') {
+        return { code: 'de', short: '🇩🇪 DE', full: '🇩🇪 Alemán', cls: 'bg-rose-500/20 text-rose-200 border-rose-400/45' };
+      }
+      if (low.includes('ital') || low === 'it') {
+        return { code: 'it', short: '🇮🇹 IT', full: '🇮🇹 Italiano', cls: 'bg-emerald-500/20 text-emerald-200 border-emerald-400/45' };
+      }
+      if (low.includes('port') || low === 'pt') {
+        return { code: 'pt', short: '🇧🇷 PT', full: '🇧🇷 Portugués', cls: 'bg-teal-500/20 text-teal-200 border-teal-400/45' };
+      }
+      if (low.includes('japo') || low.includes('japa') || low === 'jp') {
+        return { code: 'jp', short: '🇯🇵 JP', full: '🇯🇵 Japonés', cls: 'bg-fuchsia-500/20 text-fuchsia-200 border-fuchsia-400/45' };
+      }
       return { code: 'other', short: raw, full: raw, cls: 'bg-white/10 text-gray-200 border-white/20' };
     }
 
@@ -2412,8 +2428,7 @@
         if (cardLangFilter !== 'all') {
           const lm = getPhysLangMeta(card.card_language);
           if (cardLangFilter === 'unassigned' && lm) return false;
-          if (cardLangFilter === 'es' && (!lm || lm.code !== 'es')) return false;
-          if (cardLangFilter === 'en' && (!lm || lm.code !== 'en')) return false;
+          if (cardLangFilter !== 'unassigned' && (!lm || lm.code !== cardLangFilter)) return false;
         }
 
         if (priceRange !== 'all') {
