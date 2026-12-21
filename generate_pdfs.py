@@ -25,7 +25,7 @@ DECK_ORDER = ["lightsworn_edison_2010", "ice_barrier_water"]
 
 ACCENTS = {
     "lightsworn_edison_2010": ("#b45309", "#f59e0b", "#fffbeb", "#fde68a", "Luz & Cementerio"),
-    "ice_barrier_water": ("#0369a1", "#0ea5e9", "#f0f9ff", "#bae6fd", "Torneo · Control AGUA"),
+    "ice_barrier_water": ("#0369a1", "#0ea5e9", "#f0f9ff", "#bae6fd", "Sincronía & Control AGUA"),
 }
 
 SECTIONS = [
@@ -644,7 +644,7 @@ def build_html(decks, guides, mobile=False):
   <section class="cover">
     <div class="cover-kicker">Duelist Deckbook Pro · Manual Maestro Actualizado</div>
     <h1 class="cover-title">Guía Maestra de Juego</h1>
-    <p class="cover-sub">Lightsworn Twilight Edison &amp; Ice Barrier / AGUA (Modo Torneo) — generado directamente desde <code>decks.json</code> y <code>deck_guides_data.js</code> con fases, combos, errores a evitar, guía de Side Deck y enciclopedia carta por carta.</p>
+    <p class="cover-sub">Lightsworn Twilight Edison &amp; Ice Barrier / AGUA — generado directamente desde <code>decks.json</code> y <code>deck_guides_data.js</code> con fases, combos, errores a evitar, guía de Side Deck y enciclopedia carta por carta.</p>
     {cover_cards}
   </section>
   {decks_html}

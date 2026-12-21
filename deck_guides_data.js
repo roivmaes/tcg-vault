@@ -419,9 +419,9 @@ var TCG_DECK_GUIDES = {
     }
   },
   "ice_barrier_water": {
-    "tagline": "Modo Torneo 40+15+15 (100% Legal TCG Oct 2026) · 12 Hand Traps/Interrupciones + Motor AGUA sin bricks: Lancea, Gymir, Chengying, Toadally, Zealantis, Accesscode y TY-PHON.",
+    "tagline": "40+15+15 (100% Legal TCG Oct 2026) · 12 Hand Traps/Interrupciones + Motor AGUA sin bricks: Lancea, Gymir, Chengying, Toadally, Zealantis, Accesscode y TY-PHON.",
     "golden_rule": {
-      "title": "Regla #1 de Ice Barrier Torneo: Controla el Lock AGUA (Zealantis vs. S:P/Accesscode) y Cuida tus Recursos",
+      "title": "Regla #1 de Ice Barrier: Controla el Lock AGUA (Zealantis vs. S:P/Accesscode) y Cuida tus Recursos",
       "body": "Al añadir 7 Hand Traps monstruo (Ash, Veiler, Nibiru, Droll) salen Fishborg, Moulinglacia y One for One: ahora tu Cementerio ya no necesita ser 100% AGUA y tu mano tiene interacción inmediata tanto yendo 1.º como 2.º. 1) Con el lock AGUA de Revealer/Ice Doll activo, Worldsea Dragon Zealantis destierra TODO el campo rival no-AGUA PARA SIEMPRE. 2) Sin lock AGUA (abriendo con Diva, Swap Frog o Twin Pillars), tienes acceso a S:P Little Knight, Accesscode Talker y TY-PHON. 3) Baja siempre a Silent Angler como tu última Invocación Especial desde la mano y cuida tu única copia física de Coral Dragon."
     },
     "phases": [
