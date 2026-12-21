@@ -85,6 +85,20 @@ def count_unique_lightsworn(deck):
     return len(names)
 
 
+def format_lang_badge(lang):
+    raw = str(lang or "").strip()
+    if not raw:
+        return ""
+    low = raw.lower()
+    if "franc" in low or "fren" in low or low == "fr":
+        return '<span class="lang-badge lang-fr">FR</span>'
+    if "espa" in low or low == "es":
+        return '<span class="lang-badge lang-es">ES</span>'
+    if "ingl" in low or "engl" in low or low == "en":
+        return '<span class="lang-badge lang-en">EN</span>'
+    return f'<span class="lang-badge">{esc(raw[:2].upper())}</span>'
+
+
 def render_deck_html(deck, guide, mobile=False):
     deck_id = deck["id"]
     dark_col, main_col, bg_soft, border_col, theme_label = ACCENTS.get(
@@ -185,15 +199,18 @@ def render_deck_html(deck, guide, mobile=False):
             how = tip.get("tip") or c.get("note") or ""
             stats_line = format_stats_line(c)
             rarity = c.get("rarity") or ""
+            card_lang = c.get("card_language") or ""
             name_es = c.get("name_es") or ""
             rarity_badge = f'<span class="rarity-badge">{esc(rarity)}</span>' if rarity else ""
+            lang_badge = format_lang_badge(card_lang)
+            badges_html = f'<div class="card-badges">{lang_badge}{rarity_badge}</div>' if (lang_badge or rarity_badge) else ""
             es_line = f'<div class="card-es">{esc(name_es)}</div>' if name_es and name_es != c["name"] else ""
             stats_html = f'<div class="card-stats">{esc(stats_line)}</div>' if stats_line else ""
             cards_html += f"""
             <article class="card-entry" style="border-top-color:{sec_color};">
               <div class="card-top">
                 <div class="card-name"><span class="card-qty">{c["count"]}×</span> {esc(c["name"])}</div>
-                {rarity_badge}
+                {badges_html}
               </div>
               {es_line}
               <div class="card-role" style="color:{sec_color};">{esc(role)}</div>
@@ -598,6 +615,12 @@ def build_html(decks, guides, mobile=False):
   .card-qty {{
     color: var(--accent-dark);
   }}
+  .card-badges {{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    flex-shrink: 0;
+  }}
   .rarity-badge {{
     font-size: 6.2pt;
     font-weight: 700;
@@ -608,6 +631,19 @@ def build_html(decks, guides, mobile=False):
     color: #334155;
     white-space: nowrap;
   }}
+  .lang-badge {{
+    font-size: 6pt;
+    font-weight: 800;
+    border-radius: 4px;
+    padding: 1px 4px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    white-space: nowrap;
+  }}
+  .lang-fr {{ background: #e0e7ff; border-color: #818cf8; color: #3730a3; }}
+  .lang-es {{ background: #fef3c7; border-color: #f59e0b; color: #92400e; }}
+  .lang-en {{ background: #e0f2fe; border-color: #38bdf8; color: #075985; }}
   .card-es {{
     font-size: 6.9pt;
     color: #64748b;
@@ -642,9 +678,9 @@ def build_html(decks, guides, mobile=False):
 </head>
 <body>
   <section class="cover">
-    <div class="cover-kicker">Duelist Deckbook Pro · Manual Maestro Actualizado</div>
+    <div class="cover-kicker">Duelist Deckbook Pro · Manual Maestro Actualizado (Dic 2026)</div>
     <h1 class="cover-title">Guía Maestra de Juego</h1>
-    <p class="cover-sub">Lightsworn Twilight Edison &amp; Ice Barrier / AGUA — generado directamente desde <code>decks.json</code> y <code>deck_guides_data.js</code> con fases, combos, errores a evitar, guía de Side Deck y enciclopedia carta por carta.</p>
+    <p class="cover-sub">Lightsworn Twilight Edison (40+8+15) &amp; Ice Barrier / AGUA (40+15+15) — generado directamente desde <code>decks.json</code> y <code>deck_guides_data.js</code> con fases, combos, errores a evitar, guía de Side Deck y enciclopedia carta por carta (con idioma físico y rareza).</p>
     {cover_cards}
   </section>
   {decks_html}

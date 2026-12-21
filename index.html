@@ -759,18 +759,18 @@
             <p class="text-xs sm:text-sm text-gray-400 mt-1 max-w-2xl">Elige un mazo para ver su lista completa, probar manos iniciales o abrir tu manual táctico en PDF.</p>
           </div>
           <div class="flex items-center gap-2 flex-wrap">
-            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-[11px] font-bold transition shadow">
+            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v31" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-[11px] font-bold transition shadow">
               <i data-lucide="book-open" class="w-3.5 h-3.5 text-amber-300"></i>
-              <span>Guía PDF (A4)</span>
+              <span>Guía PDF (A4 · 19 p.)</span>
             </a>
-            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-[11px] font-bold transition shadow">
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v31" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-[11px] font-bold transition shadow">
               <i data-lucide="smartphone" class="w-3.5 h-3.5 text-cyan-300"></i>
-              <span>Guía PDF (iPhone)</span>
+              <span>Guía PDF (iPhone · 42 p.)</span>
             </a>
             <div id="deck-overview-summary" class="text-[11px] font-mono text-gray-400 px-3 py-1.5 rounded-xl bg-white/5 border border-white/10"></div>
           </div>
         </div>
-        <div id="deck-gallery" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5"></div>
+        <div id="deck-gallery" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
       </div>
 
       <!-- DETALLE DEL MAZO SELECCIONADO (#/decks/<mazo>) -->
@@ -926,6 +926,8 @@
             <button onclick="setDeckGuideTab('combos')" data-gtab="combos" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🔥 5 Combos</button>
             <button onclick="setDeckGuideTab('mistakes')" data-gtab="mistakes" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">⚠️ Errores</button>
             <button onclick="setDeckGuideTab('side')" data-gtab="side" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🟦 Side Deck</button>
+            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v31" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 transition" title="Abrir Guía Maestra PDF (A4)">📄 A4</a>
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v31" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 transition" title="Abrir Guía Móvil PDF (iPhone)">📱 iPhone</a>
           </div>
         </div>
 
@@ -1510,9 +1512,9 @@
   </footer>
 
   <!-- ARCHIVOS DE DATOS LOCALES -->
-  <script src="cards_data.js"></script>
-  <script src="decks_data.js"></script>
-  <script src="deck_guides_data.js"></script>
+  <script src="cards_data.js?v=20261221v31"></script>
+  <script src="decks_data.js?v=20261221v31"></script>
+  <script src="deck_guides_data.js?v=20261221v31"></script>
 
   <!-- LÓGICA DE LA APLICACIÓN -->
   <script>
@@ -4484,7 +4486,7 @@
       let verdict = "⚡ Mano Equilibrada";
       const deckId = String(activeDeck?.id || '').toLowerCase();
       if (deckId.includes('lightsworn')) {
-        const hasMillStarter = handNames.some(n => ['solar recharge', 'charge of the light brigade', 'lyla, lightsworn sorceress', 'ryko, lightsworn hunter', 'card trooper', 'foolish burial'].includes(n));
+        const hasMillStarter = handNames.some(n => ['solar recharge', 'charge of the light brigade', 'allure of darkness', 'lyla, lightsworn sorceress', 'ryko, lightsworn hunter', 'card trooper', 'foolish burial'].includes(n));
         const wulfBricks = handNames.filter(n => n.includes('wulf')).length;
         if (hasMillStarter && wulfBricks === 0) verdict = "🔥 Apertura Lightsworn Explosiva";
         else if (hasMillStarter) verdict = "⚡ Jugable (usa Wulf de descarte)";
@@ -4597,8 +4599,8 @@
         { title: cardLang === 'es' ? 'Cambiar idioma de cartas a Inglés (EN)' : 'Cambiar idioma de cartas a Español (ES)', sub: 'Alterna nombres y textos oficiales ES ↔ EN', icon: 'languages', badge: cardLang === 'es' ? 'EN' : 'ES', action: () => setCardLang(cardLang === 'es' ? 'en' : 'es') },
         { title: 'Iniciar Modo Duelo (Calculadora 8000 LP + Moneda + Dado)', sub: 'Herramienta de mesa en vivo', icon: 'shield-alert', badge: 'DUELO', action: () => openDuelTracker() },
         { title: 'Ver Adquisiciones Nuevas', sub: 'Filtra todas tus cartas recién agregadas', icon: 'zap', badge: 'FILTRO', action: () => { switchMainTab('inventory'); setCategoryFilter('new'); } },
-        { title: 'Abrir Guía Maestra PDF (PC / A4)', sub: 'Manual completo de 23 páginas carta por carta', icon: 'book-open', badge: 'PDF', action: () => window.open('Guia_Maestra_Mazos_Duelist_Deckbook.pdf', '_blank') },
-        { title: 'Abrir Guía Móvil PDF (iPhone 16)', sub: 'Manual vertical 1 columna de 58 páginas', icon: 'smartphone', badge: 'PDF', action: () => window.open('Guia_Movil_iPhone_Duelist_Deckbook.pdf', '_blank') },
+        { title: 'Abrir Guía Maestra PDF (PC / A4)', sub: 'Manual completo de 19 páginas carta por carta (Lightsworn + Ice Barrier)', icon: 'book-open', badge: 'PDF', action: () => window.open('Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v31', '_blank') },
+        { title: 'Abrir Guía Móvil PDF (iPhone 16)', sub: 'Manual vertical 1 columna de 42 páginas (Lightsworn + Ice Barrier)', icon: 'smartphone', badge: 'PDF', action: () => window.open('Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v31', '_blank') },
         { title: 'Ir al Deck Builder PRO', sub: 'Construye o edita mazos desde tu inventario', icon: 'hammer', badge: 'VISTA', action: () => switchMainTab('builder') }
       ];
 
