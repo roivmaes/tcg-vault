@@ -6,32 +6,33 @@ var TCG_DECKS_DATA = [
     "cover_image": "https://images.ygoprodeck.com/images/cards_cropped/13708888.jpg",
     "name": "Mazo HÉROE (Formato Avanzado / Moderno)",
     "short_name": "Mazo HÉROE",
-    "subtitle": "Mazo HÉROE Híbrido Elemental + Evil HERO (40 Main + 15 Extra + 15 Side): Neos Lord, Adusted Gold, Stratos, Liquid Soldier, Hand Traps y Extra Deck Meta",
+    "subtitle": "Mazo HÉROE Híbrido Elemental + Evil HERO 100% Legal TCG Avanzado (40 Main + 15 Extra + 15 Side): 2x Stratos, 2x E-Call, Honest Neos, Neos Lord y 7 Hand Traps",
     "format": "Avanzado / Moderno",
     "tag": "HÉROE / Evil & Fusión OTK",
     "tag_color": "red",
-    "description": "Versión competitiva 100% física con núcleo moderno Elemental + Evil HERO: Stratos, Liquid Soldier, Spirit of Neos, Adusted Gold, Dead-End Prison, Dark Fusion, Supreme King's Castle, Evil Assault, Dark Supremacy, 3x A Hero Lives, E - Emergency Call, ROTA, Foolish Burial y 7 Hand Traps (3x Ash Blossom, 2x Effect Veiler, Nibiru, Imperm) + 2x Dragon's Mind. Extra Deck completo de 15 cartas con Evil HERO Neos Lord, Darkest Knight, Trinity, Guardian Chimera, Wonder Driver, S:P Little Knight, Accesscode Talker, Underworld Goddess, Tornado Dragon, AA-ZEUS y TY-PHON.",
+    "description": "Versión competitiva 100% legal en Formato Avanzado TCG (Oct 2026) y 100% física: 2x Elemental HERO Stratos, 2x E - Emergency Call, 3x A Hero Lives, Elemental HERO Honest Neos (+2500 ATK rápido), Liquid Soldier, Spirit of Neos, Adusted Gold, Dead-End Prison, Dark Fusion, Supreme King's Castle, Evil Assault, Dark Supremacy, 2x Poly + 1x Fusion Substitute (= máx. legal 3), 7 Hand Traps (3x Ash, 2x Veiler, Nibiru, Imperm) y 2x Dragon's Mind (8 activadores de 2500 ATK/DEF). Extra Deck 15/15 con Evil HERO Neos Lord, Darkest Knight, Trinity, Guardian Chimera, Wonder Driver, S:P, Accesscode, Underworld Goddess, Tornado Dragon, AA-ZEUS y TY-PHON.",
     "stats": {
       "main_total": 40,
       "extra_total": 15,
       "side_total": 15,
-      "monsters": 18,
-      "spells": 18,
+      "monsters": 19,
+      "spells": 17,
       "traps": 4,
       "owned_count": 70,
-      "total_cost": 23.29
+      "total_cost": 26.64
     },
     "cards": [
       {
         "name": "Elemental HERO Stratos",
         "original_name": "Elemental HERO Stratos",
         "section": "monsters",
-        "count": 1,
-        "note": "Buscador estrella — Busca cualquier HÉROE (incl. Adusted Gold, Dead-End Prison, Liquid, Vyon) o destruye M/T",
+        "count": 2,
+        "note": "Buscador estrella x2 — Busca cualquier HÉROE (incl. Honest Neos, Adusted Gold, Dead-End Prison, Liquid, Vyon) o destruye M/T",
         "owned": true,
         "sheet_id": "787",
         "sheet_ids": [
-          "787"
+          "787",
+          "957"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -54,7 +55,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "3.36",
           "tcgplayer_base": "3.36",
           "set_price": "",
-          "cardmarket": "1.96"
+          "cardmarket": "1.88"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Stratos",
         "name_es": "HÉROE Elemental Stratos",
@@ -69,7 +70,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Vision HERO Vyon",
         "section": "monsters",
         "count": 1,
-        "note": "Motor principal — Envía a Denier o Vicious Claws al GY y destierra 1 HÉROE para buscar Polymerization",
+        "note": "Motor principal — Envía a Denier o Vicious Claws al GY y destierra 1 HÉROE para buscar Polymerization / Fusion Substitute",
         "owned": true,
         "sheet_id": "198",
         "sheet_ids": [
@@ -93,10 +94,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27780618.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27780618.jpg",
         "prices": {
-          "tcgplayer": "0.27",
-          "tcgplayer_base": "0.27",
+          "tcgplayer": "0.28",
+          "tcgplayer_base": "0.28",
           "set_price": "",
-          "cardmarket": "0.22"
+          "cardmarket": "0.20"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Vision%20HERO%20Vyon",
         "name_es": "HÉROE Visión de Vyon",
@@ -111,7 +112,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Elemental HERO Liquid Soldier",
         "section": "monsters",
         "count": 1,
-        "note": "Ultra Rare — Al ser Invocado Normal revive un HÉROE Lv4 o menor; al usarse como Fusión roba 2 y descarta 1",
+        "note": "Ultra Rare — Al ser Invocado Normal revive un HÉROE Nv. 4-; al usarse como Fusión roba 2 y descarta 1 (1 efecto/turno)",
         "owned": true,
         "sheet_id": "913",
         "sheet_ids": [
@@ -135,10 +136,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/59392529.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/59392529.jpg",
         "prices": {
-          "tcgplayer": "0.31",
-          "tcgplayer_base": "0.31",
+          "tcgplayer": "0.30",
+          "tcgplayer_base": "0.30",
           "set_price": "",
-          "cardmarket": "0.34"
+          "cardmarket": "0.32"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Liquid%20Soldier",
         "name_es": "HÉROE Elemental Soldado Líquido",
@@ -180,7 +181,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.61",
           "tcgplayer_base": "0.61",
           "set_price": "",
-          "cardmarket": "0.24"
+          "cardmarket": "0.28"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Blazeman",
         "name_es": "HÉROE Elemental Blazeman",
@@ -191,11 +192,53 @@ var TCG_DECKS_DATA = [
         "card_language": ""
       },
       {
+        "name": "Elemental HERO Honest Neos",
+        "original_name": "Elemental HERO Honest Neos",
+        "section": "monsters",
+        "count": 1,
+        "note": "NUEVA · 2500 ATK — Efecto Rápido: descártalo para dar +2500 ATK a cualquier HÉROE (Trinity 7500, Neos Lord 5000); buscable por Stratos y E-Call",
+        "owned": true,
+        "sheet_id": "942",
+        "sheet_ids": [
+          "942"
+        ],
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
+        "type": "Effect Monster",
+        "humanReadableCardType": "Effect Monster",
+        "frameType": "effect",
+        "desc": "(Quick Effect): You can discard this card, then target 1 \"HERO\" monster on the field; it gains 2500 ATK until the end of this turn. (Quick Effect): You can discard 1 \"HERO\" monster; this card gains ATK equal to the discarded monster's ATK until the end of this turn. You can only use each effect of \"Elemental HERO Honest Neos\" once per turn.",
+        "race": "Warrior",
+        "archetype": "Elemental HERO",
+        "atk": 2500,
+        "def": 2000,
+        "level": 7,
+        "attribute": "LIGHT",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/14124483.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14124483.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14124483.jpg",
+        "prices": {
+          "tcgplayer": "0.28",
+          "tcgplayer_base": "0.28",
+          "set_price": "",
+          "cardmarket": "0.20"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Honest%20Neos",
+        "name_es": "HÉROE Elemental Neos Honesto",
+        "desc_es": "(Efecto Rápido): puedes descartar esta carta, y después seleccionar 1 monstruo \"HÉROE\" en el Campo; hasta el final de este turno, éste gana 2500 ATK. (Efecto Rápido): puedes descartar 1 monstruo \"HÉROE\"; hasta el final de este turno, esta carta gana ATK igual al ATK del monstruo descartado. Sólo puedes usar cada efecto de \"HÉROE Elemental Neos Honesto\" una vez por turno.",
+        "rarity": "",
+        "set_code": "",
+        "set_name": "",
+        "card_language": "Español"
+      },
+      {
         "name": "Elemental HERO Spirit of Neos",
         "original_name": "Elemental HERO Spirit of Neos",
         "section": "monsters",
         "count": 1,
-        "note": "Ultra Rare — 2500 ATK (activa Dragon's Mind); entra ante ataque rival, busca Polymerization y cambia por Neos",
+        "note": "Ultra Rare · 2500 ATK (activa Dragon's Mind) — Entra ante ataque rival, busca Polymerization y se cambia por Elemental HERO Neos",
         "owned": true,
         "sheet_id": "914",
         "sheet_ids": [
@@ -222,7 +265,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.20",
           "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.21"
+          "cardmarket": "0.25"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Spirit%20of%20Neos",
         "name_es": "HÉROE Elemental Espíritu de Neos",
@@ -237,7 +280,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Elemental HERO Neos",
         "section": "monsters",
         "count": 1,
-        "note": "2500 ATK (activa Dragon's Mind) — Material clave de Evil HERO Neos Lord e invocable directo con Spirit of Neos",
+        "note": "2500 ATK (activa Dragon's Mind) — Material clave de Evil HERO Neos Lord e invocable directo del Deck con Spirit of Neos",
         "owned": true,
         "sheet_id": "201",
         "sheet_ids": [
@@ -303,10 +346,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/16605586.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16605586.jpg",
         "prices": {
-          "tcgplayer": "0.21",
-          "tcgplayer_base": "0.21",
+          "tcgplayer": "0.20",
+          "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.17"
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Destiny%20HERO%20-%20Denier",
         "name_es": "HÉROE del Destino - Negador",
@@ -345,10 +388,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13650422.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13650422.jpg",
         "prices": {
-          "tcgplayer": "0.25",
-          "tcgplayer_base": "0.25",
+          "tcgplayer": "0.28",
+          "tcgplayer_base": "0.28",
           "set_price": "",
-          "cardmarket": "0.20"
+          "cardmarket": "0.16"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Adusted%20Gold",
         "name_es": "HÉROE Malvado Colérico Gold",
@@ -363,7 +406,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Evil HERO Dead-End Prison",
         "section": "monsters",
         "count": 1,
-        "note": "Ultra Rare — Envía 1 HÉROE del Deck al GY y sustituye a Elemental HERO Neos para invocar a Neos Lord",
+        "note": "Ultra Rare — Envía 1 HÉROE del Deck al GY y sustituye a Elemental HERO Neos para invocar a Evil HERO Neos Lord",
         "owned": true,
         "sheet_id": "917",
         "sheet_ids": [
@@ -387,10 +430,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/30583090.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30583090.jpg",
         "prices": {
-          "tcgplayer": "0.28",
-          "tcgplayer_base": "0.28",
+          "tcgplayer": "0.30",
+          "tcgplayer_base": "0.30",
           "set_price": "",
-          "cardmarket": "0.15"
+          "cardmarket": "0.16"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Dead-End%20Prison",
         "name_es": "HÉROE Malvado Prisión Sin Salida",
@@ -404,13 +447,12 @@ var TCG_DECKS_DATA = [
         "name": "Evil HERO Vicious Claws",
         "original_name": "Evil HERO Vicious Claws",
         "section": "monsters",
-        "count": 2,
-        "note": "2500/2500 (activa Dragon's Mind) — Entra gratis desde la mano, es Demonio para Darkest Knight y revive + destruye",
+        "count": 1,
+        "note": "2500/2500 (activa Dragon's Mind) — Entra gratis desde la mano, es Demonio para Darkest Knight y revive + destruye 1 carta (1/duelo)",
         "owned": true,
         "sheet_id": "205",
         "sheet_ids": [
-          "205",
-          "204"
+          "205"
         ],
         "sheet_category": "Cartas Sueltas",
         "box_location": "Cartas Sueltas",
@@ -430,8 +472,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/35095329.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/35095329.jpg",
         "prices": {
-          "tcgplayer": "0.29",
-          "tcgplayer_base": "0.29",
+          "tcgplayer": "0.30",
+          "tcgplayer_base": "0.30",
           "set_price": "",
           "cardmarket": "0.19"
         },
@@ -448,7 +490,7 @@ var TCG_DECKS_DATA = [
         "original_name": "King of the Swamp",
         "section": "monsters",
         "count": 1,
-        "note": "Comodín Fusión — Se descarta para buscar Polymerization o sustituye a Elemental HERO Neos en Neos Lord",
+        "note": "Comodín Fusión — Se descarta para buscar Polymerization o sustituye a Elemental HERO Neos en Evil HERO Neos Lord",
         "owned": true,
         "sheet_id": "638",
         "sheet_ids": [
@@ -516,10 +558,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14558127.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14558127.jpg",
         "prices": {
-          "tcgplayer": "0.41",
-          "tcgplayer_base": "0.41",
+          "tcgplayer": "0.40",
+          "tcgplayer_base": "0.40",
           "set_price": "",
-          "cardmarket": "0.48"
+          "cardmarket": "0.55"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ash%20Blossom%20%26%20Joyous%20Spring",
         "name_es": "Flor de Ceniza & Primavera Feliz",
@@ -559,10 +601,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97268402.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97268402.jpg",
         "prices": {
-          "tcgplayer": "0.23",
-          "tcgplayer_base": "0.23",
+          "tcgplayer": "0.26",
+          "tcgplayer_base": "0.26",
           "set_price": "",
-          "cardmarket": "0.19"
+          "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Effect%20Veiler",
         "name_es": "Ocultador de Efectos",
@@ -577,7 +619,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Nibiru, the Primal Being",
         "section": "monsters",
         "count": 1,
-        "note": "Ultra Rare — Hand Trap masiva que tributa todo el campo rival tras 5+ invocaciones (2da copia en Side)",
+        "note": "Ultra Rare — Hand Trap masiva que tributa todo el campo rival tras 5+ invocaciones (2.ª copia en Side)",
         "owned": true,
         "sheet_id": "932",
         "sheet_ids": [
@@ -601,8 +643,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27204311.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27204311.jpg",
         "prices": {
-          "tcgplayer": "0.22",
-          "tcgplayer_base": "0.22",
+          "tcgplayer": "0.23",
+          "tcgplayer_base": "0.23",
           "set_price": "",
           "cardmarket": "0.16"
         },
@@ -648,7 +690,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.11",
           "tcgplayer_base": "0.11",
           "set_price": "",
-          "cardmarket": "0.09"
+          "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=A%20Hero%20Lives",
         "name_es": "Un Héroe Vive",
@@ -662,11 +704,12 @@ var TCG_DECKS_DATA = [
         "name": "E - Emergency Call",
         "original_name": "E - Emergency Call",
         "section": "spells",
-        "count": 1,
-        "note": "Buscador directo — Añade a Stratos, Liquid Soldier, Blazeman o Spirit of Neos sin restricción de turno",
+        "count": 2,
+        "note": "Buscador directo x2 (sin límite 1/turno) — Añade a Stratos, Liquid Soldier, Honest Neos, Blazeman o Spirit of Neos",
         "owned": true,
-        "sheet_id": "762",
+        "sheet_id": "939",
         "sheet_ids": [
+          "939",
           "762"
         ],
         "sheet_category": "Adquisición Nueva",
@@ -687,10 +730,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/213326.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/213326.jpg",
         "prices": {
-          "tcgplayer": "0.40",
-          "tcgplayer_base": "0.40",
+          "tcgplayer": "0.35",
+          "tcgplayer_base": "0.35",
           "set_price": "",
-          "cardmarket": "0.53"
+          "cardmarket": "0.43"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=E%20-%20Emergency%20Call",
         "name_es": "E - Llamada de Emergencia",
@@ -698,18 +741,18 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
         "name": "Reinforcement of the Army",
         "original_name": "Reinforcement of the Army",
         "section": "spells",
         "count": 1,
-        "note": "Ultra Rare — Busca a Stratos, Vyon, Liquid Soldier, Blazeman o Denier",
+        "note": "Ultra Rare (Limitada a 1) — Busca a Stratos, Vyon, Liquid Soldier, Blazeman o Denier",
         "owned": true,
-        "sheet_id": "192",
+        "sheet_id": "912",
         "sheet_ids": [
-          "192"
+          "912"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -732,12 +775,12 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.16",
           "tcgplayer_base": "0.16",
           "set_price": "",
-          "cardmarket": "0.05"
+          "cardmarket": "0.06"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Reinforcement%20of%20the%20Army",
         "name_es": "Refuerzo del Ejército",
         "desc_es": "Añade a tu mano 1 monstruo Guerrero de Nivel 4 o menor en tu Deck.",
-        "rarity": "",
+        "rarity": "Ultra Rare",
         "set_code": "",
         "set_name": "",
         "card_language": ""
@@ -747,7 +790,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Polymerization",
         "section": "spells",
         "count": 2,
-        "note": "Fusión clásica x2 — Invoca Trinity, Nova Master, Escuridao, Guardian Chimera (y Evil HEROs bajo Supreme King's Castle)",
+        "note": "Fusión clásica x2 (junto a 1x Fusion Substitute = máx. legal 3 copias) — Invoca Trinity, Nova Master, Escuridao, Guardian Chimera y Evil HEROs con Castle",
         "owned": true,
         "sheet_id": "122",
         "sheet_ids": [
@@ -790,7 +833,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Fusion Substitute",
         "section": "spells",
         "count": 1,
-        "note": "Cuenta como Polymerization — Fusiona desde el campo y desde el GY recicla una Fusión al Extra Deck + roba 1",
+        "note": "Cuenta como 3.ª Polymerization — Fusiona desde el campo y desde el GY recicla una Fusión al Extra Deck + roba 1",
         "owned": true,
         "sheet_id": "686",
         "sheet_ids": [
@@ -814,8 +857,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/74335036.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/74335036.jpg",
         "prices": {
-          "tcgplayer": "0.15",
-          "tcgplayer_base": "0.15",
+          "tcgplayer": "0.14",
+          "tcgplayer_base": "0.14",
           "set_price": "",
           "cardmarket": "0.06"
         },
@@ -834,9 +877,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Invoca a Evil HERO Neos Lord o Darkest Knight con protección contra objetivos el turno que entra",
         "owned": true,
-        "sheet_id": "801",
+        "sheet_id": "943",
         "sheet_ids": [
-          "801"
+          "943"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -856,10 +899,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/94820406.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94820406.jpg",
         "prices": {
-          "tcgplayer": "0.28",
-          "tcgplayer_base": "0.28",
+          "tcgplayer": "0.27",
+          "tcgplayer_base": "0.27",
           "set_price": "",
-          "cardmarket": "0.16"
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Fusion",
         "name_es": "Fusión Oscura",
@@ -867,7 +910,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
         "name": "Supreme King's Castle",
@@ -901,7 +944,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.17",
           "tcgplayer_base": "0.17",
           "set_price": "",
-          "cardmarket": "0.21"
+          "cardmarket": "0.22"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Supreme%20King%27s%20Castle",
         "name_es": "Castillo del Rey Supremo",
@@ -916,7 +959,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Evil Assault",
         "section": "spells",
         "count": 1,
-        "note": "Buscable por Adusted Gold — Descarta 1 para invocar directo del Deck a Dead-End Prison (o buscar Adusted Gold); recicla Dark Fusion",
+        "note": "Buscable por Adusted Gold — Descarta 1 para invocar directo del Deck a Dead-End Prison (o buscar Adusted Gold); en GY recicla Dark Fusion",
         "owned": true,
         "sheet_id": "210",
         "sheet_ids": [
@@ -940,10 +983,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3519195.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3519195.jpg",
         "prices": {
-          "tcgplayer": "0.67",
-          "tcgplayer_base": "0.67",
+          "tcgplayer": "0.64",
+          "tcgplayer_base": "0.64",
           "set_price": "",
-          "cardmarket": "1.04"
+          "cardmarket": "1.03"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20Assault",
         "name_es": "Ataque Malvado",
@@ -958,7 +1001,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Foolish Burial",
         "section": "spells",
         "count": 1,
-        "note": "Ultra Rare — Envía directo al GY a Denier (para Cross Crusader), Vicious Claws o Liquid Soldier",
+        "note": "Ultra Rare (Limitada a 1) — Envía directo al GY a Denier (para Cross Crusader), Vicious Claws o Liquid Soldier",
         "owned": true,
         "sheet_id": "903",
         "sheet_ids": [
@@ -982,10 +1025,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81439173.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81439173.jpg",
         "prices": {
-          "tcgplayer": "0.10",
-          "tcgplayer_base": "0.10",
+          "tcgplayer": "0.11",
+          "tcgplayer_base": "0.11",
           "set_price": "",
-          "cardmarket": "0.09"
+          "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Foolish%20Burial",
         "name_es": "Entierro Insensato",
@@ -1000,7 +1043,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Monster Reborn",
         "section": "spells",
         "count": 1,
-        "note": "Extender flexible — Revive a Stratos, Liquid Soldier, Neos Lord o incluso un jefe del GY rival",
+        "note": "Limitada a 1 — Extender flexible para revivir a Stratos, Liquid Soldier, Neos Lord o un jefe del GY rival",
         "owned": true,
         "sheet_id": "108",
         "sheet_ids": [
@@ -1038,53 +1081,11 @@ var TCG_DECKS_DATA = [
         "card_language": ""
       },
       {
-        "name": "The Warrior Returning Alive",
-        "original_name": "The Warrior Returning Alive",
-        "section": "spells",
-        "count": 1,
-        "note": "Recupera del GY a Stratos, Vyon, Liquid Soldier, Blazeman o Denier para remontar el turno siguiente",
-        "owned": true,
-        "sheet_id": "725",
-        "sheet_ids": [
-          "725"
-        ],
-        "sheet_category": "Set de Principiante 2 Jugadores",
-        "box_location": "Set de Principiante 2 Jugadores",
-        "type": "Spell Card",
-        "humanReadableCardType": "Normal Spell",
-        "frameType": "spell",
-        "desc": "Target 1 Warrior-Type monster in your Graveyard; add that target to your hand.",
-        "race": "Normal",
-        "archetype": "",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/95281259.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/95281259.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/95281259.jpg",
-        "prices": {
-          "tcgplayer": "0.08",
-          "tcgplayer_base": "0.08",
-          "set_price": "",
-          "cardmarket": "0.03"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=The%20Warrior%20Returning%20Alive",
-        "name_es": "El Guerrero Volviendo Con Vida",
-        "desc_es": "Selecciona 1 monstruo Guerrero en tu Cementerio; añade ese objetivo a tu mano.",
-        "rarity": "",
-        "set_code": "",
-        "set_name": "",
-        "card_language": ""
-      },
-      {
         "name": "Forbidden Droplet",
         "original_name": "Forbidden Droplet",
         "section": "spells",
         "count": 1,
-        "note": "Rompe-campos rápido — Niega sin hacer objetivo y reduce ATK a la mitad enviando Denier/Vicious Claws/sobrantes al GY",
+        "note": "Rompe-campos rápido — Niega sin seleccionar y reduce ATK a la mitad enviando Denier/Vicious Claws/Evil Assault al GY",
         "owned": true,
         "sheet_id": "894",
         "sheet_ids": [
@@ -1108,57 +1109,15 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24299458.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24299458.jpg",
         "prices": {
-          "tcgplayer": "0.92",
-          "tcgplayer_base": "0.92",
+          "tcgplayer": "0.93",
+          "tcgplayer_base": "0.93",
           "set_price": "",
-          "cardmarket": "0.96"
+          "cardmarket": "0.88"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Droplet",
         "name_es": "Gotas Prohibidas",
         "desc_es": "Manda al Cementerio cualquier número de otras cartas en tu mano y/o Campo; elige ese mismo número de Monstruos de Efecto que controle tu adversario y, hasta el final de este turno, su ATK se divide a la mitad, y además sus efectos son negados. En respuesta a la activación de esta carta, tu adversario no puede activar cartas, o efectos de cartas, con el mismo tipo original (Monstruo/Mágica/Trampa) que las cartas mandadas al Cementerio para activar esta carta. Sólo puedes activar 1 \"Gotas Prohibidas\" por turno.",
         "rarity": "Common",
-        "set_code": "",
-        "set_name": "",
-        "card_language": ""
-      },
-      {
-        "name": "Forbidden Lance",
-        "original_name": "Forbidden Lance",
-        "section": "spells",
-        "count": 1,
-        "note": "Protege a Neos Lord, Trinity, Stratos o Cross Crusader de Imperm, Karma Cannon, Book of Moon o Torrential",
-        "owned": true,
-        "sheet_id": "718",
-        "sheet_ids": [
-          "718"
-        ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
-        "type": "Spell Card",
-        "humanReadableCardType": "Quick-Play Spell",
-        "frameType": "spell",
-        "desc": "Target 1 face-up monster on the field; until the end of this turn, that target loses 800 ATK, but is unaffected by the effects of other Spells/Traps.",
-        "race": "Quick-Play",
-        "archetype": "Forbidden",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/27243130.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27243130.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27243130.jpg",
-        "prices": {
-          "tcgplayer": "0.24",
-          "tcgplayer_base": "0.24",
-          "set_price": "",
-          "cardmarket": "0.09"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Lance",
-        "name_es": "Lanza Prohibida",
-        "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; hasta el final de este turno, ese objetivo pierde 800 ATK, pero no es afectado por los efectos de otras Mágicas/Trampas.",
-        "rarity": "",
         "set_code": "",
         "set_name": "",
         "card_language": ""
@@ -1210,7 +1169,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Harpie's Feather Duster",
         "section": "spells",
         "count": 1,
-        "note": "Barre todo el backrow rival antes de iniciar tus fusiones",
+        "note": "Limitada a 1 — Barre todo el backrow rival antes de iniciar tus fusiones",
         "owned": true,
         "sheet_id": "76",
         "sheet_ids": [
@@ -1234,8 +1193,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/18144507.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/18144507.jpg",
         "prices": {
-          "tcgplayer": "1.02",
-          "tcgplayer_base": "1.02",
+          "tcgplayer": "1.04",
+          "tcgplayer_base": "1.04",
           "set_price": "",
           "cardmarket": "0.56"
         },
@@ -1252,7 +1211,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Dragon's Mind",
         "section": "traps",
         "count": 2,
-        "note": "Contraefecto omninegador x2 — Activa con Neos Lord, Trinity, Escuridao, Dread Decimator, Spirit of Neos, Neos o Vicious Claws (2500 ATK/DEF)",
+        "note": "Contraefecto omninegador x2 — Activa con 8 cartas de 2500 ATK/DEF (Neos Lord, Trinity, Escuridao, Dread Decimator, Honest Neos, Spirit of Neos, Neos, Vicious Claws)",
         "owned": true,
         "sheet_id": "738",
         "sheet_ids": [
@@ -1280,7 +1239,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.18",
           "tcgplayer_base": "0.18",
           "set_price": "",
-          "cardmarket": "0.09"
+          "cardmarket": "0.24"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dragon%27s%20Mind",
         "name_es": "Mente del Dragón",
@@ -1361,10 +1320,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10045474.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10045474.jpg",
         "prices": {
-          "tcgplayer": "0.35",
-          "tcgplayer_base": "0.35",
+          "tcgplayer": "0.39",
+          "tcgplayer_base": "0.39",
           "set_price": "",
-          "cardmarket": "0.38"
+          "cardmarket": "0.39"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Infinite%20Impermanence",
         "name_es": "Infinito Temporal",
@@ -1403,10 +1362,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13708888.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13708888.jpg",
         "prices": {
-          "tcgplayer": "0.24",
-          "tcgplayer_base": "0.24",
+          "tcgplayer": "0.26",
+          "tcgplayer_base": "0.26",
           "set_price": "",
-          "cardmarket": "0.17"
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Neos%20Lord",
         "name_es": "HÉROE Malvado Señor Neos",
@@ -1448,7 +1407,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.18",
           "tcgplayer_base": "0.18",
           "set_price": "",
-          "cardmarket": "0.17"
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Evil%20HERO%20Darkest%20Knight",
         "name_es": "HÉROE Malvado El Caballero Más Oscuro",
@@ -1463,7 +1422,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Vision HERO Trinity",
         "section": "extra",
         "count": 1,
-        "note": "3 HÉROES — Sube a 5000 ATK (original 2500 para Dragon's Mind) y realiza 3 ataques para OTK inmediato",
+        "note": "3 HÉROES — Sube a 5000 ATK (7500 con Honest Neos!) y realiza 3 ataques para OTK inmediato (2500 original para Dragon's Mind)",
         "owned": true,
         "sheet_id": "216",
         "sheet_ids": [
@@ -1532,7 +1491,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.20",
           "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.18"
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Nova%20Master",
         "name_es": "HÉROE Elemental Nova Master",
@@ -1574,7 +1533,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.33",
           "tcgplayer_base": "0.33",
           "set_price": "",
-          "cardmarket": "0.21"
+          "cardmarket": "0.20"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Elemental%20HERO%20Escuridao",
         "name_es": "HÉROE Elemental Escuridao",
@@ -1589,7 +1548,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Guardian Chimera",
         "section": "extra",
         "count": 1,
-        "note": "Ultra Rare — Fusión con Polymerization (3 nombres distintos): roba + destruye sin hacer objetivo e intargeteable con Poly en GY",
+        "note": "Ultra Rare — Fusión con Polymerization (3 nombres distintos): roba + destruye sin seleccionar e intargeteable con Poly en GY",
         "owned": true,
         "sheet_id": "918",
         "sheet_ids": [
@@ -1613,10 +1572,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/11321089.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/11321089.jpg",
         "prices": {
-          "tcgplayer": "0.31",
-          "tcgplayer_base": "0.31",
+          "tcgplayer": "0.30",
+          "tcgplayer_base": "0.30",
           "set_price": "",
-          "cardmarket": "0.45"
+          "cardmarket": "0.48"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Guardian%20Chimera",
         "name_es": "Quimera Guardián",
@@ -1655,10 +1614,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/58004362.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58004362.jpg",
         "prices": {
-          "tcgplayer": "0.17",
-          "tcgplayer_base": "0.17",
+          "tcgplayer": "0.15",
+          "tcgplayer_base": "0.15",
           "set_price": "",
-          "cardmarket": "0.06"
+          "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Xtra%20HERO%20Cross%20Crusader",
         "name_es": "HÉROE Xtra Cruzado de la Cruz",
@@ -1697,10 +1656,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/1948619.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/1948619.jpg",
         "prices": {
-          "tcgplayer": "1.67",
-          "tcgplayer_base": "1.67",
+          "tcgplayer": "1.61",
+          "tcgplayer_base": "1.61",
           "set_price": "",
-          "cardmarket": "0.61"
+          "cardmarket": "0.59"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Xtra%20HERO%20Wonder%20Driver",
         "name_es": "HÉROE Xtra Conductor Maravilla",
@@ -1742,7 +1701,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.32",
           "tcgplayer_base": "0.32",
           "set_price": "",
-          "cardmarket": "0.15"
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Xtra%20HERO%20Dread%20Decimator",
         "name_es": "HÉROE Xtra Decimador Pavoroso",
@@ -1781,8 +1740,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29301450.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29301450.jpg",
         "prices": {
-          "tcgplayer": "0.21",
-          "tcgplayer_base": "0.21",
+          "tcgplayer": "0.20",
+          "tcgplayer_base": "0.20",
           "set_price": "",
           "cardmarket": "0.31"
         },
@@ -1823,8 +1782,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86066372.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86066372.jpg",
         "prices": {
-          "tcgplayer": "0.20",
-          "tcgplayer_base": "0.20",
+          "tcgplayer": "0.19",
+          "tcgplayer_base": "0.19",
           "set_price": "",
           "cardmarket": "0.02"
         },
@@ -1865,10 +1824,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98127546.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98127546.jpg",
         "prices": {
-          "tcgplayer": "0.38",
-          "tcgplayer_base": "0.38",
+          "tcgplayer": "0.34",
+          "tcgplayer_base": "0.34",
           "set_price": "",
-          "cardmarket": "0.74"
+          "cardmarket": "0.69"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Underworld%20Goddess%20of%20the%20Closed%20World",
         "name_es": "Diosa del Inframundo del Mundo Cerrado",
@@ -1910,7 +1869,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.12",
           "tcgplayer_base": "0.12",
           "set_price": "",
-          "cardmarket": "0.08"
+          "cardmarket": "0.09"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Tornado%20Dragon",
         "name_es": "Dragón Tornado",
@@ -1949,10 +1908,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90448279.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90448279.jpg",
         "prices": {
-          "tcgplayer": "0.41",
-          "tcgplayer_base": "0.41",
+          "tcgplayer": "0.42",
+          "tcgplayer_base": "0.42",
           "set_price": "",
-          "cardmarket": "0.42"
+          "cardmarket": "0.46"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Divine%20Arsenal%20AA-ZEUS%20-%20Sky%20Thunder",
         "name_es": "Divino Arsenal AA-ZEUS - Trueno del Cielo",
@@ -1991,8 +1950,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/93039339.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/93039339.jpg",
         "prices": {
-          "tcgplayer": "0.18",
-          "tcgplayer_base": "0.18",
+          "tcgplayer": "0.19",
+          "tcgplayer_base": "0.19",
           "set_price": "",
           "cardmarket": "0.16"
         },
@@ -2009,7 +1968,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Nibiru, the Primal Being",
         "section": "side",
         "count": 1,
-        "note": "Ultra Rare — 2da copia vs mazos combo pesados",
+        "note": "Ultra Rare — 2.ª copia vs mazos combo pesados",
         "owned": true,
         "sheet_id": "931",
         "sheet_ids": [
@@ -2033,8 +1992,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27204311.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27204311.jpg",
         "prices": {
-          "tcgplayer": "0.22",
-          "tcgplayer_base": "0.22",
+          "tcgplayer": "0.23",
+          "tcgplayer_base": "0.23",
           "set_price": "",
           "cardmarket": "0.16"
         },
@@ -2051,7 +2010,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Droll & Lock Bird",
         "section": "side",
         "count": 1,
-        "note": "Frena en seco mazos que buscan múltiples veces por turno",
+        "note": "Limitada a 1 (TCG Oct 2026) — Frena en seco mazos que buscan múltiples veces por turno",
         "owned": true,
         "sheet_id": "780",
         "sheet_ids": [
@@ -2120,7 +2079,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.22",
           "tcgplayer_base": "0.22",
           "set_price": "",
-          "cardmarket": "0.14"
+          "cardmarket": "0.13"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dogoran%2C%20the%20Mad%20Flame%20Kaiju",
         "name_es": "Dogoran, el Kaiju de la Llama Loca",
@@ -2162,7 +2121,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.22",
           "tcgplayer_base": "0.22",
           "set_price": "",
-          "cardmarket": "0.12"
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Denko%20Sekka",
         "name_es": "Denko Sekka",
@@ -2204,7 +2163,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.27",
           "tcgplayer_base": "0.27",
           "set_price": "",
-          "cardmarket": "0.10"
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dark%20Ruler%20No%20More",
         "name_es": "Gobernante Oscuro No Más",
@@ -2243,10 +2202,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12580477.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12580477.jpg",
         "prices": {
-          "tcgplayer": "0.25",
-          "tcgplayer_base": "0.25",
+          "tcgplayer": "0.22",
+          "tcgplayer_base": "0.22",
           "set_price": "",
-          "cardmarket": "0.25"
+          "cardmarket": "0.21"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Raigeki",
         "name_es": "Raigeki",
@@ -2341,42 +2300,42 @@ var TCG_DECKS_DATA = [
         "card_language": ""
       },
       {
-        "name": "Galaxy Cyclone",
-        "original_name": "Galaxy Cyclone",
+        "name": "Forbidden Lance",
+        "original_name": "Forbidden Lance",
         "section": "side",
         "count": 1,
-        "note": "Destruye M/T boca abajo y desde el GY elimina Continuas o Campos",
+        "note": "Protege a Neos Lord, Trinity, Stratos o Cross Crusader de Imperm, Karma Cannon, Book of Moon o Torrential",
         "owned": true,
-        "sheet_id": "413",
+        "sheet_id": "718",
         "sheet_ids": [
-          "413"
+          "718"
         ],
-        "sheet_category": "Set de Principiante 2 Jugadores",
-        "box_location": "Set de Principiante 2 Jugadores",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
         "type": "Spell Card",
-        "humanReadableCardType": "Normal Spell",
+        "humanReadableCardType": "Quick-Play Spell",
         "frameType": "spell",
-        "desc": "Target 1 Set Spell/Trap on the field; destroy it. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 face-up Spell/Trap on the field; destroy it. You can only use this effect of \"Galaxy Cyclone\" once per turn.",
-        "race": "Normal",
-        "archetype": "",
+        "desc": "Target 1 face-up monster on the field; until the end of this turn, that target loses 800 ATK, but is unaffected by the effects of other Spells/Traps.",
+        "race": "Quick-Play",
+        "archetype": "Forbidden",
         "atk": null,
         "def": null,
         "level": null,
         "attribute": null,
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/5133471.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/5133471.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/5133471.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/27243130.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/27243130.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/27243130.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "tcgplayer_base": "0.19",
+          "tcgplayer": "0.24",
+          "tcgplayer_base": "0.24",
           "set_price": "",
-          "cardmarket": "0.15"
+          "cardmarket": "0.08"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Galaxy%20Cyclone",
-        "name_es": "Ciclón de la Galaxia",
-        "desc_es": "Selecciona 1 Mágica/Trampa Colocada en el Campo; destrúyela. Durante tu Main Phase, excepto el turno en el que esta carta fue mandada al Cementerio: puedes desterrar esta carta en tu Cementerio, y después seleccionar 1 Mágica/Trampa boca arriba en el Campo; destrúyela. Sólo puedes usar este efecto de \"Ciclón de la Galaxia\" una vez por turno.",
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Lance",
+        "name_es": "Lanza Prohibida",
+        "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; hasta el final de este turno, ese objetivo pierde 800 ATK, pero no es afectado por los efectos de otras Mágicas/Trampas.",
         "rarity": "",
         "set_code": "",
         "set_name": "",
@@ -2389,12 +2348,12 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Interrupción rápida para tapar jefes, esquivar Imperm/Veiler o frenar Sincronías/Enlaces",
         "owned": true,
-        "sheet_id": "12",
+        "sheet_id": "926",
         "sheet_ids": [
-          "12"
+          "926"
         ],
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Decks y Cajas",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
         "type": "Spell Card",
         "humanReadableCardType": "Quick-Play Spell",
         "frameType": "spell",
@@ -2411,15 +2370,15 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14087893.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14087893.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "tcgplayer_base": "0.19",
+          "tcgplayer": "0.18",
+          "tcgplayer_base": "0.18",
           "set_price": "",
           "cardmarket": "0.08"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Book%20of%20Moon",
         "name_es": "Libro de la Luna",
         "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; cambia ese objetivo a Posición de Defensa boca abajo.",
-        "rarity": "",
+        "rarity": "Ultra Rare",
         "set_code": "",
         "set_name": "",
         "card_language": ""
@@ -2495,8 +2454,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/25789292.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/25789292.jpg",
         "prices": {
-          "tcgplayer": "0.26",
-          "tcgplayer_base": "0.26",
+          "tcgplayer": "0.27",
+          "tcgplayer_base": "0.27",
           "set_price": "",
           "cardmarket": "0.12"
         },
@@ -2513,7 +2472,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Ultimate Slayer",
         "section": "side",
         "count": 1,
-        "note": "Devuelve jefes del Extra Deck rival al mazo sin que puedan responder enviando Fusión/Enlace/Xyz propio",
+        "note": "Devuelve jefes del Extra Deck rival al mazo sin respuesta enviando Fusión/Enlace/Xyz propio",
         "owned": true,
         "sheet_id": "886",
         "sheet_ids": [
@@ -2537,10 +2496,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/2263869.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/2263869.jpg",
         "prices": {
-          "tcgplayer": "0.30",
-          "tcgplayer_base": "0.30",
+          "tcgplayer": "0.27",
+          "tcgplayer_base": "0.27",
           "set_price": "",
-          "cardmarket": "0.17"
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ultimate%20Slayer",
         "name_es": "Asesina Definitiva",
@@ -2579,10 +2538,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33995387.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33995387.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "tcgplayer_base": "0.19",
+          "tcgplayer": "0.20",
+          "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.11"
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hero%27s%20Rule%201%3A%20Five%20Freedoms",
         "name_es": "Regla del Héroe 1: Cinco Libertades",
@@ -2624,7 +2583,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.34",
           "tcgplayer_base": "0.34",
           "set_price": "",
-          "cardmarket": "0.17"
+          "cardmarket": "0.19"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Solemn%20Warning",
         "name_es": "Advertencia Solemne",
@@ -2643,20 +2602,20 @@ var TCG_DECKS_DATA = [
     "cover_image": "https://images.ygoprodeck.com/images/cards_cropped/96402918.jpg",
     "name": "Mazo Ice Barrier / AGUA (Formato Avanzado / Moderno)",
     "short_name": "Mazo Ice Barrier / AGUA",
-    "subtitle": "Mazo Ice Barrier / AGUA Competitivo (40 Main 100% AGUA + 15 Extra + 15 Side): Lancea, Gymir Aegirine, Chengying, Toadally Awesome y Combo Zealantis",
+    "subtitle": "Mazo Ice Barrier / AGUA 100% Legal TCG Avanzado (40 Main 100% AGUA + 15 Extra + 15 Side): 3x Medallion, Lancea, Gymir, Chengying, Brionac, Toadally y Combo Zealantis",
     "format": "Avanzado / Moderno",
     "tag": "AGUA / Sincronía & Control",
     "tag_color": "cyan",
-    "description": "Baraja Ice Barrier / AGUA 100% física de nivel torneo con Main Deck de monstruos 100% AGUA (Fishborg Launcher y Moulinglacia siempre activos): 2x Revealer, 2x Medallion, 2x Eria the Water Channeler, 2x Deep Sea Diva, 3x Ice Doll, Swap Frog + Dupe Frog, One for One, Foolish Burial, Forbidden Droplet, 2x Infinite Impermanence, 2x Destructive Daruma Karma Cannon, Torrential Tribute y Back to the Front. Extra Deck completo de 15 cartas con Lancea, Icejade Gymir Aegirine (Prismatic Secret), Chengying, Trishula Zero, Trishula, Crocodragon, Toadally Awesome, Worldsea Dragon Zealantis, Eria Gentle, I:P Masquerena, S:P Little Knight y Knightmare Unicorn.",
+    "description": "Baraja Ice Barrier / AGUA 100% legal en Formato Avanzado TCG (Oct 2026 — sin Trishula prohibida, sustituida por Brionac) y 100% física con Main Deck de monstruos 24/24 AGUA: 3x Medallion of the Ice Barrier, 2x Revealer, 2x Eria the Water Channeler, 2x Deep Sea Diva, 3x Ice Doll, Swap Frog + Dupe Frog, One for One, Foolish Burial, Forbidden Droplet, 2x Infinite Impermanence, 2x Destructive Daruma Karma Cannon y Torrential Tribute. Extra Deck 15/15 con Lancea, Icejade Gymir Aegirine (Prismatic Secret), Chengying, Trishula Zero, Crocodragon, Gungnir, Brionac, Dewloren, Coral Dragon, Toadally Awesome, Worldsea Dragon Zealantis, Eria Gentle, I:P, S:P y Knightmare Unicorn.",
     "stats": {
       "main_total": 40,
       "extra_total": 15,
       "side_total": 15,
       "monsters": 24,
-      "spells": 10,
-      "traps": 6,
+      "spells": 11,
+      "traps": 5,
       "owned_count": 70,
-      "total_cost": 18.78
+      "total_cost": 19.75
     },
     "cards": [
       {
@@ -2731,8 +2690,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44308317.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44308317.jpg",
         "prices": {
-          "tcgplayer": "1.02",
-          "tcgplayer_base": "1.02",
+          "tcgplayer": "0.97",
+          "tcgplayer_base": "0.97",
           "set_price": "",
           "cardmarket": "1.06"
         },
@@ -2749,7 +2708,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Hexa Spirit of the Ice Barrier",
         "section": "monsters",
         "count": 1,
-        "note": "Cantante Serpiente Marina Lv1 — Invocable con Deep Sea Diva, One for One y Revealer; envía Lv3- al GY y copia su Nivel",
+        "note": "Cantante Serpiente Marina Nv.1 — Invocable con Deep Sea Diva, One for One y Revealer; envía Nv.3- al GY y copia su Nivel",
         "owned": true,
         "sheet_id": "584",
         "sheet_ids": [
@@ -2776,7 +2735,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.17",
           "tcgplayer_base": "0.17",
           "set_price": "",
-          "cardmarket": "0.11"
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Hexa%20Spirit%20of%20the%20Ice%20Barrier",
         "name_es": "Hexa Espíritu de la Barrera de Hielo",
@@ -2815,10 +2774,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81825063.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81825063.jpg",
         "prices": {
-          "tcgplayer": "0.17",
-          "tcgplayer_base": "0.17",
+          "tcgplayer": "0.18",
+          "tcgplayer_base": "0.18",
           "set_price": "",
-          "cardmarket": "0.03"
+          "cardmarket": "0.02"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=General%20Wayne%20of%20the%20Ice%20Barrier",
         "name_es": "General Wayne de la Barrera de Hielo",
@@ -2860,7 +2819,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.20",
           "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.13"
+          "cardmarket": "0.12"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=General%20Raiho%20of%20the%20Ice%20Barrier",
         "name_es": "General Raiho de la Barrera de Hielo",
@@ -2877,9 +2836,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Target #2 de Lancea — Restringe al rival a activar solo 1 Mágica o Trampa por turno",
         "owned": true,
-        "sheet_id": "842",
+        "sheet_id": "1081",
         "sheet_ids": [
-          "842"
+          "1081"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -2910,14 +2869,14 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
         "name": "Prior of the Ice Barrier",
         "original_name": "Prior of the Ice Barrier",
         "section": "monsters",
         "count": 1,
-        "note": "Aqua Lv2 para Toadally Awesome — Se tributa para revivir cualquier Ice Barrier del GY (Nota: solo restringe Lv5+ si entra por su propio efecto)",
+        "note": "Aqua Nv.2 para Toadally Awesome — Se tributa para revivir cualquier Ice Barrier del GY (su efecto propio NO bloquea Xyz ni Enlaces)",
         "owned": true,
         "sheet_id": "125",
         "sheet_ids": [
@@ -2941,8 +2900,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/50088247.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/50088247.jpg",
         "prices": {
-          "tcgplayer": "0.13",
-          "tcgplayer_base": "0.13",
+          "tcgplayer": "0.12",
+          "tcgplayer_base": "0.12",
           "set_price": "",
           "cardmarket": "0.08"
         },
@@ -2959,7 +2918,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Strategist of the Ice Barrier",
         "section": "monsters",
         "count": 1,
-        "note": "Lanzador de Conjuros Lv4 — Descarta un Ice Barrier para robar 1 carta y sirve para Spellbook of Knowledge",
+        "note": "Lanzador de Conjuros Nv.4 — Descarta un Ice Barrier para robar 1 carta y completa tus 10 Spellcasters para Spellbook of Knowledge",
         "owned": true,
         "sheet_id": "155",
         "sheet_ids": [
@@ -3001,14 +2960,14 @@ var TCG_DECKS_DATA = [
         "original_name": "Defender of the Ice Barrier",
         "section": "monsters",
         "count": 1,
-        "note": "Cantante Aqua Lv3 — Impide ataques de monstruos con 1600+ ATK; target directo de Revealer y Hexa Spirit",
+        "note": "Cantante Aqua Nv.3 — Impide ataques de monstruos con 1600+ ATK; target directo de Revealer y Hexa Spirit",
         "owned": true,
-        "sheet_id": "42",
+        "sheet_id": "1054",
         "sheet_ids": [
-          "42"
+          "1054"
         ],
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Decks y Cajas",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
         "type": "Tuner Monster",
         "humanReadableCardType": "Tuner Effect Monster",
         "frameType": "effect",
@@ -3036,18 +2995,18 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
         "name": "Cryomancer of the Ice Barrier",
         "original_name": "Cryomancer of the Ice Barrier",
         "section": "monsters",
         "count": 1,
-        "note": "Cantante Aqua Lv2 — Material de Toadally Awesome y Cantante versátil para Sincronías 6, 9 y 10",
+        "note": "Cantante Aqua Nv.2 — Material de Toadally Awesome y Cantante versátil para Brionac, Coral Dragon, Dewloren y Lancea",
         "owned": true,
-        "sheet_id": "599",
+        "sheet_id": "1079",
         "sheet_ids": [
-          "599"
+          "1079"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -3078,7 +3037,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
         "name": "Ice Doll",
@@ -3111,10 +3070,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/97476032.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/97476032.jpg",
         "prices": {
-          "tcgplayer": "0.17",
-          "tcgplayer_base": "0.17",
+          "tcgplayer": "0.15",
+          "tcgplayer_base": "0.15",
           "set_price": "",
-          "cardmarket": "0.05"
+          "cardmarket": "0.04"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ice%20Doll",
         "name_es": "Muñeca de Hielo",
@@ -3154,8 +3113,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15746348.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15746348.jpg",
         "prices": {
-          "tcgplayer": "0.15",
-          "tcgplayer_base": "0.15",
+          "tcgplayer": "0.13",
+          "tcgplayer_base": "0.13",
           "set_price": "",
           "cardmarket": "0.02"
         },
@@ -3172,7 +3131,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Deep Sea Diva",
         "section": "monsters",
         "count": 2,
-        "note": "Ultra Rare x2 — Al ser Invocada Normal trae directo del Deck a Hexa Spirit (o la 2da Diva) para Enlaces y Sincronías rápidas",
+        "note": "Ultra Rare x2 — Al ser Invocada Normal trae directo del Deck a Hexa Spirit (o la 2.ª Diva) para Enlaces y Sincronías rápidas",
         "owned": true,
         "sheet_id": "922",
         "sheet_ids": [
@@ -3197,8 +3156,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78868119.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78868119.jpg",
         "prices": {
-          "tcgplayer": "0.15",
-          "tcgplayer_base": "0.15",
+          "tcgplayer": "0.13",
+          "tcgplayer_base": "0.13",
           "set_price": "",
           "cardmarket": "0.02"
         },
@@ -3239,10 +3198,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/9126351.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/9126351.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "tcgplayer_base": "0.19",
+          "tcgplayer": "0.20",
+          "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.35"
+          "cardmarket": "0.31"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Swap%20Frog",
         "name_es": "RANA de Intercambio",
@@ -3257,7 +3216,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Dupe Frog",
         "section": "monsters",
         "count": 1,
-        "note": "Aqua Lv2 para Toadally Awesome — Protege tus otros monstruos de ataques y al ir al GY busca a Swap Frog",
+        "note": "Aqua Nv.2 para Toadally Awesome — Protege tus otros monstruos de ataques y al ir al GY busca a Swap Frog",
         "owned": true,
         "sheet_id": "587",
         "sheet_ids": [
@@ -3281,10 +3240,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/46239604.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/46239604.jpg",
         "prices": {
-          "tcgplayer": "0.67",
-          "tcgplayer_base": "0.67",
+          "tcgplayer": "0.60",
+          "tcgplayer_base": "0.60",
           "set_price": "",
-          "cardmarket": "0.49"
+          "cardmarket": "0.64"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dupe%20Frog",
         "name_es": "RANA Falsa",
@@ -3299,7 +3258,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Fishborg Launcher",
         "section": "monsters",
         "count": 1,
-        "note": "Cantante Pez Lv1 — Revive gratis desde el GY cada turno porque el 100% de tus monstruos del Main son AGUA",
+        "note": "Cantante Pez Nv.1 — Revive gratis desde el GY cada turno porque el 100% de tus monstruos del Main y Side son AGUA",
         "owned": true,
         "sheet_id": "600",
         "sheet_ids": [
@@ -3341,7 +3300,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Silent Angler",
         "section": "monsters",
         "count": 1,
-        "note": "Extender Pez Lv4 — Entra gratis si controlas AGUA para disparar Sincronías Lv6–10 o Worldsea Dragon Zealantis",
+        "note": "Extender Pez Nv.4 — Entra gratis si controlas AGUA para disparar Sincronías Nv.6–10 o Worldsea Dragon Zealantis",
         "owned": true,
         "sheet_id": "634",
         "sheet_ids": [
@@ -3383,7 +3342,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Aqua Spirit",
         "section": "monsters",
         "count": 1,
-        "note": "Extender Aqua Lv4 — Destierra 1 AGUA del GY para entrar, ajusta el GY a 5 para Moulinglacia y dispara a Chengying",
+        "note": "Extender Aqua Nv.4 — Destierra 1 AGUA del GY para entrar, ajusta el GY a 5 para Moulinglacia y dispara a Chengying",
         "owned": true,
         "sheet_id": "588",
         "sheet_ids": [
@@ -3449,10 +3408,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13959634.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13959634.jpg",
         "prices": {
-          "tcgplayer": "0.21",
-          "tcgplayer_base": "0.21",
+          "tcgplayer": "0.20",
+          "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.13"
+          "cardmarket": "0.09"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Moulinglacia%20the%20Elemental%20Lord",
         "name_es": "Molinglaciar el Señor Elemental",
@@ -3466,11 +3425,12 @@ var TCG_DECKS_DATA = [
         "name": "Medallion of the Ice Barrier",
         "original_name": "Medallion of the Ice Barrier",
         "section": "spells",
-        "count": 2,
-        "note": "Buscador arquetípico x2 — Añade cualquier monstruo Ice Barrier sin límite de una vez por turno",
+        "count": 3,
+        "note": "Buscador arquetípico x3 (NUEVA 3.ª copia!) — Añade cualquier monstruo Ice Barrier sin límite de una vez por turno",
         "owned": true,
-        "sheet_id": "854",
+        "sheet_id": "947",
         "sheet_ids": [
+          "947",
           "854",
           "99"
         ],
@@ -3492,8 +3452,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/84206435.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/84206435.jpg",
         "prices": {
-          "tcgplayer": "0.13",
-          "tcgplayer_base": "0.13",
+          "tcgplayer": "0.12",
+          "tcgplayer_base": "0.12",
           "set_price": "",
           "cardmarket": "0.11"
         },
@@ -3503,14 +3463,14 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
         "name": "Freezing Chains of the Ice Barrier",
         "original_name": "Freezing Chains of the Ice Barrier",
         "section": "spells",
         "count": 1,
-        "note": "Revive un Ice Barrier Lv4 o menor al activarse y protege a tus Ice Barrier de efectos del Extra Deck rival si controlas 3+",
+        "note": "Revive un Ice Barrier Nv.4- al activarse y protege a tus Ice Barrier de efectos del Extra Deck rival si controlas 3+",
         "owned": true,
         "sheet_id": "60",
         "sheet_ids": [
@@ -3534,8 +3494,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43582229.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43582229.jpg",
         "prices": {
-          "tcgplayer": "0.23",
-          "tcgplayer_base": "0.23",
+          "tcgplayer": "0.24",
+          "tcgplayer_base": "0.24",
           "set_price": "",
           "cardmarket": "0.14"
         },
@@ -3579,7 +3539,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.38",
           "tcgplayer_base": "0.38",
           "set_price": "",
-          "cardmarket": "0.25"
+          "cardmarket": "0.20"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Winds%20Over%20the%20Ice%20Barrier",
         "name_es": "Vientos Sobre la Barrera de Hielo",
@@ -3636,7 +3596,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Spellbook of Knowledge",
         "section": "spells",
         "count": 1,
-        "note": "Motor de robo (+2) — 10 Lanzadores de Conjuros en el Main Deck (Ice Doll, Revealer, Speaker, Eria, Strategist, Medium)",
+        "note": "Motor de robo (+2) — 10 Lanzadores de Conjuros en el Main Deck (3x Ice Doll, 2x Revealer, 2x Eria, Speaker, Strategist, Medium)",
         "owned": true,
         "sheet_id": "673",
         "sheet_ids": [
@@ -3678,7 +3638,7 @@ var TCG_DECKS_DATA = [
         "original_name": "One for One",
         "section": "spells",
         "count": 1,
-        "note": "Descarta 1 monstruo (ideal Fishborg/Prior) e invoca directo del Deck a Hexa Spirit o Fishborg Launcher",
+        "note": "Limitada a 1 — Descarta 1 monstruo (ideal Fishborg/Prior) e invoca directo del Deck a Hexa Spirit o Fishborg Launcher",
         "owned": true,
         "sheet_id": "878",
         "sheet_ids": [
@@ -3720,7 +3680,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Foolish Burial",
         "section": "spells",
         "count": 1,
-        "note": "Ultra Rare — Envía directo al GY a Fishborg Launcher, Speaker (para Ficha), Revealer o Dupe Frog",
+        "note": "Ultra Rare (Limitada a 1) — Envía directo al GY a Fishborg Launcher, Speaker (para Ficha), Revealer o Dupe Frog",
         "owned": true,
         "sheet_id": "59",
         "sheet_ids": [
@@ -3744,10 +3704,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81439173.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81439173.jpg",
         "prices": {
-          "tcgplayer": "0.10",
-          "tcgplayer_base": "0.10",
+          "tcgplayer": "0.11",
+          "tcgplayer_base": "0.11",
           "set_price": "",
-          "cardmarket": "0.09"
+          "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Foolish%20Burial",
         "name_es": "Entierro Insensato",
@@ -3762,7 +3722,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Salvage",
         "section": "spells",
         "count": 1,
-        "note": "Recupera 2 monstruos AGUA con 1500 o menos ATK del GY (Diva, Swap Frog, Hexa Spirit, Ice Doll, Speaker, Prior)",
+        "note": "Recupera 2 monstruos AGUA con ≤1500 ATK del GY (Diva, Swap Frog, Hexa Spirit, Ice Doll, Speaker, Prior)",
         "owned": true,
         "sheet_id": "141",
         "sheet_ids": [
@@ -3786,8 +3746,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/96947648.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96947648.jpg",
         "prices": {
-          "tcgplayer": "0.27",
-          "tcgplayer_base": "0.27",
+          "tcgplayer": "0.25",
+          "tcgplayer_base": "0.25",
           "set_price": "",
           "cardmarket": "0.16"
         },
@@ -3804,7 +3764,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Forbidden Droplet",
         "section": "spells",
         "count": 1,
-        "note": "Interrupción rápida — Niega sin hacer objetivo enviando Fishborg, Speaker o Revealer al GY para valor extra",
+        "note": "Interrupción rápida — Niega sin seleccionar enviando Fishborg, Speaker o Revealer al GY para valor extra",
         "owned": true,
         "sheet_id": "893",
         "sheet_ids": [
@@ -3828,10 +3788,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24299458.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24299458.jpg",
         "prices": {
-          "tcgplayer": "0.92",
-          "tcgplayer_base": "0.92",
+          "tcgplayer": "0.93",
+          "tcgplayer_base": "0.93",
           "set_price": "",
-          "cardmarket": "0.96"
+          "cardmarket": "0.88"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Forbidden%20Droplet",
         "name_es": "Gotas Prohibidas",
@@ -3871,10 +3831,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/10045474.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/10045474.jpg",
         "prices": {
-          "tcgplayer": "0.35",
-          "tcgplayer_base": "0.35",
+          "tcgplayer": "0.39",
+          "tcgplayer_base": "0.39",
           "set_price": "",
-          "cardmarket": "0.38"
+          "cardmarket": "0.39"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Infinite%20Impermanence",
         "name_es": "Infinito Temporal",
@@ -3914,57 +3874,15 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/30748475.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/30748475.jpg",
         "prices": {
-          "tcgplayer": "0.20",
-          "tcgplayer_base": "0.20",
+          "tcgplayer": "0.21",
+          "tcgplayer_base": "0.21",
           "set_price": "",
-          "cardmarket": "0.10"
+          "cardmarket": "0.11"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Destructive%20Daruma%20Karma%20Cannon",
         "name_es": "Cañón Daruma Karma Destructivo",
         "desc_es": "Cambia tantos monstruos en el Campo como sea posible a Posición de Defensa boca abajo y después, si algún jugador controla uno o más monstruos boca arriba, debe mandar al Cementerio todos los monstruos boca arriba que controle.",
         "rarity": "Ultra Rare",
-        "set_code": "",
-        "set_name": "",
-        "card_language": ""
-      },
-      {
-        "name": "Back to the Front",
-        "original_name": "Back to the Front",
-        "section": "traps",
-        "count": 1,
-        "note": "Revive en turno rival a General Raiho, Medium, Revealer o Swap Frog en Defensa para cortar combos sin romper pureza AGUA",
-        "owned": true,
-        "sheet_id": "415",
-        "sheet_ids": [
-          "415"
-        ],
-        "sheet_category": "Set de Principiante 2 Jugadores",
-        "box_location": "Set de Principiante 2 Jugadores",
-        "type": "Trap Card",
-        "humanReadableCardType": "Normal Trap",
-        "frameType": "trap",
-        "desc": "Target 1 monster in your GY; Special Summon it in Defense Position.",
-        "race": "Normal",
-        "archetype": "",
-        "atk": null,
-        "def": null,
-        "level": null,
-        "attribute": null,
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/59919307.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/59919307.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/59919307.jpg",
-        "prices": {
-          "tcgplayer": "0.15",
-          "tcgplayer_base": "0.15",
-          "set_price": "",
-          "cardmarket": "0.07"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Back%20to%20the%20Front",
-        "name_es": "De Vuelta al Frente",
-        "desc_es": "Selecciona 1 monstruo en tu Cementerio; Invócalo de Modo Especial en Posición de Defensa.",
-        "rarity": "",
         "set_code": "",
         "set_name": "",
         "card_language": ""
@@ -4001,7 +3919,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.20",
           "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.16"
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Torrential%20Tribute",
         "name_es": "Tributo Torrencial",
@@ -4016,7 +3934,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Lancea, Ancestral Dragon of the Ice Mountain",
         "section": "extra",
         "count": 1,
-        "note": "Super Rare — Jefe supremo Lv10: invoca Raiho/Medium directo del Deck/mano/GY ante invocaciones rivales y al irse trae a Trishula Zero",
+        "note": "Super Rare — Jefe supremo Nv.10: invoca Raiho/Medium directo del Deck/mano/GY ante SS rival y al irse trae a Trishula Zero o Brionac",
         "owned": true,
         "sheet_id": "906",
         "sheet_ids": [
@@ -4043,7 +3961,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.13",
           "tcgplayer_base": "0.13",
           "set_price": "",
-          "cardmarket": "0.21"
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Lancea%2C%20Ancestral%20Dragon%20of%20the%20Ice%20Mountain",
         "name_es": "Lancea, Dragón Ancestral de la Montaña de Hielo",
@@ -4058,7 +3976,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Icejade Gymir Aegirine",
         "section": "extra",
         "count": 1,
-        "note": "Prismatic Secret Rare — Sincronía Lv10 AGUA: Efecto Rápido que vuelve indestructible e indesterrable todo tu campo y destierra la amenaza rival",
+        "note": "Prismatic Secret Rare — Sincronía Nv.10 AGUA: Efecto Rápido que vuelve indestructible e indesterrable todo tu campo y destierra la amenaza rival",
         "owned": true,
         "sheet_id": "919",
         "sheet_ids": [
@@ -4082,10 +4000,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86682165.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86682165.jpg",
         "prices": {
-          "tcgplayer": "0.72",
-          "tcgplayer_base": "0.72",
+          "tcgplayer": "0.70",
+          "tcgplayer_base": "0.70",
           "set_price": "",
-          "cardmarket": "0.48"
+          "cardmarket": "0.49"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Icejade%20Gymir%20Aegirine",
         "name_es": "Hielojade Gymir Aegirine",
@@ -4100,7 +4018,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Swordsoul Supreme Sovereign - Chengying",
         "section": "extra",
         "count": 1,
-        "note": "Sincronía Lv10 AGUA — Indestructible por efecto y cada vez que algo se destierra, destierra 1 carta del campo y 1 del GY rival",
+        "note": "Sincronía Nv.10 AGUA — Indestructible por efecto y cada vez que algo se destierra, destierra 1 carta del campo y 1 del GY rival",
         "owned": true,
         "sheet_id": "876",
         "sheet_ids": [
@@ -4124,10 +4042,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/96633955.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/96633955.jpg",
         "prices": {
-          "tcgplayer": "0.22",
-          "tcgplayer_base": "0.22",
+          "tcgplayer": "0.21",
+          "tcgplayer_base": "0.21",
           "set_price": "",
-          "cardmarket": "0.17"
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Swordsoul%20Supreme%20Sovereign%20-%20Chengying",
         "name_es": "Soberano Supremo Almaespada - Chengying",
@@ -4142,7 +4060,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Trishula, Zero Dragon of the Ice Barrier",
         "section": "extra",
         "count": 1,
-        "note": "Sincronía Lv11 — Destierra hasta 3 cartas rivales sin hacer objetivo; invocable también por el efecto flotante de Lancea",
+        "note": "Sincronía Nv.11 (Ilimitada TCG) — Destierra hasta 3 cartas rivales sin seleccionar; invocable también por el efecto flotante de Lancea",
         "owned": true,
         "sheet_id": "167",
         "sheet_ids": [
@@ -4166,10 +4084,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70980824.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70980824.jpg",
         "prices": {
-          "tcgplayer": "2.60",
-          "tcgplayer_base": "2.60",
+          "tcgplayer": "2.59",
+          "tcgplayer_base": "2.59",
           "set_price": "",
-          "cardmarket": "1.30"
+          "cardmarket": "1.20"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trishula%2C%20Zero%20Dragon%20of%20the%20Ice%20Barrier",
         "name_es": "Trishula, Dragón Cero de la Barrera de Hielo",
@@ -4180,53 +4098,11 @@ var TCG_DECKS_DATA = [
         "card_language": ""
       },
       {
-        "name": "Trishula, Dragon of the Ice Barrier",
-        "original_name": "Trishula, Dragon of the Ice Barrier",
-        "section": "extra",
-        "count": 1,
-        "note": "Sincronía Lv9 icónica — Destierra 1 carta de la mano, 1 del campo y 1 del Cementerio rival sin hacer objetivo",
-        "owned": true,
-        "sheet_id": "849",
-        "sheet_ids": [
-          "849"
-        ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
-        "type": "Synchro Monster",
-        "humanReadableCardType": "Synchro Effect Monster",
-        "frameType": "synchro",
-        "desc": "1 Tuner + 2+ non-Tuner monsters\nWhen this card is Synchro Summoned: You can banish up to 1 card each from your opponent's hand, field, and GY. (The card in the hand is chosen at random.)",
-        "race": "Dragon",
-        "archetype": "Ice Barrier",
-        "atk": 2700,
-        "def": 2000,
-        "level": 9,
-        "attribute": "WATER",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/52687916.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/52687916.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/52687916.jpg",
-        "prices": {
-          "tcgplayer": "0.09",
-          "tcgplayer_base": "0.09",
-          "set_price": "",
-          "cardmarket": "0.04"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Trishula%2C%20Dragon%20of%20the%20Ice%20Barrier",
-        "name_es": "Trishula, Dragón de la Barrera de Hielo",
-        "desc_es": "1 Cantante + 2+ monstruos que no sean Cantantes\nCuando esta carta es Invocada por Sincronía: puedes desterrar hasta 1 carta tanto de la mano, el Campo y el Cementerio de tu adversario. (La carta de la mano se elige al azar).",
-        "rarity": "",
-        "set_code": "",
-        "set_name": "",
-        "card_language": ""
-      },
-      {
         "name": "Ravenous Crocodragon Archethys",
         "original_name": "Ravenous Crocodragon Archethys",
         "section": "extra",
         "count": 1,
-        "note": "Sincronía Lv9 AGUA — Roba cartas igual a los no-Cantantes usados y destruye 1 carta como Efecto Rápido",
+        "note": "Sincronía Nv.9 AGUA — Roba cartas igual a los no-Cantantes usados y destruye 1 carta como Efecto Rápido",
         "owned": true,
         "sheet_id": "877",
         "sheet_ids": [
@@ -4250,10 +4126,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/87188910.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/87188910.jpg",
         "prices": {
-          "tcgplayer": "0.16",
-          "tcgplayer_base": "0.16",
+          "tcgplayer": "0.15",
+          "tcgplayer_base": "0.15",
           "set_price": "",
-          "cardmarket": "0.12"
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Ravenous%20Crocodragon%20Archethys",
         "name_es": "Crocodragón Voraz Archethys",
@@ -4268,7 +4144,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Gungnir, Dragon of the Ice Barrier",
         "section": "extra",
         "count": 1,
-        "note": "Sincronía Lv7 — Descarta hasta 2 cartas (o destierra Revealer en GY) para destruir hasta 2 cartas rivales",
+        "note": "Sincronía Nv.7 — Descarta hasta 2 cartas (o destierra Revealer en GY) para destruir hasta 2 cartas rivales",
         "owned": true,
         "sheet_id": "74",
         "sheet_ids": [
@@ -4295,7 +4171,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.20",
           "tcgplayer_base": "0.20",
           "set_price": "",
-          "cardmarket": "0.20"
+          "cardmarket": "0.18"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Gungnir%2C%20Dragon%20of%20the%20Ice%20Barrier",
         "name_es": "Gungnir, Dragón de la Barrera de Hielo",
@@ -4306,11 +4182,53 @@ var TCG_DECKS_DATA = [
         "card_language": ""
       },
       {
+        "name": "Brionac, Dragon of the Ice Barrier",
+        "original_name": "Brionac, Dragon of the Ice Barrier",
+        "section": "extra",
+        "count": 1,
+        "note": "NUEVA · Sincronía Nv.6 AGUA (reemplaza a Trishula Prohibida Oct 2026) — Descarta cartas para devolver amenazas rivales a la mano; invocable por Lancea",
+        "owned": true,
+        "sheet_id": "1011",
+        "sheet_ids": [
+          "1011"
+        ],
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
+        "type": "Synchro Monster",
+        "humanReadableCardType": "Synchro Effect Monster",
+        "frameType": "synchro",
+        "desc": "1 Tuner + 1+ non-Tuner monsters\nYou can discard any number of cards to the GY, then target the same number of cards your opponent controls; return those cards to the hand. You can only use this effect of \"Brionac, Dragon of the Ice Barrier\" once per turn.",
+        "race": "Sea Serpent",
+        "archetype": "Ice Barrier",
+        "atk": 2300,
+        "def": 1400,
+        "level": 6,
+        "attribute": "WATER",
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/50321796.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/50321796.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/50321796.jpg",
+        "prices": {
+          "tcgplayer": "1.16",
+          "tcgplayer_base": "1.16",
+          "set_price": "",
+          "cardmarket": "0.99"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Brionac%2C%20Dragon%20of%20the%20Ice%20Barrier",
+        "name_es": "Brionac, Dragón de la Barrera de Hielo",
+        "desc_es": "1 Cantante + 1+ monstruos que no sean Cantantes\nPuedes descartar al Cementerio cualquier número de cartas, y después seleccionar el mismo número de cartas que controle tu adversario; devuelve esas cartas a la mano. Sólo puedes usar este efecto de \"Brionac, Dragón de la Barrera de Hielo\" una vez por turno.",
+        "rarity": "",
+        "set_code": "",
+        "set_name": "",
+        "card_language": "Español"
+      },
+      {
         "name": "Dewloren, Tiger King of the Ice Barrier",
         "original_name": "Dewloren, Tiger King of the Ice Barrier",
         "section": "extra",
         "count": 1,
-        "note": "Sincronía Lv6 — Devuelve Freezing Chains u otras cartas tuyas a la mano para reutilizarlas y subir su ATK",
+        "note": "Sincronía Nv.6 — Devuelve Freezing Chains u otras cartas tuyas a la mano para reutilizarlas y subir su ATK",
         "owned": true,
         "sheet_id": "43",
         "sheet_ids": [
@@ -4337,7 +4255,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.26",
           "tcgplayer_base": "0.26",
           "set_price": "",
-          "cardmarket": "0.17"
+          "cardmarket": "0.15"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dewloren%2C%20Tiger%20King%20of%20the%20Ice%20Barrier",
         "name_es": "Dewloren, Rey Tigre de la Barrera de Hielo",
@@ -4352,7 +4270,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Coral Dragon",
         "section": "extra",
         "count": 1,
-        "note": "Cantante de Sincronía Lv6 AGUA — Descarta 1 para destruir 1 carta y roba 1 carta al subir a Lancea, Gymir o Chengying",
+        "note": "Cantante de Sincronía Nv.6 AGUA — Descarta 1 para destruir 1 carta y roba 1 carta al subir a Lancea, Gymir o Chengying",
         "owned": true,
         "sheet_id": "26",
         "sheet_ids": [
@@ -4379,7 +4297,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.10",
           "tcgplayer_base": "0.10",
           "set_price": "",
-          "cardmarket": "0.11"
+          "cardmarket": "0.14"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Coral%20Dragon",
         "name_es": "Dragón de Coral",
@@ -4394,7 +4312,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Toadally Awesome",
         "section": "extra",
         "count": 1,
-        "note": "Ultra Rare — Xyz Rango 2 Aqua (Swap Frog/Dupe Frog/Prior/Cryomancer): omninegador que roba la carta negada y recupera 1 AGUA al ir al GY",
+        "note": "Ultra Rare (Ilimitada en TCG Avanzado!) — Xyz Rango 2 Aqua: omninegador que roba la carta negada y recupera 1 AGUA al ir al GY",
         "owned": true,
         "sheet_id": "924",
         "sheet_ids": [
@@ -4418,10 +4336,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90809975.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90809975.jpg",
         "prices": {
-          "tcgplayer": "0.28",
-          "tcgplayer_base": "0.28",
+          "tcgplayer": "0.26",
+          "tcgplayer_base": "0.26",
           "set_price": "",
-          "cardmarket": "0.32"
+          "cardmarket": "0.34"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Toadally%20Awesome",
         "name_es": "Sapiamente Genial",
@@ -4436,7 +4354,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Worldsea Dragon Zealantis",
         "section": "extra",
         "count": 1,
-        "note": "Ultra Rare — Enlace-4 AGUA: bajo el lock de AGUA de Revealer/Ice Doll destierra TODO el campo rival de forma PERMANENTE",
+        "note": "Ultra Rare — Enlace-4 AGUA: bajo el lock AGUA de Revealer/Ice Doll destierra TODO el campo no-AGUA rival de forma PERMANENTE",
         "owned": true,
         "sheet_id": "920",
         "sheet_ids": [
@@ -4460,10 +4378,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45112597.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45112597.jpg",
         "prices": {
-          "tcgplayer": "0.14",
-          "tcgplayer_base": "0.14",
+          "tcgplayer": "0.13",
+          "tcgplayer_base": "0.13",
           "set_price": "",
-          "cardmarket": "0.21"
+          "cardmarket": "0.20"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Worldsea%20Dragon%20Zealantis",
         "name_es": "Dragón Zealantis Mar Mundial",
@@ -4478,7 +4396,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Eria the Water Charmer, Gentle",
         "section": "extra",
         "count": 1,
-        "note": "Ultra Rare — Enlace-2 AGUA: puente hacia Zealantis, revive AGUA del GY rival y al destruirse busca 1 AGUA con <=1500 DEF",
+        "note": "Ultra Rare — Enlace-2 AGUA: puente hacia Zealantis, revive AGUA del GY rival y al destruirse busca 1 AGUA con ≤1500 DEF",
         "owned": true,
         "sheet_id": "902",
         "sheet_ids": [
@@ -4544,8 +4462,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65741786.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65741786.jpg",
         "prices": {
-          "tcgplayer": "0.15",
-          "tcgplayer_base": "0.15",
+          "tcgplayer": "0.18",
+          "tcgplayer_base": "0.18",
           "set_price": "",
           "cardmarket": "0.12"
         },
@@ -4586,8 +4504,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/29301450.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/29301450.jpg",
         "prices": {
-          "tcgplayer": "0.21",
-          "tcgplayer_base": "0.21",
+          "tcgplayer": "0.20",
+          "tcgplayer_base": "0.20",
           "set_price": "",
           "cardmarket": "0.31"
         },
@@ -4648,9 +4566,9 @@ var TCG_DECKS_DATA = [
         "count": 1,
         "note": "Juego largo — Al final de tu turno revive un Ice Barrier del GY gratis; invocable por Lancea",
         "owned": true,
-        "sheet_id": "592",
+        "sheet_id": "1069",
         "sheet_ids": [
-          "592"
+          "1069"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -4681,49 +4599,7 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
-      },
-      {
-        "name": "Dance Princess of the Ice Barrier",
-        "original_name": "Dance Princess of the Ice Barrier",
-        "section": "side",
-        "count": 1,
-        "note": "Anti-backrow — Devuelve Mágicas/Trampas colocadas del rival a la mano",
-        "owned": true,
-        "sheet_id": "838",
-        "sheet_ids": [
-          "838"
-        ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
-        "type": "Effect Monster",
-        "humanReadableCardType": "Effect Monster",
-        "frameType": "effect",
-        "desc": "Once per turn, if you control another face-up \"Ice Barrier\" monster, you can reveal any number of \"Ice Barrier\" monsters in your hand to select an equal number of Set Spell/Trap cards your opponent controls. Return the selected Set Spell/Trap cards your opponent controls to the hand.",
-        "race": "Spellcaster",
-        "archetype": "Ice Barrier",
-        "atk": 1700,
-        "def": 900,
-        "level": 4,
-        "attribute": "WATER",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/59546528.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/59546528.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/59546528.jpg",
-        "prices": {
-          "tcgplayer": "0.13",
-          "tcgplayer_base": "0.13",
-          "set_price": "",
-          "cardmarket": "0.07"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Dance%20Princess%20of%20the%20Ice%20Barrier",
-        "name_es": "Princesa de la Danza de la Barrera de Hielo",
-        "desc_es": "Una vez por turno, si controlas otro monstruo \"Barrera de Hielo\": puedes mostrar cualquier número de monstruos \"Barrera de Hielo\" en tu mano, y después seleccionar el mismo número de Mágicas/Trampas Colocadas que controle tu adversario; devuelve esos objetivos a la mano.",
-        "rarity": "",
-        "set_code": "",
-        "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
         "name": "Spellbreaker of the Ice Barrier",
@@ -4772,7 +4648,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Lightning Storm",
         "section": "side",
         "count": 1,
-        "note": "Limpieza masiva yendo segundo (2da copia de tu colección)",
+        "note": "Limpieza masiva yendo segundo (2.ª copia de tu colección)",
         "owned": true,
         "sheet_id": "884",
         "sheet_ids": [
@@ -4810,65 +4686,65 @@ var TCG_DECKS_DATA = [
         "card_language": ""
       },
       {
-        "name": "Crackdown",
-        "original_name": "Crackdown",
+        "name": "Book of Moon",
+        "original_name": "Book of Moon",
         "section": "side",
         "count": 1,
-        "note": "Trampa Continua — Roba en turno rival un monstruo enemigo para usarlo como material de Enlace (I:P/S:P/Eria/Unicorn) o Sincronía",
+        "note": "NUEVA copia de vuelta en Side — Interrupción rápida para tapar jefes, apagar negadores o cortar Sincronías/Enlaces",
         "owned": true,
-        "sheet_id": "27",
+        "sheet_id": "952",
         "sheet_ids": [
-          "27"
+          "952"
         ],
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Decks y Cajas",
-        "type": "Trap Card",
-        "humanReadableCardType": "Continuous Trap",
-        "frameType": "trap",
-        "desc": "Activate by targeting 1 face-up monster your opponent controls; take control of that monster. While you control that monster, it cannot attack or activate effects. When that monster leaves the field, destroy this card.",
-        "race": "Continuous",
-        "archetype": "",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
+        "type": "Spell Card",
+        "humanReadableCardType": "Quick-Play Spell",
+        "frameType": "spell",
+        "desc": "Target 1 face-up monster on the field; change that target to face-down Defense Position.",
+        "race": "Quick-Play",
+        "archetype": "Book of",
         "atk": null,
         "def": null,
         "level": null,
         "attribute": null,
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/36975314.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/36975314.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/36975314.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/14087893.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14087893.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14087893.jpg",
         "prices": {
-          "tcgplayer": "0.13",
-          "tcgplayer_base": "0.13",
+          "tcgplayer": "0.18",
+          "tcgplayer_base": "0.18",
           "set_price": "",
-          "cardmarket": "0.10"
+          "cardmarket": "0.08"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crackdown",
-        "name_es": "Ofensiva",
-        "desc_es": "Activa esta carta seleccionando 1 monstruo boca arriba que controle tu adversario; toma el control de ese monstruo. Mientras controles ese monstruo, éste no puede atacar o activar efectos. Cuando ese monstruo deje el Campo, destruye esta carta.",
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Book%20of%20Moon",
+        "name_es": "Libro de la Luna",
+        "desc_es": "Selecciona 1 monstruo boca arriba en el Campo; cambia ese objetivo a Posición de Defensa boca abajo.",
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
-        "name": "Surface",
-        "original_name": "Surface",
+        "name": "Enemy Controller",
+        "original_name": "Enemy Controller",
         "section": "side",
         "count": 1,
-        "note": "Revive en Defensa a Swap Frog, Dupe Frog, Prior, Cryomancer, Hexa Spirit o Fishborg Launcher para acelerar Toadally Awesome y Sincronías",
+        "note": "Magia Rápida — Tributa Ice Doll (¡dispara Ice Doll Mirror!) o Ficha de Speaker para robar un jefe rival y usarlo en Enlace/Sincronía",
         "owned": true,
-        "sheet_id": "157",
+        "sheet_id": "954",
         "sheet_ids": [
-          "157"
+          "954"
         ],
-        "sheet_category": "Decks y Cajas",
-        "box_location": "Decks y Cajas",
+        "sheet_category": "Adquisición Nueva",
+        "box_location": "Adquisición Nueva",
         "type": "Spell Card",
-        "humanReadableCardType": "Normal Spell",
+        "humanReadableCardType": "Quick-Play Spell",
         "frameType": "spell",
-        "desc": "Target 1 Level 3 or lower Fish, Sea Serpent, or Aqua monster in your GY; Special Summon it in face-up Defense Position.",
-        "race": "Normal",
+        "desc": "Activate 1 of these effects.\n● Target 1 face-up monster your opponent controls; change that target's battle position.\n● Tribute 1 monster, then target 1 face-up monster your opponent controls; take control of that target until the End Phase.",
+        "race": "Quick-Play",
         "archetype": "",
         "atk": null,
         "def": null,
@@ -4876,22 +4752,22 @@ var TCG_DECKS_DATA = [
         "attribute": null,
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/33057951.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33057951.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33057951.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/98045062.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98045062.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98045062.jpg",
         "prices": {
-          "tcgplayer": "0.19",
-          "tcgplayer_base": "0.19",
+          "tcgplayer": "0.05",
+          "tcgplayer_base": "0.05",
           "set_price": "",
-          "cardmarket": "0.16"
+          "cardmarket": "0.02"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Surface",
-        "name_es": "Superficie",
-        "desc_es": "Selecciona 1 monstruo Pez, Serpiente Marina o Aqua de Nivel 3 o menor en tu Cementerio; Invócalo de Modo Especial en Posición de Defensa.",
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Enemy%20Controller",
+        "name_es": "Controlador de Enemigos",
+        "desc_es": "Activa 1 de estos efectos;\n● Selecciona 1 monstruo boca arriba que controle tu adversario; cambia la posición de batalla de ese objetivo.\n● Sacrifica 1 monstruo, y después selecciona 1 monstruo boca arriba que controle tu adversario; toma el control de ese objetivo hasta la End Phase.",
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
         "name": "Mystical Space Typhoon",
@@ -4926,7 +4802,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.25",
           "tcgplayer_base": "0.25",
           "set_price": "",
-          "cardmarket": "0.07"
+          "cardmarket": "0.10"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Mystical%20Space%20Typhoon",
         "name_es": "Tifón del Espacio Místico",
@@ -4937,11 +4813,53 @@ var TCG_DECKS_DATA = [
         "card_language": ""
       },
       {
+        "name": "Surface",
+        "original_name": "Surface",
+        "section": "side",
+        "count": 1,
+        "note": "Revive en Defensa a Swap Frog, Dupe Frog, Prior, Cryomancer, Hexa Spirit o Fishborg Launcher para acelerar Toadally y Sincronías",
+        "owned": true,
+        "sheet_id": "157",
+        "sheet_ids": [
+          "157"
+        ],
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
+        "type": "Spell Card",
+        "humanReadableCardType": "Normal Spell",
+        "frameType": "spell",
+        "desc": "Target 1 Level 3 or lower Fish, Sea Serpent, or Aqua monster in your GY; Special Summon it in face-up Defense Position.",
+        "race": "Normal",
+        "archetype": "",
+        "atk": null,
+        "def": null,
+        "level": null,
+        "attribute": null,
+        "scale": null,
+        "linkval": null,
+        "image_url": "https://images.ygoprodeck.com/images/cards/33057951.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/33057951.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/33057951.jpg",
+        "prices": {
+          "tcgplayer": "0.19",
+          "tcgplayer_base": "0.19",
+          "set_price": "",
+          "cardmarket": "0.15"
+        },
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Surface",
+        "name_es": "Superficie",
+        "desc_es": "Selecciona 1 monstruo Pez, Serpiente Marina o Aqua de Nivel 3 o menor en tu Cementerio; Invócalo de Modo Especial en Posición de Defensa.",
+        "rarity": "",
+        "set_code": "",
+        "set_name": "",
+        "card_language": ""
+      },
+      {
         "name": "Spiritual Water Art - Aoi",
         "original_name": "Spiritual Water Art - Aoi",
         "section": "side",
         "count": 1,
-        "note": "Tributa 1 AGUA para mirar la mano rival y arrancarle su mejor carta",
+        "note": "Tributa 1 AGUA (ideal Ice Doll) para mirar la mano rival y arrancarle su mejor carta",
         "owned": true,
         "sheet_id": "731",
         "sheet_ids": [
@@ -4965,10 +4883,10 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/6540606.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/6540606.jpg",
         "prices": {
-          "tcgplayer": "1.32",
-          "tcgplayer_base": "1.32",
+          "tcgplayer": "1.40",
+          "tcgplayer_base": "1.40",
           "set_price": "",
-          "cardmarket": "0.41"
+          "cardmarket": "0.59"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Spiritual%20Water%20Art%20-%20Aoi",
         "name_es": "Arte Espiritual del Agua - Aoi",
@@ -5025,7 +4943,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Terror of Trishula",
         "section": "side",
         "count": 1,
-        "note": "Destierra hasta 3 cartas rivales (campo, GY y mano) según tus Sincronías Ice Barrier",
+        "note": "Destierra cartas rivales según tus 4 Sincronías 'Ice Barrier' (Trishula Zero, Gungnir, Brionac, Dewloren)",
         "owned": true,
         "sheet_id": "728",
         "sheet_ids": [
@@ -5052,7 +4970,7 @@ var TCG_DECKS_DATA = [
           "tcgplayer": "0.17",
           "tcgplayer_base": "0.17",
           "set_price": "",
-          "cardmarket": "0.03"
+          "cardmarket": "0.02"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Terror%20of%20Trishula",
         "name_es": "Terror de Trishula",
@@ -5067,7 +4985,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Eisbahn",
         "section": "side",
         "count": 1,
-        "note": "Obliga a todos los monstruos que no sean AGUA a pasar a Defensa al entrar",
+        "note": "Obliga a todos los monstruos no-AGUA a pasar a Defensa al entrar",
         "owned": true,
         "sheet_id": "729",
         "sheet_ids": [
@@ -5109,11 +5027,11 @@ var TCG_DECKS_DATA = [
         "original_name": "Skill Drain",
         "section": "side",
         "count": 1,
-        "note": "Apaga los efectos de monstruos rivales mientras tus dragones de 3000–3300 ATK dominan la mesa",
+        "note": "Limitada a 1 — Apaga los efectos de monstruos rivales mientras tus dragones de 3000–3300 ATK dominan la mesa",
         "owned": true,
-        "sheet_id": "785",
+        "sheet_id": "956",
         "sheet_ids": [
-          "785"
+          "956"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -5133,8 +5051,8 @@ var TCG_DECKS_DATA = [
         "image_url_small": "https://images.ygoprodeck.com/images/cards_small/82732705.jpg",
         "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82732705.jpg",
         "prices": {
-          "tcgplayer": "0.22",
-          "tcgplayer_base": "0.22",
+          "tcgplayer": "0.25",
+          "tcgplayer_base": "0.25",
           "set_price": "",
           "cardmarket": "0.21"
         },
@@ -5144,26 +5062,26 @@ var TCG_DECKS_DATA = [
         "rarity": "",
         "set_code": "",
         "set_name": "",
-        "card_language": ""
+        "card_language": "Español"
       },
       {
-        "name": "Enemy Controller",
-        "original_name": "Enemy Controller",
+        "name": "Crackdown",
+        "original_name": "Crackdown",
         "section": "side",
         "count": 1,
-        "note": "Magia Rápida — Tributa Ice Doll (¡dispara Ice Doll Mirror!) o Ficha de Speaker para robar un jefe rival y usarlo en Enlace/Sincronía",
+        "note": "Roba un monstruo rival en su turno para convertirlo en material de Enlace o Sincronía en el tuyo",
         "owned": true,
-        "sheet_id": "695",
+        "sheet_id": "27",
         "sheet_ids": [
-          "695"
+          "27"
         ],
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
-        "type": "Spell Card",
-        "humanReadableCardType": "Quick-Play Spell",
-        "frameType": "spell",
-        "desc": "Activate 1 of these effects.\n● Target 1 face-up monster your opponent controls; change that target's battle position.\n● Tribute 1 monster, then target 1 face-up monster your opponent controls; take control of that target until the End Phase.",
-        "race": "Quick-Play",
+        "sheet_category": "Decks y Cajas",
+        "box_location": "Decks y Cajas",
+        "type": "Trap Card",
+        "humanReadableCardType": "Continuous Trap",
+        "frameType": "trap",
+        "desc": "Activate by targeting 1 face-up monster your opponent controls; take control of that monster. While you control that monster, it cannot attack or activate effects. When that monster leaves the field, destroy this card.",
+        "race": "Continuous",
         "archetype": "",
         "atk": null,
         "def": null,
@@ -5171,18 +5089,18 @@ var TCG_DECKS_DATA = [
         "attribute": null,
         "scale": null,
         "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/98045062.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98045062.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98045062.jpg",
+        "image_url": "https://images.ygoprodeck.com/images/cards/36975314.jpg",
+        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/36975314.jpg",
+        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/36975314.jpg",
         "prices": {
-          "tcgplayer": "0.05",
-          "tcgplayer_base": "0.05",
+          "tcgplayer": "0.13",
+          "tcgplayer_base": "0.13",
           "set_price": "",
-          "cardmarket": "0.02"
+          "cardmarket": "0.10"
         },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Enemy%20Controller",
-        "name_es": "Controlador de Enemigos",
-        "desc_es": "Activa 1 de estos efectos;\n● Selecciona 1 monstruo boca arriba que controle tu adversario; cambia la posición de batalla de ese objetivo.\n● Sacrifica 1 monstruo, y después selecciona 1 monstruo boca arriba que controle tu adversario; toma el control de ese objetivo hasta la End Phase.",
+        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Crackdown",
+        "name_es": "Ofensiva",
+        "desc_es": "Activa esta carta seleccionando 1 monstruo boca arriba que controle tu adversario; toma el control de ese monstruo. Mientras controles ese monstruo, éste no puede atacar o activar efectos. Cuando ese monstruo deje el Campo, destruye esta carta.",
         "rarity": "",
         "set_code": "",
         "set_name": "",
@@ -5193,7 +5111,7 @@ var TCG_DECKS_DATA = [
         "original_name": "Paleozoic Dinomischus",
         "section": "side",
         "count": 1,
-        "note": "Destierra 1 carta boca arriba y regresa como Monstruo Aqua Lv2 AGUA ideal para Toadally Awesome",
+        "note": "Destierra 1 carta boca arriba y regresa como Monstruo Aqua Nv.2 AGUA ideal para Toadally Awesome",
         "owned": true,
         "sheet_id": "119",
         "sheet_ids": [
@@ -6197,7 +6115,8 @@ var TCG_DECKS_DATA = [
         "owned": true,
         "sheet_id": "110",
         "sheet_ids": [
-          "110"
+          "110",
+          "109"
         ],
         "sheet_category": "Decks y Cajas",
         "box_location": "Decks y Cajas",
@@ -6281,8 +6200,7 @@ var TCG_DECKS_DATA = [
         "owned": true,
         "sheet_id": "927",
         "sheet_ids": [
-          "927",
-          "926"
+          "927"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -6324,8 +6242,7 @@ var TCG_DECKS_DATA = [
         "owned": true,
         "sheet_id": "7",
         "sheet_ids": [
-          "7",
-          "6"
+          "7"
         ],
         "sheet_category": "Adquisición Nueva",
         "box_location": "Adquisición Nueva",
@@ -7209,7 +7126,8 @@ var TCG_DECKS_DATA = [
         "owned": true,
         "sheet_id": "13",
         "sheet_ids": [
-          "13"
+          "13",
+          "897"
         ],
         "sheet_category": "Decks y Cajas",
         "box_location": "Decks y Cajas",
