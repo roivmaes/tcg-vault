@@ -251,7 +251,7 @@ var TCG_DECK_GUIDES = {
       "plaguespreader zombie": {
         "role": "Cantante Nv. 2",
         "what": "Si está en tu GY: coloca 1 carta de tu mano en el tope del Mazo para Invocarlo Especial (se destierra al dejar el campo).",
-        "tip": "Tu único Cantante: abre Catastor (Nv.5), Goyo/Brionac (Nv.6) y Black Rose (Nv.7). Truco clave: pon un Wulf de la mano en el tope y muélelo."
+        "tip": "Junto a Blackwing - Gale (Nv. 3), abre tus 8 Sincronías (Catastor 5, Goyo/Brionac 6, Black Rose/Ancient Fairy 7, Stardust/Colossal 8, Mist Wurm 9). Truco clave: pon un Wulf de la mano en el tope y muélelo."
       },
       "solar recharge": {
         "role": "Acelerador x3",
@@ -306,12 +306,12 @@ var TCG_DECK_GUIDES = {
       "ally of justice catastor": {
         "role": "Sincronía Nv. 5",
         "what": "1 Cantante + 1+ no-Cantantes. Al inicio del Damage Step, si batalla contra un monstruo que NO sea OSCURIDAD, lo destruye sin cálculo de daño.",
-        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Aurkus). Borra Stardust Dragon o Colossal Fighter."
+        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Necro Gardna) o Gale (3) + Ryko (2). Borra Stardust Dragon, Goyo Guardian o Machina Fortress."
       },
       "goyo guardian": {
         "role": "Sincronía Nv. 6",
-        "what": "2800 ATK. Cuando destruye un monstruo rival en batalla y lo envía al GY, lo Invoca Especial a tu campo en Defensa. *(En Edison 2010 usa su texto original: 1 Cantante genérico + 1+ no-Cantantes)*.",
-        "tip": "Hazlo con Plaguespreader (2) + Nv. 4. Crea ventaja masiva robando atacantes rivales."
+        "what": "2800 ATK. Cuando destruye un monstruo rival en batalla y lo envía al GY, lo Invoca Especial a tu campo en Defensa (en Edison 2010 usa su texto original: 1 Cantante genérico + 1+ no-Cantantes).",
+        "tip": "Hazlo con Plaguespreader (2) + Nv. 4 o Gale (3) + Nv. 3. Crea ventaja masiva robando atacantes rivales."
       },
       "brionac, dragon of the ice barrier": {
         "role": "Sincronía Nv. 6",
@@ -354,7 +354,7 @@ var TCG_DECK_GUIDES = {
         "tip": "Resuelve jefes gigantes (Stardust, Goyo, Machina Fortress, Kristya, Judgment Dragon) y abre tus 8 Sincronías del Extra Deck (Nv. 5–9, incluido Colossal Fighter)."
       },
       "book of moon": {
-        "role": "Ultra Rare · Control Edison",
+        "role": "Control Edison",
         "what": "Magia Rápida: voltea 1 monstruo boca arriba a Posición de Defensa boca abajo.",
         "tip": "Una de las mejores cartas del formato: frena Sincronías, salva a Lyla/Lumina de Bottomless o Mirror Force, apaga Thunder King/Fossil Dyna/Stardust y resetea a tu propio Ryko."
       },
@@ -423,6 +423,110 @@ var TCG_DECK_GUIDES = {
         "what": "Trampa Continua: ningún jugador puede Sacrificar (Tributar) cartas.",
         "tip": "Bala de plata en Edison contra Frog Monarch, Caius, Raiza, Light and Darkness Dragon y Enemy Controller. Al meterla, recuerda sacar a Celestia (y ten en cuenta que Stardust tampoco puede tributarse mientras esté boca arriba)."
       }
+    },
+    "deck_badges": [
+      "8 Nombres Lightsworn",
+      "8 Monstruos OSCURIDAD",
+      "2 Cantantes (Nv. 2 y 3)",
+      "8 Sincronías Edison",
+      "6 Cartas FR (Trad. ES/EN)"
+    ],
+    "opening_playbook": [
+      {
+        "mode": "going_first",
+        "title": "Si Vas 1.º (Construye Cementerio y Presión)",
+        "badge": "TURNO 1",
+        "steps": [
+          "Activa SIEMPRE tus aceleradores primero: Charge of the Light Brigade → Solar Recharge (descarta Wulf repetido o copia extra) → Allure of Darkness (si tienes 2+ DARK o un DARK prescindible como Kycoo/Crow).",
+          "Elige tu Normal Summon según la mano: Coloca a Ryko boca abajo (tu mejor apertura segura), baja a Card Trooper (usa Prioridad para moler 3), o baja a Kycoo (1800 ATK que apaga GY rival desde Turno 1) / Jain / Lyla.",
+          "Coloca Solemn Judgment, Mirror Force o Book of Moon para frenar el contraataque; guarda Beckoning Light hasta tener 2+ objetivos fuertes (JD/Honest) en GY."
+        ]
+      },
+      {
+        "mode": "going_second",
+        "title": "Si Vas 2.º (Fuerza Trampas Antes del Jefe)",
+        "badge": "TURNO 2",
+        "steps": [
+          "Limpia o fuerza trampas primero con Lyla (declara Prioridad de Ignición para obligar a tirar Bottomless/Book/Solemn) o con Ryko / Celestia (sacrificando un Wulf molido).",
+          "Si el rival dejó un jefe gigante (Stardust, Goyo, Machina Fortress, Kristya), baja a Blackwing - Gale y usa Prioridad para partirle a la MITAD el ATK/DEF permanentemente antes de sincronizar.",
+          "Solo después de limpiar o cubrirte con Solemn Judgment baja a Judgment Dragon (Prioridad 1000 LP), Dark Armed Dragon (con 3 DARK exactos) o sincroniza a Black Rose / Brionac / Mist Wurm."
+        ]
+      },
+      {
+        "mode": "recovery",
+        "title": "Plan de Rescate (Si Robas Ladrillos o 4+ DARK)",
+        "badge": "RESCATE",
+        "steps": [
+          "Robaste 1 o 2 Wulf en mano: nunca lo bajes esperando suerte; úsalo de descarte con Solar Recharge, Lumina, Monster Reincarnation o Lightning Vortex (Side), o devuélvelo al tope del Deck con Plaguespreader Zombie para molerlo gratis.",
+          "Te pasaste de 3 OSCURIDAD en GY y tienes DAD en mano: recorta exactamente a 3 desterrando Necro Gardna en batalla, invocando Chaos Sorcerer (quita 1 DARK), reviviendo Plaguespreader (se destierra al salir) o barajando DARK sobrantes con Pot of Avarice.",
+          "Se molieron tus 2 Judgment Dragon al Cementerio: ¡no pasa nada! Coloca Beckoning Light y actívala en la End Phase rival para recuperar ambos JD + Honest de golpe, o usa Monster Reincarnation."
+        ]
+      }
+    ],
+    "reference_section": {
+      "title": "Tabla Maestra en Mesa: Tus 8 Sincronías + Conteo Rápido Twilight",
+      "callout_title": "Checklist Mental Antes de Bajar Jefes (Edison 2010)",
+      "callout_items": [
+        "8 Nombres Lightsworn (necesitas 4 distintos para JD; Judgment Dragon NO cuenta): Lyla · Ryko · Wulf · Lumina · Celestia · Jain · Ehren · Garoth.",
+        "8 Monstruos OSCURIDAD (para Allure, Chaos y los 3 exactos de DAD): DAD · Chaos Sorcerer · Kycoo · D.D. Crow · Necro Gardna · Tragoedia · Plaguespreader · Gale.",
+        "3 Guerreros en Main (suman +100 ATK c/u a Colossal Fighter y son revivibles en batalla): Garoth · Jain · Ehren (+ el propio Colossal Fighter = 2900–3200+ ATK)."
+      ],
+      "headers": [
+        "Sincronía (Extra)",
+        "Nivel",
+        "Recetas con tus Cartas",
+        "Cuándo Invocarla"
+      ],
+      "rows": [
+        [
+          "Ally of Justice Catastor",
+          "Nv. 5",
+          "Plaguespreader (2) + Lumina/Trooper/Gardna (3) · Gale (3) + Ryko (2)",
+          "Mata cualquier monstruo no-OSCURIDAD sin cálculo de daño (Stardust, Kristya, Fortress)."
+        ],
+        [
+          "Goyo Guardian",
+          "Nv. 6",
+          "Plaguespreader (2) + Lyla/Wulf/Kycoo/Jain/Garoth/Ehren (4) · Gale (3) + Nv. 3",
+          "2800 ATK que roba monstruos rivales en Defensa; enorme ventaja de mesa."
+        ],
+        [
+          "Brionac, Dragon of the Ice Barrier",
+          "Nv. 6",
+          "Plaguespreader (2) + Nv. 4 · Gale (3) + Nv. 3",
+          "Descarta Wulf/Necro/Plague para rebotar amenazas indestructibles o limpiar antes de OTK."
+        ],
+        [
+          "Black Rose Dragon",
+          "Nv. 7",
+          "Gale (3) + Nv. 4 · Plaguespreader (2) + Celestia/Cyber Dragon (5)",
+          "Reinicio nuclear de toda la mesa cuando el rival domina el campo."
+        ],
+        [
+          "Ancient Fairy Dragon",
+          "Nv. 7",
+          "Gale (3) + Nv. 4 · Plaguespreader (2) + Celestia/Cyber Dragon (5)",
+          "Rompe Necrovalley/Geartown (+1000 LP) y deja un muro de 3000 DEF."
+        ],
+        [
+          "Stardust Dragon",
+          "Nv. 8",
+          "Gale (3) + Celestia/Cyber Dragon (5) · Plaguespreader (2) + Nv. 4 + Ryko (2)",
+          "Blinda tu campo contra Mirror Force, Torrential, Black Rose y JD rival."
+        ],
+        [
+          "Colossal Fighter (FR)",
+          "Nv. 8",
+          "Gale (3) + Celestia/Cyber Dragon (5) · Plaguespreader (2) + Nv. 4 + Ryko (2)",
+          "Guerrero OSCURIDAD 2800+ ATK (+Garoth/Jain/Ehren): revive en loop infinito en batalla."
+        ],
+        [
+          "Mist Wurm",
+          "Nv. 9",
+          "Plaguespreader (2) + Nv. 4 + Nv. 3 · Gale (3) + Nv. 4 + Ryko (2)",
+          "Devuelve hasta 3 cartas rivales a la mano sin disparar Starlight Road."
+        ]
+      ]
     }
   },
   "ice_barrier_water": {
@@ -589,7 +693,7 @@ var TCG_DECK_GUIDES = {
       },
       "speaker for the ice barriers": {
         "role": "Extensor Nv. 4 + Ficha",
-        "what": "Nv. 4 Aqua (1000/1800). Si controlas un Ice Barrier, entra Especial gratis desde mano. En GY, destiérralo si controlas un Ice Barrier para crear 1 Ficha Nv. 1 AGUA Aqua.",
+        "what": "Nv. 4 Lanzador de Conjuros (1000/1800). Si controlas un Ice Barrier, entra Especial gratis desde mano. En GY, destiérralo si controlas un Ice Barrier para crear 1 Ficha Nv. 1 AGUA Aqua.",
         "tip": "Cuerpo Nv. 4 clave para Coral/Lancea y generador de Ficha Nv. 1 para cuadrar Trishula Zero y disparar a Chengying al desterrarse."
       },
       "hexa spirit of the ice barrier": {
@@ -614,7 +718,7 @@ var TCG_DECK_GUIDES = {
       },
       "zuijin of the ice barrier": {
         "role": "Descarte Premium / Extensor",
-        "what": "Nv. 2 Guerrero (400/900). Tribútalo para bajar Especial un Ice Barrier Nv. 5+ de la mano. Si está en tu GY y controlas un Ice Barrier Nv. 3+: puedes revivirlo gratis (se destierra al salir del campo).",
+        "what": "Nv. 2 Guerrero (500/300). Tribútalo para bajar Especial un Ice Barrier Nv. 5+ de la mano. Si está en tu GY y controlas un Ice Barrier Nv. 3+: puedes revivirlo gratis (se destierra al salir del campo).",
         "tip": "Tu mejor descarte para Revealer, Ice Doll, Swap Frog o Forbidden Droplet, y el mejor envío de Hexa Spirit o Foolish Burial."
       },
       "cryomancer of the ice barrier": {
@@ -689,7 +793,7 @@ var TCG_DECK_GUIDES = {
       },
       "twin pillars of ice": {
         "role": "2 Fichas Aqua Nv. 1 + Normal Extra",
-        "what": "Magia Normal: Invoca Especial 2 Fichas Aqua AGUA Nv. 1 (0/0). En turnos posteriores, destiérrala del GY para ganar 1 Invocación Normal adicional de un monstruo AGUA ese turno.",
+        "what": "Magia de Juego Rápido: Invoca Especial 2 Fichas Aqua AGUA Nv. 1 (0/0). En turnos posteriores, destiérrala del GY para ganar 1 Invocación Normal adicional de un monstruo AGUA ese turno.",
         "tip": "Cuadra niveles exactos para Sincronías Nv. 9, 10 y 11 (Trishula Zero) y te da una segunda Invocación Normal (Diva/Revealer) en el juego medio."
       },
       "foolish burial": {
@@ -847,6 +951,128 @@ var TCG_DECK_GUIDES = {
         "what": "Nv. 4 Spellcaster AGUA (1200/2000). Descarta 1 Ice Barrier: ningún jugador puede activar Magias hasta tu próxima End Phase mientras siga boca arriba.",
         "tip": "Invocable directo con Lancea o buscable por Ice Doll/Medallion cuando enfrentas mazos pesados de Magias."
       }
+    },
+    "deck_badges": [
+      "11 Starters Directos",
+      "12 Interrupciones Main",
+      "9 Sincros · 4 Enlaces · 2 Xyz",
+      "Combo Lock AGUA + Zealantis",
+      "100% Legal TCG Oct 2026"
+    ],
+    "opening_playbook": [
+      {
+        "mode": "going_first",
+        "title": "Si Vas 1.º (Tablero de Hierro + Interrupciones)",
+        "badge": "TURNO 1",
+        "steps": [
+          "Prioriza starters en este orden: 1) Medallion / Ice Doll (buscan a Revealer o Speaker) → 2) Revealer (descarta Zuijin, Speaker o Hand Trap repetida y trae a Hexa Spirit) → 3) Deep Sea Diva (trae Hexa Spirit sin lock AGUA) o Swap Frog (tira Cryomancer para Toadally).",
+          "Escala a tu campo ideal Turno 1: Lancea, Ancestral Dragon of the Ice Mountain (3300 ATK) + Icejade Gymir Aegirine / Chengying / Toadally Awesome, respaldados por 3x Infinite Impermanence, 2x Destructive Daruma Karma Cannon y tus Hand Traps en mano.",
+          "En el turno rival, dispara Lancea ante su 1.ª Invocación Especial para bajar a General Raiho (obliga a descartar por cada efecto de monstruo) y ante la 2.ª para bajar a Medium (máx. 1 M/T por turno)."
+        ]
+      },
+      {
+        "mode": "going_second",
+        "title": "Si Vas 2.º (Frena, Rompe y Borra con Zealantis)",
+        "badge": "TURNO 2",
+        "steps": [
+          "Corta el combo rival en turno 1 con tus 10 Hand Traps (3x Ash, 2x Veiler, 1x Nibiru, 1x Droll, 3x Imperm): prioriza frenar buscadores clave o el monstruo que habilita el tablero final.",
+          "En tu turno, apaga negadores con Forbidden Droplet (enviando Ice Doll en campo para buscar Mirror, o Zuijin/Speaker/Revealer al GY) o fuerza respuestas con General Wayne / Monster Reborn.",
+          "Define tu remate según el lock: CON lock AGUA (Revealer/Ice Doll) escala vía Eria → Worldsea Dragon Zealantis para desterrar TODO el campo no-AGUA rival permanentemente; SIN lock AGUA (Diva/Swap Frog/Reborn) limpia con S:P → Accesscode Talker o remonta con Super Starslayer TY-PHON."
+        ]
+      },
+      {
+        "mode": "recovery",
+        "title": "Plan de Rescate (Si Te Niegan Starter o Robas Generales)",
+        "badge": "RESCATE",
+        "steps": [
+          "Robaste General Raiho o Medium en mano inicial: ¡NO son ladrillos! Lancea los invoca directo desde tu mano, Deck o GY cuando el rival Invoca Especial (y si sobra alguno, Revealer lo descarta feliz).",
+          "Te niegan Revealer con Ash/Veiler/Imperm: extiende con Speaker (baja gratis si controlas Ice Barrier), Silent Angler (siempre al final!), Aqua Spirit, Freezing Chains, Monster Reborn o Twin Pillars of Ice para igual terminar en Sincronía o Eria → Zealantis.",
+          "Abriste mano pura de Hand Traps sin starter: aguanta el turno con Imperm/Daruma/Ash/Veiler/Nibiru y, si el rival bajó 2+ monstruos del Extra Deck, cae directo Super Starslayer TY-PHON sobre tu monstruo de mayor ATK para congelar jefes de 3000+ y rebotar una amenaza."
+        ]
+      }
+    ],
+    "reference_section": {
+      "title": "Tabla Maestra en Mesa: Semáforo Lock AGUA + Recetas del Extra Deck",
+      "callout_title": "Semáforo del Lock AGUA (Lee Esto Antes de Invocar del Extra)",
+      "callout_items": [
+        "VERDE — Con Lock AGUA activo (tras Revealer o Ice Doll): puedes invocar TODAS tus Sincronías AGUA (Nv. 6–11), Toadally Awesome, Eria Gentle y Worldsea Dragon Zealantis (¡el lock convierte a Zealantis en un borrado permanente de todo monstruo no-AGUA rival!).",
+        "AMARILLO — Sin Lock AGUA (arrancando con Deep Sea Diva, Swap Frog, Twin Pillars o Monster Reborn): tienes acceso además a S:P Little Knight, Accesscode Talker (OTK 4300–5300 ATK) y Super Starslayer TY-PHON.",
+        "RECUERDA: Baja SIEMPRE a Silent Angler como tu última Invocación Especial desde la mano y guarda tu única copia física de Coral Dragon para escalar a Nv. 10/11 robando +1."
+      ],
+      "headers": [
+        "Extra Deck (15)",
+        "Lock",
+        "Recetas Exactas en Tu Mazo",
+        "Rol Principal"
+      ],
+      "rows": [
+        [
+          "Coral Dragon (Cantante 6)",
+          "AGUA",
+          "Revealer/Speaker/Angler/Aqua (4) + Hexa/Cryomancer (2) · Diva (2) + Nv. 4",
+          "Rompe 1 carta descartando y roba +1 al subir a Nv. 9/10/11 (1x físico)."
+        ],
+        [
+          "Brionac / Dewloren (Nv. 6)",
+          "AGUA",
+          "Nv. 4 + Cantante Nv. 2 (Hexa/Cryo/Diva) · Nv. 3 (Defender) + Nv. 3",
+          "Brionac devuelve amenazas a la mano; Dewloren recicla Freezing Chains."
+        ],
+        [
+          "Gungnir, Dragon (Nv. 7)",
+          "AGUA",
+          "Defender (3) + Nv. 4 · Hexa (copia 3) + Nv. 4 · Flotante de Lancea",
+          "Descarta Zuijin/Speaker para destruir hasta 2 cartas rivales."
+        ],
+        [
+          "Ravenous Crocodragon (Nv. 9)",
+          "AGUA",
+          "Coral Dragon (6) + Cryo/Diva/Ice Doll/Zuijin (2) + Ficha (1) · Def (3)+4+2",
+          "Roba +2/+3 cartas al entrar y tiene destrucción rápida (Efecto Rápido)."
+        ],
+        [
+          "Lancea, Ancestral Dragon (10)",
+          "AGUA",
+          "Coral Dragon (6) + Nv. 4 (Speaker/Revealer/Angler/Aqua) · Hexa(2)+Wayne(5)+3",
+          "Jefe #1 (3300 ATK): baja Raiho y Medium en turno rival + flota en Trishula Zero."
+        ],
+        [
+          "Icejade Gymir Aegirine (10)",
+          "AGUA",
+          "Coral Dragon (6) + Nv. 4 · Diva (2) + Nv. 4 + Nv. 4",
+          "Efecto Rápido: protege TODA tu mesa contra destrucción/destierro y destierra copias rivales."
+        ],
+        [
+          "Chengying (Nv. 10)",
+          "AGUA",
+          "Coral Dragon (6) + Nv. 4 · Diva (2) + Nv. 4 + Nv. 4",
+          "Destierro sin seleccionar de campo + GY rival al desterrar Speaker/Revealer/Aqua Spirit/S:P."
+        ],
+        [
+          "Trishula, Zero Dragon (11)",
+          "AGUA",
+          "Coral (6) + Nv. 4 + Ficha Speaker/Pillars (1) · Def (3)+4+4 · Flotante Lancea",
+          "Exige 2+ no-Cantantes; destierra 3 cartas rivales sin seleccionar."
+        ],
+        [
+          "Toadally Awesome (Rk 2)",
+          "AGUA",
+          "Swap Frog (2 Aqua) + Cryomancer (2 Aqua, revivido o desde Revealer)",
+          "Omninegador 100% legal TCG que roba la carta negada y recicla 1 AGUA al GY."
+        ],
+        [
+          "Eria Gentle → Zealantis",
+          "AGUA",
+          "Eria (2 incl. AGUA) + 2 cuerpos → Worldsea Dragon Zealantis (Link-4)",
+          "Bajo lock AGUA, Zealantis destierra TODOS los monstruos no-AGUA rivales para siempre."
+        ],
+        [
+          "S:P → Accesscode / TY-PHON",
+          "SIN LOCK",
+          "2 Efectos → S:P (Lk-2) + Eria → Accesscode (Lk-4) · TY-PHON si opp hizo 2+ Extra",
+          "Plan B rápido: destierro con S:P, OTK 5300 con Accesscode o remontada con TY-PHON."
+        ]
+      ]
     }
   }
 };

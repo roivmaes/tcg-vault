@@ -24,16 +24,16 @@ CHROME_CANDIDATES = [
 DECK_ORDER = ["lightsworn_edison_2010", "ice_barrier_water"]
 
 ACCENTS = {
-    "lightsworn_edison_2010": ("#b45309", "#f59e0b", "#fffbeb", "#fde68a", "Luz & Cementerio"),
+    "lightsworn_edison_2010": ("#b45309", "#f59e0b", "#fffbeb", "#fde68a", "Twilight · Luz & Cementerio"),
     "ice_barrier_water": ("#0369a1", "#0ea5e9", "#f0f9ff", "#bae6fd", "Sincronía & Control AGUA"),
 }
 
 SECTIONS = [
-    ("monsters", "Monstruos", "#f59e0b"),
-    ("spells", "Mágicas", "#10b981"),
-    ("traps", "Trampas", "#ec4899"),
-    ("extra", "Extra Deck", "#8b5cf6"),
-    ("side", "Side Deck", "#3b82f6"),
+    ("monsters", "Monstruos", "#d97706"),
+    ("spells", "Mágicas", "#059669"),
+    ("traps", "Trampas", "#db2777"),
+    ("extra", "Extra Deck", "#7c3aed"),
+    ("side", "Side Deck", "#2563eb"),
 ]
 
 
@@ -108,12 +108,20 @@ def render_deck_html(deck, guide, mobile=False):
     cards = deck["cards"]
     card_tips = {k.lower(): v for k, v in guide.get("card_tips", {}).items()}
 
+    m_cnt = stats.get("monsters", 0)
+    s_cnt = stats.get("spells", 0)
+    t_cnt = stats.get("traps", 0)
+    main_tot = max(1, stats.get("main_total", m_cnt + s_cnt + t_cnt))
+    m_pct = round(m_cnt * 100 / main_tot, 1)
+    s_pct = round(s_cnt * 100 / main_tot, 1)
+    t_pct = round(max(0.0, 100.0 - m_pct - s_pct), 1)
+
     kpi_items = [
         ("Main Deck", stats.get("main_total", 0)),
-        ("Monstruos", stats.get("monsters", 0)),
-        ("Mágicas / Trampas", f"{stats.get('spells', 0)} / {stats.get('traps', 0)}"),
+        ("Monstruos", m_cnt),
+        ("Mágicas / Trampas", f"{s_cnt} / {t_cnt}"),
         ("Extra / Side", f"{stats.get('extra_total', 0)} / {stats.get('side_total', 0)}"),
-        ("Costo Est.", f"${stats.get('total_cost', 0):.2f}"),
+        ("Valor Est.", f"${stats.get('total_cost', 0):.2f}"),
     ]
     if deck_id == "lightsworn_edison_2010":
         kpi_items.insert(3, ("Nombres LS", count_unique_lightsworn(deck)))
@@ -123,41 +131,99 @@ def render_deck_html(deck, guide, mobile=False):
         for lbl, val in kpi_items
     )
 
+    badges_strip = "".join(
+        f'<span class="deck-pill">{esc(b)}</span>' for b in guide.get("deck_badges", [])
+    )
+    badges_block = f'<div class="deck-pills">{badges_strip}</div>' if badges_strip else ""
+
+    # Section 1: Opening Playbook (Going 1st / Going 2nd / Recovery)
+    playbook_html = ""
+    mode_class = {
+        "going_first": "pb-first",
+        "going_second": "pb-second",
+        "recovery": "pb-rescue",
+    }
+    for pb in guide.get("opening_playbook", []):
+        cls = mode_class.get(pb.get("mode"), "pb-first")
+        steps_li = "".join(f"<li>{esc(st)}</li>" for st in pb.get("steps", []))
+        playbook_html += f"""
+        <div class="pb-card {cls}">
+          <div class="pb-head">
+            <span class="pb-badge">{esc(pb.get('badge'))}</span>
+            <span class="pb-title">{esc(pb.get('title'))}</span>
+          </div>
+          <ul>{steps_li}</ul>
+        </div>
+        """
+
+    # Section 2: Quick Reference Table (Synchros / Lock AGUA / 8 DARK)
+    ref = guide.get("reference_section") or {}
+    ref_block_html = ""
+    if ref:
+        callout_items = "".join(f"<li>{esc(it)}</li>" for it in ref.get("callout_items", []))
+        ths = "".join(f"<th>{esc(h)}</th>" for h in ref.get("headers", []))
+        trs = ""
+        for row in ref.get("rows", []):
+            tds = "".join(
+                f"<td>{'<strong>' + esc(cell) + '</strong>' if idx == 0 else esc(cell)}</td>"
+                for idx, cell in enumerate(row)
+            )
+            trs += f"<tr>{tds}</tr>"
+        ref_block_html = f"""
+        <h3 class="block-title">2. {esc(ref.get('title', 'Referencia Rápida en Mesa'))}</h3>
+        <div class="ref-callout">
+          <div class="ref-callout-title">{esc(ref.get('callout_title', 'Claves en Mesa'))}</div>
+          <ul>{callout_items}</ul>
+        </div>
+        <table class="ref-table">
+          <thead><tr>{ths}</tr></thead>
+          <tbody>{trs}</tbody>
+        </table>
+        """
+
+    # Section 3: Duel Phases
     phases_html = ""
-    for ph in guide.get("phases", []):
+    for idx, ph in enumerate(guide.get("phases", []), 1):
         pts = "".join(f"<li>{esc(p)}</li>" for p in ph.get("points", []))
         phases_html += f"""
         <div class="phase-card">
+          <div class="phase-num">FASE {idx}</div>
           <div class="phase-title">{esc(ph.get('title'))}</div>
           <ul>{pts}</ul>
         </div>
         """
 
+    # Section 4: Step-by-Step Combos
     combos_html = ""
     for cb in guide.get("combos", []):
-        steps = "".join(f"<li>{esc(s)}</li>" for s in cb.get("steps", []))
+        steps = "".join(
+            f'<li><span class="step-dot">{i}</span><span>{esc(s)}</span></li>'
+            for i, s in enumerate(cb.get("steps", []), 1)
+        )
         combos_html += f"""
         <div class="combo-card">
           <div class="combo-head">{esc(cb.get('name'))}</div>
-          <div class="combo-req"><strong>Requiere:</strong> {esc(cb.get('req'))}</div>
-          <ol>{steps}</ol>
-          <div class="combo-res"><strong>Resultado:</strong> {esc(cb.get('result'))}</div>
+          <div class="combo-req"><span class="tag-req">REQUIERE</span> {esc(cb.get('req'))}</div>
+          <ul class="combo-steps">{steps}</ul>
+          <div class="combo-res"><span class="tag-res">TABLERO FINAL</span> {esc(cb.get('result'))}</div>
         </div>
         """
 
+    # Section 5: Mistakes to Avoid
     mistakes_html = ""
     for m in guide.get("mistakes", []):
         mistakes_html += f"""
         <div class="mistake-card">
           <div class="mistake-bad">✕ {esc(m.get('bad'))}</div>
-          <div class="mistake-fix"><strong>Corrección:</strong> {esc(m.get('fix'))}</div>
+          <div class="mistake-fix"><strong>✓ Mejor jugada:</strong> {esc(m.get('fix'))}</div>
         </div>
         """
 
+    # Section 6: Side Deck Guide
     side_rows = ""
     for sg in guide.get("side_guide", []):
-        ins = ", ".join(sg.get("in", []))
-        outs = ", ".join(sg.get("out", []))
+        ins = " · ".join(sg.get("in", []))
+        outs = " · ".join(sg.get("out", []))
         side_rows += f"""
         <tr>
           <td><strong>{esc(sg.get('matchup'))}</strong></td>
@@ -166,17 +232,17 @@ def render_deck_html(deck, guide, mobile=False):
         </tr>
         """
 
-    # Quick decklist summary
+    # Section 7: Quick Decklist Summary (with language tag for FR/ES/EN)
     list_blocks = ""
     for sec_key, sec_label, sec_color in SECTIONS:
         sec_cards = [c for c in cards if c["section"] == sec_key]
         if not sec_cards:
             continue
         sec_total = sum(c["count"] for c in sec_cards)
-        items = "".join(
-            f'<li><span class="qty">{c["count"]}×</span> {esc(c["name"])}</li>'
-            for c in sec_cards
-        )
+        items = ""
+        for c in sec_cards:
+            lb = format_lang_badge(c.get("card_language"))
+            items += f'<li><span class="qty">{c["count"]}×</span> <span class="l-name">{esc(c["name"])}</span> {lb}</li>'
         list_blocks += f"""
         <div class="list-box">
           <div class="list-title" style="border-left-color:{sec_color};">{esc(sec_label)} ({sec_total})</div>
@@ -184,7 +250,7 @@ def render_deck_html(deck, guide, mobile=False):
         </div>
         """
 
-    # Full encyclopedia card by card
+    # Section 8: Full Encyclopedia Card by Card
     ency_html = ""
     for sec_key, sec_label, sec_color in SECTIONS:
         sec_cards = [c for c in cards if c["section"] == sec_key]
@@ -234,6 +300,17 @@ def render_deck_html(deck, guide, mobile=False):
         <div class="deck-kicker">{esc(deck.get('format'))} · {esc(theme_label)}</div>
         <h2 class="deck-title">{esc(deck.get('name'))}</h2>
         <div class="deck-tagline">{esc(guide.get('tagline') or deck.get('subtitle'))}</div>
+        {badges_block}
+        <div class="comp-bar" aria-label="Composición del Main Deck">
+          <div style="width:{m_pct}%;background:#f59e0b;"></div>
+          <div style="width:{s_pct}%;background:#10b981;"></div>
+          <div style="width:{t_pct}%;background:#ec4899;"></div>
+        </div>
+        <div class="comp-legend">
+          <span><i style="background:#f59e0b;"></i> Monstruos {m_cnt} ({m_pct}%)</span>
+          <span><i style="background:#10b981;"></i> Mágicas {s_cnt} ({s_pct}%)</span>
+          <span><i style="background:#ec4899;"></i> Trampas {t_cnt} ({t_pct}%)</span>
+        </div>
         <div class="kpi-row">{kpi_html}</div>
       </div>
 
@@ -242,28 +319,33 @@ def render_deck_html(deck, guide, mobile=False):
         <div class="golden-body">{esc(golden.get('body'))}</div>
       </div>
 
-      <h3 class="block-title">1. Fases del Duelo</h3>
+      <h3 class="block-title">1. Cómo Abrir la Partida: Turno 1 vs. Turno 2 &amp; Plan de Rescate</h3>
+      <div class="playbook-grid">{playbook_html}</div>
+
+      {ref_block_html}
+
+      <h3 class="block-title">3. Plan de Juego por Fases</h3>
       <div class="phases-grid">{phases_html}</div>
 
-      <h3 class="block-title">2. Combos Esenciales</h3>
+      <h3 class="block-title">4. Combos Esenciales Paso a Paso</h3>
       <div class="combos-wrap">{combos_html}</div>
 
-      <h3 class="block-title">3. Errores a Evitar</h3>
+      <h3 class="block-title">5. Errores Críticos a Evitar</h3>
       <div class="mistakes-grid">{mistakes_html}</div>
 
-      <h3 class="block-title">4. Guía de Side Deck por Matchup</h3>
+      <h3 class="block-title">6. Matriz de Side Deck por Matchup</h3>
       <table class="side-table">
         <thead>
-          <tr><th>Matchup</th><th>Entra (IN)</th><th>Sale (OUT)</th></tr>
+          <tr><th>Matchup / Situación</th><th>Entra (+ IN)</th><th>Sale (− OUT)</th></tr>
         </thead>
         <tbody>{side_rows}</tbody>
       </table>
 
-      <h3 class="block-title page-break-before">5. Lista Rápida del Mazo</h3>
+      <h3 class="block-title page-break-before">7. Lista Rápida del Mazo (Checklist de Mesa)</h3>
       <div class="list-grid">{list_blocks}</div>
 
       <div class="ency-wrap">
-        <h3 class="block-title page-break-before">6. Enciclopedia Carta por Carta y Cómo Utilizarlas</h3>
+        <h3 class="block-title page-break-before">8. Enciclopedia Carta por Carta y Cómo Utilizarlas</h3>
         {ency_html}
       </div>
     </section>
@@ -276,17 +358,23 @@ def build_html(decks, guides, mobile=False):
     ordered += [d for d in decks if d["id"] not in DECK_ORDER]
 
     cover_cards = ""
-    for d in ordered:
+    for idx, d in enumerate(ordered, 1):
         dark_col, main_col, bg_soft, border_col, theme_label = ACCENTS.get(
             d["id"], ("#334155", "#64748b", "#f8fafc", "#cbd5e1", d.get("tag", ""))
         )
         st = d["stats"]
+        g = guides.get(d["id"], {})
+        pills = "".join(f'<span class="cover-pill">{esc(b)}</span>' for b in g.get("deck_badges", [])[:4])
         cover_cards += f"""
-        <div class="cover-deck" style="border-left:5px solid {main_col};background:{bg_soft};">
-          <div class="cover-tag" style="color:{dark_col};">{esc(d.get('format'))}</div>
-          <div class="cover-name">{esc(d.get('short_name') or d.get('name'))}</div>
-          <div class="cover-meta">Main {st.get('main_total', 0)} · Extra {st.get('extra_total', 0)} · Side {st.get('side_total', 0)} · ${st.get('total_cost', 0):.2f}</div>
-          <div class="cover-desc">{esc(guides.get(d['id'], {}).get('tagline') or d.get('subtitle'))}</div>
+        <div class="cover-deck" style="border-left:6px solid {main_col};background:{bg_soft};">
+          <div class="cover-row">
+            <span class="cover-num" style="background:{dark_col};">MAZO {idx}</span>
+            <span class="cover-tag" style="color:{dark_col};">{esc(d.get('format'))} · {esc(theme_label)}</span>
+          </div>
+          <div class="cover-name">{esc(d.get('name'))}</div>
+          <div class="cover-meta">Main {st.get('main_total', 0)} ({st.get('monsters',0)}M / {st.get('spells',0)}S / {st.get('traps',0)}T) · Extra {st.get('extra_total', 0)} · Side {st.get('side_total', 0)} · Total {st.get('owned_count', 0)} cartas · Est. ${st.get('total_cost', 0):.2f}</div>
+          <div class="cover-desc">{esc(g.get('tagline') or d.get('subtitle'))}</div>
+          <div class="cover-pills">{pills}</div>
         </div>
         """
 
@@ -296,9 +384,9 @@ def build_html(decks, guides, mobile=False):
         page_css = """
         @page {
           size: 105mm 210mm;
-          margin: 8mm 6mm 10mm 6mm;
+          margin: 7.5mm 6mm 10mm 6mm;
           @bottom-center {
-            content: "Duelist Deckbook Móvil · Pág. " counter(page) " / " counter(pages);
+            content: "Duelist Deckbook · Guía iPhone 16 · Pág. " counter(page) " / " counter(pages);
             font-size: 6.5pt;
             color: #64748b;
             font-family: 'Segoe UI', Arial, sans-serif;
@@ -306,37 +394,40 @@ def build_html(decks, guides, mobile=False):
         }
         """
         layout_css = """
-        body { font-size: 8.2pt; line-height: 1.38; }
+        body { font-size: 8.5pt; line-height: 1.42; }
+        .cover { min-height: 190mm; }
         .cover-title { font-size: 20pt; }
         .deck-title { font-size: 13.5pt; }
-        .kpi-row { grid-template-columns: repeat(2, 1fr); gap: 4px; }
-        .phases-grid, .mistakes-grid, .list-grid, .card-grid { grid-template-columns: 1fr; }
-        .side-table th, .side-table td { font-size: 6.8pt; padding: 4px; }
+        .kpi-row { grid-template-columns: repeat(2, 1fr); gap: 5px; }
+        .playbook-grid, .phases-grid, .mistakes-grid, .list-grid, .card-grid { grid-template-columns: 1fr; }
+        .side-table th, .side-table td, .ref-table th, .ref-table td { font-size: 6.8pt; padding: 4px; }
         """
     else:
         page_css = """
         @page {
           size: A4;
-          margin: 12mm 12mm 14mm 12mm;
+          margin: 11mm 11mm 13mm 11mm;
           @bottom-left {
-            content: "DUELIST DECKBOOK · Guía Maestra de Mazos Yu-Gi-Oh!";
-            font-size: 7.5pt;
+            content: "DUELIST DECKBOOK PRO · Manual Táctico de Juego (Dic 2026)";
+            font-size: 7.2pt;
             color: #64748b;
             font-family: 'Segoe UI', Arial, sans-serif;
           }
           @bottom-right {
             content: "Página " counter(page) " de " counter(pages);
-            font-size: 7.5pt;
+            font-size: 7.2pt;
             color: #64748b;
             font-family: 'Segoe UI', Arial, sans-serif;
           }
         }
         """
         layout_css = """
-        body { font-size: 8.8pt; line-height: 1.4; }
+        body { font-size: 8.7pt; line-height: 1.38; }
+        .cover { min-height: 270mm; }
         .cover-title { font-size: 28pt; }
         .deck-title { font-size: 17pt; }
-        .kpi-row { grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 6px; }
+        .kpi-row { grid-template-columns: repeat(auto-fit, minmax(85px, 1fr)); gap: 6px; }
+        .playbook-grid { grid-template-columns: repeat(3, 1fr); }
         .phases-grid { grid-template-columns: repeat(3, 1fr); }
         .mistakes-grid { grid-template-columns: repeat(2, 1fr); }
         .list-grid { grid-template-columns: repeat(3, 1fr); }
@@ -347,7 +438,7 @@ def build_html(decks, guides, mobile=False):
 <html lang="es">
 <head>
 <meta charset="utf-8" />
-<title>Duelist Deckbook — Guía Maestra de Mazos</title>
+<title>Duelist Deckbook — Manual Táctico de Mazos</title>
 <style>
   {page_css}
   * {{ box-sizing: border-box; }}
@@ -361,59 +452,104 @@ def build_html(decks, guides, mobile=False):
   }}
   .cover {{
     min-height: 100%;
-    padding: 20px 14px;
+    padding: 20px 16px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background: linear-gradient(160deg, #0f172a 0%, #1e293b 55%, #334155 100%);
+    background: linear-gradient(155deg, #060b18 0%, #0f172a 50%, #1e293b 100%);
     color: #f8fafc;
     border-radius: 10px;
     page-break-after: always;
   }}
   .cover-kicker {{
-    font-size: 7.5pt;
+    font-size: 7.3pt;
     letter-spacing: 0.22em;
     text-transform: uppercase;
-    color: #fbbf24;
-    font-weight: 700;
-    margin-bottom: 10px;
+    color: #38bdf8;
+    font-weight: 800;
+    margin-bottom: 8px;
   }}
   .cover-title {{
     margin: 0 0 8px 0;
-    line-height: 1.1;
-    font-weight: 800;
+    line-height: 1.08;
+    font-weight: 900;
+    color: #ffffff;
   }}
   .cover-sub {{
-    font-size: 9.5pt;
+    font-size: 9pt;
     color: #cbd5e1;
-    margin: 0 0 18px 0;
+    margin: 0 0 16px 0;
+    line-height: 1.45;
   }}
   .cover-deck {{
     color: #0f172a;
     border-radius: 8px;
-    padding: 10px 12px;
-    margin-bottom: 10px;
+    padding: 11px 13px;
+    margin-bottom: 11px;
+  }}
+  .cover-row {{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 3px;
+  }}
+  .cover-num {{
+    color: #ffffff;
+    font-size: 6.5pt;
+    font-weight: 800;
+    padding: 1.5px 6px;
+    border-radius: 99px;
+    letter-spacing: 0.08em;
   }}
   .cover-tag {{
     font-size: 7pt;
-    font-weight: 700;
+    font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
   }}
   .cover-name {{
-    font-size: 11.5pt;
-    font-weight: 800;
+    font-size: 12pt;
+    font-weight: 900;
     margin: 2px 0;
+    color: #0f172a;
   }}
   .cover-meta {{
-    font-size: 7.8pt;
-    font-weight: 600;
+    font-size: 7.6pt;
+    font-weight: 700;
     color: #334155;
     margin-bottom: 4px;
   }}
   .cover-desc {{
-    font-size: 7.6pt;
+    font-size: 7.5pt;
     color: #475569;
+    margin-bottom: 6px;
+  }}
+  .cover-pills {{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }}
+  .cover-pill {{
+    font-size: 6.4pt;
+    font-weight: 700;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #1e293b;
+    padding: 1.5px 6px;
+    border-radius: 99px;
+  }}
+  .cover-guide-box {{
+    margin-top: 8px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: #e2e8f0;
+    font-size: 7.5pt;
+  }}
+  .cover-guide-box strong {{
+    color: #7dd3fc;
   }}
   .deck-page {{
     page-break-before: always;
@@ -428,7 +564,7 @@ def build_html(decks, guides, mobile=False):
   }}
   .deck-kicker {{
     font-size: 7pt;
-    font-weight: 700;
+    font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: var(--accent-dark);
@@ -436,11 +572,52 @@ def build_html(decks, guides, mobile=False):
   .deck-title {{
     margin: 2px 0 4px 0;
     color: #0f172a;
+    font-weight: 900;
   }}
   .deck-tagline {{
-    font-size: 8.2pt;
+    font-size: 8pt;
     color: #334155;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
+  }}
+  .deck-pills {{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 7px;
+  }}
+  .deck-pill {{
+    font-size: 6.5pt;
+    font-weight: 800;
+    background: #ffffff;
+    border: 1px solid var(--accent-border);
+    color: var(--accent-dark);
+    padding: 1.5px 6px;
+    border-radius: 99px;
+  }}
+  .comp-bar {{
+    display: flex;
+    height: 6px;
+    border-radius: 99px;
+    overflow: hidden;
+    background: #e2e8f0;
+    margin-bottom: 3px;
+  }}
+  .comp-legend {{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 6.7pt;
+    font-weight: 700;
+    color: #475569;
+    margin-bottom: 7px;
+  }}
+  .comp-legend i {{
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 2px;
+    margin-right: 3px;
+    vertical-align: middle;
   }}
   .kpi-row {{
     display: grid;
@@ -449,73 +626,147 @@ def build_html(decks, guides, mobile=False):
     background: #ffffff;
     border: 1px solid var(--accent-border);
     border-radius: 6px;
-    padding: 5px 7px;
+    padding: 5px 6px;
     text-align: center;
   }}
   .kpi-label {{
-    font-size: 6.4pt;
+    font-size: 6.2pt;
     text-transform: uppercase;
     letter-spacing: 0.06em;
     color: #64748b;
     font-weight: 700;
   }}
   .kpi-val {{
-    font-size: 10.5pt;
-    font-weight: 800;
+    font-size: 10pt;
+    font-weight: 900;
     color: var(--accent-dark);
   }}
   .golden-box {{
-    background: #0f172a;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
     color: #f8fafc;
     border-left: 5px solid var(--accent);
     border-radius: 6px;
-    padding: 8px 10px;
+    padding: 9px 11px;
     margin-bottom: 10px;
     break-inside: avoid;
   }}
   .golden-title {{
-    font-size: 8.5pt;
+    font-size: 8.6pt;
     font-weight: 800;
     color: #fbbf24;
     margin-bottom: 3px;
   }}
   .golden-body {{
-    font-size: 7.9pt;
+    font-size: 7.8pt;
     color: #e2e8f0;
   }}
   .block-title {{
-    font-size: 10.5pt;
-    font-weight: 800;
+    font-size: 10pt;
+    font-weight: 900;
     color: var(--accent-dark);
     border-bottom: 2px solid var(--accent-border);
     padding-bottom: 2px;
-    margin: 12px 0 7px 0;
+    margin: 9px 0 5px 0;
     break-after: avoid;
   }}
-  .phases-grid, .mistakes-grid, .list-grid, .card-grid {{
+  .playbook-grid, .phases-grid, .mistakes-grid, .list-grid, .card-grid {{
     display: grid;
-    gap: 7px;
+    gap: 6px;
   }}
-  .phase-card, .combo-card, .mistake-card, .list-box, .card-entry {{
+  .pb-card, .phase-card, .combo-card, .mistake-card, .list-box, .card-entry {{
     border: 1px solid #e2e8f0;
     border-radius: 6px;
-    padding: 7px 8px;
+    padding: 6px 8px;
     background: #ffffff;
     break-inside: avoid;
+  }}
+  .pb-first {{ border-top: 3.5px solid #0284c7; background: #f8fcff; }}
+  .pb-second {{ border-top: 3.5px solid #d97706; background: #fffdf7; }}
+  .pb-rescue {{ border-top: 3.5px solid #7c3aed; background: #fcfaff; }}
+  .pb-head {{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }}
+  .pb-badge {{
+    font-size: 6pt;
+    font-weight: 900;
+    padding: 1.5px 5px;
+    border-radius: 4px;
+    color: #ffffff;
+    background: #0f172a;
+    letter-spacing: 0.06em;
+  }}
+  .pb-first .pb-badge {{ background: #0369a1; }}
+  .pb-second .pb-badge {{ background: #b45309; }}
+  .pb-rescue .pb-badge {{ background: #6d28d9; }}
+  .pb-title {{
+    font-weight: 800;
+    font-size: 7.8pt;
+    color: #0f172a;
+  }}
+  .pb-card ul, .phase-card ul, .list-box ul, .ref-callout ul {{
+    margin: 0;
+    padding-left: 14px;
+  }}
+  .pb-card li, .phase-card li, .ref-callout li {{
+    margin-bottom: 2.5px;
+    font-size: 7.4pt;
+    color: #1e293b;
+  }}
+  .ref-callout {{
+    background: var(--accent-bg);
+    border: 1px solid var(--accent-border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 7px 9px;
+    margin-bottom: 7px;
+    break-inside: avoid;
+  }}
+  .ref-callout-title {{
+    font-size: 8pt;
+    font-weight: 800;
+    color: var(--accent-dark);
+    margin-bottom: 3px;
+  }}
+  .ref-table, .side-table {{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.3pt;
+    margin-bottom: 8px;
+  }}
+  .ref-table th, .side-table th {{
+    background: var(--accent-dark);
+    color: #ffffff;
+    text-align: left;
+    padding: 5px 6px;
+    font-weight: 700;
+  }}
+  .ref-table td, .side-table td {{
+    border: 1px solid #cbd5e1;
+    padding: 4.5px 6px;
+    vertical-align: top;
+  }}
+  .ref-table tr:nth-child(even), .side-table tr:nth-child(even) {{
+    background: #f8fafc;
+  }}
+  .ref-table tr, .side-table tr {{
+    break-inside: avoid;
+  }}
+  .phase-num {{
+    font-size: 6pt;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+    color: var(--accent-dark);
+    margin-bottom: 1px;
   }}
   .phase-title {{
     font-weight: 800;
     font-size: 8pt;
-    color: var(--accent-dark);
+    color: #0f172a;
     margin-bottom: 4px;
-  }}
-  .phase-card ul, .list-box ul {{
-    margin: 0;
-    padding-left: 14px;
-  }}
-  .phase-card li, .combo-card li {{
-    margin-bottom: 2px;
-    font-size: 7.5pt;
   }}
   .combo-card {{
     margin-bottom: 6px;
@@ -523,49 +774,65 @@ def build_html(decks, guides, mobile=False):
   }}
   .combo-head {{
     font-weight: 800;
-    font-size: 8.5pt;
+    font-size: 8.4pt;
     color: #0f172a;
+    margin-bottom: 3px;
   }}
   .combo-req, .combo-res {{
-    font-size: 7.5pt;
+    font-size: 7.4pt;
     color: #334155;
-    margin: 2px 0;
+    margin: 3px 0;
   }}
-  .combo-card ol {{
-    margin: 3px 0 3px 0;
-    padding-left: 16px;
+  .tag-req, .tag-res {{
+    display: inline-block;
+    font-size: 5.8pt;
+    font-weight: 900;
+    padding: 1px 5px;
+    border-radius: 4px;
+    margin-right: 4px;
+    letter-spacing: 0.06em;
+    vertical-align: middle;
+  }}
+  .tag-req {{ background: #e2e8f0; color: #334155; }}
+  .tag-res {{ background: #d1fae5; color: #065f46; }}
+  .combo-steps {{
+    list-style: none;
+    margin: 4px 0;
+    padding-left: 0;
+  }}
+  .combo-steps li {{
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 7.4pt;
+    margin-bottom: 2.5px;
+    color: #1e293b;
+  }}
+  .step-dot {{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 13px;
+    height: 13px;
+    min-width: 13px;
+    border-radius: 99px;
+    background: var(--accent-dark);
+    color: #ffffff;
+    font-size: 6.2pt;
+    font-weight: 800;
+    margin-top: 1px;
   }}
   .mistake-bad {{
-    font-weight: 700;
+    font-weight: 800;
     color: #b91c1c;
     font-size: 7.6pt;
-    margin-bottom: 2px;
+    margin-bottom: 2.5px;
   }}
   .mistake-fix {{
     font-size: 7.4pt;
-    color: #334155;
+    color: #1e293b;
   }}
-  .side-table {{
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 7.5pt;
-    margin-bottom: 8px;
-  }}
-  .side-table th {{
-    background: var(--accent-dark);
-    color: #ffffff;
-    text-align: left;
-    padding: 5px 6px;
-    font-weight: 700;
-  }}
-  .side-table td {{
-    border: 1px solid #cbd5e1;
-    padding: 5px 6px;
-    vertical-align: top;
-  }}
-  .side-table tr {{
-    break-inside: avoid;
-  }}
+  .mistake-fix strong {{ color: #047857; }}
   .in-cell {{ color: #047857; font-weight: 600; }}
   .out-cell {{ color: #b91c1c; }}
   .list-title {{
@@ -578,21 +845,30 @@ def build_html(decks, guides, mobile=False):
   .list-box ul {{
     list-style: none;
     padding-left: 0;
-    font-size: 7.3pt;
+    font-size: 7.2pt;
   }}
   .list-box li {{
-    margin-bottom: 1.5px;
+    margin-bottom: 2px;
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    flex-wrap: nowrap;
+  }}
+  .l-name {{
+    flex: 1;
+    min-width: 0;
   }}
   .qty {{
     display: inline-block;
-    min-width: 18px;
+    min-width: 16px;
+    flex-shrink: 0;
     font-weight: 800;
     color: var(--accent-dark);
   }}
   .sec-head {{
     color: #ffffff;
     font-size: 8.8pt;
-    padding: 4px 8px;
+    padding: 4.5px 9px;
     border-radius: 5px;
     margin: 10px 0 6px 0;
     break-after: avoid;
@@ -622,7 +898,7 @@ def build_html(decks, guides, mobile=False):
     flex-shrink: 0;
   }}
   .rarity-badge {{
-    font-size: 6.2pt;
+    font-size: 6pt;
     font-weight: 700;
     background: #f1f5f9;
     border: 1px solid #cbd5e1;
@@ -632,10 +908,10 @@ def build_html(decks, guides, mobile=False):
     white-space: nowrap;
   }}
   .lang-badge {{
-    font-size: 6pt;
+    font-size: 5.8pt;
     font-weight: 800;
     border-radius: 4px;
-    padding: 1px 4px;
+    padding: 0.5px 4px;
     border: 1px solid #cbd5e1;
     background: #f8fafc;
     color: #334155;
@@ -667,7 +943,7 @@ def build_html(decks, guides, mobile=False):
   .card-tip {{
     background: #f8fafc;
     border-left: 2.5px solid var(--accent);
-    padding: 3px 5px;
+    padding: 3.5px 6px;
     border-radius: 0 4px 4px 0;
   }}
   .page-break-before {{
@@ -678,10 +954,13 @@ def build_html(decks, guides, mobile=False):
 </head>
 <body>
   <section class="cover">
-    <div class="cover-kicker">Duelist Deckbook Pro · Manual Maestro Actualizado (Dic 2026)</div>
+    <div class="cover-kicker">Duelist Deckbook Pro · Manual Táctico Actualizado (Dic 2026)</div>
     <h1 class="cover-title">Guía Maestra de Juego</h1>
-    <p class="cover-sub">Lightsworn Twilight Edison (40+8+15) &amp; Ice Barrier / AGUA (40+15+15) — generado directamente desde <code>decks.json</code> y <code>deck_guides_data.js</code> con fases, combos, errores a evitar, guía de Side Deck y enciclopedia carta por carta (con idioma físico y rareza).</p>
+    <p class="cover-sub">Cómo jugar al 100% tus 2 mazos físicos activos — con hoja de ruta de Turno 1 vs. Turno 2, plan de rescate ante ladrillos, tablas maestras de Sincronías / Lock AGUA, combos paso a paso, matriz de Side Deck y enciclopedia carta por carta con idioma físico y rareza.</p>
     {cover_cards}
+    <div class="cover-guide-box">
+      <strong>Cómo usar este manual en mesa:</strong> Antes de cada ronda revisa las secciones <strong>1 (Apertura T1/T2)</strong> y <strong>2 (Tabla Maestra de Sincronías / Lock AGUA)</strong>; entre Duelo 1 y Duelo 2 consulta la <strong>Sección 6 (Side Deck)</strong>; y usa la <strong>Sección 8</strong> para confirmar efectos exactos en Español de tus cartas en Inglés o Francés (<code>FR</code>).
+    </div>
   </section>
   {decks_html}
 </body>

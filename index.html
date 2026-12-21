@@ -365,6 +365,10 @@
                   <span>Ver todos los decks</span>
                   <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
                 </a>
+                <button onclick="openPdfGuidesModal()" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-[11px] font-bold text-amber-300 hover:bg-amber-500/10 border-t border-white/[0.06] transition">
+                  <span>📖 Guías Tácticas PDF (A4 &amp; iPhone)</span>
+                  <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                </button>
               </div>
             </div>
           </div>
@@ -399,6 +403,13 @@
             <i data-lucide="search" class="w-3.5 h-3.5 text-cyan-400"></i>
             <span class="hidden 2xl:inline text-gray-300">Buscar</span>
             <kbd class="hidden 2xl:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono rounded-md bg-black/50 text-cyan-300 border border-white/10">Ctrl K</kbd>
+          </button>
+
+          <!-- Botón Guías PDF (Siempre Visible: Desktop & Móvil) -->
+          <button onclick="openPdfGuidesModal()" class="flex items-center gap-1.5 px-2.5 2xl:px-3 py-2 text-xs font-bold rounded-xl bg-gradient-to-r from-emerald-500/20 to-cyan-500/20 hover:from-emerald-500/35 hover:to-cyan-500/35 text-emerald-200 border border-emerald-400/45 transition shadow-md whitespace-nowrap group" title="Abrir o descargar las Guías Tácticas en PDF (PC A4 e iPhone 16)">
+            <i data-lucide="book-open" class="w-3.5 h-3.5 text-emerald-300 group-hover:scale-110 transition-transform"></i>
+            <span class="2xl:hidden">PDF</span>
+            <span class="hidden 2xl:inline">Guías PDF</span>
           </button>
 
           <!-- Botón Modo Duelo (Calculadora LP + Moneda + Dado) -->
@@ -759,13 +770,13 @@
             <p class="text-xs sm:text-sm text-gray-400 mt-1 max-w-2xl">Elige un mazo para ver su lista completa, probar manos iniciales o abrir tu manual táctico en PDF.</p>
           </div>
           <div class="flex items-center gap-2 flex-wrap">
-            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v31" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-[11px] font-bold transition shadow">
+            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-[11px] font-bold transition shadow">
               <i data-lucide="book-open" class="w-3.5 h-3.5 text-amber-300"></i>
-              <span>Guía PDF (A4 · 19 p.)</span>
+              <span>Guía PDF (A4 · 20 p.)</span>
             </a>
-            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v31" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-[11px] font-bold transition shadow">
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-[11px] font-bold transition shadow">
               <i data-lucide="smartphone" class="w-3.5 h-3.5 text-cyan-300"></i>
-              <span>Guía PDF (iPhone · 42 p.)</span>
+              <span>Guía PDF (iPhone · 48 p.)</span>
             </a>
             <div id="deck-overview-summary" class="text-[11px] font-mono text-gray-400 px-3 py-1.5 rounded-xl bg-white/5 border border-white/10"></div>
           </div>
@@ -824,6 +835,10 @@
             <button onclick="openHandSimulator()" class="flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white text-xs font-bold transition shadow-lg shadow-cyan-500/30 group">
               <i data-lucide="dices" class="w-4 h-4 text-cyan-100 group-hover:rotate-180 transition-transform duration-500"></i>
               <span>Simulador de Mano PRO</span>
+            </button>
+            <button onclick="openPdfGuidesModal()" class="flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-emerald-500/25 to-cyan-600/25 hover:from-emerald-500/40 hover:to-cyan-600/40 text-emerald-200 border border-emerald-400/45 text-xs font-bold transition shadow">
+              <i data-lucide="book-open" class="w-4 h-4 text-emerald-300"></i>
+              <span>Guías PDF (A4 / iPhone)</span>
             </button>
             <button onclick="openDuelTracker()" class="flex items-center justify-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-amber-500/20 to-orange-600/20 hover:from-amber-500/35 hover:to-orange-600/35 text-amber-200 border border-amber-400/40 text-xs font-bold transition">
               <i data-lucide="shield-alert" class="w-4 h-4 text-amber-300"></i>
@@ -922,12 +937,14 @@
           </button>
 
           <div class="flex items-center gap-1.5 flex-wrap">
-            <button onclick="setDeckGuideTab('phases')" data-gtab="phases" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-600 text-white transition shadow">🎯 Plan</button>
+            <button onclick="setDeckGuideTab('opening')" data-gtab="opening" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-600 text-white transition shadow">🗺️ Apertura</button>
+            <button onclick="setDeckGuideTab('reference')" data-gtab="reference" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">📊 Tabla Mesa</button>
+            <button onclick="setDeckGuideTab('phases')" data-gtab="phases" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🎯 Fases</button>
             <button onclick="setDeckGuideTab('combos')" data-gtab="combos" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🔥 5 Combos</button>
             <button onclick="setDeckGuideTab('mistakes')" data-gtab="mistakes" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">⚠️ Errores</button>
             <button onclick="setDeckGuideTab('side')" data-gtab="side" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🟦 Side Deck</button>
-            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v31" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 transition" title="Abrir Guía Maestra PDF (A4)">📄 A4</a>
-            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v31" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 transition" title="Abrir Guía Móvil PDF (iPhone)">📱 iPhone</a>
+            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 transition" title="Abrir Guía Maestra PDF (A4)">📄 A4</a>
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 transition" title="Abrir Guía Móvil PDF (iPhone)">📱 iPhone</a>
           </div>
         </div>
 
@@ -1507,14 +1524,20 @@
         <span>•</span>
         <span>Galería & Decks Yu-Gi-Oh!</span>
       </div>
-      <p class="text-gray-500">Sincronizado con Google Sheets & YGOPRODeck API</p>
+      <div class="flex items-center gap-3 flex-wrap justify-center">
+        <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="text-amber-300 hover:text-amber-200 font-semibold transition">📖 Guía PDF (PC / A4)</a>
+        <span>•</span>
+        <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="text-cyan-300 hover:text-cyan-200 font-semibold transition">📱 Guía PDF (iPhone 16)</a>
+        <span>•</span>
+        <span class="text-gray-500">Sincronizado con Google Sheets &amp; YGOPRODeck API</span>
+      </div>
     </div>
   </footer>
 
   <!-- ARCHIVOS DE DATOS LOCALES -->
-  <script src="cards_data.js?v=20261221v31"></script>
-  <script src="decks_data.js?v=20261221v31"></script>
-  <script src="deck_guides_data.js?v=20261221v31"></script>
+  <script src="cards_data.js?v=20261221v32"></script>
+  <script src="decks_data.js?v=20261221v32"></script>
+  <script src="deck_guides_data.js?v=20261221v32"></script>
 
   <!-- LÓGICA DE LA APLICACIÓN -->
   <script>
@@ -1529,7 +1552,7 @@
       catch (e) { return 'es'; }
     })();
     let deckGuideExpanded = true;
-    let deckGuideActiveTab = 'phases';
+    let deckGuideActiveTab = 'opening';
 
     const ES_TYPE_MAP = {
       'Normal Monster': 'Monstruo Normal',
@@ -2208,6 +2231,11 @@
         const duelModal = document.getElementById('duel-tracker-modal');
         if (duelModal && !duelModal.classList.contains('hidden')) {
           if (e.key === 'Escape') closeDuelTracker();
+          return;
+        }
+        const pdfModal = document.getElementById('pdf-guides-modal');
+        if (pdfModal && !pdfModal.classList.contains('hidden')) {
+          if (e.key === 'Escape') closePdfGuidesModal();
           return;
         }
         const shareModal = document.getElementById('share-modal');
@@ -3271,7 +3299,60 @@
       const guide = deckGuidesMap[activeDeck.id];
       if (!guide) return;
 
-      if (deckGuideActiveTab === 'phases') {
+      if (deckGuideActiveTab === 'opening') {
+        const pb = guide.opening_playbook || [];
+        if (!pb.length) { setDeckGuideTab('phases'); return; }
+        const styleByMode = {
+          going_first: { border: 'border-sky-400/35', badge: 'bg-sky-500/20 text-sky-200 border-sky-400/40' },
+          going_second: { border: 'border-amber-400/35', badge: 'bg-amber-500/20 text-amber-200 border-amber-400/40' },
+          recovery: { border: 'border-violet-400/35', badge: 'bg-violet-500/20 text-violet-200 border-violet-400/40' }
+        };
+        box.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            ${pb.map(item => {
+              const st = styleByMode[item.mode] || styleByMode.going_first;
+              return `
+                <div class="rounded-2xl p-4 bg-[#080f1d] border ${st.border} space-y-2.5">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-md border ${st.badge}">${escHtml(item.badge || '')}</span>
+                    <h4 class="text-xs sm:text-sm font-black text-white font-display">${escHtml(item.title)}</h4>
+                  </div>
+                  <ul class="space-y-1.5 text-xs text-gray-300 leading-relaxed list-disc pl-4">
+                    ${(item.steps || []).map(s => `<li>${escHtml(s)}</li>`).join('')}
+                  </ul>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+      } else if (deckGuideActiveTab === 'reference') {
+        const ref = guide.reference_section;
+        if (!ref) { setDeckGuideTab('phases'); return; }
+        box.innerHTML = `
+          <div class="space-y-3.5">
+            <div class="rounded-2xl p-4 bg-cyan-950/35 border border-cyan-400/35 space-y-2">
+              <h4 class="text-xs sm:text-sm font-black text-cyan-200">${escHtml(ref.callout_title || ref.title || '')}</h4>
+              <ul class="space-y-1 text-xs text-gray-200 list-disc pl-4 leading-relaxed">
+                ${(ref.callout_items || []).map(it => `<li>${escHtml(it)}</li>`).join('')}
+              </ul>
+            </div>
+            <div class="overflow-x-auto rounded-2xl border border-white/10">
+              <table class="w-full text-left text-xs">
+                <thead class="bg-white/5 text-cyan-200 uppercase text-[10px] font-bold">
+                  <tr>${(ref.headers || []).map(h => `<th class="px-3 py-2.5">${escHtml(h)}</th>`).join('')}</tr>
+                </thead>
+                <tbody class="divide-y divide-white/[0.06] text-gray-300">
+                  ${(ref.rows || []).map(r => `
+                    <tr class="hover:bg-white/[0.03]">
+                      ${r.map((cell, i) => `<td class="px-3 py-2 align-top ${i === 0 ? 'font-bold text-white whitespace-nowrap' : ''}">${escHtml(cell)}</td>`).join('')}
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      } else if (deckGuideActiveTab === 'phases') {
         box.innerHTML = `
           <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
             ${(guide.phases || []).map((p, idx) => `
@@ -4599,8 +4680,8 @@
         { title: cardLang === 'es' ? 'Cambiar idioma de cartas a Inglés (EN)' : 'Cambiar idioma de cartas a Español (ES)', sub: 'Alterna nombres y textos oficiales ES ↔ EN', icon: 'languages', badge: cardLang === 'es' ? 'EN' : 'ES', action: () => setCardLang(cardLang === 'es' ? 'en' : 'es') },
         { title: 'Iniciar Modo Duelo (Calculadora 8000 LP + Moneda + Dado)', sub: 'Herramienta de mesa en vivo', icon: 'shield-alert', badge: 'DUELO', action: () => openDuelTracker() },
         { title: 'Ver Adquisiciones Nuevas', sub: 'Filtra todas tus cartas recién agregadas', icon: 'zap', badge: 'FILTRO', action: () => { switchMainTab('inventory'); setCategoryFilter('new'); } },
-        { title: 'Abrir Guía Maestra PDF (PC / A4)', sub: 'Manual completo de 19 páginas carta por carta (Lightsworn + Ice Barrier)', icon: 'book-open', badge: 'PDF', action: () => window.open('Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v31', '_blank') },
-        { title: 'Abrir Guía Móvil PDF (iPhone 16)', sub: 'Manual vertical 1 columna de 42 páginas (Lightsworn + Ice Barrier)', icon: 'smartphone', badge: 'PDF', action: () => window.open('Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v31', '_blank') },
+        { title: 'Abrir Guía Maestra PDF (PC / A4 · 20 p.)', sub: 'Manual táctico completo: Apertura T1/T2, Tablas, Combos, Side y Enciclopedia', icon: 'book-open', badge: 'PDF', action: () => window.open('Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v32', '_blank') },
+        { title: 'Abrir Guía Móvil PDF (iPhone 16 · 48 p.)', sub: 'Manual vertical 1 columna optimizado para consultar en mesa', icon: 'smartphone', badge: 'PDF', action: () => window.open('Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v32', '_blank') },
         { title: 'Ir al Deck Builder PRO', sub: 'Construye o edita mazos desde tu inventario', icon: 'hammer', badge: 'VISTA', action: () => switchMainTab('builder') }
       ];
 
@@ -4861,6 +4942,24 @@
         currentModalIndex = idx;
         populateModalWithCard(allCards[idx]);
       }
+    }
+
+    // ==========================================
+    // MODAL DE GUÍAS TÁCTICAS PDF
+    // ==========================================
+    function openPdfGuidesModal() {
+      const m = document.getElementById('pdf-guides-modal');
+      if (!m) return;
+      m.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function closePdfGuidesModal() {
+      const m = document.getElementById('pdf-guides-modal');
+      if (!m) return;
+      m.classList.add('hidden');
+      document.body.style.overflow = '';
     }
 
     // ==========================================
@@ -5247,6 +5346,82 @@
       <div class="bg-cyan-950/30 p-3.5 rounded-2xl border border-cyan-800/40 flex items-start gap-2.5 text-xs text-cyan-200">
         <i data-lucide="info" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
         <span>Los compradores pueden buscar cartas, ver fotos HD, precios de mercado y filtrar por tipo sin modificar tu inventario.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: GUÍAS TÁCTICAS EN PDF (PC A4 & IPHONE 16) -->
+  <!-- ========================================== -->
+  <div id="pdf-guides-modal" onclick="if (event.target === this) closePdfGuidesModal()" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-xl flex items-center justify-center p-4">
+    <div class="relative w-full max-w-2xl bg-[#0a1220] rounded-3xl border border-emerald-400/40 shadow-2xl p-6 sm:p-7 space-y-5">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3.5">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-400/40 flex items-center justify-center text-emerald-300">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+          </span>
+          <div>
+            <h3 class="text-lg font-bold font-display text-white">Guías Tácticas de Mazos (PDF)</h3>
+            <p class="text-[11px] text-gray-400">Actualizado Dic 2026 · Lightsworn Twilight Edison (40+8+15) &amp; Ice Barrier / AGUA (40+15+15)</p>
+          </div>
+        </div>
+        <button onclick="closePdfGuidesModal()" class="w-8 h-8 rounded-lg bg-white/5 hover:bg-white/10 flex items-center justify-center text-gray-400 hover:text-white transition" title="Cerrar">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- PDF Escritorio / A4 -->
+        <div class="rounded-2xl p-4 bg-gradient-to-br from-amber-950/35 via-[#091221] to-[#060a14] border border-amber-400/35 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-amber-500/20 text-amber-200 border border-amber-400/40">PC / Imprimir · A4</span>
+              <span class="text-[11px] font-mono font-bold text-amber-300">20 páginas</span>
+            </div>
+            <h4 class="text-sm font-black font-display text-white">Guía Maestra de Juego</h4>
+            <p class="text-xs text-gray-300 leading-relaxed">
+              Formato panorámico A4 con apertura Turno 1/Turno 2, plan de rescate, tablas de Sincronías / Lock AGUA, 5 combos paso a paso, matriz de Side Deck y enciclopedia carta por carta (<code class="text-indigo-300">FR/ES/EN</code>).
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-black text-xs font-black transition shadow">
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              <span>Abrir</span>
+            </a>
+            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v32" download="Guia_Maestra_Mazos_Duelist_Deckbook.pdf" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-white/10 hover:bg-white/15 text-amber-200 border border-amber-400/35 text-xs font-bold transition">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span>Descargar</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PDF Móvil / iPhone 16 -->
+        <div class="rounded-2xl p-4 bg-gradient-to-br from-cyan-950/40 via-[#091221] to-[#060a14] border border-cyan-400/35 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-cyan-500/20 text-cyan-200 border border-cyan-400/40">Móvil · iPhone 16</span>
+              <span class="text-[11px] font-mono font-bold text-cyan-300">48 páginas</span>
+            </div>
+            <h4 class="text-sm font-black font-display text-white">Guía Móvil de Mesa</h4>
+            <p class="text-xs text-gray-300 leading-relaxed">
+              Diseño vertical en 1 columna con letra amplia y sin zoom para revisar combos, recetas de Extra Deck, Side Deck entre rondas y traducciones ES/EN directo desde tu iPhone.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-black text-xs font-black transition shadow">
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              <span>Abrir</span>
+            </a>
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v32" download="Guia_Movil_iPhone_Duelist_Deckbook.pdf" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-white/10 hover:bg-white/15 text-cyan-200 border border-cyan-400/35 text-xs font-bold transition">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span>Descargar</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-emerald-950/30 p-3 rounded-2xl border border-emerald-500/30 flex items-center justify-between flex-wrap gap-2 text-[11px] text-emerald-200">
+        <span>✨ Ambos PDFs incluyen tus <strong>2 mazos activos</strong> (133 cartas físicas · 0 conflictos).</span>
+        <span class="font-mono text-emerald-300/80">v2026.12.21</span>
       </div>
     </div>
   </div>
