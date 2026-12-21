@@ -419,178 +419,179 @@ var TCG_DECK_GUIDES = {
     }
   },
   "hero_deck": {
-    "tagline": "100% Legal TCG Avanzado (Oct 2026) · Híbrido Elemental + Evil HERO: 2x Stratos, 2x E-Call, Honest Neos (+2500 ATK), Neos Lord, 7 Hand Traps y 2x Dragon's Mind.",
+    "tagline": "Consolidado 100% Legal TCG Avanzado (Oct 2026) · 19M / 19S / 2T: 2x Stratos, 2x E-Call, Honest Neos, 2x Dark Fusion, 9 Hand Traps, 2x Book of Moon y 2x Cross Crusader.",
     "golden_rule": {
-      "title": "Regla #1 de HÉROE: Controla los Locks HÉROE (Cross Crusader y Evil Assault) y el Máximo de 3 Poly",
-      "body": "1) El turno que activas Xtra HERO Cross Crusader NO puedes Invocar Especial monstruos no-HERO en TODO el turno (antes ni después); Evil Assault restringe el Extra Deck a 'HERO' solo DESPUÉS de resolver. 2) Recuerda que 2x Polymerization + 1x Fusion Substitute = exactamente 3 copias legales de 'Polymerization'. Decide al empezar tu turno: Ruta HÉROE (Cross Crusader / Evil Assault → Neos Lord + Honest Neos + Darkest Knight / Trinity + Dragon's Mind) O Ruta Extra Meta (Guardian Chimera, S:P, Accesscode, Underworld Goddess, Tornado Dragon → AA-ZEUS o TY-PHON)."
+      "title": "Regla #1 de HÉROE: Controla los Locks de Cross Crusader y Evil Assault",
+      "body": "1) El turno que activas Xtra HERO Cross Crusader (x2) NO puedes Invocar Especial monstruos no-HERO en TODO el turno (antes ni después). 2) Evil Assault solo restringe el Extra Deck a 'HERO' DESPUÉS de resolver. Decide al empezar tu turno: Ruta Evil/HÉROE Pura (2x Cross Crusader / Evil Assault → Evil HERO Neos Lord + Wonder Driver + Honest Neos / Darkest Knight / Trinity) O Ruta Extra Meta (Guardian Chimera, S:P Little Knight, Accesscode Talker, Tornado Dragon → AA-ZEUS o TY-PHON)."
     },
     "phases": [
       {
-        "title": "Fase 1 · Si Vas 1.º (Neos Lord + Negaciones)",
+        "title": "Fase 1 · Si Vas 1.º (Neos Lord + Interacción Rápida)",
         "points": [
-          "Con 3x A Hero Lives, 2x Stratos, 2x E - Emergency Call y ROTA llegas casi siempre a Stratos → Evil HERO Adusted Gold → Evil Assault → Dead-End Prison → Evil HERO Neos Lord (2500 ATK, indestructible).",
-          "Deja en mano a Elemental HERO Honest Neos (+2500 ATK rápido, buscable por Stratos/E-Call) junto a 2x Dragon's Mind (8 activadores de 2500 ATK/DEF!), Dark Supremacy y tus 7 Hand Traps (3x Ash, 2x Veiler, Nibiru, Imperm).",
-          "Sin lock HÉROE, 2 Nv. 4 (Stratos + Liquid/Blazeman) terminan en S:P Little Knight o Tornado Dragon + Dragon's Mind."
+          "Con 3x A Hero Lives, 2x Stratos, 2x E - Emergency Call y ROTA llegas casi siempre a Stratos → Adusted Gold → Evil Assault → Dead-End Prison → Evil HERO Neos Lord (2500 ATK, indestructible).",
+          "Acompaña tu mesa con Dark Supremacy (buscable por Adusted Gold), 2x Book of Moon, Forbidden Lance, Enemy Controller, Infinite Impermanence y tus 8 Hand Traps monstruo en mano (3x Ash, 3x Veiler, 2x Nibiru).",
+          "En Game 2/3 yendo 1.º, mete 2x Dragon's Mind (7 activadores de 2500 ATK/DEF!), Solemn Warning y Hero's Rule 1 desde el Side Deck."
         ]
       },
       {
-        "title": "Fase 2 · Si Vas 2.º (Romper el Tablero)",
+        "title": "Fase 2 · Si Vas 2.º (9 Hand Traps + Magias Rápidas)",
         "points": [
-          "Interrumpe desde Turno 0 con 3x Ash Blossom, 2x Effect Veiler, Nibiru y Infinite Impermanence.",
-          "Limpia con Harpie's Feather Duster (Limitada a 1), Lightning Storm y Forbidden Droplet (enviando Denier, Vicious Claws o Evil Assault al GY).",
-          "Elimina jefes inafectados con Underworld Goddess; si te frenan los combos, cae encima con TY-PHON o sube a AA-ZEUS tras atacar con Tornado Dragon."
+          "Frena al rival desde Turno 0 con tus 9 Hand Traps (3x Ash Blossom, 3x Effect Veiler, 2x Nibiru, 1x Imperm).",
+          "Esquiva negadores sobre Stratos o Vyon con 2x Book of Moon, Forbidden Lance y Enemy Controller (robando un jefe enemigo para fusionarlo en Neos Lord o enlazarlo!), y apaga tableros con Forbidden Droplet.",
+          "Si te cortan el combo, cae con TY-PHON o sube a AA-ZEUS tras atacar con Tornado Dragon; en Game 2/3 yendo 2.º entran tus 10 rompecampos/anti-backrow del Side."
         ]
       },
       {
         "title": "Fase 3 · Remate OTK (Honest Neos + Neos Lord / Darkest Knight / Trinity)",
         "points": [
-          "Elemental HERO Honest Neos (+2500 ATK en Damage Step) convierte a Vision HERO Trinity en 7500 ATK × 3 ataques, a Evil HERO Neos Lord en 5000 ATK y a Evil HERO Darkest Knight en un doble golpe letal.",
-          "Evil HERO Neos Lord roba permanentemente el mejor monstruo rival al entrar y cada vez que un monstruo va al GY enemigo.",
-          "Recicla Fusiones y Enlaces en partidas largas con Xtra HERO Wonder Driver, Fusion Substitute (en GY roba 1) y Dark Supremacy (baraja hasta 5 HÉROES)."
+          "Elemental HERO Honest Neos (+2500 ATK en Damage Step) dispara a Vision HERO Trinity a 7500 ATK × 3 ataques, a Neos Lord a 5000 ATK y a Darkest Knight a un doble golpe letal.",
+          "Con 2x Xtra HERO Cross Crusader y 2x Dark Fusion tienes seguimiento garantizado en Turno 3, más reciclaje infinito con Xtra HERO Wonder Driver y Dark Supremacy."
         ]
       }
     ],
     "combos": [
       {
-        "name": "1. Combo Estrella (1.5 Cartas): A Hero Lives → Evil HERO Neos Lord",
-        "req": "A Hero Lives (o E-Call / ROTA / Stratos) + 1 descarte + Dark Fusion / Adusted Gold",
+        "name": "1. Combo 1.5 Cartas: A Hero Lives → Evil HERO Neos Lord",
+        "req": "A Hero Lives (o E-Call/ROTA/Stratos) + 1 descarte + Dark Fusion / Adusted Gold",
         "steps": [
-          "Activa A Hero Lives (sin monstruos boca arriba) → Invoca Especial a Elemental HERO Stratos → busca Evil HERO Adusted Gold.",
-          "Descarta Adusted Gold → busca Evil Assault (si ya tienes Dark Fusion) o Supreme King's Castle.",
-          "Activa Evil Assault descartando 1 carta (ideal Denier o Vicious Claws) → Invoca Especial del Deck a Evil HERO Dead-End Prison.",
-          "Dead-End Prison envía 1 HÉROE al GY y sustituye a 'Elemental HERO Neos' → activa Dark Fusion (o Poly bajo Castle) usando Dead-End Prison + Stratos → ¡Evil HERO Neos Lord indestructible que roba 1 monstruo rival!"
+          "Activa A Hero Lives (sin monstruos boca arriba) → Invoca Especial a Stratos → busca Evil HERO Adusted Gold.",
+          "Descarta Adusted Gold → busca Evil Assault (si ya tienes una de tus 2x Dark Fusion) o Supreme King's Castle.",
+          "Activa Evil Assault descartando 1 carta (ideal Denier o Vicious Claws) → baja del Deck a Evil HERO Dead-End Prison.",
+          "Dead-End Prison envía 1 HÉROE al GY y sustituye a 'Elemental HERO Neos' → Dark Fusion (usando Dead-End Prison + Stratos en campo) → ¡Evil HERO Neos Lord indestructible e intargeteable que roba 1 monstruo rival!"
         ],
-        "result": "Evil HERO Neos Lord (2500 ATK, activa Dragon's Mind) + robo permanente de 1 monstruo rival sin gastar Normal Summon."
+        "result": "Evil HERO Neos Lord + robo permanente de 1 jefe rival sin gastar tu Normal Summon."
       },
       {
         "name": "2. Liquid Soldier + Wonder Driver + Honest Neos (Doble Fusión OTK)",
         "req": "Liquid Soldier + Stratos / Vyon + Poly / Dark Fusion",
         "steps": [
-          "Arma a Xtra HERO Wonder Driver con 2 HÉROES y fusiona usando a Liquid Soldier hacia la flecha de Wonder Driver (ej. Trinity, Neos Lord, Escuridao o Nova Master).",
-          "Cadena 1 Liquid Soldier (robas 2, descartas 1) + Cadena 2 Wonder Driver (recoloca Dark Fusion, Polymerization o Fusion Substitute desde el GY).",
-          "En Battle Phase (Damage Step), descarta a Elemental HERO Honest Neos (buscado con tu 2.º Stratos o E-Call) para dar +2500 ATK a Trinity (7500 ATK × 3 golpes!) o Neos Lord (5000 ATK)."
+          "Haz Link-2 en Xtra HERO Wonder Driver con 2 HÉROES y fusiona usando a Liquid Soldier hacia su flecha (Neos Lord, Trinity, Escuridao o Nova Master).",
+          "Cadena 1 Liquid Soldier (robas 2, descartas 1) + Cadena 2 Wonder Driver (recoloca Dark Fusion o Polymerization desde el GY).",
+          "En Damage Step descarta a Elemental HERO Honest Neos (buscable con Stratos/E-Call) → +2500 ATK para cerrar el duelo."
         ],
-        "result": "Doble Fusión en 1 turno + mano recargada + OTK imposible de frenar por batalla."
+        "result": "Doble Fusión + mano llena de Hand Traps + OTK imparable en Battle Phase."
       },
       {
-        "name": "3. Motor Vyon + Denier → Xtra HERO Cross Crusader (Buscador Total)",
-        "req": "Vision HERO Vyon (o Foolish Burial) + 1 Guerrero extra en campo",
+        "name": "3. Motor Vyon + Denier → 2x Cross Crusader (Seguimiento Turno 1 y Turno 3)",
+        "req": "Vision HERO Vyon (o Foolish Burial) + 1 Guerrero extra",
         "steps": [
-          "Invoca a Vyon → envía a Destiny HERO - Denier del Mazo al GY y destierra 1 HÉROE sobrante para buscar Polymerization o Fusion Substitute.",
-          "Con otro Guerrero en campo haz Link-2 → Xtra HERO Cross Crusader → revive a Denier y tribútalo para buscar cualquier HÉROE (Adusted Gold, Honest Neos, Stratos o Liquid Soldier)."
+          "Invoca a Vyon → envía a Destiny HERO - Denier al GY y destierra otro HÉROE del GY para buscar Polymerization.",
+          "Haz Link-2 → Cross Crusader #1 → revive y tributa a Denier para buscar cualquier HÉROE (Adusted Gold, Honest Neos, Stratos o Liquid Soldier).",
+          "En Turno 3, Cross Crusader #2 vuelve a revivir y tributar a Denier del GY para reiniciar el combo al instante."
         ],
-        "result": "Acceso directo a cualquier pieza del motor Elemental o Evil HERO + Fusión garantizada."
+        "result": "Consistencia total en Turno 1 y recuperación inmediata en juego medio."
       },
       {
-        "name": "4. Evil HERO Darkest Knight + Supreme King's Castle OTK",
-        "req": "Evil HERO Vicious Claws (o Adusted Gold) + 1 Guerrero + Dark Fusion (o Castle + Poly)",
+        "name": "4. Esquive Táctico: Enemy Controller / Book of Moon / Forbidden Lance",
+        "req": "Stratos o Vyon en campo + Enemy Controller / Book of Moon / Forbidden Lance",
         "steps": [
-          "Invoca gratis a Evil HERO Vicious Claws (2500 ATK) seleccionando un HÉROE en campo (+300 ATK).",
-          "Fusiona Vicious Claws (2500) + Stratos/Neos/Liquid (1400–2500) en Evil HERO Darkest Knight → todos los monstruos rivales pierden 3900–5000 ATK (quedan en 0 ATK).",
-          "En cálculo de daño con Supreme King's Castle, envía a Neos Lord (Nv.10) del Extra o Vicious Claws (Nv.7) del Deck al GY para sumar +1400 a +2000 ATK y atacar DOS veces (¡más +2500 con Honest Neos!)."
+          "Si el rival lanza Effect Veiler o Infinite Impermanence a tu Stratos/Vyon, encadena Book of Moon (resuelve boca abajo), Forbidden Lance (inmune a Imperm) o Enemy Controller (tributa tu monstruo, roba su jefe y Stratos/Vyon igual resuelve!).",
+          "Usa el monstruo robado con Enemy Controller como material de Enlace (S:P / Accesscode) o como 'Monstruo de Efecto en campo' para Evil HERO Neos Lord!"
         ],
-        "result": "Mesa rival en 0 ATK + doble ataque letal (y flota reviviendo Demonio/Guerrero si sale del campo)."
+        "result": "Conviertes interrupciones rivales en ventaja directa y materiales gratis."
       },
       {
         "name": "5. Ruta Meta Sin Lock: Guardian Chimera / S:P / Accesscode / AA-ZEUS",
         "req": "Turno sin activar Cross Crusader ni Evil Assault",
         "steps": [
-          "Opción Fusión: Polymerization (mín. 1 en mano + 1 en campo) → Guardian Chimera (3300 ATK, roba + destruye sin seleccionar, intargeteable con Poly en GY).",
-          "Opción Xyz/Enlace: 2 Nv. 4 → Tornado Dragon (destruye M/T rápido) → ataca → AA-ZEUS; o sube desde Wonder Driver / Dread Decimator / S:P hacia Accesscode Talker (4300–5300 ATK) o Underworld Goddess."
+          "Con Polymerization (mano + campo) baja a Guardian Chimera (3300 ATK, roba + destruye sin seleccionar, intargeteable con Poly en GY).",
+          "Con 2 Nv. 4 haz Tornado Dragon → ataca → AA-ZEUS; o escala Wonder Driver / Dread Decimator / S:P → Accesscode Talker (4300–5300 ATK); si te frenan, cae con TY-PHON."
         ],
-        "result": "Versatilidad competitiva 100% legal TCG para romper cualquier tablero moderno."
+        "result": "Herramientas de torneo listas para responder a cualquier tablero moderno."
       }
     ],
     "mistakes": [
       {
         "bad": "Activar Cross Crusader e intentar bajar S:P Little Knight, Guardian Chimera, Accesscode, Tornado Dragon o ZEUS",
-        "fix": "Cross Crusader te bloquea a 'HERO' TODO el turno. Si necesitas Extra Deck genérico, juega sin activar Cross Crusader (y recuerda que Evil Assault bloquea solo DESPUÉS de resolver)."
+        "fix": "Cross Crusader te bloquea a 'HERO' TODO el turno. Decide al empezar si juegas Ruta HÉROE o Ruta Extra Meta."
       },
       {
-        "bad": "Usar a Elemental HERO Honest Neos antes del Damage Step frente a Book of Moon o S:P",
-        "fix": "Como modifica ATK, Honest Neos puede activarse en el Damage Step donde el rival casi nunca puede encadenar interrupciones."
+        "bad": "Usar a Honest Neos antes del Damage Step contra Book of Moon o S:P",
+        "fix": "Activa Honest Neos en el Damage Step donde el rival casi nunca puede responder con interrupciones."
       },
       {
-        "bad": "Activar ambos efectos de Elemental HERO Liquid Soldier en el mismo turno",
-        "fix": "Liquid Soldier solo permite UNO de sus dos efectos por turno: revive Nv.4- al Invocarlo Normal O roba 2 / descarta 1 al fusionarlo."
+        "bad": "Activar ambos efectos de Liquid Soldier en el mismo turno",
+        "fix": "Elige 1 solo efecto por turno: revivir Nv.4- al bajar Normal O robar 2 / descartar 1 al fusionarse."
       },
       {
         "bad": "Hacer Invocación Normal antes de activar A Hero Lives",
-        "fix": "A Hero Lives exige NO controlar monstruos boca arriba. Actívala siempre como primera carta de la Main Phase 1."
+        "fix": "A Hero Lives exige NO controlar monstruos boca arriba; actívala siempre primero."
       },
       {
         "bad": "Intentar bajar a Vision HERO Trinity o Escuridao con Dark Fusion",
-        "fix": "Dark Fusion solo invoca Fusiones Demonio (Neos Lord y Darkest Knight). Usa Polymerization / Fusion Substitute para los Guerreros (y con Supreme King's Castle, Poly también baja Evil HEROs)."
+        "fix": "Dark Fusion solo invoca Fusiones Demonio (Neos Lord y Darkest Knight). Usa Polymerization para Guerreros (y bajo Castle, Poly también baja Evil HEROs)."
       },
       {
-        "bad": "Olvidar los 2.os efectos en GY de Evil Assault, Dark Supremacy y Fusion Substitute",
-        "fix": "En turnos siguientes: Evil Assault recupera Dark Fusion, Dark Supremacy baraja hasta 5 HÉROES (incl. Cross Crusader al Extra) y Fusion Substitute recicla 1 Fusión + roba 1."
+        "bad": "Olvidar que sin King of the Swamp necesitas a Neos o Dead-End Prison para Neos Lord",
+        "fix": "Cuida tus copias de Elemental HERO Neos y Evil HERO Dead-End Prison (reciclables con Dark Supremacy desde el GY si se gastan)."
       }
     ],
     "side_guide": [
       {
-        "matchup": "Combos Pesados / Búsquedas Múltiples",
+        "matchup": "Vs. Backrow / Trampas / Floodgates",
         "in": [
-          "Nibiru, the Primal Being (2.ª copia)",
+          "Harpie's Feather Duster",
+          "Lightning Storm",
+          "Twin Twisters",
+          "Denko Sekka"
+        ],
+        "out": [
+          "2x Nibiru",
+          "1x Effect Veiler",
+          "1x Dark Fusion"
+        ]
+      },
+      {
+        "matchup": "Yendo 2.º / Rompecampos",
+        "in": [
+          "Dark Ruler No More",
+          "Raigeki",
+          "Dark Hole",
+          "Book of Eclipse",
+          "Book of Moon (3.ª)",
+          "Dogoran Kaiju"
+        ],
+        "out": [
+          "Dark Supremacy",
+          "Forbidden Lance",
+          "1x Dark Fusion",
+          "Evil HERO Vicious Claws",
+          "Monster Reborn",
+          "Enemy Controller"
+        ]
+      },
+      {
+        "matchup": "Vs. Combo / Búsquedas Múltiples",
+        "in": [
           "Droll & Lock Bird (Limitada a 1)",
           "Dark Ruler No More",
           "Book of Eclipse"
         ],
         "out": [
-          "Harpie's Feather Duster",
-          "Monster Reborn",
-          "1x Polymerization",
-          "Evil HERO Vicious Claws"
-        ]
-      },
-      {
-        "matchup": "Jefes Inmunes / Extra Deck Pesado",
-        "in": [
-          "Dogoran, the Mad Flame Kaiju (¡FUEGO para Nova Master!)",
-          "Ultimate Slayer",
-          "Dark Ruler No More",
-          "Forbidden Chalice"
-        ],
-        "out": [
-          "Harpie's Feather Duster",
-          "Lightning Storm (si vas 1.º)",
-          "1x Effect Veiler",
-          "Evil HERO Vicious Claws"
-        ]
-      },
-      {
-        "matchup": "Trampas / Control / Floodgates (Skill Drain)",
-        "in": [
-          "Denko Sekka",
-          "Twin Twisters",
           "Forbidden Lance",
-          "Book of Moon"
-        ],
-        "out": [
-          "Nibiru",
-          "2x Effect Veiler",
-          "Forbidden Droplet"
+          "Monster Reborn",
+          "Enemy Controller"
         ]
       },
       {
-        "matchup": "Cementerio o Ajuste Yendo 1.º / 2.º",
+        "matchup": "Yendo 1.º (Blindar Tablero)",
         "in": [
-          "Hero's Rule 1: Five Freedoms",
-          "Solemn Warning",
-          "Book of Moon (1.º)",
-          "Raigeki + Dark Hole (2.º)"
+          "2x Dragon's Mind (7 activadores 2500 ATK/DEF!)",
+          "Hero's Rule 1: Five Freedoms (Anti-GY legal TCG)",
+          "Solemn Warning"
         ],
         "out": [
-          "Lightning Storm + Feather Duster (1.º)",
-          "Dark Supremacy + 1x Dragon's Mind (2.º)"
+          "2x Nibiru",
+          "Forbidden Droplet",
+          "1x Effect Veiler"
         ]
       }
     ],
     "card_tips": {
       "elemental hero stratos": {
         "role": "Buscador Estrella x2",
-        "what": "Al ser Invocado Normal o Especial: busca 1 monstruo 'HERO' cualquiera del Mazo, O destruye Mágicas/Trampas en campo hasta la cantidad de otros 'HERO' que controles.",
-        "tip": "Ahora llevas 2 copias: tu blanco #1 para 3x A Hero Lives, 2x E-Call y ROTA. Busca a Honest Neos, Adusted Gold, Dead-End Prison, Liquid Soldier, Vyon o Vicious Claws."
+        "what": "Al ser Invocado Normal o Especial: busca 1 monstruo 'HERO' cualquiera del Mazo, O destruye Mágicas/Trampas hasta el número de otros 'HERO' que controles.",
+        "tip": "Blanco #1 de 3x A Hero Lives, 2x E-Call y ROTA: busca a Honest Neos, Adusted Gold, Dead-End Prison, Liquid Soldier, Vyon o Vicious Claws."
       },
       "vision hero vyon": {
         "role": "Starter Principal",
@@ -608,14 +609,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Tu mejor blanco para A Hero Lives cuando buscas Polymerization rápido, además de ser material FUEGO para Nova Master."
       },
       "elemental hero honest neos": {
-        "role": "Hand Trap ATK (+2500) / 2500 ATK",
-        "what": "Nv. 7 LUZ Guerrero (2500/2000). Efecto Rápido: descártalo para dar +2500 ATK a 1 monstruo 'HERO' en campo hasta el final del turno. O descarta 1 'HERO' para sumar su ATK a esta carta (1/turno cada efecto).",
-        "tip": "Buscable con 2x Stratos, 2x E-Call y Cross Crusader. Dispara a Vision HERO Trinity a 7500 ATK (×3 golpes) o a Evil HERO Neos Lord a 5000 ATK en Damage Step; en campo además activa Dragon's Mind."
-      },
-      "elemental hero spirit of neos": {
-        "role": "Ultra Rare · Escudo / Buscador",
-        "what": "Nv. 7 (2500/2000). Cuando el rival declara ataque, entra Especial en Defensa (indestructible en batalla). Al entrar Especial busca 'Polymerization'. En Main Phase se baraja al Deck para invocar a 'Elemental HERO Neos'.",
-        "tip": "Sus 2500 ATK activan Dragon's Mind, te salva de OTKs, te da Polymerization gratis y trae directo a Neos del Deck para Evil HERO Neos Lord."
+        "role": "Hand Trap ATK (+2500)",
+        "what": "Nv. 7 LUZ Guerrero (2500/2000). Efecto Rápido: descártalo para dar +2500 ATK a 1 'HERO' en campo hasta End Phase. O descarta 1 'HERO' para sumar su ATK (1/turno cada efecto).",
+        "tip": "Buscable por 2x Stratos, 2x E-Call y 2x Cross Crusader. Sube a Trinity a 7500 ATK (×3 ataques) o a Neos Lord a 5000 ATK en Damage Step."
       },
       "elemental hero neos": {
         "role": "Material de Neos Lord (2500 ATK)",
@@ -642,25 +638,20 @@ var TCG_DECK_GUIDES = {
         "what": "Nv. 7 (2500/2500, OSCURIDAD Demonio). Selecciona 1 'HERO' en campo: se Invoca Especial de la mano en Defensa y le da +300 ATK. Si un monstruo tuyo es destruido en batalla/efecto mientras está en GY, puede revivir (1/duelo).",
         "tip": "Sus 2500 ATK/DEF originales activan Dragon's Mind al instante, protege combos en mano, sirve para Escuridao y se descarta fácil con Twin Twisters."
       },
-      "king of the swamp": {
-        "role": "Comodín de Fusión",
-        "what": "Descártalo al GY para buscar 1 'Polymerization' del Mazo. En mano/campo/GY sustituye a 1 material con nombre específico (como 'Elemental HERO Neos') en una Invocación por Fusión.",
-        "tip": "Busca Polymerization al instante o sustituye a Elemental HERO Neos para bajar a Evil HERO Neos Lord con Dark Fusion o bajo Supreme King's Castle."
-      },
       "ash blossom & joyous spring": {
         "role": "Hand Trap x3 / FUEGO",
         "what": "Cantante Nv. 3 (FUEGO). Descarta para negar un efecto que añada del Mazo a la mano, Invoca Especial desde el Mazo o envíe del Mazo al GY.",
         "tip": "Tu principal interrupción yendo 2.º; además, como es atributo FUEGO, en caso de apuro incluso sirve en mano como material para Elemental HERO Nova Master."
       },
       "effect veiler": {
-        "role": "Handtrap / Cantante",
-        "what": "Cantante Nv. 1. En la Main Phase rival, envíalo al GY para negar los efectos de 1 monstruo rival hasta el final del turno.",
-        "tip": "Frena combos rivales y con cualquier Fusión Nv. 8 invoca a Lightstorm Dragon."
+        "role": "Hand Trap x3",
+        "what": "En la Main Phase rival, envíalo de la mano al GY para negar los efectos de 1 Monstruo de Efecto rival hasta el final del turno.",
+        "tip": "A 3 copias junto a 3x Ash, 2x Nibiru y 1x Imperm completa tu paquete de 9 Hand Traps para frenar cualquier combo yendo 2.º."
       },
       "nibiru, the primal being": {
-        "role": "Ultra Rare · Rompe-Combos",
-        "what": "En Main Phase del turno en que el rival Invocó Normal/Especial 5+ monstruos: tributa TODOS los monstruos boca arriba en campo, baja Nibiru (3000 ATK) y da una Ficha al rival.",
-        "tip": "Lleva 1 en Main y la 2.ª copia en Side Deck contra mazos de combo largo. Espera al final de su combo o antes de que bajen su primer omninegador."
+        "role": "Hand Trap x2 (Ultra Rare)",
+        "what": "En Main Phase tras 5+ invocaciones rivales: tributa TODOS los monstruos boca arriba en campo, baja Nibiru (3000 ATK) y da una Ficha al rival.",
+        "tip": "Con 2 copias en Main castigas de forma consistente mazos de combo largo; recuerda que puedes usarla también como material para Guardian Chimera o Droplet."
       },
       "a hero lives": {
         "role": "Starter Explosivo",
@@ -670,7 +661,7 @@ var TCG_DECK_GUIDES = {
       "e - emergency call": {
         "role": "Buscador Elemental HERO x2",
         "what": "Añade 1 monstruo 'Elemental HERO' desde tu Deck a tu mano (sin límite de una vez por turno).",
-        "tip": "A 2 copias dispara tu consistencia: busca a Stratos, Liquid Soldier, Elemental HERO Honest Neos, Blazeman o Spirit of Neos en cualquier momento."
+        "tip": "A 2 copias garantiza acceso constante a Stratos, Liquid Soldier, Honest Neos o Blazeman."
       },
       "reinforcement of the army": {
         "role": "Ultra Rare · Buscador Guerrero",
@@ -682,15 +673,10 @@ var TCG_DECK_GUIDES = {
         "what": "Invoca por Fusión 1 Monstruo de Fusión usando materiales de tu mano o campo.",
         "tip": "Tu vía directa para bajar a Vision HERO Trinity, Nova Master, Escuridao, Neos Knight, Tempest o First of the Dragons."
       },
-      "fusion substitute": {
-        "role": "3.ª Poly + Robo",
-        "what": "Siempre cuenta como 'Polymerization' (2 Poly + 1 Substitute = 3 copias). Fusiona usando monstruos en campo; destiérrala del GY para devolver 1 Fusión al Extra y robar 1.",
-        "tip": "Ideal tras Unexpected Dai, A Hero Lives o Swing of Memories para fusionar en campo y luego reciclar Fusión + robar."
-      },
       "dark fusion": {
-        "role": "Fusión Evil + Escudo",
-        "what": "Invoca por Fusión 1 Monstruo de Fusión Demonio usando materiales de tu mano o campo. Ese turno el rival NO puede seleccionarlo con efectos de cartas.",
-        "tip": "Invoca a Evil HERO Neos Lord o Evil HERO Darkest Knight con inmunidad a selección el turno que entran; reciclable por Evil Assault en GY y Xtra HERO Wonder Driver."
+        "role": "Fusión Evil x2 + Escudo",
+        "what": "Invoca por Fusión 1 Monstruo de Fusión Demonio usando mano o campo. Ese turno el rival NO puede seleccionarlo con efectos.",
+        "tip": "A 2 copias facilita bajar a Evil HERO Neos Lord o Darkest Knight sin depender solo de Adusted Gold; reciclable con Evil Assault y Wonder Driver."
       },
       "supreme king's castle": {
         "role": "Campo · Fusión y +ATK",
@@ -717,20 +703,20 @@ var TCG_DECK_GUIDES = {
         "what": "Magia Rápida: envía cartas de tu mano/campo al GY; niega sin seleccionar y reduce a la mitad el ATK de esa misma cantidad de monstruos rivales (no pueden responder con el mismo tipo enviado).",
         "tip": "Envía a Denier, Vicious Claws, Evil Assault o una Mágica ya activada para apagar jefes inafectables y atravesar campos imposibles."
       },
-      "lightning storm": {
-        "role": "Limpieza Flexible",
-        "what": "Si no controlas cartas boca arriba: destruye todos los monstruos rivales en Posición de Ataque O todas sus Mágicas/Trampas.",
-        "tip": "Abridor brutal yendo 2.º para forzar negadores antes de bajar tu motor HÉROE."
+      "book of moon": {
+        "role": "Magia Rápida x2 (+1 Side)",
+        "what": "Voltea 1 monstruo boca arriba a Posición de Defensa boca abajo.",
+        "tip": "Esquiva Effect Veiler / Infinite Impermanence rivales sobre Stratos o Vyon, frena Sincronías/Xyz/Enlaces yendo 1.º y apaga jefes yendo 2.º."
       },
-      "harpie's feather duster": {
-        "role": "Limpieza Backrow",
-        "what": "Destruye todas las Cartas Mágicas y de Trampa del rival.",
-        "tip": "Elimina toda la defensa de trampas antes de fusionar a Vision HERO Trinity."
+      "forbidden lance": {
+        "role": "Escudo Mágico",
+        "what": "Magia Rápida: el monstruo pierde 800 ATK pero es inmune a otras Mágicas/Trampas todo el turno.",
+        "tip": "Salva a Trinity (queda en 4200 ATK) de Mirror Force, Bottomless o Impermanence, o debilita un atacante rival."
       },
-      "dragon's mind": {
-        "role": "Contraefecto Omninegación (x2)",
-        "what": "Si controlas un monstruo con 2500 ATK o DEF originales: niega la activación de Mágica, Trampa o efecto de monstruo y destrúyelo. En GY, paga 2500 LP para re-colocarla (se destierra al salir).",
-        "tip": "¡Ahora tienes 8 activadores válidos! Funciona con Evil HERO Neos Lord, Trinity, Escuridao, Dread Decimator, Honest Neos, Spirit of Neos, Neos y Evil HERO Vicious Claws."
+      "enemy controller": {
+        "role": "Magia Rápida Versátil",
+        "what": "Cambia la posición de batalla de 1 monstruo rival, O tributa 1 monstruo tuyo para robar 1 monstruo rival boca arriba hasta la End Phase.",
+        "tip": "Tributa un HÉROE que iba a recibir Veiler/Imperm para robar el mejor jefe enemigo y usarlo directo como material de Fusión (Neos Lord) o Enlace."
       },
       "dark supremacy": {
         "role": "Negación + Reciclaje Evil",
@@ -767,15 +753,10 @@ var TCG_DECK_GUIDES = {
         "what": "1 E-HERO + 1 OSCURIDAD (Vyon, Denier, Vicious Claws, Sangan). 2500 ATK (+100 por cada E-HERO en GY).",
         "tip": "Fusión muy accesible con Vyon/Vicious Claws que además activa Dragon's Mind."
       },
-      "guardian chimera": {
-        "role": "Extra · Fusión 9 (Ultra Rare)",
-        "what": "3 monstruos con nombres distintos (mín. 1 de mano y 1 de campo). Al fusionarse con Mágica: roba igual a los de mano y destruye sin seleccionar igual a los de campo. Intargeteable mientras 'Polymerization' esté en GY.",
-        "tip": "Tu mejor fusión genérica con Polymerization cuando NO usaste el lock de Cross Crusader/Evil Assault: rompe 1–2 cartas sin seleccionar y te recarga la mano."
-      },
       "xtra hero cross crusader": {
         "role": "Extra · Enlace-2 (x2)",
-        "what": "2 Guerreros. Al Invocarse por Enlace revive 1 'Destiny HERO' del GY; luego tributa 1 'Destiny HERO' para buscar cualquier 'HERO' del Mazo. (Bloquea Invocaciones Especiales no-HERO ese turno).",
-        "tip": "Tu motor de consistencia con Vyon + Denier. Decídelo al inicio del turno."
+        "what": "2 Guerreros. Al Invocarse revive 1 'Destiny HERO' del GY; luego tributa 1 'Destiny HERO' para buscar cualquier 'HERO' del Mazo (bloquea Invocaciones Especiales no-HERO todo el turno).",
+        "tip": "Llevar 2 copias te asegura seguimiento explosivo en Turno 3 reviviendo otra vez a Denier incluso antes de reciclar con Dark Supremacy."
       },
       "xtra hero wonder driver": {
         "role": "Extra · Enlace-2 Reciclador",
@@ -787,6 +768,11 @@ var TCG_DECK_GUIDES = {
         "what": "2+ monstruos 'HERO'. 2500 ATK. Él y los HERO a los que apunta ganan +100 ATK por cada HERO distinto en GY, y hace daño de penetración.",
         "tip": "Potencia toda la mesa, remata contra Defensa y activa Dragon's Mind."
       },
+      "guardian chimera": {
+        "role": "Extra · Fusión 9 (Ultra Rare)",
+        "what": "3 monstruos con nombres distintos (mín. 1 de mano y 1 de campo). Al fusionarse con Mágica: roba igual a los de mano y destruye sin seleccionar igual a los de campo. Intargeteable mientras 'Polymerization' esté en GY.",
+        "tip": "Tu mejor fusión genérica con Polymerization cuando NO usaste el lock de Cross Crusader/Evil Assault: rompe 1–2 cartas sin seleccionar y te recarga la mano."
+      },
       "s:p little knight": {
         "role": "Extra · Enlace-2 Meta",
         "what": "2 Monstruos de Efecto. Si usa un monstruo del Extra Deck como material, destierra 1 carta en campo o GY al entrar. Efecto Rápido: si el rival activa un efecto, destierra 2 monstruos (incl. 1 tuyo) hasta la End Phase.",
@@ -796,11 +782,6 @@ var TCG_DECK_GUIDES = {
         "role": "Extra · Enlace-4 (Ultra Rare)",
         "what": "2+ Monstruos de Efecto. El rival NO puede encadenar a sus efectos. Gana Enlace × 1000 ATK (4300 o 5300) y destierra Enlaces distintos en tu GY para destruir cartas rivales sin límite de una vez por turno.",
         "tip": "Sube desde Dread Decimator (5300 ATK) o Wonder Driver/S:P (4300 ATK) en turnos sin lock de Cross Crusader para barrer el campo y cerrar el duelo."
-      },
-      "underworld goddess of the closed world": {
-        "role": "Extra · Enlace-5 (Super Rare)",
-        "what": "4+ Monstruos de Efecto (puede usar 1 monstruo del rival como material). Al entrar niega TODOS los monstruos boca arriba rivales, es inafectada por efectos que no la seleccionen y niega 1 efecto que Invoca del GY.",
-        "tip": "Tu respuesta definitiva contra 'Towers' inafectados que no mueren por batalla ni efectos: simplemente úsalos como material Link junto a tus cuerpos HÉROE."
       },
       "tornado dragon": {
         "role": "Extra · Xyz Rango 4",
@@ -817,15 +798,20 @@ var TCG_DECK_GUIDES = {
         "what": "En el turno en que el rival Invocó 2+ del Extra Deck, se Invoca sobre tu monstruo con mayor ATK (no puedes Invocar más ese turno). Ningún jugador activa efectos de monstruos con ≥3000 ATK y devuelve 1 monstruo a la mano sin seleccionar.",
         "tip": "Tu salvavidas yendo 2.º si te frenan los combos: cae encima de cualquier HÉROE, apaga los jefes gigantes del rival y limpia su mejor amenaza."
       },
-      "droll & lock bird": {
-        "role": "Side · Anti-Buscadores",
-        "what": "Efecto Rápido: cuando el rival añade una carta del Mazo a su mano fuera de la Draw Phase, descarta a Droll para impedir que ambos añadan más cartas del Mazo ese turno.",
-        "tip": "Paraliza por completo mazos de combo con múltiples búsquedas por turno."
+      "harpie's feather duster": {
+        "role": "Limpieza Backrow",
+        "what": "Destruye todas las Cartas Mágicas y de Trampa del rival.",
+        "tip": "Elimina toda la defensa de trampas antes de fusionar a Vision HERO Trinity."
       },
-      "dogoran, the mad flame kaiju": {
-        "role": "Side · Kaiju / FUEGO",
-        "what": "3000 ATK. Se Invoca Especial en el campo rival tributando 1 monstruo suyo (sin que pueda responder).",
-        "tip": "Elimina jefes inmunes o con múltiples negaciones, y en mano sirve como FUEGO para Nova Master."
+      "lightning storm": {
+        "role": "Limpieza Flexible",
+        "what": "Si no controlas cartas boca arriba: destruye todos los monstruos rivales en Posición de Ataque O todas sus Mágicas/Trampas.",
+        "tip": "Abridor brutal yendo 2.º para forzar negadores antes de bajar tu motor HÉROE."
+      },
+      "twin twisters": {
+        "role": "Destrucción Rápida",
+        "what": "Magia Rápida: descarta 1 carta para destruir hasta 2 Mágicas/Trampas en el campo.",
+        "tip": "Limpia backrow en End Phase rival descartando a Denier, Breakthrough Skill o Galaxy Cyclone."
       },
       "denko sekka": {
         "role": "Side · Anti-Backrow",
@@ -847,40 +833,30 @@ var TCG_DECK_GUIDES = {
         "what": "Destruye todos los monstruos en el campo.",
         "tip": "Abridor yendo 2.º cuando la mesa rival está llena y la tuya vacía."
       },
-      "twin twisters": {
-        "role": "Destrucción Rápida",
-        "what": "Magia Rápida: descarta 1 carta para destruir hasta 2 Mágicas/Trampas en el campo.",
-        "tip": "Limpia backrow en End Phase rival descartando a Denier, Breakthrough Skill o Galaxy Cyclone."
-      },
-      "forbidden lance": {
-        "role": "Side · Escudo Mágico",
-        "what": "Magia Rápida: el monstruo seleccionado pierde 800 ATK pero es inafectado por otras Mágicas/Trampas el resto del turno.",
-        "tip": "Entra desde el Side contra mazos con muchas Trampas/Imperm/Karma Cannon para blindar a Neos Lord, Trinity o Stratos."
-      },
-      "book of moon": {
-        "role": "Control Rápido",
-        "what": "Magia de Juego Rápido: voltea 1 monstruo boca arriba a Posición de Defensa boca abajo.",
-        "tip": "Corta Sincronías/Xyz/Links rivales antes de que resuelvan o apaga efectos continuos molestos."
-      },
       "book of eclipse": {
         "role": "Side · Rompe-Tablero",
         "what": "Voltea todos los monstruos boca arriba a Defensa boca abajo. En End Phase voltea los del rival boca arriba y roba 1 por cada uno.",
         "tip": "Apaga tableros enteros con negaciones para barrerlos antes de la End Phase."
       },
-      "forbidden chalice": {
-        "role": "Negación Rápida",
-        "what": "Magia Rápida: da +400 ATK a 1 monstruo en campo y niega sus efectos todo el turno.",
-        "tip": "Úsala para apagar un monstruo rival clave (incluso en Damage Step) o dar +400 ATK."
+      "dogoran, the mad flame kaiju": {
+        "role": "Side · Kaiju / FUEGO",
+        "what": "3000 ATK. Se Invoca Especial en el campo rival tributando 1 monstruo suyo (sin que pueda responder).",
+        "tip": "Elimina jefes inmunes o con múltiples negaciones, y en mano sirve como FUEGO para Nova Master."
       },
-      "ultimate slayer": {
-        "role": "Side · Rompe-Extra Deck",
-        "what": "Envía 1 monstruo de tu Extra Deck al GY y selecciona 1 monstruo rival del MISMO tipo (Fusión, Enlace o Xyz); barájalo al Deck. El rival NO puede activar efectos de monstruos en respuesta.",
-        "tip": "Tienes Fusiones, Enlaces y Xyz en tu Extra Deck para devolver cualquier jefe rival sin que pueda negar."
+      "droll & lock bird": {
+        "role": "Side · Anti-Buscadores",
+        "what": "Efecto Rápido: cuando el rival añade una carta del Mazo a su mano fuera de la Draw Phase, descarta a Droll para impedir que ambos añadan más cartas del Mazo ese turno.",
+        "tip": "Paraliza por completo mazos de combo con múltiples búsquedas por turno."
+      },
+      "dragon's mind": {
+        "role": "Side Yendo 1.º · Omninegación x2",
+        "what": "Si controlas un monstruo con 2500 ATK o DEF originales: niega la activación de Mágica, Trampa o efecto de monstruo y destrúyelo. En GY, paga 2500 LP para re-colocarla.",
+        "tip": "Entra en Game 2/3 cuando sabes que vas 1.º; se activa con 7 cartas de tu mazo (Neos Lord, Trinity, Escuridao, Dread Decimator, Honest Neos, Neos y Vicious Claws)."
       },
       "hero's rule 1: five freedoms": {
-        "role": "Side · Anti-GY",
-        "what": "Destierra hasta 5 cartas de cualquier Cementerio(s). En tu GY (turno posterior), destiérrala para Invocar Especial 1 E-HERO desterrado ignorando condiciones.",
-        "tip": "Corta mazos de Cementerio y recupera un HÉROE desterrado."
+        "role": "Side Yendo 1.º · Anti-GY (Legal TCG)",
+        "what": "Destierra hasta 5 cartas de cualquier Cementerio(s). En tu GY (turno posterior), destiérrala para Invocar Especial 1 'Elemental HERO' desterrado ignorando condiciones.",
+        "tip": "Reemplaza a Dimensional Barrier (Prohibida en TCG Avanzado Oct 2026): apaga mazos de Cementerio yendo 1.º y revive un E-HERO desterrado por Vyon o S:P."
       },
       "solemn warning": {
         "role": "Contraefecto",
