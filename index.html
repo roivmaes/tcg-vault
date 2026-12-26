@@ -350,18 +350,78 @@
     body header { background-color: rgba(10, 15, 26, 0.92); box-shadow: 0 1px 0 var(--ds-border); }
     body footer { background-color: #080c15; }
 
-    /* Aire entre secciones (más respiro desde tablet) */
-    @media (min-width: 768px) {
-      body main.py-6 { padding-top: 2.25rem; padding-bottom: 3rem; }
-      body .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.25rem; }
-      body .space-y-5 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.75rem; }
-      body .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 2rem; }
-      body .space-y-7 > :not([hidden]) ~ :not([hidden]) { margin-top: 2.5rem; }
+    /* ===== ESCALA TIPOGRÁFICA FLUIDA (clamp) · sin cambios en el DOM =====
+       Mínimos = tamaños Tailwind por defecto en móvil; crecen suavemente hasta ~1280px.
+       El line-height se aplica solo si el elemento no define su propio leading-*. */
+    body .text-xs { font-size: clamp(.75rem, .735rem + .06vw, .78rem); }
+    body .text-xs:not([class*="leading-"]) { line-height: 1.5; }
+    body .text-sm { font-size: clamp(.875rem, .85rem + .12vw, .925rem); }
+    body .text-sm:not([class*="leading-"]) { line-height: 1.55; }
+    body .text-base { font-size: clamp(1rem, .96rem + .2vw, 1.0625rem); }
+    body .text-base:not([class*="leading-"]) { line-height: 1.6; }
+    body .text-lg { font-size: clamp(1.125rem, 1.06rem + .3vw, 1.25rem); }
+    body .text-lg:not([class*="leading-"]) { line-height: 1.5; }
+    body .text-xl { font-size: clamp(1.25rem, 1.12rem + .5vw, 1.5rem); }
+    body .text-xl:not([class*="leading-"]) { line-height: 1.35; }
+    body .text-2xl { font-size: clamp(1.5rem, 1.25rem + 1vw, 1.875rem); }
+    body .text-2xl:not([class*="leading-"]) { line-height: 1.25; }
+    body .text-3xl { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem); }
+    body .text-3xl:not([class*="leading-"]) { line-height: 1.2; }
+    body .text-5xl { font-size: clamp(2.5rem, 1.8rem + 2.8vw, 3.75rem); }
+    body .text-5xl:not([class*="leading-"]) { line-height: 1.08; }
+    @media (min-width: 640px) {
+      body .sm\:text-sm { font-size: clamp(.875rem, .85rem + .12vw, .925rem); }
+      body .sm\:text-sm:not([class*="leading-"]) { line-height: 1.55; }
+      body .sm\:text-base { font-size: clamp(1rem, .96rem + .2vw, 1.0625rem); }
+      body .sm\:text-base:not([class*="leading-"]) { line-height: 1.6; }
+      body .sm\:text-lg { font-size: clamp(1.125rem, 1.06rem + .3vw, 1.25rem); }
+      body .sm\:text-lg:not([class*="leading-"]) { line-height: 1.5; }
+      body .sm\:text-xl { font-size: clamp(1.25rem, 1.12rem + .5vw, 1.5rem); }
+      body .sm\:text-xl:not([class*="leading-"]) { line-height: 1.35; }
+      body .sm\:text-3xl { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem); }
+      body .sm\:text-3xl:not([class*="leading-"]) { line-height: 1.2; }
+      body .sm\:text-4xl { font-size: clamp(2rem, 1.5rem + 2vw, 3rem); }
+      body .sm\:text-4xl:not([class*="leading-"]) { line-height: 1.12; }
     }
     @media (min-width: 1024px) {
-      body .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 2.25rem; }
-      body .space-y-7 > :not([hidden]) ~ :not([hidden]) { margin-top: 3rem; }
+      body .lg\:text-xl { font-size: clamp(1.25rem, 1.12rem + .5vw, 1.5rem); }
+      body .lg\:text-xl:not([class*="leading-"]) { line-height: 1.35; }
     }
+    @media (max-width: 430px) { body .max-\[430px\]\:text-\[15px\] { font-size: 15px; } }
+
+    /* Lectura: interlineado y ancho máximo de párrafo (~70 caracteres) */
+    body p, body li { line-height: 1.6; }
+    body p:not([class*="max-w-"]) { max-inline-size: 70ch; }
+    body [class*="leading-relaxed"]:not([class*="max-w-"]) { max-inline-size: 72ch; line-height: 1.65; }
+    body p.text-center, body .text-center > p:not([class*="max-w-"]) { margin-inline: auto; }
+    body p.text-right { margin-inline-start: auto; }
+
+    /* Ritmo vertical entre bloques de texto (no pisa ningún mt-*/mb-* de Tailwind) */
+    body p + p { margin-top: .85em; }
+    body :is(h2, h3, h4) + p { margin-top: .5rem; }
+    body p + :is(h2, h3, h4) { margin-top: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+    body p + :is(ul, ol), body :is(ul, ol) + p { margin-top: .75em; }
+    body li + li { margin-top: .25em; }
+
+    /* Márgenes verticales fluidos entre bloques (space-y-*) y respiro del contenedor */
+    body .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: clamp(.75rem, .7rem + .25vw, 1rem); }
+    body .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: clamp(1rem, .9rem + .5vw, 1.375rem); }
+    body .space-y-5 > :not([hidden]) ~ :not([hidden]) { margin-top: clamp(1.25rem, 1.1rem + .7vw, 1.875rem); }
+    body .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: clamp(1.5rem, 1.25rem + 1.1vw, 2.25rem); }
+    body .space-y-7 > :not([hidden]) ~ :not([hidden]) { margin-top: clamp(1.75rem, 1.4rem + 1.6vw, 3rem); }
+    body main.py-6 { padding-block: clamp(1.5rem, 1rem + 2vw, 3rem); }
+    /* Tablet / laptop pequeño (768–1099px): el header no cabe con 3 pestañas + búsqueda + idioma.
+       Se mantiene el header de 3 zonas sin pestañas y se usa la barra inferior (solo CSS). */
+    @media (min-width: 768px) and (max-width: 1099px) {
+      body > header nav[aria-label="Navegación principal"] { display: none; }
+      body nav.mobile-bottom-nav { display: block !important; }
+      body { padding-bottom: 6rem !important; }
+      body #btn-scroll-top { bottom: 5.5rem; }
+    }
+
+    /* Gráfico "Niveles Exactos": con etiquetas de 11px la columna necesita más alto para no solaparse con el título */
+    body .flex.items-end.h-10.pt-1 { height: 4.25rem; }
+
     /* Tarjetas con bordes suaves (menos "burbuja" en móvil) */
     @media (max-width: 640px) {
       body .rounded-3xl { border-radius: 1.25rem; }
