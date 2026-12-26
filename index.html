@@ -1536,8 +1536,8 @@
 
   <!-- ARCHIVOS DE DATOS LOCALES -->
   <script src="cards_data.js?v=20261226v34"></script>
-  <script src="decks_data.js?v=20261226v35"></script>
-  <script src="deck_guides_data.js?v=20261226v35"></script>
+  <script src="decks_data.js?v=20261226v36"></script>
+  <script src="deck_guides_data.js?v=20261226v36"></script>
 
   <!-- LÓGICA DE LA APLICACIÓN -->
   <script>
@@ -1818,7 +1818,7 @@
     function buildDeckUsageMap() {
       deckUsageMap = new Map();
       allDecks.forEach(d => {
-        if (!d || !Array.isArray(d.cards)) return;
+        if (!d || !Array.isArray(d.cards) || d.is_variant) return;
         const label = d.short_name || d.name;
         d.cards.forEach(c => {
           const key = (c.name || '').trim().toLowerCase();
@@ -2822,15 +2822,24 @@
       const grid = document.getElementById('deck-gallery');
       const summary = document.getElementById('deck-overview-summary');
       if (!grid) return;
-      const totalCost = allDecks.reduce((a, d) => a + (d.stats?.total_cost || 0), 0);
-      if (summary) summary.textContent = `${allDecks.length} mazos · valor total $${totalCost.toFixed(2)} USD`;
+      const activeDecks = allDecks.filter(d => !d.is_variant);
+      const variantCount = allDecks.length - activeDecks.length;
+      const totalCost = activeDecks.reduce((a, d) => a + (d.stats?.total_cost || 0), 0);
+      if (summary) summary.textContent = variantCount > 0
+        ? `${activeDecks.length} mazos activos + ${variantCount} variante meta · valor activos $${totalCost.toFixed(2)} USD`
+        : `${allDecks.length} mazos · valor total $${totalCost.toFixed(2)} USD`;
 
       const cards = allDecks.map((deck, idx) => {
         const t = deckTheme(deck);
         const c = deckCounts(deck);
         const total = c.main + c.extra + c.side;
         const owned = (c.owned == null) ? total : c.owned;
+        const borrowed = deck.stats?.borrowed_count || (deck.cards || []).filter(x => (x.custom_location || x.box_location || '').toLowerCase() === 'prestado').reduce((s, x) => s + (x.count || 1), 0);
+        const missing = deck.stats?.missing_count || Math.max(0, total - owned - borrowed);
         const pct = total ? Math.round((owned / total) * 100) : 100;
+        const progressLabel = (borrowed > 0 || missing > 0)
+          ? `${owned}/${total} propias${borrowed ? ` · ${borrowed} prest.` : ''}${missing ? ` · ${missing} falt.` : ''}`
+          : `${owned}/${total} cartas · ${pct}% en colección`;
         const mainSum = Math.max(1, c.monsters + c.spells + c.traps);
         const cover = getDeckCover(deck);
         const name = escHtml(deck.short_name || deck.name);
@@ -2876,9 +2885,9 @@
                   <span class="bg-emerald-400" style="width:${(c.spells / mainSum) * 100}%"></span>
                   <span class="bg-pink-400" style="width:${(c.traps / mainSum) * 100}%"></span>
                 </div>
-                <div class="flex justify-between text-[10px] font-mono text-gray-500 mt-1.5">
-                  <span>${owned}/${total} cartas · ${pct}% en colección</span>
-                  <span>${c.monsters}M · ${c.spells}S · ${c.traps}T</span>
+                <div class="flex justify-between text-[10px] font-mono text-gray-500 mt-1.5 gap-2">
+                  <span class="truncate">${progressLabel}</span>
+                  <span class="shrink-0">${c.monsters}M · ${c.spells}S · ${c.traps}T</span>
                 </div>
               </div>
 
@@ -3130,8 +3139,13 @@
 
       const sideTotal = activeDeck.stats.side_total || 0;
       const totalExpected = activeDeck.stats.main_total + activeDeck.stats.extra_total + sideTotal;
-      const completionPct = totalExpected > 0 ? Math.round((activeDeck.stats.owned_count / totalExpected) * 100) : 100;
-      document.getElementById('deck-completion-pill').innerText = `${activeDeck.stats.owned_count}/${totalExpected} Completo (${completionPct}% Listo para Duelo)`;
+      const ownedCount = activeDeck.stats.owned_count || 0;
+      const borrowedCount = activeDeck.stats.borrowed_count || (activeDeck.cards || []).filter(x => (x.custom_location || x.box_location || '').toLowerCase() === 'prestado').reduce((s, x) => s + (x.count || 1), 0);
+      const missingCount = activeDeck.stats.missing_count || Math.max(0, totalExpected - ownedCount - borrowedCount);
+      const readyPct = totalExpected > 0 ? Math.round(((ownedCount + borrowedCount) / totalExpected) * 100) : 100;
+      document.getElementById('deck-completion-pill').innerText = (borrowedCount > 0 || missingCount > 0)
+        ? `${ownedCount}/${totalExpected} propias · ${borrowedCount} prestadas${missingCount ? ` · ${missingCount} faltantes` : ''} (${readyPct}% listo)`
+        : `${ownedCount}/${totalExpected} Completo (${readyPct}% Listo para Duelo)`;
 
       const deckCost = activeDeck.stats?.total_cost || 0;
       document.getElementById('deck-cost-pill').innerText = `Costo Total: $${deckCost.toFixed(2)} USD`;
@@ -3428,10 +3442,12 @@
       }
 
       container.innerHTML = cardList.map((card) => {
-        const isBorrowed = card.owned === false || (card.custom_location || '').toLowerCase() === 'prestado' || (card.box_location || '').toLowerCase() === 'prestado';
-        const invMatch = isBorrowed ? null : (card.sheet_id ? card : allCards.find(c => c.name.toLowerCase() === card.name.toLowerCase()));
-        const resolvedSid = isBorrowed ? '' : (card.sheet_id || (invMatch && invMatch.sheet_id) || '');
-        const locationLabel = isBorrowed ? 'Prestado' : (resolvedSid ? `Sheet #${resolvedSid}` : (card.custom_location || 'En tu Colección'));
+        const locRaw = (card.custom_location || card.box_location || '').toLowerCase();
+        const isBorrowed = locRaw === 'prestado';
+        const isMissing = !isBorrowed && (locRaw === 'faltante' || card.owned === false);
+        const invMatch = (isBorrowed || isMissing) ? null : (card.sheet_id ? card : allCards.find(c => c.name.toLowerCase() === card.name.toLowerCase()));
+        const resolvedSid = (isBorrowed || isMissing) ? '' : (card.sheet_id || (invMatch && invMatch.sheet_id) || '');
+        const locationLabel = isBorrowed ? 'Prestado' : (isMissing ? 'Faltante' : (resolvedSid ? `Sheet #${resolvedSid}` : (card.custom_location || 'En tu Colección')));
         const style = getFrameStyle(card.frameType);
         const unitPrice = parseFloat(card.prices?.tcgplayer) || 0;
         const totalCardPrice = unitPrice * (card.count || 1);
@@ -3445,7 +3461,7 @@
 
         if (deckViewDensity === 'compact') {
           return `
-            <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')" title="${escHtml(dispName)}${isBorrowed ? ' [Prestado]' : ''}${tipInfo ? ' — 💡 ' + escHtml(tipInfo.role) : ''}">
+            <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')" title="${escHtml(dispName)}${isBorrowed ? ' [Prestado]' : (isMissing ? ' [Faltante]' : '')}${tipInfo ? ' — 💡 ' + escHtml(tipInfo.role) : ''}">
               <div ${rarTierAttr} class="tcg-card relative bg-[#0d1424] rounded-xl overflow-hidden border ${style.border} transition-all duration-200 cursor-pointer flex flex-col h-full shadow">
                 <div class="h-1 w-full ${style.topBar}"></div>
                 <div class="relative w-full aspect-[293/427] bg-[#050811] overflow-hidden flex items-center justify-center p-1">
@@ -3455,7 +3471,7 @@
                     loading="lazy"
                     class="w-full h-full object-contain rounded transition-transform duration-200 group-hover:scale-105"
                   >
-                  ${isBorrowed ? `<span class="absolute top-1.5 left-1.5 text-[8px] font-black px-1.5 py-0.2 rounded-md bg-amber-500/90 text-black shadow z-20">Prestado</span>` : ''}
+                  ${isBorrowed ? `<span class="absolute top-1.5 left-1.5 text-[8px] font-black px-1.5 py-0.2 rounded-md bg-amber-500/90 text-black shadow z-20">Prestado</span>` : (isMissing ? `<span class="absolute top-1.5 left-1.5 text-[8px] font-black px-1.5 py-0.2 rounded-md bg-rose-500/90 text-white shadow z-20">Faltante</span>` : '')}
                   <span class="absolute top-1.5 right-1.5 text-[10px] font-black px-1.5 py-0.2 rounded-md bg-cyan-500 text-black shadow font-stats z-20">
                     x${card.count}
                   </span>
@@ -3475,11 +3491,15 @@
           <span class="bg-amber-500/30 text-amber-200 border-amber-400/50 text-[9px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-md flex items-center gap-0.5 shadow">
             <i data-lucide="repeat" class="w-2.5 h-2.5 text-amber-300"></i> Prestado
           </span>
+        ` : (isMissing ? `
+          <span class="bg-rose-500/30 text-rose-200 border-rose-400/50 text-[9px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-md flex items-center gap-0.5 shadow">
+            <i data-lucide="shopping-cart" class="w-2.5 h-2.5 text-rose-300"></i> Faltante
+          </span>
         ` : `
           <span class="bg-emerald-500/30 text-emerald-300 border-emerald-500/40 text-[9px] px-2 py-0.5 rounded-md border backdrop-blur-md flex items-center gap-0.5 shadow">
             <i data-lucide="check" class="w-2.5 h-2.5 text-emerald-400"></i> ${locationLabel}
           </span>
-        `;
+        `);
 
         return `
           <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')">
