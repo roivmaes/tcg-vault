@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Duelist Deckbook: gestiona tu colección de Yu-Gi-Oh! TCG, explora mazos listos, simula manos iniciales y construye tu deck.">
+  <meta name="theme-color" content="#0a0f1a">
+  <meta name="color-scheme" content="dark">
   <title>DUELIST DECKBOOK - Yu-Gi-Oh! TCG</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -24,6 +27,12 @@
             stats: ['Rajdhani', 'sans-serif'],
           },
           colors: {
+            /* Acento azul minimalista: se remapea la escala "cyan" para que todas las clases existentes adopten el nuevo acento.
+               500/600 con texto blanco >= 4.5:1 (AA); 300/400 para texto sobre fondo oscuro (>= 7:1). */
+            cyan: {
+              50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd', 400: '#60a5fa',
+              500: '#2563eb', 600: '#1d4ed8', 700: '#1e40af', 800: '#1e3a8a', 900: '#172554', 950: '#0f1a3d',
+            },
             cyber: {
               50: '#ecfeff',
               100: '#cffafe',
@@ -49,8 +58,8 @@
             }
           },
           boxShadow: {
-            'glow-cyan': '0 0 25px -4px rgba(6, 182, 212, 0.5)',
-            'glow-blue': '0 0 25px -4px rgba(59, 130, 246, 0.45)',
+            'glow-cyan': '0 4px 14px -4px rgba(37, 99, 235, 0.35)',
+            'glow-blue': '0 4px 14px -4px rgba(59, 130, 246, 0.3)',
           }
         }
       }
@@ -58,17 +67,9 @@
   </script>
 
   <style>
-    /* ATMÓSFERA NEO-CYAN & ELECTRIC BLUE (MASTER DUEL / STEAM AAA) */
+    /* ATMÓSFERA MINIMALISTA (FONDO PLANO, SIN REJILLA NI RESPLANDORES) */
     body {
-      background-color: #060911;
-      background-image: 
-        radial-gradient(circle at 15% 15%, rgba(6, 182, 212, 0.12) 0%, transparent 40%),
-        radial-gradient(circle at 85% 20%, rgba(59, 130, 246, 0.10) 0%, transparent 45%),
-        radial-gradient(circle at 50% 85%, rgba(14, 165, 233, 0.08) 0%, transparent 55%),
-        linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px, 28px 28px;
-      background-attachment: fixed;
+      background-color: #0a0f1a;
     }
 
     /* EFECTO 3D TILT Y FOIL HOLOGRÁFICO PRISMÁTICO (POINTER-TRACKED) */
@@ -90,8 +91,8 @@
       transition: box-shadow 0.2s ease, border-color 0.2s ease;
     }
     .tcg-card:hover {
-      box-shadow: 0 26px 48px -12px rgba(0, 0, 0, 0.98), 0 0 28px rgba(6, 182, 212, 0.38);
-      border-color: rgba(6, 182, 212, 0.65) !important;
+      box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.85);
+      border-color: rgba(96, 165, 250, 0.6) !important;
     }
     .foil-overlay {
       background:
@@ -169,26 +170,27 @@
     .jewel-card:hover {
       transform: translateY(-4px);
       border-color: rgba(251, 191, 36, 0.72);
-      box-shadow: 0 18px 36px -10px rgba(0, 0, 0, 0.9), 0 0 24px -4px rgba(251, 191, 36, 0.35);
+      box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.85);
     }
 
     /* MODAL AURA DINÁMICA POR MARCO DE CARTA */
     #card-modal-panel {
-      --modal-glow: rgba(6, 182, 212, 0.42);
-      --modal-border: rgba(34, 211, 238, 0.42);
+      --modal-glow: rgba(59, 130, 246, 0.30);
+      --modal-border: rgba(96, 165, 250, 0.38);
       border-color: var(--modal-border);
-      box-shadow: 0 32px 80px -12px rgba(0, 0, 0, 0.96), 0 0 48px -10px var(--modal-glow);
+      box-shadow: 0 32px 80px -16px rgba(0, 0, 0, 0.9);
       transition: border-color 0.35s ease, box-shadow 0.35s ease;
     }
     #modal-ambient-glow {
-      background: radial-gradient(circle at 50% 45%, var(--modal-glow, rgba(6, 182, 212, 0.35)) 0%, transparent 68%);
+      background: radial-gradient(circle at 50% 45%, var(--modal-glow, rgba(59, 130, 246, 0.25)) 0%, transparent 68%);
+      opacity: 0.55;
       transition: background 0.35s ease;
     }
 
     /* PALETA DE COMANDOS (CTRL+K) */
     .cmd-item.is-selected {
-      background: rgba(6, 182, 212, 0.18);
-      border-color: rgba(34, 211, 238, 0.55);
+      background: rgba(59, 130, 246, 0.16);
+      border-color: rgba(96, 165, 250, 0.55);
     }
 
     /* ANIMACIONES DE DUELO (MONEDA, DADO, FLASH LP) */
@@ -223,9 +225,9 @@
       padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
     }
     .mob-nav-active {
-      color: #67e8f9 !important;
-      background: rgba(6, 182, 212, 0.16);
-      border-color: rgba(34, 211, 238, 0.45) !important;
+      color: #bfdbfe !important;
+      background: rgba(59, 130, 246, 0.16);
+      border-color: rgba(96, 165, 250, 0.45) !important;
     }
 
     /* FLIP 3D */
@@ -249,24 +251,25 @@
 
     /* LÍNEA DE LUZ BRILLANTE EN EL HEADER - CIAN & AZUL ELÉCTRICO */
     .header-light-bar {
-      background: linear-gradient(90deg, transparent 0%, rgba(59, 130, 246, 0.5) 20%, rgba(6, 182, 212, 0.95) 50%, rgba(14, 165, 233, 0.6) 80%, transparent 100%);
-      box-shadow: 0 0 12px rgba(6, 182, 212, 0.8);
+      background: linear-gradient(90deg, transparent 0%, rgba(96, 165, 250, 0.55) 50%, transparent 100%);
+      box-shadow: none;
     }
 
     /* INDICADOR DE PESTAÑA ACTIVA */
     .nav-tab-active {
-      background: linear-gradient(180deg, rgba(6, 182, 212, 0.22) 0%, rgba(6, 182, 212, 0.05) 100%);
-      color: #67e8f9;
-      border-color: rgba(6, 182, 212, 0.7);
-      box-shadow: 0 0 20px -3px rgba(6, 182, 212, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+      background: rgba(59, 130, 246, 0.16);
+      color: #bfdbfe;
+      border-color: rgba(96, 165, 250, 0.5);
+      box-shadow: none;
     }
 
     /* EFECTO CRISTAL GLASSMORPHISM - DEEP CYBER BLUE */
     .glass-panel {
-      background: rgba(10, 16, 26, 0.75);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(15, 22, 38, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      box-shadow: 0 10px 28px -20px rgba(0, 0, 0, 0.8);
     }
 
     /* SCROLLBAR MODERNA CIAN */
@@ -275,33 +278,144 @@
       height: 7px;
     }
     ::-webkit-scrollbar-track {
-      background: #060911;
+      background: #0a0f1a;
     }
     ::-webkit-scrollbar-thumb {
       background: #152238;
       border-radius: 4px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #06b6d4;
+      background: #3b82f6;
     }
     /* ===== NAVEGACIÓN DE DECKS: GALERÍA, PÍLDORAS ACTIVAS, TOASTS ===== */
-    :focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+    :focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
     .deck-gallery-card { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, border-color .35s ease; }
-    .deck-gallery-card:hover { transform: translateY(-6px); box-shadow: 0 30px 55px -18px rgba(0,0,0,.95), 0 0 32px -6px rgba(6,182,212,.35); }
+    .deck-gallery-card:hover { transform: translateY(-6px); box-shadow: 0 24px 44px -20px rgba(0,0,0,.85); border-color: rgba(96,165,250,.45); }
     .deck-gallery-card .cover-img { transition: transform .9s cubic-bezier(.2,.8,.2,1), opacity .4s ease; }
     .deck-gallery-card:hover .cover-img { transform: scale(1.08); opacity: .95; }
     .hero-cover-mask { -webkit-mask-image: linear-gradient(to left, #000 30%, transparent 100%); mask-image: linear-gradient(to left, #000 30%, transparent 100%); }
     .qj-pill { transition: all .2s ease; }
-    .qj-pill.deck-pill-active { background: rgba(6,182,212,.25) !important; color: #fff !important; border-color: rgba(103,232,249,.9) !important; box-shadow: 0 0 0 1px rgba(103,232,249,.45), 0 0 22px -4px rgba(6,182,212,.7); }
+    .qj-pill.deck-pill-active { background: rgba(59,130,246,.24) !important; color: #fff !important; border-color: rgba(147,197,253,.85) !important; box-shadow: none; }
     .vault-toast { animation: toast-in .28s cubic-bezier(.2,.8,.2,1); transition: opacity .3s ease, transform .3s ease; }
     @keyframes toast-in { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
     #deck-selector-buttons::-webkit-scrollbar, #deck-quick-toolbar ::-webkit-scrollbar { height: 4px; }
+
+    /* =====================================================================
+       DESIGN SYSTEM v2 · Minimalista oscuro con acento azul
+       - Contraste WCAG AA (texto >= 4.5:1, componentes >= 3:1)
+       - Jerarquía tipográfica, aire entre secciones, tarjetas suaves
+       - Estados hover / active / focus / disabled coherentes
+       - Mobile-first: objetivos táctiles >= 40px en controles de navegación
+       ===================================================================== */
+    :root {
+      --ds-bg: #0a0f1a;
+      --ds-surface: #0f1626;
+      --ds-border: rgba(148, 163, 184, 0.16);
+      --ds-border-strong: rgba(148, 163, 184, 0.30);
+      --ds-text: #f1f5f9;
+      --ds-text-2: #cbd5e1;
+      --ds-text-3: #a9b5c9;
+      --ds-text-4: #94a1b6;
+      --ds-text-5: #8896ad;
+      --ds-accent: #60a5fa;
+      --ds-accent-solid: #1d4ed8;
+      --ds-focus: #93c5fd;
+      --ds-ease: cubic-bezier(.2, .8, .2, 1);
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      line-height: 1.6;
+      letter-spacing: .005em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body h1, body h2, body h3 { text-wrap: balance; line-height: 1.2; letter-spacing: .01em; }
+    body p { text-wrap: pretty; }
+    :where(.uppercase) { letter-spacing: .05em; }
+
+    /* Texto secundario con contraste AA sobre #0a0f1a / #0a101a / #091322 */
+    body .text-gray-400 { color: var(--ds-text-3); }
+    body .text-gray-500 { color: var(--ds-text-4); }
+    body .text-gray-600 { color: var(--ds-text-5); }
+    body input::placeholder, body textarea::placeholder,
+    body .placeholder-gray-500::placeholder, body .placeholder-gray-600::placeholder { color: var(--ds-text-5); opacity: 1; }
+
+    /* Tamaño mínimo legible (11px) para micro-etiquetas */
+    body .text-\[9px\], body .text-\[10px\], body .text-\[10\.5px\] { font-size: .6875rem; line-height: 1.35; }
+
+    /* Logo: texto sólido en lugar de degradado recortado */
+    body header .bg-clip-text { background: none !important; -webkit-text-fill-color: currentColor; color: var(--ds-text); }
+
+    /* Superficies */
+    body header { background-color: rgba(10, 15, 26, 0.92); box-shadow: 0 1px 0 var(--ds-border); }
+    body footer { background-color: #080c15; }
+
+    /* Aire entre secciones (más respiro desde tablet) */
+    @media (min-width: 768px) {
+      body main.py-6 { padding-top: 2.25rem; padding-bottom: 3rem; }
+      body .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.25rem; }
+      body .space-y-5 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.75rem; }
+      body .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 2rem; }
+      body .space-y-7 > :not([hidden]) ~ :not([hidden]) { margin-top: 2.5rem; }
+    }
+    @media (min-width: 1024px) {
+      body .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 2.25rem; }
+      body .space-y-7 > :not([hidden]) ~ :not([hidden]) { margin-top: 3rem; }
+    }
+    /* Tarjetas con bordes suaves (menos "burbuja" en móvil) */
+    @media (max-width: 640px) {
+      body .rounded-3xl { border-radius: 1.25rem; }
+    }
+
+    /* Interacciones: transición coherente + feedback al pulsar */
+    :where(button, a[href], summary, label[for], [role="button"], select, [onclick]) {
+      transition: background-color .18s var(--ds-ease), border-color .18s var(--ds-ease), color .18s var(--ds-ease),
+                  box-shadow .18s var(--ds-ease), transform .18s var(--ds-ease), opacity .18s var(--ds-ease);
+    }
+    body button:not(:disabled):active { transform: translateY(1px); }
+    body button:disabled, body [aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+    body a[href]:hover { text-decoration-color: currentColor; }
+
+    /* Foco visible accesible en cualquier control (también inputs con focus:outline-none) */
+    body :focus-visible { outline: 2px solid var(--ds-focus) !important; outline-offset: 2px; }
+    body [tabindex="-1"]:focus-visible { outline: none !important; }
+    body input:focus-visible, body select:focus-visible, body textarea:focus-visible { outline-offset: 1px; }
+
+    /* Enlace "Saltar al contenido" */
+    .skip-link {
+      position: fixed; left: .75rem; top: -4rem; z-index: 100;
+      background: #2563eb; color: #fff; font-weight: 700; font-size: .875rem;
+      padding: .625rem 1rem; border-radius: .75rem; text-decoration: none;
+      transition: top .15s var(--ds-ease);
+    }
+    .skip-link:focus { top: .75rem; }
+
+    /* Objetivos táctiles >= 40px en navegación y pastillas (pantallas táctiles) */
+    @media (pointer: coarse) {
+      body header button, body header a[href], body .qj-pill, body #deck-selector-buttons button,
+      body .mobile-bottom-nav a, body .mobile-bottom-nav button { min-height: 2.5rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    }
     @media (prefers-reduced-motion: reduce) {
       .deck-gallery-card, .deck-gallery-card .cover-img, .vault-toast, .qj-pill, .tcg-card, .jewel-card, .animate-coin, .animate-dice, .animate-lp { transition: none !important; animation: none !important; transform: none !important; }
     }
   </style>
 </head>
-<body class="text-gray-100 min-h-screen flex flex-col font-sans selection:bg-cyan-500 selection:text-black pb-24 md:pb-0">
+<body class="text-gray-100 min-h-screen flex flex-col font-sans selection:bg-cyan-300 selection:text-black pb-24 md:pb-0">
+  <a href="#" id="skip-to-content" class="skip-link" onclick="return skipToContent(event)">Saltar al contenido</a>
+  <script>
+    function skipToContent(e) {
+      if (e) e.preventDefault();
+      const target = ['section-inventory', 'section-decks', 'section-builder']
+        .map(id => document.getElementById(id))
+        .find(el => el && !el.classList.contains('hidden'));
+      if (target) { target.setAttribute('tabindex', '-1'); target.focus(); target.scrollIntoView({ block: 'start' }); }
+      return false;
+    }
+  </script>
 
   <!-- ======================================================== -->
   <!-- HEADER REDISEÑADO PREMIUM (NEO-CYAN ELECTRIC BLUE)        -->
@@ -317,16 +431,15 @@
         <!-- LOGO Y MARCA -->
         <div class="flex items-center gap-2.5 cursor-pointer group shrink-0" onclick="switchMainTab('inventory')">
           <div class="relative shrink-0">
-            <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 via-sky-400 to-blue-600 rounded-xl blur-md opacity-35 group-hover:opacity-80 transition duration-300"></div>
             <div class="relative w-9 h-9 rounded-xl bg-gradient-to-br from-[#0c1929] via-[#09121f] to-[#050811] border border-cyan-500/40 flex items-center justify-center shadow-xl">
               <i data-lucide="sparkles" class="w-4 h-4 text-cyan-400 group-hover:text-cyan-300 transition-colors"></i>
             </div>
           </div>
           <div class="flex items-center gap-1.5 whitespace-nowrap">
-            <span class="text-base sm:text-lg lg:text-xl font-black font-display tracking-wider bg-gradient-to-r from-white via-cyan-100 to-cyan-400 bg-clip-text text-transparent leading-tight">
+            <span class="text-base sm:text-lg lg:text-xl max-[430px]:text-[15px] font-black font-display tracking-wider max-[430px]:tracking-normal text-white leading-tight">
               DUELIST DECKBOOK
             </span>
-            <span class="text-[9px] font-extrabold uppercase tracking-widest px-1.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-400 border border-cyan-500/40 self-center">
+            <span class="max-[430px]:hidden text-[9px] font-extrabold uppercase tracking-widest px-1.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-400 border border-cyan-500/40 self-center">
               PRO
             </span>
           </div>
@@ -551,7 +664,7 @@
           <div class="flex items-center gap-2.5 w-full lg:w-auto justify-between lg:justify-end flex-wrap sm:flex-nowrap">
             <!-- Pestañas de Categoría y Estado en Mazos -->
             <div class="flex items-center p-1 bg-[#091322] rounded-2xl border border-white/10 overflow-x-auto shadow-inner gap-0.5">
-              <button onclick="setCategoryFilter('all')" data-cat="all" class="cat-pill active-cat px-3 py-2 text-xs font-bold rounded-xl text-white bg-cyan-600 transition-all whitespace-nowrap shadow-md shadow-cyan-600/30">
+              <button onclick="setCategoryFilter('all')" data-cat="all" class="cat-pill active-cat px-3 py-2 text-xs font-bold rounded-xl text-white bg-cyan-600 transition-all whitespace-nowrap shadow-md shadow-black/30">
                 Todas
               </button>
               <button onclick="setCategoryFilter('new')" data-cat="new" class="cat-pill px-3 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-gray-200 transition-all whitespace-nowrap">
@@ -690,7 +803,7 @@
         </div>
         <h3 class="text-xl font-bold text-gray-200 mb-1">No se encontraron cartas</h3>
         <p class="text-sm text-gray-400 max-w-sm mx-auto mb-5">Intenta ajustar los filtros de búsqueda o categoría.</p>
-        <button onclick="resetFilters()" class="px-5 py-2.5 bg-cyan-600 hover:bg-cyan-400 text-white rounded-xl text-xs font-bold transition shadow-lg shadow-cyan-600/30">
+        <button onclick="resetFilters()" class="px-5 py-2.5 bg-cyan-600 hover:bg-cyan-500 text-white rounded-xl text-xs font-bold transition shadow-lg shadow-black/30">
           Restablecer Filtros
         </button>
       </div>
@@ -753,8 +866,8 @@
             <p class="text-xs sm:text-sm text-gray-400 mt-1 max-w-2xl">Elige un mazo para ver su lista completa, probar manos iniciales o abrir tu manual táctico en PDF.</p>
           </div>
           <div class="flex items-center gap-2 flex-wrap">
-            <button onclick="openDeckCompareModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-400/40 text-[11px] font-bold transition shadow">
-              <i data-lucide="git-compare" class="w-3.5 h-3.5 text-purple-300"></i>
+            <button onclick="openDeckCompareModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-[11px] font-bold transition shadow">
+              <i data-lucide="git-compare" class="w-3.5 h-3.5 text-cyan-300"></i>
               <span>Comparar Mazos</span>
             </button>
             <button onclick="openPdfGuidesModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 border border-emerald-400/40 text-[11px] font-bold transition shadow">
@@ -824,7 +937,7 @@
           </div>
 
           <div class="w-full lg:w-[290px] flex flex-col gap-2 shrink-0">
-            <button onclick="openHandSimulator()" class="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white text-xs font-bold transition shadow-lg shadow-cyan-500/30 group">
+            <button onclick="openHandSimulator()" class="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition shadow-lg shadow-black/30 group">
               <i data-lucide="dices" class="w-4 h-4 text-cyan-100 group-hover:rotate-180 transition-transform duration-500"></i>
               <span>Simulador de Mano PRO</span>
             </button>
@@ -1162,7 +1275,7 @@
         </div>
 
         <div class="flex items-center gap-2.5 flex-wrap shrink-0">
-          <button onclick="saveBuilderDeck()" class="flex items-center gap-2 px-5 py-3 rounded-2xl bg-cyan-600 hover:bg-cyan-400 text-white text-xs font-bold transition shadow-lg shadow-cyan-600/30">
+          <button onclick="saveBuilderDeck()" class="flex items-center gap-2 px-5 py-3 rounded-2xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition shadow-lg shadow-black/30">
             <i data-lucide="save" class="w-4 h-4"></i>
             <span>Guardar Mazo</span>
           </button>
@@ -1286,7 +1399,7 @@
             </div>
 
             <div class="flex items-center gap-1.5 overflow-x-auto pb-1 text-[11px]">
-              <button onclick="setBuilderCatalogFilter('all')" data-bcat="all" class="b-cat-btn px-3 py-1.5 rounded-xl bg-cyan-600 text-white font-bold whitespace-nowrap shadow shadow-cyan-600/30">Todas</button>
+              <button onclick="setBuilderCatalogFilter('all')" data-bcat="all" class="b-cat-btn px-3 py-1.5 rounded-xl bg-cyan-600 text-white font-bold whitespace-nowrap shadow shadow-black/30">Todas</button>
               <button onclick="setBuilderCatalogFilter('monster')" data-bcat="monster" class="b-cat-btn px-3 py-1.5 rounded-xl bg-[#0e172a] text-gray-300 hover:text-white border border-white/5 whitespace-nowrap">Monstruos</button>
               <button onclick="setBuilderCatalogFilter('spell')" data-bcat="spell" class="b-cat-btn px-3 py-1.5 rounded-xl bg-[#0e172a] text-gray-300 hover:text-white border border-white/5 whitespace-nowrap">Mágicas</button>
               <button onclick="setBuilderCatalogFilter('trap')" data-bcat="trap" class="b-cat-btn px-3 py-1.5 rounded-xl bg-[#0e172a] text-gray-300 hover:text-white border border-white/5 whitespace-nowrap">Trampas</button>
@@ -1492,7 +1605,7 @@
   <div id="toast-root" aria-live="polite" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-[85] flex flex-col items-center gap-2 pointer-events-none"></div>
 
   <!-- BOTÓN FLOTANTE VOLVER ARRIBA -->
-  <button id="btn-scroll-top" onclick="scrollToTop()" class="fixed bottom-20 md:bottom-6 right-4 md:right-6 z-40 w-11 h-11 rounded-2xl bg-[#0c1a30]/90 hover:bg-cyan-600 text-cyan-300 hover:text-white border border-cyan-500/40 shadow-2xl shadow-cyan-500/20 backdrop-blur-xl flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none translate-y-3" title="Volver arriba">
+  <button id="btn-scroll-top" onclick="scrollToTop()" class="fixed bottom-20 md:bottom-6 right-4 md:right-6 z-40 w-11 h-11 rounded-2xl bg-[#0c1a30]/90 hover:bg-cyan-600 text-cyan-300 hover:text-white border border-cyan-500/40 shadow-2xl shadow-black/30 backdrop-blur-xl flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none translate-y-3" title="Volver arriba">
     <i data-lucide="arrow-up" class="w-5 h-5"></i>
   </button>
 
@@ -2145,7 +2258,7 @@
       const root = document.getElementById('toast-root');
       if (!root) return;
       const el = document.createElement('div');
-      el.className = 'vault-toast pointer-events-auto flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[#0b1626]/95 border border-cyan-400/40 text-cyan-100 text-xs font-semibold shadow-2xl shadow-cyan-500/20 backdrop-blur-xl';
+      el.className = 'vault-toast pointer-events-auto flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[#0b1626]/95 border border-cyan-400/40 text-cyan-100 text-xs font-semibold shadow-2xl shadow-black/30 backdrop-blur-xl';
       el.innerHTML = `<i data-lucide="${icon || 'check-circle-2'}" class="w-4 h-4 text-cyan-300"></i><span>${escHtml(message)}</span>`;
       root.appendChild(el);
       lucide.createIcons();
@@ -2385,7 +2498,7 @@
       const btn = document.getElementById('btn-group-dups');
       if (btn) {
         btn.className = groupDuplicates
-          ? "flex items-center gap-1.5 px-3 py-2 rounded-2xl bg-cyan-600 text-white border border-cyan-400 text-xs font-bold transition shadow-md shadow-cyan-600/30 whitespace-nowrap"
+          ? "flex items-center gap-1.5 px-3 py-2 rounded-2xl bg-cyan-600 text-white border border-cyan-400 text-xs font-bold transition shadow-md shadow-black/30 whitespace-nowrap"
           : "flex items-center gap-1.5 px-3 py-2 rounded-2xl bg-[#091322] hover:bg-[#13233d] text-gray-300 border border-white/10 text-xs font-bold transition shadow-inner whitespace-nowrap";
       }
       applyFilters();
@@ -2396,7 +2509,7 @@
       currentCategory = category;
       document.querySelectorAll('.cat-pill').forEach(btn => {
         if (btn.dataset.cat === category) {
-          btn.className = "cat-pill active-cat px-3 py-2 text-xs font-bold rounded-xl text-white bg-cyan-600 transition-all whitespace-nowrap shadow-md shadow-cyan-600/30";
+          btn.className = "cat-pill active-cat px-3 py-2 text-xs font-bold rounded-xl text-white bg-cyan-600 transition-all whitespace-nowrap shadow-md shadow-black/30";
         } else {
           btn.className = "cat-pill px-3 py-2 text-xs font-bold rounded-xl text-gray-400 hover:text-gray-200 transition-all whitespace-nowrap";
         }
@@ -2627,7 +2740,7 @@
                     </span>
                   ` : `
                     ${card.attribute ? `
-                      <span class="absolute top-3 right-11 text-[11px] bg-black/80 backdrop-blur-md px-1.5 py-0.5 rounded-md border border-white/10 z-20" title="${card.attribute}">
+                      <span class="absolute top-3 right-[3.75rem] text-[11px] bg-black/80 backdrop-blur-md px-1.5 py-0.5 rounded-md border border-white/10 z-20" title="${card.attribute}">
                         ${attrIcon}
                       </span>
                     ` : ''}
@@ -2954,7 +3067,7 @@
               <div class="flex flex-wrap gap-1.5">${chips}</div>
 
               <div class="flex items-center gap-2 pt-1">
-                <a href="${href}" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white text-xs font-bold transition shadow-lg shadow-cyan-500/20">
+                <a href="${href}" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition shadow-lg shadow-black/30">
                   <span>Abrir mazo</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                 </a>
                 <button onclick="copyDeckLinkByIndex(${idx})" class="p-2.5 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-white/10 hover:border-cyan-400/40 transition" title="Copiar enlace directo" aria-label="Copiar enlace directo a ${name}">
@@ -3017,7 +3130,7 @@
       const hasSideGuide = typeof TCG_DECK_GUIDES !== 'undefined' && (TCG_DECK_GUIDES[activeDeck.id]?.side_guide || []).length > 0;
       act.innerHTML = `
         ${navBtns}
-        <button onclick="openDeckCompareModal(activeDeckIndex)" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-400/35 text-xs font-semibold transition" title="Comparar este mazo con otra versión">
+        <button onclick="openDeckCompareModal(activeDeckIndex)" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/35 text-xs font-semibold transition" title="Comparar este mazo con otra versión">
           <i data-lucide="git-compare" class="w-3.5 h-3.5"></i><span class="hidden sm:inline">Comparar</span>
         </button>
         ${hasSideGuide ? `<button onclick="openSideAssistantModal(0)" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/35 text-xs font-semibold transition" title="Abrir Asistente Interactivo de Side Deck">
@@ -3713,7 +3826,7 @@
                   >
                   ${isChecked ? `<span class="absolute inset-x-1 top-1/2 -translate-y-1/2 py-0.5 text-center text-[9px] font-black bg-emerald-500/95 text-black rounded shadow z-30">✓ LISTA</span>` : ''}
                   ${isBorrowed ? `<span class="absolute top-1.5 left-1.5 text-[8px] font-black px-1.5 py-0.2 rounded-md bg-amber-500/90 text-black shadow z-20">Prestado</span>` : (isMissing ? `<span class="absolute top-1.5 left-1.5 text-[8px] font-black px-1.5 py-0.2 rounded-md bg-rose-500/90 text-white shadow z-20">Faltante</span>` : '')}
-                  <span class="absolute top-1.5 right-1.5 text-[10px] font-black px-1.5 py-0.2 rounded-md bg-cyan-500 text-black shadow font-stats z-20">
+                  <span class="absolute top-1.5 right-1.5 text-[10px] font-black px-1.5 py-0.2 rounded-md bg-cyan-400 text-black shadow font-stats z-20">
                     x${card.count}
                   </span>
                   <span class="absolute bottom-1.5 right-1.5 text-[9px] font-bold px-1.5 py-0.2 rounded bg-black/90 text-emerald-400 border border-emerald-500/30 font-stats z-20">
@@ -3758,7 +3871,7 @@
                 >
                 
                 ${isChecked ? `<span class="absolute inset-x-3 top-1/2 -translate-y-1/2 py-1 text-center text-[10px] font-black tracking-widest bg-emerald-500/95 text-black rounded-lg shadow-xl z-30">✓ ENFUNDADA</span>` : ''}
-                <span class="absolute top-3 right-3 text-xs font-black px-2.5 py-0.5 rounded-lg bg-cyan-500 text-black shadow-lg font-stats z-20">
+                <span class="absolute top-3 right-3 text-xs font-black px-2.5 py-0.5 rounded-lg bg-cyan-400 text-black shadow-lg font-stats z-20">
                   x${card.count}
                 </span>
 
@@ -3967,7 +4080,7 @@
                 $${unitPrice.toFixed(2)}
               </span>
 
-              <span class="absolute top-1.5 right-1.5 bg-cyan-500 text-black font-black font-stats text-xs px-2.5 py-0.5 rounded-lg shadow-lg">
+              <span class="absolute top-1.5 right-1.5 bg-cyan-400 text-black font-black font-stats text-xs px-2.5 py-0.5 rounded-lg shadow-lg">
                 x${count}
               </span>
             </div>
@@ -4009,7 +4122,7 @@
       builderCatalogCategory = cat;
       document.querySelectorAll('.b-cat-btn').forEach(b => {
         if (b.dataset.bcat === cat) {
-          b.className = "b-cat-btn px-3 py-1.5 rounded-xl bg-cyan-600 text-white font-bold whitespace-nowrap shadow shadow-cyan-600/30";
+          b.className = "b-cat-btn px-3 py-1.5 rounded-xl bg-cyan-600 text-white font-bold whitespace-nowrap shadow shadow-black/30";
         } else {
           b.className = "b-cat-btn px-3 py-1.5 rounded-xl bg-[#0e172a] text-gray-300 hover:text-white border border-white/5 whitespace-nowrap";
         }
@@ -4063,7 +4176,7 @@
               </span>
 
               ${countInDeck > 0 ? `
-                <span class="absolute top-1.5 right-1.5 bg-cyan-500 text-black font-black font-stats text-xs px-2.5 py-0.5 rounded-lg shadow-lg">
+                <span class="absolute top-1.5 right-1.5 bg-cyan-400 text-black font-black font-stats text-xs px-2.5 py-0.5 rounded-lg shadow-lg">
                   x${countInDeck}
                 </span>
               ` : ''}
@@ -4079,7 +4192,7 @@
 
             <button 
               onclick="addCardToBuilder('${safeName}')" 
-              class="mt-2.5 w-full py-2 bg-cyan-600/90 hover:bg-cyan-500 text-white font-bold text-xs rounded-xl transition flex items-center justify-center gap-1 shadow-md shadow-cyan-600/20"
+              class="mt-2.5 w-full py-2 bg-cyan-600/90 hover:bg-cyan-500 text-white font-bold text-xs rounded-xl transition flex items-center justify-center gap-1 shadow-md shadow-black/30"
             >
               <i data-lucide="plus" class="w-3.5 h-3.5"></i>
               <span>${countInDeck > 0 ? `Añadir (${countInDeck}/3)` : 'Añadir'}</span>
@@ -5794,7 +5907,7 @@
               +${inTot} Entran / −${outTot} Salen → Main resultante: <strong>${mainAfter} cartas</strong> ${balanced ? '✓ Balanceado' : '⚠ Ajusta 1 cambio manual si quieres 40 exactas'}
             </div>
           </div>
-          <button onclick="openPostSideSimulator(${sideAssistMatchupIdx})" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-600 hover:from-purple-500 hover:to-cyan-500 text-white text-xs font-black uppercase tracking-wider transition shadow-lg">
+          <button onclick="openPostSideSimulator(${sideAssistMatchupIdx})" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-black uppercase tracking-wider transition shadow-lg">
             <i data-lucide="dices" class="w-4 h-4"></i>
             <span>Probar Mano Post-Side</span>
           </button>
@@ -6493,8 +6606,8 @@
       </div>
 
       <!-- Banner Post-Side (solo visible al simular tras sidear) -->
-      <div id="sim-postside-banner" class="hidden shrink-0 px-5 sm:px-6 py-2 bg-purple-950/70 border-b border-purple-400/30 items-center justify-between gap-2 flex-wrap text-xs">
-        <span id="sim-postside-text" class="font-bold text-purple-200 flex items-center gap-1.5 min-w-0"></span>
+      <div id="sim-postside-banner" class="hidden shrink-0 px-5 sm:px-6 py-2 bg-cyan-950/70 border-b border-cyan-400/30 items-center justify-between gap-2 flex-wrap text-xs">
+        <span id="sim-postside-text" class="font-bold text-cyan-200 flex items-center gap-1.5 min-w-0"></span>
         <button type="button" onclick="restorePreSideSimulator()" class="relative z-10 shrink-0 px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[10px] font-bold transition cursor-pointer">Volver a Pre-Side</button>
       </div>
 
@@ -6581,7 +6694,7 @@
         </button>
 
         <div class="flex items-center gap-2.5">
-          <button onclick="rerollHand()" class="flex items-center gap-2 px-5 sm:px-6 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-black uppercase tracking-wider transition shadow-lg shadow-cyan-600/30 group">
+          <button onclick="rerollHand()" class="flex items-center gap-2 px-5 sm:px-6 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-black uppercase tracking-wider transition shadow-lg shadow-black/30 group">
             <i data-lucide="refresh-cw" class="w-4 h-4 group-hover:rotate-180 transition-transform duration-500"></i>
             <span>Nueva Mano</span>
           </button>
@@ -6599,10 +6712,10 @@
   <!-- ========================================== -->
   <div id="deck-compare-modal" class="fixed inset-0 z-[70] hidden bg-black/90 backdrop-blur-xl flex items-center justify-center p-3 sm:p-5">
     <div class="absolute inset-0" onclick="closeDeckCompareModal()"></div>
-    <div class="relative z-10 w-full max-w-6xl max-h-[92vh] flex flex-col bg-gradient-to-b from-[#0e1629] to-[#060a14] rounded-3xl border border-purple-500/40 shadow-2xl overflow-hidden">
+    <div class="relative z-10 w-full max-w-6xl max-h-[92vh] flex flex-col bg-gradient-to-b from-[#0e1629] to-[#060a14] rounded-3xl border border-cyan-500/40 shadow-2xl overflow-hidden">
       <div class="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-white/10 shrink-0 bg-[#080f1d]/90 gap-3 flex-wrap">
         <div class="flex items-center gap-3">
-          <div class="p-2.5 rounded-2xl bg-purple-500/20 text-purple-300 border border-purple-500/30">
+          <div class="p-2.5 rounded-2xl bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
             <i data-lucide="git-compare" class="w-5 h-5"></i>
           </div>
           <div>
@@ -6618,11 +6731,11 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-[#080e1a] p-3.5 rounded-2xl border border-white/10">
           <label class="space-y-1">
             <span class="text-[10px] font-bold uppercase tracking-wider text-rose-300">Mazo A (Base)</span>
-            <select id="cmp-deck-a" onchange="renderDeckCompare()" class="w-full bg-[#0c1628] border border-white/15 rounded-xl px-3 py-2 text-xs font-bold text-white focus:border-purple-400 focus:outline-none"></select>
+            <select id="cmp-deck-a" onchange="renderDeckCompare()" class="w-full bg-[#0c1628] border border-white/15 rounded-xl px-3 py-2 text-xs font-bold text-white focus:border-cyan-400 focus:outline-none"></select>
           </label>
           <label class="space-y-1">
             <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-300">Mazo B (Comparar)</span>
-            <select id="cmp-deck-b" onchange="renderDeckCompare()" class="w-full bg-[#0c1628] border border-white/15 rounded-xl px-3 py-2 text-xs font-bold text-white focus:border-purple-400 focus:outline-none"></select>
+            <select id="cmp-deck-b" onchange="renderDeckCompare()" class="w-full bg-[#0c1628] border border-white/15 rounded-xl px-3 py-2 text-xs font-bold text-white focus:border-cyan-400 focus:outline-none"></select>
           </label>
         </div>
         <div id="cmp-body" class="space-y-4"></div>
@@ -6707,7 +6820,7 @@
             <i data-lucide="undo-2" class="w-3.5 h-3.5"></i><span class="hidden sm:inline">Deshacer</span>
           </button>
           <button onclick="duelReset(8000)" class="px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/35 text-xs font-bold transition" title="Reiniciar a 8000 LP">8000</button>
-          <button onclick="duelReset(4000)" class="px-3 py-1.5 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-400/35 text-xs font-bold transition" title="Speed Duel 4000 LP">4000</button>
+          <button onclick="duelReset(4000)" class="px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/35 text-xs font-bold transition" title="Speed Duel 4000 LP">4000</button>
           <button onclick="closeDuelTracker()" class="w-8 h-8 rounded-xl bg-white/5 hover:bg-white/10 flex items-center justify-center text-gray-400 hover:text-white transition">
             <i data-lucide="x" class="w-4 h-4"></i>
           </button>
@@ -6781,7 +6894,7 @@
             </button>
             <div class="h-14 w-px bg-white/10"></div>
             <button onclick="duelRollDice()" class="flex flex-col items-center gap-2 group">
-              <div id="duel-dice-visual" class="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400 via-sky-500 to-blue-700 border-2 border-cyan-200/70 shadow-lg shadow-cyan-500/25 flex items-center justify-center text-white font-black text-2xl font-stats">
+              <div id="duel-dice-visual" class="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400 via-sky-500 to-blue-700 border-2 border-cyan-200/70 shadow-lg shadow-black/30 flex items-center justify-center text-white font-black text-2xl font-stats">
                 6
               </div>
               <span class="text-[11px] font-bold text-cyan-200 group-hover:text-white transition">Lanzar Dado (D6)</span>
@@ -6893,7 +7006,7 @@
             </p>
           </div>
           <div class="grid grid-cols-2 gap-2">
-            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261226v38" target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-black text-xs font-black transition shadow">
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261226v38" target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-black text-xs font-black transition shadow">
               <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
               <span>Abrir</span>
             </a>
