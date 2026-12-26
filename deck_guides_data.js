@@ -426,31 +426,31 @@ var TCG_DECK_GUIDES = {
       }
     },
     "deck_badges": [
-      "8 Nombres Lightsworn",
-      "8 Monstruos OSCURIDAD",
+      "8 Nombres Lightsworn (12 en Main)",
+      "8 Monstruos OSCURIDAD (incl. Gorz)",
       "2 Cantantes (Nv. 2 y 3)",
       "8 Sincronías Edison",
-      "6 Cartas FR (Trad. ES/EN)"
+      "57 Propias + 6 Prestadas"
     ],
     "opening_playbook": [
       {
         "mode": "going_first",
-        "title": "Si Vas 1.º (Construye Cementerio y Presión)",
+        "title": "Si Vas 1.º (Construye Cementerio y Cuida a Gorz)",
         "badge": "TURNO 1",
         "steps": [
-          "Activa SIEMPRE tus aceleradores primero: Charge of the Light Brigade → Solar Recharge (descarta Wulf repetido o copia extra) → Allure of Darkness (si tienes 2+ DARK o un DARK prescindible como Kycoo/Crow).",
-          "Elige tu Normal Summon según la mano: Coloca a Ryko boca abajo (tu mejor apertura segura), baja a Card Trooper (usa Prioridad para moler 3), o baja a Kycoo (1800 ATK que apaga GY rival desde Turno 1) / Jain / Lyla.",
-          "Coloca Solemn Judgment, Mirror Force o Book of Moon para frenar el contraataque; guarda Beckoning Light hasta tener 2+ objetivos fuertes (JD/Honest) en GY."
+          "Activa SIEMPRE tus aceleradores primero: Charge of the Light Brigade → Solar Recharge (descarta Wulf repetido) → Allure of Darkness (con 2+ DARK o un DARK prescindible como Crow/Necro).",
+          "Normal Summon ideal: Coloca Ryko boca abajo (mejor apertura segura), baja Card Trooper (Prioridad para moler 3), o baja Jain / Lyla para presionar.",
+          "Si tienes a Gorz o Tragoedia en mano, evita llenar el backrow innecesariamente; coloca solo Solemn Judgment / Mirror Force cuando realmente frenen el combo rival."
         ]
       },
       {
         "mode": "going_second",
-        "title": "Si Vas 2.º (Fuerza Trampas Antes del Jefe)",
+        "title": "Si Vas 2.º (Heavy Storm / MST / Brain Control → Jefe)",
         "badge": "TURNO 2",
         "steps": [
-          "Limpia o fuerza trampas primero con Lyla (declara Prioridad de Ignición para obligar a tirar Bottomless/Book/Solemn) o con Ryko / Celestia (sacrificando un Wulf molido).",
-          "Si el rival dejó un jefe gigante (Stardust, Goyo, Machina Fortress, Kristya), baja a Blackwing - Gale y usa Prioridad para partirle a la MITAD el ATK/DEF permanentemente antes de sincronizar.",
-          "Solo después de limpiar o cubrirte con Solemn Judgment baja a Judgment Dragon (Prioridad 1000 LP), Dark Armed Dragon (con 3 DARK exactos) o sincroniza a Black Rose / Brionac / Mist Wurm."
+          "Limpia o fuerza trampas primero con Heavy Storm (Prestado), Mystical Space Typhoon, Lyla (Prioridad de Ignición) o Ryko / Celestia (tributando Wulf).",
+          "Usa Brain Control para robar el jefe o muro rival (sincroniza con Gale/Plaguespreader o tributa por Celestia) y Gale para partir a la MITAD el ATK/DEF de jefes como Stardust, Goyo, Fortress o Kristya.",
+          "Con la mesa limpia o cubierto por Solemn Judgment, baja a Judgment Dragon (Prioridad 1000 LP) o Dark Armed Dragon (3 DARK exactos)."
         ]
       },
       {
@@ -458,19 +458,20 @@ var TCG_DECK_GUIDES = {
         "title": "Plan de Rescate (Si Robas Ladrillos o 4+ DARK)",
         "badge": "RESCATE",
         "steps": [
-          "Robaste 1 o 2 Wulf en mano: nunca lo bajes esperando suerte; úsalo de descarte con Solar Recharge, Lumina, Monster Reincarnation o Lightning Vortex (Side), o devuélvelo al tope del Deck con Plaguespreader Zombie para molerlo gratis.",
-          "Te pasaste de 3 OSCURIDAD en GY y tienes DAD en mano: recorta exactamente a 3 desterrando Necro Gardna en batalla, invocando Chaos Sorcerer (quita 1 DARK), reviviendo Plaguespreader (se destierra al salir) o barajando DARK sobrantes con Pot of Avarice.",
-          "Se molieron tus 2 Judgment Dragon al Cementerio: ¡no pasa nada! Coloca Beckoning Light y actívala en la End Phase rival para recuperar ambos JD + Honest de golpe, o usa Monster Reincarnation."
+          "Robaste Wulf en mano: descártalo con Solar Recharge, Lumina, Monster Reincarnation o Lightning Vortex (Side), o devuélvelo al tope del Deck con Plaguespreader Zombie para molerlo gratis.",
+          "Te pasaste de 3 OSCURIDAD en GY teniendo DAD en mano: recorta exactamente a 3 desterrando Necro Gardna, invocando Chaos Sorcerer, reviviendo Plaguespreader o barajando DARK sobrantes con Pot of Avarice.",
+          "Se molieron tus Judgment Dragon: usa Monster Reincarnation o coloca Beckoning Light para recuperarlos junto a Honest en la End Phase rival."
         ]
       }
     ],
     "reference_section": {
-      "title": "Tabla Maestra en Mesa: Tus 8 Sincronías + Conteo Rápido Twilight",
-      "callout_title": "Checklist Mental Antes de Bajar Jefes (Edison 2010)",
+      "title": "Tabla Maestra en Mesa: Tus 8 Sincronías + Conteo Rápido Twilight (V1 Actual)",
+      "callout_title": "Checklist Mental Antes de Bajar Jefes (Edison 2010 · V1)",
       "callout_items": [
-        "8 Nombres Lightsworn (necesitas 4 distintos para JD; Judgment Dragon NO cuenta): Lyla · Ryko · Wulf · Lumina · Celestia · Jain · Ehren · Garoth.",
-        "8 Monstruos OSCURIDAD (para Allure, Chaos y los 3 exactos de DAD): DAD · Chaos Sorcerer · Kycoo · D.D. Crow · Necro Gardna · Tragoedia · Plaguespreader · Gale.",
-        "3 Guerreros en Main (suman +100 ATK c/u a Colossal Fighter y son revivibles en batalla): Garoth · Jain · Ehren (+ el propio Colossal Fighter = 2900–3200+ ATK)."
+        "8 Nombres Lightsworn (12 cartas en Main; necesitas 4 distintos para JD; JD NO cuenta): 2x Lyla · 2x Ryko · 3x Wulf · Lumina · Celestia · Jain · Ehren · Garoth.",
+        "8 Monstruos OSCURIDAD (para Allure, Chaos y los 3 exactos de DAD): DAD · Chaos Sorcerer · Gorz (Prestado) · D.D. Crow · Necro Gardna · Tragoedia · Plaguespreader · Gale.",
+        "6 Prestadas en esta versión: Gorz, Heavy Storm (Main) + 2x Royal Decree, 2x Shadow-Imprisoning Mirror (Side). Ojo: si metes SIM contra Blackwing/Vayu/Zombies, apaga tus DARK en campo/GY (y la Ficha de Gorz).",
+        "Guerreros en Main (+100 ATK c/u a Colossal Fighter y revivibles en batalla): Garoth · Jain · Ehren (+ Necro Gardna = 4 Guerreros)."
       ],
       "headers": [
         "Sincronía (Extra)",
@@ -483,19 +484,19 @@ var TCG_DECK_GUIDES = {
           "Ally of Justice Catastor",
           "Nv. 5",
           "Plaguespreader (2) + Lumina/Trooper/Gardna (3) · Gale (3) + Ryko (2)",
-          "Mata cualquier monstruo no-OSCURIDAD sin cálculo de daño (Stardust, Kristya, Fortress)."
+          "Mata cualquier no-OSCURIDAD sin cálculo de daño (Stardust, Kristya, Fortress)."
         ],
         [
           "Goyo Guardian",
           "Nv. 6",
-          "Plaguespreader (2) + Lyla/Wulf/Kycoo/Jain/Garoth/Ehren (4) · Gale (3) + Nv. 3",
+          "Plaguespreader (2) + Lyla/Wulf/Jain/Garoth/Ehren (4) · Gale (3) + Nv. 3",
           "2800 ATK que roba monstruos rivales en Defensa; enorme ventaja de mesa."
         ],
         [
           "Brionac, Dragon of the Ice Barrier",
           "Nv. 6",
           "Plaguespreader (2) + Nv. 4 · Gale (3) + Nv. 3",
-          "Descarta Wulf/Necro/Plague para rebotar amenazas indestructibles o limpiar antes de OTK."
+          "Descarta Wulf/Necro/Plague para rebotar amenazas o limpiar antes de OTK."
         ],
         [
           "Black Rose Dragon",
@@ -519,7 +520,7 @@ var TCG_DECK_GUIDES = {
           "Colossal Fighter (FR)",
           "Nv. 8",
           "Gale (3) + Celestia/Cyber Dragon (5) · Plaguespreader (2) + Nv. 4 + Ryko (2)",
-          "Guerrero OSCURIDAD 2800+ ATK (+Garoth/Jain/Ehren): revive en loop infinito en batalla."
+          "Guerrero OSCURIDAD 2800+ ATK: revive en loop infinito en batalla."
         ],
         [
           "Mist Wurm",
@@ -1147,6 +1148,10 @@ var TCG_DECK_GUIDES = {
       {
         "bad": "Dejar Mirror Force colocada cuando quieres aprovechar a Gorz",
         "fix": "Solo tienes 2 trampas en Main: usa Trap Dustshoot pronto para mantener tu backrow libre para Gorz."
+      },
+      {
+        "bad": "Confiar solo en Lyla/Ryko contra Skill Drain o Light-Imprisoning Mirror en Game 1",
+        "fix": "Ambas niegan a Lyla y Ryko en campo. Si tu local juega muchos floodgates o Blackwing, sube MST desde el Side sacando a Ehren (o Aurkus) para seguir con solo 2 trampas."
       }
     ],
     "side_guide": [
@@ -1461,6 +1466,111 @@ var TCG_DECK_GUIDES = {
         "what": "Trampa Continua: niega los efectos activados de todos los monstruos OSCURIDAD en el campo y en el Cementerio.",
         "tip": "Reemplaza a 2x Consecrated Light vs Blackwing/Vayu/Zombies. Ojo: niega tus propios DARK en campo/GY (DAD, Chaos, Plaguespreader, Necro, Gale, Kycoo y la Ficha de Gorz); D.D. Crow y el summon de Gorz/Tragoedia sí funcionan."
       }
+    },
+    "deck_badges": [
+      "9 Nombres Lightsworn (15 en Main)",
+      "9 Monstruos OSCURIDAD (incl. Kycoo + Gorz + Gale)",
+      "Solo 2 Trampas (Cero bloqueo a Gorz)",
+      "9 Sincronías (2× Mist Wurm)",
+      "58 Propias + 6 Prestadas · 0 Faltantes"
+    ],
+    "opening_playbook": [
+      {
+        "mode": "going_first",
+        "title": "Si Vas 1.º (Mills Limpios + Trap Dustshoot + Gorz)",
+        "badge": "TURNO 1",
+        "steps": [
+          "Activa Charge → 3x Solar Recharge (15 objetivos Lightsworn: casi nunca falla) → Allure of Darkness (9 DARK en Main).",
+          "Coloca Ryko (3x en Main) boca abajo, o baja Card Trooper (Prioridad muele 3), Kycoo (1800 ATK que bloquea Vayu/Zombies/Frogs/Miracle desde Turno 1) o Aurkus para proteger tus Lightsworn.",
+          "Si abriste Trap Dustshoot, colócala y actívala en el Turno 1 rival para ver/recortar su mano y dejar el backrow vacío listo para Gorz y Tragoedia."
+        ]
+      },
+      {
+        "mode": "going_second",
+        "title": "Si Vas 2.º (Defensa Invisible + Limpieza de Backrow)",
+        "badge": "TURNO 2",
+        "steps": [
+          "No te asustes por tener solo 2 trampas: tus 6 defensas reales están en mano/GY (Gorz, Tragoedia, Necro Gardna, 2x Honest, D.D. Crow) y NO mueren a Heavy Storm ni MST rival.",
+          "Fuerza trampas con 3x Lyla (Prioridad), 3x Ryko, Heavy Storm (Prestado) o Celestia. Con Blackwing - Gale parte a la mitad jefes grandes (Kristya, Stardust, Goyo, Fortress).",
+          "Ajusta 3 DARK en GY o junta 4 nombres Lightsworn (de 9 disponibles) para rematar con Judgment Dragon, DAD o doble Mist Wurm."
+        ]
+      },
+      {
+        "mode": "recovery",
+        "title": "Plan de Rescate & Regla Práctica de MST en Locales",
+        "badge": "RESCATE",
+        "steps": [
+          "Robaste Wulf o se molieron tus jefes (JD/DAD/Chaos/Gorz/Honest): llevas 2x Monster Reincarnation para descartar Wulf/Necro/Plaguespreader y recuperar tu bomba al instante.",
+          "¿Tu local abusa de Skill Drain, Light-Imprisoning Mirror o Black Whirlwind? (LIM y Skill Drain niegan a Lyla y Ryko). Haz 1 solo cambio: saca Ehren (o Aurkus) al Side y sube Mystical Space Typhoon al Main — sigues con 2 trampas y 0 choque con Gorz.",
+          "¿Ves a Aurkus boca arriba? Recuerda que impide seleccionar Lightsworn en campo y GY a AMBOS jugadores: sincronízalo o tribútalo ANTES de activar Lumina o Monster Reincarnation."
+        ]
+      }
+    ],
+    "reference_section": {
+      "title": "Tabla Maestra en Mesa: 9 Sincronías (2× Mist Wurm) + Comparativa V1 vs V2",
+      "callout_title": "Checklist Mental EWC26 Adaptada (0 Faltantes · 58 Propias + 6 Prestadas)",
+      "callout_items": [
+        "9 Nombres Lightsworn (15 cartas en Main; JD NO cuenta): 3x Lyla · 3x Ryko · 3x Wulf · Aurkus · Lumina · Celestia · Jain · Ehren · Garoth.",
+        "9 Monstruos OSCURIDAD: DAD · Chaos Sorcerer · Gorz (Prestado) · Kycoo · D.D. Crow · Necro Gardna · Tragoedia · Plaguespreader · Gale (cubre 2.º D.D. Crow).",
+        "Por qué solo 2 trampas (Mirror Force + Trap Dustshoot): 6 defensas ocultas (Gorz/Tragoedia/Necro/2x Honest/Crow) + 29 monstruos para moler limpio + cero sangrado de LP con Solemn.",
+        "Side bajo Royal Decree: MST, Brain Control, Book of Moon y Lightning Vortex son Mágicas → siguen funcionando con Royal Decree boca arriba."
+      ],
+      "headers": [
+        "Sincronía (Extra · 9)",
+        "Nivel",
+        "Recetas con tus Cartas",
+        "Cuándo Invocarla"
+      ],
+      "rows": [
+        [
+          "Ally of Justice Catastor",
+          "Nv. 5",
+          "Plaguespreader (2) + Lumina/Trooper/Gardna/Aurkus (3) · Gale (3) + Ryko (2)",
+          "Mata cualquier no-OSCURIDAD sin cálculo de daño."
+        ],
+        [
+          "Goyo Guardian",
+          "Nv. 6",
+          "Plaguespreader (2) + Nv. 4 · Gale (3) + Nv. 3 (incl. Aurkus)",
+          "2800 ATK que roba monstruos rivales en Defensa."
+        ],
+        [
+          "Brionac, Dragon of the Ice Barrier",
+          "Nv. 6",
+          "Plaguespreader (2) + Nv. 4 · Gale (3) + Nv. 3",
+          "Descarta Wulf/Necro/Plague para rebotar amenazas antes del OTK."
+        ],
+        [
+          "Black Rose Dragon",
+          "Nv. 7",
+          "Gale (3) + Nv. 4 · Plaguespreader (2) + Celestia/Cyber Dragon (5)",
+          "Reinicio total de mesa."
+        ],
+        [
+          "Ancient Fairy Dragon",
+          "Nv. 7",
+          "Gale (3) + Nv. 4 · Plaguespreader (2) + Celestia/Cyber Dragon (5)",
+          "Rompe Necrovalley/Geartown (+1000 LP) y muro 3000 DEF."
+        ],
+        [
+          "Stardust Dragon",
+          "Nv. 8",
+          "Gale (3) + Celestia/Cyber Dragon (5) · Plaguespreader (2) + Nv. 4 + Ryko (2)",
+          "Protege tus jugadas contra Mirror Force, Torrential y Black Rose."
+        ],
+        [
+          "Colossal Fighter (FR)",
+          "Nv. 8",
+          "Gale (3) + Celestia/Cyber Dragon (5) · Plaguespreader (2) + Nv. 4 + Ryko (2)",
+          "Guerrero OSCURIDAD 2800+ ATK (+Garoth/Jain/Ehren/Necro): loop en batalla."
+        ],
+        [
+          "Mist Wurm (×2 Propias)",
+          "Nv. 9",
+          "Plaguespreader (2) + Nv. 4 + Nv. 3 · Gale (3) + Nv. 4 + Ryko (2)",
+          "Llevas #784 + #951: rebota hasta 3 cartas rivales dos veces por duelo."
+        ]
+      ]
     }
   }
 };

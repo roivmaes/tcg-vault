@@ -24,10 +24,11 @@ CHROME_CANDIDATES = [
     "/usr/bin/chromium-browser",
 ]
 
-DECK_ORDER = ["lightsworn_edison_2010", "ice_barrier_water"]
+DECK_ORDER = ["lightsworn_edison_2010", "lightsworn_emptyjaras_ewc26", "ice_barrier_water"]
 
 ACCENTS = {
-    "lightsworn_edison_2010": ("#b45309", "#f59e0b", "#fffbeb", "#fde68a", "Twilight · Luz & Cementerio"),
+    "lightsworn_edison_2010": ("#b45309", "#f59e0b", "#fffbeb", "#fde68a", "Twilight V1 · Luz & Cementerio"),
+    "lightsworn_emptyjaras_ewc26": ("#5b21b6", "#7c3aed", "#f5f3ff", "#ddd6fe", "Twilight V2 · EWC26 Adaptado (0 Faltantes)"),
     "ice_barrier_water": ("#0369a1", "#0ea5e9", "#f0f9ff", "#bae6fd", "Sincronía & Control AGUA"),
 }
 
@@ -126,7 +127,7 @@ def render_deck_html(deck, guide, mobile=False):
         ("Extra / Side", f"{stats.get('extra_total', 0)} / {stats.get('side_total', 0)}"),
         ("Valor Est.", f"${stats.get('total_cost', 0):.2f}"),
     ]
-    if deck_id == "lightsworn_edison_2010":
+    if deck_id in ("lightsworn_edison_2010", "lightsworn_emptyjaras_ewc26"):
         kpi_items.insert(3, ("Nombres LS", count_unique_lightsworn(deck)))
 
     kpi_html = "".join(
@@ -245,7 +246,9 @@ def render_deck_html(deck, guide, mobile=False):
         items = ""
         for c in sec_cards:
             lb = format_lang_badge(c.get("card_language"))
-            items += f'<li><span class="qty">{c["count"]}×</span> <span class="l-name">{esc(c["name"])}</span> {lb}</li>'
+            is_borr = (c.get("custom_location") or c.get("box_location") or "").lower() == "prestado" or c.get("owned") is False
+            pb = ' <span class="lang-badge prestado-badge">PRESTADO</span>' if is_borr else ""
+            items += f'<li><span class="qty">{c["count"]}×</span> <span class="l-name">{esc(c["name"])}</span> {lb}{pb}</li>'
         list_blocks += f"""
         <div class="list-box">
           <div class="list-title" style="border-left-color:{sec_color};">{esc(sec_label)} ({sec_total})</div>
@@ -272,7 +275,9 @@ def render_deck_html(deck, guide, mobile=False):
             name_es = c.get("name_es") or ""
             rarity_badge = f'<span class="rarity-badge">{esc(rarity)}</span>' if rarity else ""
             lang_badge = format_lang_badge(card_lang)
-            badges_html = f'<div class="card-badges">{lang_badge}{rarity_badge}</div>' if (lang_badge or rarity_badge) else ""
+            is_borr = (c.get("custom_location") or c.get("box_location") or "").lower() == "prestado" or c.get("owned") is False
+            borr_badge = '<span class="lang-badge prestado-badge">PRESTADO</span>' if is_borr else ""
+            badges_html = f'<div class="card-badges">{borr_badge}{lang_badge}{rarity_badge}</div>' if (borr_badge or lang_badge or rarity_badge) else ""
             es_line = f'<div class="card-es">{esc(name_es)}</div>' if name_es and name_es != c["name"] else ""
             stats_html = f'<div class="card-stats">{esc(stats_line)}</div>' if stats_line else ""
             cards_html += f"""
@@ -375,7 +380,7 @@ def build_html(decks, guides, mobile=False):
             <span class="cover-tag" style="color:{dark_col};">{esc(d.get('format'))} · {esc(theme_label)}</span>
           </div>
           <div class="cover-name">{esc(d.get('name'))}</div>
-          <div class="cover-meta">Main {st.get('main_total', 0)} ({st.get('monsters',0)}M / {st.get('spells',0)}S / {st.get('traps',0)}T) · Extra {st.get('extra_total', 0)} · Side {st.get('side_total', 0)} · Total {st.get('owned_count', 0)} cartas · Est. ${st.get('total_cost', 0):.2f}</div>
+          <div class="cover-meta">Main {st.get('main_total', 0)} ({st.get('monsters',0)}M / {st.get('spells',0)}S / {st.get('traps',0)}T) · Extra {st.get('extra_total', 0)} · Side {st.get('side_total', 0)} · {st.get('owned_count', 0)} propias{(' + ' + str(d.get('stats', {}).get('borrowed_count') or sum(c['count'] for c in d.get('cards', []) if (c.get('custom_location') or c.get('box_location') or '').lower() == 'prestado')) + ' prestadas') if any((c.get('custom_location') or c.get('box_location') or '').lower() == 'prestado' for c in d.get('cards', [])) else ''} · Est. ${st.get('total_cost', 0):.2f}</div>
           <div class="cover-desc">{esc(g.get('tagline') or d.get('subtitle'))}</div>
           <div class="cover-pills">{pills}</div>
         </div>
@@ -923,6 +928,7 @@ def build_html(decks, guides, mobile=False):
   .lang-fr {{ background: #e0e7ff; border-color: #818cf8; color: #3730a3; }}
   .lang-es {{ background: #fef3c7; border-color: #f59e0b; color: #92400e; }}
   .lang-en {{ background: #e0f2fe; border-color: #38bdf8; color: #075985; }}
+  .prestado-badge {{ background: #fef3c7; border-color: #d97706; color: #92400e; }}
   .card-es {{
     font-size: 6.9pt;
     color: #64748b;
@@ -959,7 +965,7 @@ def build_html(decks, guides, mobile=False):
   <section class="cover">
     <div class="cover-kicker">Duelist Deckbook Pro · Manual Táctico Actualizado (Dic 2026)</div>
     <h1 class="cover-title">Guía Maestra de Juego</h1>
-    <p class="cover-sub">Cómo jugar al 100% tus 2 mazos físicos activos — con hoja de ruta de Turno 1 vs. Turno 2, plan de rescate ante ladrillos, tablas maestras de Sincronías / Lock AGUA, combos paso a paso, matriz de Side Deck y enciclopedia carta por carta con idioma físico y rareza.</p>
+    <p class="cover-sub">Guía completa de tus <strong>2 versiones de Lightsworn Twilight Edison</strong> (V1 Actual <code>40+8+15</code> y V2 EWC26 Adaptada <code>40+9+15 · 0 Faltantes</code>) más tu mazo <strong>Ice Barrier / AGUA</strong> (<code>40+15+15</code>) — con apertura T1/T2, plan de rescate, tablas de Sincronías, combos, matriz de Side Deck y enciclopedia carta por carta con etiquetas <code>PRESTADO</code>, idioma físico y rareza.</p>
     {cover_cards}
     <div class="cover-guide-box">
       <strong>Cómo usar este manual en mesa:</strong> Antes de cada ronda revisa las secciones <strong>1 (Apertura T1/T2)</strong> y <strong>2 (Tabla Maestra de Sincronías / Lock AGUA)</strong>; entre Duelo 1 y Duelo 2 consulta la <strong>Sección 6 (Side Deck)</strong>; y usa la <strong>Sección 8</strong> para confirmar efectos exactos en Español de tus cartas en Inglés o Francés (<code>FR</code>).
