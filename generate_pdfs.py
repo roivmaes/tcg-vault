@@ -165,24 +165,37 @@ def render_deck_html(deck, guide, mobile=False):
     ref_block_html = ""
     if ref:
         callout_items = "".join(f"<li>{esc(it)}</li>" for it in ref.get("callout_items", []))
-        ths = "".join(f"<th>{esc(h)}</th>" for h in ref.get("headers", []))
-        trs = ""
-        for row in ref.get("rows", []):
-            tds = "".join(
-                f"<td>{'<strong>' + esc(cell) + '</strong>' if idx == 0 else esc(cell)}</td>"
-                for idx, cell in enumerate(row)
-            )
-            trs += f"<tr>{tds}</tr>"
+        headers = ref.get("headers", [])
+        if mobile:
+            ref_cards = ""
+            for row in ref.get("rows", []):
+                if not row:
+                    continue
+                head_txt = esc(row[0])
+                detail_lines = "".join(
+                    f'<div class="mob-ref-row"><strong>{esc(headers[i] if i < len(headers) else "")}:</strong> {esc(cell)}</div>'
+                    for i, cell in enumerate(row[1:], 1)
+                    if str(cell or "").strip()
+                )
+                ref_cards += f'<div class="mob-ref-card"><div class="mob-ref-head">{head_txt}</div>{detail_lines}</div>'
+            ref_data_html = f'<div class="mob-ref-list">{ref_cards}</div>'
+        else:
+            ths = "".join(f"<th>{esc(h)}</th>" for h in headers)
+            trs = ""
+            for row in ref.get("rows", []):
+                tds = "".join(
+                    f"<td>{'<strong>' + esc(cell) + '</strong>' if idx == 0 else esc(cell)}</td>"
+                    for idx, cell in enumerate(row)
+                )
+                trs += f"<tr>{tds}</tr>"
+            ref_data_html = f'<table class="ref-table"><thead><tr>{ths}</tr></thead><tbody>{trs}</tbody></table>'
         ref_block_html = f"""
         <h3 class="block-title">2. {esc(ref.get('title', 'Referencia Rápida en Mesa'))}</h3>
         <div class="ref-callout">
           <div class="ref-callout-title">{esc(ref.get('callout_title', 'Claves en Mesa'))}</div>
           <ul>{callout_items}</ul>
         </div>
-        <table class="ref-table">
-          <thead><tr>{ths}</tr></thead>
-          <tbody>{trs}</tbody>
-        </table>
+        {ref_data_html}
         """
 
     # Section 3: Duel Phases
@@ -224,16 +237,38 @@ def render_deck_html(deck, guide, mobile=False):
         """
 
     # Section 6: Side Deck Guide
-    side_rows = ""
-    for sg in guide.get("side_guide", []):
-        ins = " · ".join(sg.get("in", []))
-        outs = " · ".join(sg.get("out", []))
-        side_rows += f"""
-        <tr>
-          <td><strong>{esc(sg.get('matchup'))}</strong></td>
-          <td class="in-cell">+ {esc(ins)}</td>
-          <td class="out-cell">− {esc(outs)}</td>
-        </tr>
+    if mobile:
+        side_cards = ""
+        for sg in guide.get("side_guide", []):
+            ins = " · ".join(sg.get("in", []))
+            outs = " · ".join(sg.get("out", []))
+            side_cards += f"""
+            <div class="mob-side-card">
+              <div class="mob-side-matchup">{esc(sg.get('matchup'))}</div>
+              <div class="mob-side-in"><span class="mob-side-tag tag-in">+ ENTRA</span> {esc(ins)}</div>
+              <div class="mob-side-out"><span class="mob-side-tag tag-out">− SALE</span> {esc(outs)}</div>
+            </div>
+            """
+        side_block_html = f'<div class="mob-side-list">{side_cards}</div>'
+    else:
+        side_rows = ""
+        for sg in guide.get("side_guide", []):
+            ins = " · ".join(sg.get("in", []))
+            outs = " · ".join(sg.get("out", []))
+            side_rows += f"""
+            <tr>
+              <td><strong>{esc(sg.get('matchup'))}</strong></td>
+              <td class="in-cell">+ {esc(ins)}</td>
+              <td class="out-cell">− {esc(outs)}</td>
+            </tr>
+            """
+        side_block_html = f"""
+        <table class="side-table">
+          <thead>
+            <tr><th>Matchup / Situación</th><th>Entra (+ IN)</th><th>Sale (− OUT)</th></tr>
+          </thead>
+          <tbody>{side_rows}</tbody>
+        </table>
         """
 
     # Section 7: Quick Decklist Summary (with language tag for FR/ES/EN)
@@ -342,12 +377,7 @@ def render_deck_html(deck, guide, mobile=False):
       <div class="mistakes-grid">{mistakes_html}</div>
 
       <h3 class="block-title">6. Matriz de Side Deck por Matchup</h3>
-      <table class="side-table">
-        <thead>
-          <tr><th>Matchup / Situación</th><th>Entra (+ IN)</th><th>Sale (− OUT)</th></tr>
-        </thead>
-        <tbody>{side_rows}</tbody>
-      </table>
+      {side_block_html}
 
       <h3 class="block-title page-break-before">7. Lista Rápida del Mazo (Checklist de Mesa)</h3>
       <div class="list-grid">{list_blocks}</div>
@@ -389,26 +419,126 @@ def build_html(decks, guides, mobile=False):
     decks_html = "".join(render_deck_html(d, guides.get(d["id"], {}), mobile=mobile) for d in ordered)
 
     if mobile:
+        # Ancho 80mm (~1.30x en pantalla iPhone 16 de 393px CSS):
+        # 9.6pt en el PDF se ve como ~16.6px nativos en iPhone 16, 100% legible sin hacer zoom.
         page_css = """
         @page {
-          size: 105mm 210mm;
-          margin: 7.5mm 6mm 10mm 6mm;
+          size: 80mm 166mm;
+          margin: 5.5mm 4.5mm 8.5mm 4.5mm;
           @bottom-center {
-            content: "Duelist Deckbook · Guía iPhone 16 · Pág. " counter(page) " / " counter(pages);
-            font-size: 6.5pt;
+            content: "Duelist Deckbook · iPhone 16 · Pág. " counter(page) " / " counter(pages);
+            font-size: 7.4pt;
             color: #64748b;
             font-family: 'Segoe UI', Arial, sans-serif;
           }
         }
         """
         layout_css = """
-        body { font-size: 8.5pt; line-height: 1.42; }
-        .cover { min-height: 190mm; }
-        .cover-title { font-size: 20pt; }
-        .deck-title { font-size: 13.5pt; }
-        .kpi-row { grid-template-columns: repeat(2, 1fr); gap: 5px; }
-        .playbook-grid, .phases-grid, .mistakes-grid, .list-grid, .card-grid { grid-template-columns: 1fr; }
-        .side-table th, .side-table td, .ref-table th, .ref-table td { font-size: 6.8pt; padding: 4px; }
+        body { font-size: 9.8pt; line-height: 1.48; }
+        .cover { min-height: auto; padding: 14px 12px; justify-content: flex-start; border-radius: 8px; }
+        .cover-kicker { font-size: 7.8pt; letter-spacing: 0.14em; margin-bottom: 6px; }
+        .cover-title { font-size: 19pt; line-height: 1.1; margin-bottom: 8px; }
+        .cover-sub { font-size: 9.2pt; line-height: 1.46; margin-bottom: 12px; }
+        .cover-deck { padding: 10px 11px; margin-bottom: 9px; break-inside: avoid; }
+        .cover-num { font-size: 7.4pt; padding: 2px 6px; }
+        .cover-tag { font-size: 7.8pt; }
+        .cover-name { font-size: 11.8pt; margin: 3px 0; line-height: 1.2; }
+        .cover-meta { font-size: 8.5pt; line-height: 1.38; margin-bottom: 4px; }
+        .cover-desc { font-size: 8.8pt; line-height: 1.42; margin-bottom: 6px; }
+        .cover-pill { font-size: 7.5pt; padding: 2px 6px; }
+        .cover-guide-box { font-size: 8.8pt; line-height: 1.46; padding: 10px 11px; break-inside: avoid; }
+
+        .deck-banner { padding: 11px 11px; margin-bottom: 10px; }
+        .deck-kicker { font-size: 8pt; }
+        .deck-title { font-size: 14.5pt; line-height: 1.18; margin: 3px 0 5px 0; }
+        .deck-tagline { font-size: 9.4pt; line-height: 1.42; margin-bottom: 7px; }
+        .deck-pill { font-size: 7.8pt; padding: 2px 7px; }
+        .comp-bar { height: 7px; margin-bottom: 4px; }
+        .comp-legend { font-size: 8pt; gap: 8px; margin-bottom: 8px; }
+        .kpi-row { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+        .kpi { padding: 6px 6px; }
+        .kpi-label { font-size: 7.4pt; }
+        .kpi-val { font-size: 11.5pt; }
+
+        .golden-box { padding: 10px 11px; margin-bottom: 11px; }
+        .golden-title { font-size: 10pt; margin-bottom: 4px; }
+        .golden-body { font-size: 9.4pt; line-height: 1.46; }
+
+        .block-title { font-size: 11.4pt; line-height: 1.25; margin: 12px 0 7px 0; padding-bottom: 3px; }
+        .playbook-grid, .phases-grid, .mistakes-grid, .list-grid, .card-grid { grid-template-columns: 1fr; gap: 8px; }
+        .pb-card, .phase-card, .combo-card, .mistake-card, .list-box, .card-entry { padding: 9px 10px; border-radius: 7px; }
+        .pb-badge { font-size: 7.5pt; padding: 2px 6px; }
+        .pb-title, .phase-title, .combo-head, .ref-callout-title, .list-title { font-size: 10.4pt; line-height: 1.28; }
+        .phase-num { font-size: 7.4pt; margin-bottom: 2px; }
+        .pb-card ul, .phase-card ul, .ref-callout ul { padding-left: 16px; }
+        .pb-card li, .phase-card li, .ref-callout li { font-size: 9.6pt; line-height: 1.46; margin-bottom: 4px; }
+        .ref-callout { padding: 9px 10px; margin-bottom: 8px; }
+
+        .combo-card { margin-bottom: 8px; }
+        .combo-req, .combo-res { font-size: 9.3pt; line-height: 1.44; margin: 4px 0; }
+        .tag-req, .tag-res { font-size: 7.4pt; padding: 1.5px 6px; }
+        .combo-steps li { font-size: 9.5pt; line-height: 1.46; gap: 6px; margin-bottom: 4.5px; }
+        .step-dot { width: 17px; height: 17px; min-width: 17px; font-size: 7.8pt; margin-top: 2px; }
+
+        .mistake-bad { font-size: 9.8pt; line-height: 1.38; margin-bottom: 4px; }
+        .mistake-fix { font-size: 9.5pt; line-height: 1.46; }
+
+        /* Tarjetas apiladas de Referencia y Side Deck (sin tablas diminutas en móvil) */
+        .mob-ref-list, .mob-side-list { display: flex; flex-direction: column; gap: 7px; margin-bottom: 10px; }
+        .mob-ref-card, .mob-side-card {
+          border: 1px solid #cbd5e1;
+          border-left: 4px solid var(--accent);
+          border-radius: 7px;
+          padding: 8px 10px;
+          background: #ffffff;
+          break-inside: avoid;
+        }
+        .mob-ref-head, .mob-side-matchup {
+          font-size: 10.2pt;
+          font-weight: 900;
+          color: #0f172a;
+          margin-bottom: 4px;
+          line-height: 1.28;
+        }
+        .mob-ref-row {
+          font-size: 9.2pt;
+          line-height: 1.44;
+          color: #1e293b;
+          margin-bottom: 2.5px;
+        }
+        .mob-ref-row strong { color: var(--accent-dark); }
+        .mob-side-in, .mob-side-out {
+          font-size: 9.3pt;
+          line-height: 1.45;
+          margin-bottom: 3.5px;
+        }
+        .mob-side-in { color: #047857; font-weight: 600; }
+        .mob-side-out { color: #b91c1c; }
+        .mob-side-tag {
+          display: inline-block;
+          font-size: 7.2pt;
+          font-weight: 900;
+          padding: 1px 5px;
+          border-radius: 4px;
+          margin-right: 4px;
+          vertical-align: middle;
+        }
+        .tag-in { background: #d1fae5; color: #065f46; }
+        .tag-out { background: #fee2e2; color: #991b1b; }
+
+        .list-box ul { font-size: 9.4pt; }
+        .list-box li { margin-bottom: 4px; gap: 5px; line-height: 1.38; }
+        .qty { min-width: 22px; }
+
+        .sec-head { font-size: 10.6pt; padding: 6px 10px; margin: 11px 0 7px 0; }
+        .card-entry { font-size: 9.4pt; line-height: 1.46; }
+        .card-name { font-size: 10.8pt; line-height: 1.24; }
+        .card-es { font-size: 8.6pt; margin-top: 1px; }
+        .card-role { font-size: 8.8pt; margin-top: 2px; }
+        .card-stats { font-size: 8.6pt; margin: 3px 0; }
+        .rarity-badge, .lang-badge { font-size: 7.4pt; padding: 1.5px 5px; }
+        .card-text, .card-tip { margin-top: 4.5px; }
+        .card-tip { padding: 5.5px 8px; }
         """
     else:
         page_css = """
