@@ -770,18 +770,23 @@
             <p class="text-xs sm:text-sm text-gray-400 mt-1 max-w-2xl">Elige un mazo para ver su lista completa, probar manos iniciales o abrir tu manual táctico en PDF.</p>
           </div>
           <div class="flex items-center gap-2 flex-wrap">
-            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-[11px] font-bold transition shadow">
+            <button onclick="openDeckCompareModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-400/40 text-[11px] font-bold transition shadow">
+              <i data-lucide="git-compare" class="w-3.5 h-3.5 text-purple-300"></i>
+              <span>Comparar Mazos</span>
+            </button>
+            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261226v38" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-[11px] font-bold transition shadow">
               <i data-lucide="book-open" class="w-3.5 h-3.5 text-amber-300"></i>
-              <span>Guía PDF (A4 · 20 p.)</span>
+              <span>Guía PDF (A4 · 30 p.)</span>
             </a>
-            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-[11px] font-bold transition shadow">
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261226v38" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-[11px] font-bold transition shadow">
               <i data-lucide="smartphone" class="w-3.5 h-3.5 text-cyan-300"></i>
-              <span>Guía PDF (iPhone · 48 p.)</span>
+              <span>Guía PDF (iPhone · 69 p.)</span>
             </a>
             <div id="deck-overview-summary" class="text-[11px] font-mono text-gray-400 px-3 py-1.5 rounded-xl bg-white/5 border border-white/10"></div>
           </div>
         </div>
-        <div id="deck-gallery" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+        <div id="deck-format-filters" class="flex items-center gap-1.5 flex-wrap"></div>
+        <div id="deck-gallery" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5"></div>
       </div>
 
       <!-- DETALLE DEL MAZO SELECCIONADO (#/decks/<mazo>) -->
@@ -915,6 +920,7 @@
               <div id="curve-high" class="font-black text-cyan-300 font-stats text-lg">0</div>
             </div>
           </div>
+          <div id="deck-attrs-levels" class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3"></div>
         </div>
 
       </div>
@@ -943,8 +949,8 @@
             <button onclick="setDeckGuideTab('combos')" data-gtab="combos" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🔥 5 Combos</button>
             <button onclick="setDeckGuideTab('mistakes')" data-gtab="mistakes" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">⚠️ Errores</button>
             <button onclick="setDeckGuideTab('side')" data-gtab="side" class="guide-tab-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 text-gray-300 hover:text-white border border-white/10 transition">🟦 Side Deck</button>
-            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 transition" title="Abrir Guía Maestra PDF (A4)">📄 A4</a>
-            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261221v32" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 transition" title="Abrir Guía Móvil PDF (iPhone)">📱 iPhone</a>
+            <a href="Guia_Maestra_Mazos_Duelist_Deckbook.pdf?v=20261226v38" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 transition" title="Abrir Guía Maestra PDF (A4)">📄 A4</a>
+            <a href="Guia_Movil_iPhone_Duelist_Deckbook.pdf?v=20261226v38" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 transition" title="Abrir Guía Móvil PDF (iPhone)">📱 iPhone</a>
           </div>
         </div>
 
@@ -1011,6 +1017,12 @@
             </button>
           </div>
 
+          <button onclick="toggleDeckChecklistMode()" id="btn-deck-checklist" class="flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-[#091322] hover:bg-emerald-500/15 text-gray-300 hover:text-emerald-200 border border-white/10 text-[11px] font-bold transition shrink-0" title="Modo Checklist para enfundar cartas (se guarda en tu navegador)">
+            <i data-lucide="check-square" class="w-3.5 h-3.5"></i>
+            <span class="hidden sm:inline">Checklist</span>
+            <span id="deck-checklist-progress" class="hidden font-mono text-[10px] px-1.5 py-0.2 rounded bg-black/50 text-emerald-300">0/0</span>
+          </button>
+
           <div class="flex items-center p-1 bg-[#091322] rounded-xl border border-white/10 shrink-0 shadow-inner">
             <button onclick="setDeckViewDensity('standard')" id="btn-deck-density-standard" class="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-[#162844] text-cyan-300 border border-cyan-500/30 text-[11px] font-bold transition" title="Vista Estándar con detalles">
               <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
@@ -1024,6 +1036,9 @@
         </div>
 
       </div>
+
+      <!-- FILTROS RÁPIDOS DENTRO DEL MAZO -->
+      <div id="deck-quick-filters" class="flex items-center justify-between gap-2 flex-wrap -mt-3"></div>
 
       <!-- AVISO SIN RESULTADOS EN BÚSQUEDA INTERNA DE MAZO -->
       <div id="deck-search-empty" class="hidden glass-panel rounded-3xl py-14 text-center space-y-3">
@@ -2082,7 +2097,7 @@
       const tag = (t && t.tagName) || '';
       if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (t && t.isContentEditable)) return;
       if (routeState.tab !== 'decks' || !routeState.deckSlug) return;
-      const modalOpen = ['full-image-modal', 'share-modal', 'card-modal', 'hand-simulator-modal', 'command-palette-modal', 'duel-tracker-modal'].some(id => {
+      const modalOpen = ['full-image-modal', 'share-modal', 'card-modal', 'hand-simulator-modal', 'command-palette-modal', 'duel-tracker-modal', 'deck-compare-modal', 'side-assistant-modal'].some(id => {
         const m = document.getElementById(id);
         return m && !m.classList.contains('hidden');
       });
@@ -2236,6 +2251,16 @@
         const pdfModal = document.getElementById('pdf-guides-modal');
         if (pdfModal && !pdfModal.classList.contains('hidden')) {
           if (e.key === 'Escape') closePdfGuidesModal();
+          return;
+        }
+        const cmpModal = document.getElementById('deck-compare-modal');
+        if (cmpModal && !cmpModal.classList.contains('hidden')) {
+          if (e.key === 'Escape') closeDeckCompareModal();
+          return;
+        }
+        const sideModal = document.getElementById('side-assistant-modal');
+        if (sideModal && !sideModal.classList.contains('hidden')) {
+          if (e.key === 'Escape') closeSideAssistantModal();
           return;
         }
         const shareModal = document.getElementById('share-modal');
@@ -2818,9 +2843,29 @@
     }
 
     // ----- Galería general (#/decks) -----
+    let deckOverviewFormatFilter = 'all';
+    let deckQuickFilter = 'all';
+    let deckChecklistMode = false;
+    let simPostSideLabel = '';
+    let simPreSideCards = [];
+    let sideAssistMatchupIdx = 0;
+
+    function setDeckOverviewFormat(fmt) {
+      deckOverviewFormatFilter = fmt;
+      renderDeckOverview();
+    }
+
+    function getDeckFormatBucket(deck) {
+      const f = String(deck?.format || '').toLowerCase();
+      if (f.includes('edison')) return 'edison';
+      if (f.includes('avanzado') || f.includes('tcg')) return 'advanced';
+      return 'other';
+    }
+
     function renderDeckOverview() {
       const grid = document.getElementById('deck-gallery');
       const summary = document.getElementById('deck-overview-summary');
+      const filtersBar = document.getElementById('deck-format-filters');
       if (!grid) return;
       const activeDecks = allDecks.filter(d => !d.is_variant);
       const variantCount = allDecks.length - activeDecks.length;
@@ -2829,7 +2874,26 @@
         ? `${activeDecks.length} mazos activos + ${variantCount} variante meta · valor activos $${totalCost.toFixed(2)} USD`
         : `${allDecks.length} mazos · valor total $${totalCost.toFixed(2)} USD`;
 
-      const cards = allDecks.map((deck, idx) => {
+      if (filtersBar) {
+        const cntAll = allDecks.length;
+        const cntEd = allDecks.filter(d => getDeckFormatBucket(d) === 'edison').length;
+        const cntAdv = allDecks.filter(d => getDeckFormatBucket(d) === 'advanced').length;
+        const defs = [
+          ['all', `Todos (${cntAll})`],
+          ...(cntEd ? [['edison', `🟡 Edison 2010 (${cntEd})`]] : []),
+          ...(cntAdv ? [['advanced', `🔵 Avanzado TCG (${cntAdv})`]] : []),
+        ];
+        filtersBar.innerHTML = defs.map(([k, lbl]) => {
+          const act = deckOverviewFormatFilter === k;
+          return `<button onclick="setDeckOverviewFormat('${k}')" class="px-3 py-1.5 rounded-xl text-[11px] font-bold border transition ${act ? 'bg-cyan-600 text-white border-cyan-300 shadow' : 'bg-white/5 hover:bg-white/10 text-gray-300 border-white/10'}">${lbl}</button>`;
+        }).join('');
+      }
+
+      const visibleDecks = allDecks
+        .map((deck, idx) => ({ deck, idx }))
+        .filter(({ deck }) => deckOverviewFormatFilter === 'all' || getDeckFormatBucket(deck) === deckOverviewFormatFilter);
+
+      const cards = visibleDecks.map(({ deck, idx }) => {
         const t = deckTheme(deck);
         const c = deckCounts(deck);
         const total = c.main + c.extra + c.side;
@@ -2954,8 +3018,15 @@
       const navBtns = n > 1 ? `
         <a href="${deckHref(prev)}" title="Mazo anterior ( [ )" aria-label="Mazo anterior" class="p-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-300 hover:text-white border border-white/10 transition"><i data-lucide="chevron-left" class="w-4 h-4"></i></a>
         <a href="${deckHref(next)}" title="Mazo siguiente ( ] )" aria-label="Mazo siguiente" class="p-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-300 hover:text-white border border-white/10 transition"><i data-lucide="chevron-right" class="w-4 h-4"></i></a>` : '';
+      const hasSideGuide = typeof TCG_DECK_GUIDES !== 'undefined' && (TCG_DECK_GUIDES[activeDeck.id]?.side_guide || []).length > 0;
       act.innerHTML = `
         ${navBtns}
+        <button onclick="openDeckCompareModal(activeDeckIndex)" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-400/35 text-xs font-semibold transition" title="Comparar este mazo con otra versión">
+          <i data-lucide="git-compare" class="w-3.5 h-3.5"></i><span class="hidden sm:inline">Comparar</span>
+        </button>
+        ${hasSideGuide ? `<button onclick="openSideAssistantModal(0)" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/35 text-xs font-semibold transition" title="Abrir Asistente Interactivo de Side Deck">
+          <i data-lucide="arrow-left-right" class="w-3.5 h-3.5"></i><span class="hidden sm:inline">Side Interactivo</span>
+        </button>` : ''}
         <button onclick="copyDeckLink()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-cyan-500/30 text-xs font-semibold transition" title="Copiar enlace directo">
           <i data-lucide="link-2" class="w-3.5 h-3.5"></i><span>Copiar enlace</span>
         </button>`;
@@ -3108,6 +3179,52 @@
     function clearDeckSearch() {
       const searchInput = document.getElementById('deck-internal-search');
       if (searchInput) searchInput.value = '';
+      deckQuickFilter = 'all';
+      renderDeckView();
+    }
+
+    function setDeckQuickFilter(key) {
+      deckQuickFilter = key;
+      renderDeckView();
+    }
+
+    function getDeckChecklistKey(deck) {
+      return 'tcg_deck_checklist_' + (deck?.id || 'default');
+    }
+
+    function getDeckChecklistSet(deck) {
+      try {
+        const raw = localStorage.getItem(getDeckChecklistKey(deck));
+        return new Set(raw ? JSON.parse(raw) : []);
+      } catch (e) {
+        return new Set();
+      }
+    }
+
+    function saveDeckChecklistSet(deck, setObj) {
+      try {
+        localStorage.setItem(getDeckChecklistKey(deck), JSON.stringify([...setObj]));
+      } catch (e) {}
+    }
+
+    function toggleDeckChecklistMode() {
+      deckChecklistMode = !deckChecklistMode;
+      renderDeckView();
+    }
+
+    function toggleDeckChecklistCard(cardKey, ev) {
+      if (ev) ev.stopPropagation();
+      if (!activeDeck) return;
+      const setObj = getDeckChecklistSet(activeDeck);
+      if (setObj.has(cardKey)) setObj.delete(cardKey);
+      else setObj.add(cardKey);
+      saveDeckChecklistSet(activeDeck, setObj);
+      renderDeckView();
+    }
+
+    function resetDeckChecklist() {
+      if (!activeDeck) return;
+      saveDeckChecklistSet(activeDeck, new Set());
       renderDeckView();
     }
 
@@ -3190,7 +3307,123 @@
       const clearBtn = document.getElementById('clear-deck-search');
       if (clearBtn) clearBtn.classList.toggle('hidden', query.length === 0);
 
+      const matchesQuick = (c, key) => {
+        if (key === 'all') return true;
+        const loc = (c.custom_location || c.box_location || '').toLowerCase();
+        const lang = (c.card_language || '').toLowerCase();
+        const attr = (c.attribute || '').toUpperCase();
+        const nm = (c.name || '').toLowerCase();
+        const tp = (c.type || '').toLowerCase();
+        if (key === 'borrowed') return loc === 'prestado';
+        if (key === 'missing') return loc === 'faltante';
+        if (key === 'fr') return lang.includes('franc') || lang === 'fr';
+        if (key === 'es') return lang.includes('espa') || lang === 'es';
+        if (key === 'tuner') return tp.includes('tuner');
+        if (key === 'dark') return attr === 'DARK';
+        if (key === 'light') return attr === 'LIGHT';
+        if (key === 'water') return attr === 'WATER';
+        if (key === 'lightsworn') return nm.includes('lightsworn');
+        if (key === 'handtrap') return ['honest', 'd.d. crow', 'gorz the emissary of darkness', 'tragoedia', 'necro gardna', 'ash blossom & joyous spring', 'effect veiler', 'nibiru, the primal being', 'droll & lock bird', 'infinite impermanence'].includes(nm);
+        return true;
+      };
+
+      const quickDefs = [
+        ['all', 'Todas'],
+        ['borrowed', '🟡 Prestadas'],
+        ['missing', '🔴 Faltantes'],
+        ['fr', '🇫🇷 FR'],
+        ['es', '🇪🇸 ES'],
+        ['tuner', '🎼 Cantantes'],
+        ['dark', '🟣 DARK'],
+        ['light', '✨ LIGHT'],
+        ['water', '💧 WATER'],
+        ['lightsworn', '☀️ Lightsworn'],
+        ['handtrap', '🛡️ Handtraps / Def.'],
+      ];
+      const availableQuick = quickDefs.filter(([k]) => k === 'all' || activeDeck.cards.some(c => matchesQuick(c, k)));
+      if (!availableQuick.some(([k]) => k === deckQuickFilter)) deckQuickFilter = 'all';
+
+      const qfContainer = document.getElementById('deck-quick-filters');
+      const chkSet = getDeckChecklistSet(activeDeck);
+      const totalUniqueEntries = activeDeck.cards.length;
+      const checkedEntries = activeDeck.cards.filter(c => chkSet.has(`${c.section}::${c.name.toLowerCase()}`)).length;
+      const chkBtn = document.getElementById('btn-deck-checklist');
+      const chkProg = document.getElementById('deck-checklist-progress');
+      if (chkBtn) {
+        chkBtn.className = deckChecklistMode
+          ? 'flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-emerald-600/80 text-white border border-emerald-300 text-[11px] font-bold transition shrink-0 shadow'
+          : 'flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-[#091322] hover:bg-emerald-500/15 text-gray-300 hover:text-emerald-200 border border-white/10 text-[11px] font-bold transition shrink-0';
+      }
+      if (chkProg) {
+        chkProg.textContent = `${checkedEntries}/${totalUniqueEntries}`;
+        chkProg.classList.toggle('hidden', !deckChecklistMode && checkedEntries === 0);
+      }
+
+      if (qfContainer) {
+        const pills = availableQuick.map(([k, lbl]) => {
+          const cnt = k === 'all'
+            ? activeDeck.cards.reduce((s, c) => s + (c.count || 1), 0)
+            : activeDeck.cards.filter(c => matchesQuick(c, k)).reduce((s, c) => s + (c.count || 1), 0);
+          const act = deckQuickFilter === k;
+          return `<button onclick="setDeckQuickFilter('${k}')" class="px-2.5 py-1 rounded-xl text-[10px] font-bold border transition whitespace-nowrap ${act ? 'bg-cyan-600 text-white border-cyan-300 shadow' : 'bg-white/5 hover:bg-white/10 text-gray-300 border-white/10'}">${lbl} <span class="font-mono opacity-80">${cnt}</span></button>`;
+        }).join('');
+        const chkNotice = deckChecklistMode
+          ? `<div class="flex items-center gap-2 text-[10px] font-bold text-emerald-300"><span class="px-2 py-0.5 rounded-lg bg-emerald-500/15 border border-emerald-400/30">Modo Checklist activo: haz clic en cada carta para marcarla (${checkedEntries}/${totalUniqueEntries})</span>${checkedEntries ? `<button onclick="resetDeckChecklist()" class="px-2 py-0.5 rounded-lg bg-white/5 hover:bg-rose-500/20 text-rose-200 border border-white/10 transition">Reiniciar</button>` : ''}</div>`
+          : '';
+        qfContainer.innerHTML = `<div class="flex items-center gap-1.5 flex-wrap">${pills}</div>${chkNotice}`;
+      }
+
+      // Render Attributes & Exact Levels breakdown inside hero
+      const alBox = document.getElementById('deck-attrs-levels');
+      if (alBox) {
+        const attrMeta = {
+          LIGHT:  { cls: 'bg-amber-400', label: 'LIGHT' },
+          DARK:   { cls: 'bg-purple-400', label: 'DARK' },
+          WATER:  { cls: 'bg-sky-400', label: 'WATER' },
+          EARTH:  { cls: 'bg-lime-500', label: 'EARTH' },
+          FIRE:   { cls: 'bg-rose-500', label: 'FIRE' },
+          WIND:   { cls: 'bg-emerald-400', label: 'WIND' },
+        };
+        const attrCounts = {};
+        const lvlCounts = {};
+        let mSum = 0;
+        monstersAll.forEach(m => {
+          const cnt = m.count || 1;
+          mSum += cnt;
+          const a = (m.attribute || 'OTRO').toUpperCase();
+          attrCounts[a] = (attrCounts[a] || 0) + cnt;
+          const lv = m.level || 0;
+          if (lv > 0) lvlCounts[lv] = (lvlCounts[lv] || 0) + cnt;
+        });
+        const attrEntries = Object.entries(attrCounts).sort((a, b) => b[1] - a[1]);
+        const lvlEntries = Object.entries(lvlCounts).sort((a, b) => Number(a[0]) - Number(b[0]));
+        const maxLvl = Math.max(1, ...lvlEntries.map(x => x[1]));
+        alBox.innerHTML = `
+          <div class="bg-[#080d1a] p-3 rounded-xl border border-white/[0.06] space-y-2">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-gray-400">Atributos (Main · ${mSum} monstruos)</div>
+            <div class="flex h-2 rounded-full overflow-hidden bg-black/60 border border-white/10">
+              ${attrEntries.map(([a, v]) => `<span class="${(attrMeta[a]?.cls) || 'bg-gray-400'}" style="width:${(v / Math.max(1, mSum)) * 100}%" title="${a}: ${v}"></span>`).join('')}
+            </div>
+            <div class="flex flex-wrap gap-1.5 text-[10px] font-mono">
+              ${attrEntries.map(([a, v]) => `<span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-gray-200 flex items-center gap-1"><i class="w-2 h-2 rounded-full ${(attrMeta[a]?.cls) || 'bg-gray-400'}"></i>${a}: <strong>${v}</strong></span>`).join('')}
+            </div>
+          </div>
+          <div class="bg-[#080d1a] p-3 rounded-xl border border-white/[0.06] space-y-2">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-gray-400">Niveles Exactos (Main)</div>
+            <div class="flex items-end gap-1.5 h-10 pt-1">
+              ${lvlEntries.map(([lv, v]) => `
+                <div class="flex-1 flex flex-col items-center gap-0.5" title="Nivel ${lv}: ${v} carta(s)">
+                  <span class="text-[9px] font-mono font-bold text-cyan-200">${v}</span>
+                  <div class="w-full rounded-t bg-gradient-to-t from-cyan-600 to-amber-400" style="height:${Math.max(4, Math.round((v / maxLvl) * 26))}px"></div>
+                  <span class="text-[9px] font-mono text-gray-500">N${lv}</span>
+                </div>`).join('')}
+            </div>
+          </div>
+        `;
+      }
+
       const matchesQuery = (c) => {
+        if (!matchesQuick(c, deckQuickFilter)) return false;
         if (!query) return true;
         return (c.name || '').toLowerCase().includes(query) ||
                (c.name_es || '').toLowerCase().includes(query) ||
@@ -3233,7 +3466,7 @@
 
       const totalMatched = monsters.length + spells.length + traps.length + extra.length + side.length;
       const emptyBanner = document.getElementById('deck-search-empty');
-      if (emptyBanner) emptyBanner.classList.toggle('hidden', totalMatched > 0 || !query);
+      if (emptyBanner) emptyBanner.classList.toggle('hidden', totalMatched > 0 || (!query && deckQuickFilter === 'all'));
 
       renderDeckGrid('deck-monsters-grid', monsters, 'lg:grid-cols-6');
       renderDeckGrid('deck-spells-grid', spells, 'lg:grid-cols-5');
@@ -3412,9 +3645,14 @@
       } else if (deckGuideActiveTab === 'side') {
         box.innerHTML = `
           <div class="space-y-2.5">
-            ${(guide.side_guide || []).map(s => `
+            ${(guide.side_guide || []).map((s, sIdx) => `
               <div class="rounded-2xl p-3.5 bg-[#080f1d] border border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-3">
-                <div class="text-xs font-black text-white md:w-1/4">${escHtml(s.matchup)}</div>
+                <div class="md:w-1/4 space-y-1.5">
+                  <div class="text-xs font-black text-white">${escHtml(s.matchup)}</div>
+                  <button onclick="openSideAssistantModal(${sIdx})" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/30 text-cyan-200 border border-cyan-400/35 text-[10px] font-bold transition">
+                    <i data-lucide="dices" class="w-3 h-3"></i> Simular Post-Side
+                  </button>
+                </div>
                 <div class="flex-1 flex flex-wrap items-center gap-1.5">
                   <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">+IN</span>
                   ${(s.in || []).map(x => `<span class="text-[11px] px-2 py-0.5 rounded-lg bg-emerald-950/60 text-emerald-100 border border-emerald-500/20">${escHtml(x)}</span>`).join('')}
@@ -3458,11 +3696,17 @@
         const rarMeta = getRarityMeta(card.rarity || (invMatch && invMatch.rarity));
         const rarTierAttr = rarMeta ? `data-rarity-tier="${rarMeta.tier}"` : '';
         const physLangMeta = getPhysLangMeta(card.card_language || (invMatch && invMatch.card_language));
+        const chkKey = `${card.section}::${(card.name || '').toLowerCase()}`;
+        const safeChkKey = escJsAttr(chkKey);
+        const isChecked = getDeckChecklistSet(activeDeck).has(chkKey);
+        const clickHandler = deckChecklistMode
+          ? `toggleDeckChecklistCard('${safeChkKey}', event)`
+          : `openDeckCardModal('${safeName}', '${safeSection}')`;
 
         if (deckViewDensity === 'compact') {
           return `
-            <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')" title="${escHtml(dispName)}${isBorrowed ? ' [Prestado]' : (isMissing ? ' [Faltante]' : '')}${tipInfo ? ' — 💡 ' + escHtml(tipInfo.role) : ''}">
-              <div ${rarTierAttr} class="tcg-card relative bg-[#0d1424] rounded-xl overflow-hidden border ${style.border} transition-all duration-200 cursor-pointer flex flex-col h-full shadow">
+            <div class="card-container group" onclick="${clickHandler}" title="${escHtml(dispName)}${isBorrowed ? ' [Prestado]' : (isMissing ? ' [Faltante]' : '')}${tipInfo ? ' — 💡 ' + escHtml(tipInfo.role) : ''}">
+              <div ${rarTierAttr} class="tcg-card ${isChecked && deckChecklistMode ? 'opacity-60 ring-2 ring-emerald-400' : ''} relative bg-[#0d1424] rounded-xl overflow-hidden border ${style.border} transition-all duration-200 cursor-pointer flex flex-col h-full shadow">
                 <div class="h-1 w-full ${style.topBar}"></div>
                 <div class="relative w-full aspect-[293/427] bg-[#050811] overflow-hidden flex items-center justify-center p-1">
                   <img
@@ -3471,6 +3715,7 @@
                     loading="lazy"
                     class="w-full h-full object-contain rounded transition-transform duration-200 group-hover:scale-105"
                   >
+                  ${isChecked ? `<span class="absolute inset-x-1 top-1/2 -translate-y-1/2 py-0.5 text-center text-[9px] font-black bg-emerald-500/95 text-black rounded shadow z-30">✓ LISTA</span>` : ''}
                   ${isBorrowed ? `<span class="absolute top-1.5 left-1.5 text-[8px] font-black px-1.5 py-0.2 rounded-md bg-amber-500/90 text-black shadow z-20">Prestado</span>` : (isMissing ? `<span class="absolute top-1.5 left-1.5 text-[8px] font-black px-1.5 py-0.2 rounded-md bg-rose-500/90 text-white shadow z-20">Faltante</span>` : '')}
                   <span class="absolute top-1.5 right-1.5 text-[10px] font-black px-1.5 py-0.2 rounded-md bg-cyan-500 text-black shadow font-stats z-20">
                     x${card.count}
@@ -3502,8 +3747,8 @@
         `);
 
         return `
-          <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')">
-            <div ${rarTierAttr} class="tcg-card relative bg-[#0d1424] rounded-2xl overflow-hidden border ${style.border} ${style.glow} transition-all duration-300 cursor-pointer flex flex-col h-full shadow-lg">
+          <div class="card-container group" onclick="${clickHandler}">
+            <div ${rarTierAttr} class="tcg-card ${isChecked && deckChecklistMode ? 'opacity-65 ring-2 ring-emerald-400' : ''} relative bg-[#0d1424] rounded-2xl overflow-hidden border ${style.border} ${style.glow} transition-all duration-300 cursor-pointer flex flex-col h-full shadow-lg">
               
               <div class="h-1.5 w-full ${style.topBar}"></div>
               <div class="foil-overlay absolute inset-0 z-10 pointer-events-none"></div>
@@ -3516,6 +3761,7 @@
                   class="w-full h-full object-contain rounded-lg transition-transform duration-300 group-hover:scale-105"
                 >
                 
+                ${isChecked ? `<span class="absolute inset-x-3 top-1/2 -translate-y-1/2 py-1 text-center text-[10px] font-black tracking-widest bg-emerald-500/95 text-black rounded-lg shadow-xl z-30">✓ ENFUNDADA</span>` : ''}
                 <span class="absolute top-3 right-3 text-xs font-black px-2.5 py-0.5 rounded-lg bg-cyan-500 text-black shadow-lg font-stats z-20">
                   x${card.count}
                 </span>
@@ -4423,6 +4669,12 @@
         return;
       }
 
+      simPostSideLabel = '';
+      simPreSideCards = [];
+      const psBanner = document.getElementById('sim-postside-banner');
+      if (psBanner) psBanner.classList.add('hidden');
+      const mcBox = document.getElementById('sim-monte-carlo');
+      if (mcBox) mcBox.innerHTML = 'Pulsa «Simular 1,000 manos» para medir el % real de aperturas explosivas, sólidas, lentas y ladrillos (funciona Pre-Side y Post-Side).';
       document.getElementById('sim-deck-name').innerText = `Mazo: ${activeDeck.name} (${activeDeck.stats?.main_total || activeDeck.cards.length} cartas Main)`;
 
       simulatedDeckCards = [];
@@ -5266,6 +5518,442 @@
     }
 
     // ==========================================
+    // COMPARADOR DE MAZOS (DIFF VISUAL)
+    // ==========================================
+    function openDeckCompareModal(defaultAIdx = null) {
+      if (allDecks.length < 2) {
+        showToast('Necesitas al menos 2 mazos para comparar.', 'info');
+        return;
+      }
+      const selA = document.getElementById('cmp-deck-a');
+      const selB = document.getElementById('cmp-deck-b');
+      if (!selA || !selB) return;
+      const opts = allDecks.map((d, i) => `<option value="${i}">${escHtml(d.short_name || d.name)} (${escHtml(d.format || '')})</option>`).join('');
+      selA.innerHTML = opts;
+      selB.innerHTML = opts;
+
+      const idxLS1 = allDecks.findIndex(d => d.id === 'lightsworn_edison_2010');
+      const idxLS2 = allDecks.findIndex(d => d.id === 'lightsworn_emptyjaras_ewc26');
+      let a = defaultAIdx != null ? defaultAIdx : (idxLS1 !== -1 ? idxLS1 : 0);
+      let b = (a === idxLS1 && idxLS2 !== -1) ? idxLS2 : (a === 0 ? 1 : 0);
+      if (a === b) b = (a + 1) % allDecks.length;
+      selA.value = String(a);
+      selB.value = String(b);
+
+      renderDeckCompare();
+      document.getElementById('deck-compare-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDeckCompareModal() {
+      const m = document.getElementById('deck-compare-modal');
+      if (m) m.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function computeDeckDiff(deckA, deckB) {
+      const mapSec = (deck, mode) => {
+        const counts = {};
+        const cards = {};
+        (deck.cards || []).forEach(c => {
+          const isMain = c.section === 'monsters' || c.section === 'spells' || c.section === 'traps';
+          if ((mode === 'main' && isMain) || mode === c.section) {
+            const k = (c.name || '').toLowerCase();
+            counts[k] = (counts[k] || 0) + (c.count || 1);
+            if (!cards[k]) cards[k] = c;
+          }
+        });
+        return { counts, cards };
+      };
+      const diffMode = (mode) => {
+        const a = mapSec(deckA, mode);
+        const b = mapSec(deckB, mode);
+        const keys = [...new Set([...Object.keys(a.counts), ...Object.keys(b.counts)])];
+        const removed = [], added = [];
+        keys.forEach(k => {
+          const ca = a.counts[k] || 0;
+          const cb = b.counts[k] || 0;
+          if (ca > cb) removed.push({ card: a.cards[k], count: ca - cb });
+          else if (cb > ca) added.push({ card: b.cards[k], count: cb - ca });
+        });
+        removed.sort((x, y) => (x.card.name || '').localeCompare(y.card.name || ''));
+        added.sort((x, y) => (x.card.name || '').localeCompare(y.card.name || ''));
+        return { removed, added };
+      };
+      const statsFor = (d) => {
+        const mainM = (d.cards || []).filter(c => c.section === 'monsters');
+        const lsCnt = mainM.filter(c => (c.name || '').toLowerCase().includes('lightsworn') && (c.name || '').toLowerCase() !== 'judgment dragon').reduce((s, c) => s + (c.count || 1), 0);
+        const lsUniq = new Set(mainM.filter(c => (c.name || '').toLowerCase().includes('lightsworn') && (c.name || '').toLowerCase() !== 'judgment dragon').map(c => c.name.toLowerCase())).size;
+        const darkCnt = mainM.filter(c => (c.attribute || '').toUpperCase() === 'DARK').reduce((s, c) => s + (c.count || 1), 0);
+        const borr = d.stats?.borrowed_count || (d.cards || []).filter(c => (c.custom_location || c.box_location || '').toLowerCase() === 'prestado').reduce((s, c) => s + (c.count || 1), 0);
+        const miss = d.stats?.missing_count || 0;
+        return {
+          main: `${d.stats?.main_total || 0} (${d.stats?.monsters || 0}M/${d.stats?.spells || 0}S/${d.stats?.traps || 0}T)`,
+          extra: d.stats?.extra_total || 0,
+          side: d.stats?.side_total || 0,
+          ls: `${lsCnt} (${lsUniq} nombres)`,
+          dark: darkCnt,
+          owned: d.stats?.owned_count || 0,
+          borrowed: borr,
+          missing: miss,
+          cost: `$${(d.stats?.total_cost || 0).toFixed(2)}`
+        };
+      };
+      return {
+        main: diffMode('main'),
+        extra: diffMode('extra'),
+        side: diffMode('side'),
+        statsA: statsFor(deckA),
+        statsB: statsFor(deckB)
+      };
+    }
+
+    function renderDeckCompare() {
+      const selA = document.getElementById('cmp-deck-a');
+      const selB = document.getElementById('cmp-deck-b');
+      const body = document.getElementById('cmp-body');
+      if (!selA || !selB || !body) return;
+      const dA = allDecks[parseInt(selA.value, 10)];
+      const dB = allDecks[parseInt(selB.value, 10)];
+      if (!dA || !dB) return;
+
+      const diff = computeDeckDiff(dA, dB);
+      const sRows = [
+        ['Main (M/S/T)', diff.statsA.main, diff.statsB.main],
+        ['Extra / Side', `${diff.statsA.extra} / ${diff.statsA.side}`, `${diff.statsB.extra} / ${diff.statsB.side}`],
+        ['Lightsworn Main', diff.statsA.ls, diff.statsB.ls],
+        ['Monstruos DARK', diff.statsA.dark, diff.statsB.dark],
+        ['Propias / Prestadas', `${diff.statsA.owned} / ${diff.statsA.borrowed}`, `${diff.statsB.owned} / ${diff.statsB.borrowed}`],
+        ['Valor Est. (USD)', diff.statsA.cost, diff.statsB.cost],
+      ];
+
+      const renderDiffCard = (item, kind) => {
+        const cls = kind === 'out'
+          ? 'bg-rose-950/35 border-rose-500/30 text-rose-100'
+          : 'bg-emerald-950/35 border-emerald-500/30 text-emerald-100';
+        const sign = kind === 'out' ? '−' : '+';
+        const c = item.card;
+        return `
+          <div class="flex items-center gap-2.5 p-2 rounded-xl border ${cls}">
+            <img src="${c.image_url_small || c.image_url || ''}" alt="" class="w-8 h-11 object-contain rounded bg-black/50 shrink-0">
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-bold truncate">${sign}${item.count}× ${escHtml(getCardDisplayName(c))}</div>
+              <div class="text-[10px] opacity-70 font-mono truncate">${escHtml(c.humanReadableCardType || c.type || '')}</div>
+            </div>
+          </div>
+        `;
+      };
+
+      const renderSection = (title, obj) => {
+        const outTot = obj.removed.reduce((s, x) => s + x.count, 0);
+        const inTot = obj.added.reduce((s, x) => s + x.count, 0);
+        if (!outTot && !inTot) {
+          return `<div class="p-3 rounded-2xl bg-[#080f1d] border border-white/10 text-xs text-gray-400"><strong class="text-white">${title}:</strong> Idéntico en ambos mazos.</div>`;
+        }
+        return `
+          <div class="p-4 rounded-2xl bg-[#080f1d] border border-white/10 space-y-3">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <h4 class="text-xs font-black uppercase tracking-wider text-cyan-300">${title}</h4>
+              <span class="text-[10px] font-mono text-gray-400"><span class="text-rose-300">−${outTot}</span> salen de A · <span class="text-emerald-300">+${inTot}</span> entran en B</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="space-y-1.5">
+                <div class="text-[10px] font-bold uppercase text-rose-300">Solo en A (Salen · ${outTot})</div>
+                ${obj.removed.length ? obj.removed.map(i => renderDiffCard(i, 'out')).join('') : '<div class="text-[11px] text-gray-500 italic">Ninguna</div>'}
+              </div>
+              <div class="space-y-1.5">
+                <div class="text-[10px] font-bold uppercase text-emerald-300">Solo en B (Entran · ${inTot})</div>
+                ${obj.added.length ? obj.added.map(i => renderDiffCard(i, 'in')).join('') : '<div class="text-[11px] text-gray-500 italic">Ninguna</div>'}
+              </div>
+            </div>
+          </div>
+        `;
+      };
+
+      body.innerHTML = `
+        <div class="overflow-x-auto rounded-2xl border border-white/10 bg-[#080e1a]">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-white/5 text-[10px] uppercase font-bold text-gray-300">
+              <tr>
+                <th class="px-3 py-2.5">Métrica</th>
+                <th class="px-3 py-2.5 text-rose-300">A: ${escHtml(dA.short_name || dA.name)}</th>
+                <th class="px-3 py-2.5 text-emerald-300">B: ${escHtml(dB.short_name || dB.name)}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/[0.06] font-mono">
+              ${sRows.map(([lbl, va, vb]) => `<tr class="hover:bg-white/[0.02]"><td class="px-3 py-2 text-gray-400 font-sans font-semibold">${lbl}</td><td class="px-3 py-2 text-gray-200">${escHtml(va)}</td><td class="px-3 py-2 text-white font-bold">${escHtml(vb)}</td></tr>`).join('')}
+            </tbody>
+          </table>
+        </div>
+        ${renderSection('Main Deck', diff.main)}
+        ${renderSection('Extra Deck', diff.extra)}
+        ${renderSection('Side Deck', diff.side)}
+      `;
+      lucide.createIcons();
+    }
+
+    // ==========================================
+    // ASISTENTE INTERACTIVO DE SIDE DECK
+    // ==========================================
+    function parseSideEntry(raw, deck) {
+      let s = String(raw || '').trim();
+      const qtyMatch = s.match(/^(\d+)\s*[x×]\s*/i);
+      const count = qtyMatch ? parseInt(qtyMatch[1], 10) : 1;
+      if (qtyMatch) s = s.slice(qtyMatch[0].length).trim();
+      // Remove parenthetical annotations like "(si vas 1.º)" or "(Prestado)"
+      const clean = s.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+      const lowClean = clean.toLowerCase();
+      // Match against deck cards (exact first, then partial fallback for aliases like "DAD", "MST", "Gale")
+      const alias = {
+        'mst': 'mystical space typhoon',
+        'dad': 'dark armed dragon',
+        'jd': 'judgment dragon',
+        'celestia': 'celestia, lightsworn angel',
+        'ehren': 'ehren, lightsworn monk',
+        'aurkus': 'aurkus, lightsworn druid',
+        'wulf': 'wulf, lightsworn beast',
+        'jain': 'jain, lightsworn paladin',
+        'ryko': 'ryko, lightsworn hunter',
+        'lyla': 'lyla, lightsworn sorceress',
+        'kycoo': 'kycoo the ghost destroyer',
+        'blackwing - gale': 'blackwing - gale the whirlwind',
+        'chaos sorcerer': 'chaos sorcerer',
+      };
+      const targetName = alias[lowClean] || lowClean.split(' o ')[0].trim();
+      const found = (deck.cards || []).find(c => (c.name || '').toLowerCase() === targetName)
+        || (deck.cards || []).find(c => (c.name || '').toLowerCase().includes(targetName) && targetName.length >= 4)
+        || allCards.find(c => (c.name || '').toLowerCase() === targetName);
+      return { raw, count, card: found || null, name: found ? found.name : clean };
+    }
+
+    function openSideAssistantModal(matchupIdx = 0) {
+      const guide = (typeof TCG_DECK_GUIDES !== 'undefined' && activeDeck) ? TCG_DECK_GUIDES[activeDeck.id] : null;
+      if (!guide || !(guide.side_guide || []).length) {
+        showToast('Este mazo aún no tiene planes de Side Deck registrados.', 'info');
+        return;
+      }
+      sideAssistMatchupIdx = Math.min(matchupIdx, guide.side_guide.length - 1);
+      const nameEl = document.getElementById('side-assist-deck-name');
+      if (nameEl) nameEl.textContent = `${activeDeck.short_name || activeDeck.name} · Elige un matchup para aplicar y probar manos Post-Side`;
+      renderSideAssistant();
+      document.getElementById('side-assistant-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeSideAssistantModal() {
+      const m = document.getElementById('side-assistant-modal');
+      if (m) m.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function selectSideAssistMatchup(idx) {
+      sideAssistMatchupIdx = idx;
+      renderSideAssistant();
+    }
+
+    function renderSideAssistant() {
+      const guide = TCG_DECK_GUIDES[activeDeck.id];
+      const plans = guide.side_guide || [];
+      const plan = plans[sideAssistMatchupIdx] || plans[0];
+      const tabsEl = document.getElementById('side-assist-matchups');
+      const bodyEl = document.getElementById('side-assist-body');
+      if (!tabsEl || !bodyEl || !plan) return;
+
+      tabsEl.innerHTML = plans.map((p, i) => `
+        <button onclick="selectSideAssistMatchup(${i})" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition ${i === sideAssistMatchupIdx ? 'bg-cyan-600 text-white border-cyan-300 shadow' : 'bg-white/5 hover:bg-white/10 text-gray-300 border-white/10'}">
+          ${escHtml(p.matchup)}
+        </button>
+      `).join('');
+
+      const ins = (plan.in || []).map(x => parseSideEntry(x, activeDeck));
+      const outs = (plan.out || []).map(x => parseSideEntry(x, activeDeck));
+      const inTot = ins.reduce((s, x) => s + x.count, 0);
+      const outTot = outs.reduce((s, x) => s + x.count, 0);
+      const mainAfter = (activeDeck.stats?.main_total || 40) + inTot - outTot;
+      const balanced = inTot === outTot;
+
+      const cardChip = (it, kind) => {
+        const cls = kind === 'in' ? 'bg-emerald-950/35 border-emerald-500/35' : 'bg-rose-950/35 border-rose-500/35';
+        const sign = kind === 'in' ? '+' : '−';
+        const img = it.card ? (it.card.image_url_small || it.card.image_url || '') : '';
+        return `
+          <div class="flex items-center gap-2.5 p-2 rounded-xl border ${cls}">
+            ${img ? `<img src="${img}" alt="" class="w-9 h-12 object-contain rounded bg-black/60 shrink-0">` : `<div class="w-9 h-12 rounded bg-black/60 border border-white/10 shrink-0 flex items-center justify-center text-[10px] text-gray-500">?</div>`}
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-bold text-white truncate">${sign}${it.count}× ${escHtml(it.card ? getCardDisplayName(it.card) : it.name)}</div>
+              <div class="text-[10px] text-gray-400 truncate">${escHtml(it.raw)}</div>
+            </div>
+          </div>
+        `;
+      };
+
+      bodyEl.innerHTML = `
+        <div class="flex items-center justify-between flex-wrap gap-3 p-3.5 rounded-2xl bg-[#080e1a] border border-white/10">
+          <div class="space-y-0.5">
+            <div class="text-sm font-black text-white">${escHtml(plan.matchup)}</div>
+            <div class="text-[11px] font-mono ${balanced ? 'text-emerald-300' : 'text-amber-300'}">
+              +${inTot} Entran / −${outTot} Salen → Main resultante: <strong>${mainAfter} cartas</strong> ${balanced ? '✓ Balanceado' : '⚠ Ajusta 1 cambio manual si quieres 40 exactas'}
+            </div>
+          </div>
+          <button onclick="openPostSideSimulator(${sideAssistMatchupIdx})" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-600 hover:from-purple-500 hover:to-cyan-500 text-white text-xs font-black uppercase tracking-wider transition shadow-lg">
+            <i data-lucide="dices" class="w-4 h-4"></i>
+            <span>Probar Mano Post-Side</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="space-y-2">
+            <div class="text-[11px] font-black uppercase tracking-wider text-emerald-300">Entran al Main (+${inTot})</div>
+            ${ins.map(x => cardChip(x, 'in')).join('')}
+          </div>
+          <div class="space-y-2">
+            <div class="text-[11px] font-black uppercase tracking-wider text-rose-300">Salen del Main (−${outTot})</div>
+            ${outs.map(x => cardChip(x, 'out')).join('')}
+          </div>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    function openPostSideSimulator(matchupIdx) {
+      const guide = TCG_DECK_GUIDES[activeDeck.id];
+      const plan = (guide?.side_guide || [])[matchupIdx];
+      if (!plan) return;
+      closeSideAssistantModal();
+
+      // Start from Pre-Side Main Deck
+      const mainPool = [];
+      activeDeck.cards.forEach(entry => {
+        if (entry.section === 'side' || entry.section === 'extra') return;
+        const fullCard = allCards.find(c => c.name.toLowerCase() === entry.name.toLowerCase()) || entry;
+        for (let i = 0; i < (entry.count || 1); i++) mainPool.push(fullCard);
+      });
+      simPreSideCards = [...mainPool];
+
+      // Remove OUT cards
+      (plan.out || []).forEach(raw => {
+        const parsed = parseSideEntry(raw, activeDeck);
+        let left = parsed.count;
+        for (let i = mainPool.length - 1; i >= 0 && left > 0; i--) {
+          if ((mainPool[i].name || '').toLowerCase() === parsed.name.toLowerCase()) {
+            mainPool.splice(i, 1);
+            left--;
+          }
+        }
+      });
+      // Add IN cards
+      (plan.in || []).forEach(raw => {
+        const parsed = parseSideEntry(raw, activeDeck);
+        if (parsed.card) {
+          for (let i = 0; i < parsed.count; i++) mainPool.push(parsed.card);
+        }
+      });
+
+      simulatedDeckCards = mainPool;
+      simPostSideLabel = plan.matchup;
+      document.getElementById('sim-deck-name').innerText = `Post-Side: ${activeDeck.short_name || activeDeck.name} vs ${plan.matchup} (${mainPool.length} cartas Main)`;
+      const banner = document.getElementById('sim-postside-banner');
+      const bText = document.getElementById('sim-postside-text');
+      if (banner && bText) {
+        bText.innerHTML = `<i data-lucide="arrow-left-right" class="w-3.5 h-3.5"></i> MODO POST-SIDE activo vs ${escHtml(plan.matchup)} (${mainPool.length} cartas)`;
+        banner.classList.remove('hidden');
+      }
+      const mcBox = document.getElementById('sim-monte-carlo');
+      if (mcBox) mcBox.innerHTML = 'Pulsa «Simular 1,000 manos» para medir la consistencia real de tu mazo <strong>Post-Side</strong>.';
+      rerollHand();
+      document.getElementById('hand-simulator-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function restorePreSideSimulator() {
+      if (simPreSideCards.length >= 5) {
+        simulatedDeckCards = [...simPreSideCards];
+      }
+      simPostSideLabel = '';
+      const banner = document.getElementById('sim-postside-banner');
+      if (banner) banner.classList.add('hidden');
+      document.getElementById('sim-deck-name').innerText = `Mazo: ${activeDeck.name} (${simulatedDeckCards.length} cartas Main)`;
+      rerollHand();
+    }
+
+    // ==========================================
+    // TEST MONTE CARLO (1,000 MANOS)
+    // ==========================================
+    function runMonteCarloSim(iterations = 1000) {
+      const box = document.getElementById('sim-monte-carlo');
+      if (!box || simulatedDeckCards.length < simHandSize) return;
+
+      const deckId = String(activeDeck?.id || '').toLowerCase();
+      const goingSecond = simHandSize === 6;
+      let expl = 0, solid = 0, playable = 0, brick = 0, scoreSum = 0;
+      let extraA = 0, extraB = 0, extraC = 0;
+      const pool = [...simulatedDeckCards];
+
+      for (let it = 0; it < iterations; it++) {
+        // Partial Fisher-Yates shuffle for speed
+        for (let i = 0; i < simHandSize; i++) {
+          const j = i + Math.floor(Math.random() * (pool.length - i));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+        const hand = pool.slice(0, simHandSize);
+        const res = analyzeSimulatedHand(hand, activeDeck, goingSecond);
+        scoreSum += res.score;
+        if (res.score >= 8.5) expl++;
+        else if (res.score >= 6.8) solid++;
+        else if (res.score >= 4.8) playable++;
+        else brick++;
+
+        const lows = hand.map(c => (c.name || '').toLowerCase());
+        if (deckId.includes('lightsworn') || deckId.includes('twilight')) {
+          if (lows.some(n => ['charge of the light brigade', 'solar recharge', 'card trooper', 'ryko, lightsworn hunter', 'lyla, lightsworn sorceress', 'foolish burial'].includes(n))) extraA++;
+          if (res.warnings.some(w => w.includes('Wulf atascado'))) extraB++;
+          if (res.warnings.some(w => w.includes('Gorz + Trampa'))) extraC++;
+        } else if (deckId.includes('ice_barrier')) {
+          if (lows.some(n => ['medallion of the ice barrier', 'revealer of the ice barrier', 'ice doll', 'deep sea diva', 'swap frog'].includes(n))) extraA++;
+          if (lows.filter(n => ['ash blossom & joyous spring', 'effect veiler', 'nibiru, the primal being', 'droll & lock bird', 'infinite impermanence', 'forbidden droplet'].includes(n)).length >= 2) extraB++;
+          if (res.warnings.some(w => w.includes('Niveles altos'))) extraC++;
+        } else {
+          if (hand.some(c => (c.frameType || '').toLowerCase() !== 'spell' && (c.frameType || '').toLowerCase() !== 'trap' && (c.level || 4) <= 4)) extraA++;
+        }
+      }
+
+      const pct = (v) => ((v * 100) / iterations).toFixed(1);
+      const avg = (scoreSum / iterations).toFixed(2);
+      const metricLabels = (deckId.includes('lightsworn') || deckId.includes('twilight'))
+        ? [['Con Starter / Moledor', `${pct(extraA)}%`, 'text-amber-300'], ['Wulf atascado', `${pct(extraB)}%`, 'text-rose-300'], ['Gorz + Trampa (choque)', `${pct(extraC)}%`, 'text-orange-300']]
+        : deckId.includes('ice_barrier')
+          ? [['Con Starter AGUA', `${pct(extraA)}%`, 'text-sky-300'], ['2+ Interrupciones', `${pct(extraB)}%`, 'text-emerald-300'], ['Brick Nv. altos sin salida', `${pct(extraC)}%`, 'text-rose-300']]
+          : [['Con Monstruo Nv. 1–4', `${pct(extraA)}%`, 'text-amber-300']];
+
+      const bars = [
+        ['🔥 Explosivas (8.5–10)', expl, 'bg-emerald-400', 'text-emerald-300'],
+        ['⚡ Sólidas (6.8–8.4)', solid, 'bg-cyan-400', 'text-cyan-300'],
+        ['🛡️ Jugables / Lentas (4.8–6.7)', playable, 'bg-amber-400', 'text-amber-300'],
+        ['⚠️ Ladrillo (<4.8)', brick, 'bg-rose-500', 'text-rose-300'],
+      ];
+
+      box.innerHTML = `
+        <div class="space-y-3">
+          <div class="flex items-center justify-between flex-wrap gap-2 text-xs">
+            <span class="text-gray-300">Resultado sobre <strong>${iterations.toLocaleString()}</strong> manos de <strong>${simHandSize}</strong> (${simPostSideLabel ? `Post-Side vs ${escHtml(simPostSideLabel)}` : 'Pre-Side'})</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-black font-stats">Nota media: ${avg}/10</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            ${bars.map(([lbl, cnt, barCls, txtCls]) => `
+              <div class="p-2.5 rounded-xl bg-[#050a14] border border-white/[0.07] space-y-1">
+                <div class="flex items-center justify-between text-[11px]"><span class="text-gray-300 font-semibold">${lbl}</span><span class="font-black font-stats ${txtCls}">${pct(cnt)}%</span></div>
+                <div class="h-1.5 rounded-full bg-white/[0.06] overflow-hidden"><div class="h-full ${barCls} rounded-full" style="width:${pct(cnt)}%"></div></div>
+              </div>
+            `).join('')}
+          </div>
+          <div class="flex flex-wrap gap-2">
+            ${metricLabels.map(([l, v, cls]) => `<span class="px-2.5 py-1 rounded-xl bg-white/5 border border-white/10 text-[10px] font-mono text-gray-300">${l}: <strong class="${cls}">${v}</strong></span>`).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // ==========================================
     // EFECTO 3D POINTER-TRACKED TILT & FOIL
     // ==========================================
     function initCard3DTilt() {
@@ -5777,6 +6465,12 @@
         </div>
       </div>
 
+      <!-- Banner Post-Side (solo visible al simular tras sidear) -->
+      <div id="sim-postside-banner" class="hidden px-5 sm:px-6 py-2 bg-purple-950/70 border-b border-purple-400/30 flex items-center justify-between gap-2 flex-wrap text-xs">
+        <span id="sim-postside-text" class="font-bold text-purple-200 flex items-center gap-1.5"></span>
+        <button onclick="restorePreSideSimulator()" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[10px] font-bold transition">Volver a Pre-Side</button>
+      </div>
+
       <!-- 2. Cuerpo con Scroll Autónomo (Tapete de Cartas + Métricas + Probabilidades) -->
       <div class="flex-1 overflow-y-auto px-5 sm:px-6 py-4 space-y-4">
         
@@ -5835,6 +6529,21 @@
           <div id="sim-odds-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2"></div>
         </div>
 
+        <!-- Test de Consistencia Monte Carlo (1,000 manos) -->
+        <div class="bg-[#08101f]/90 rounded-2xl border border-emerald-500/20 p-4 space-y-3">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div class="flex items-center gap-2">
+              <i data-lucide="activity" class="w-4 h-4 text-emerald-400"></i>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-200">Test de Consistencia (1,000 Manos)</span>
+            </div>
+            <button onclick="runMonteCarloSim(1000)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600/80 hover:bg-emerald-500 text-white text-[11px] font-bold transition shadow">
+              <i data-lucide="play" class="w-3.5 h-3.5"></i>
+              <span>Simular 1,000 manos</span>
+            </button>
+          </div>
+          <div id="sim-monte-carlo" class="text-[11px] text-gray-400">Pulsa «Simular 1,000 manos» para medir el % real de aperturas explosivas, sólidas, lentas y ladrillos (funciona Pre-Side y Post-Side).</div>
+        </div>
+
       </div>
 
       <!-- 3. Barra de Botones Inferior FIJA -->
@@ -5855,6 +6564,69 @@
         </div>
       </div>
 
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- MODAL: COMPARADOR DE MAZOS (DIFF VISUAL)   -->
+  <!-- ========================================== -->
+  <div id="deck-compare-modal" class="fixed inset-0 z-[70] hidden bg-black/90 backdrop-blur-xl flex items-center justify-center p-3 sm:p-5">
+    <div class="absolute inset-0" onclick="closeDeckCompareModal()"></div>
+    <div class="relative z-10 w-full max-w-6xl max-h-[92vh] flex flex-col bg-gradient-to-b from-[#0e1629] to-[#060a14] rounded-3xl border border-purple-500/40 shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-white/10 shrink-0 bg-[#080f1d]/90 gap-3 flex-wrap">
+        <div class="flex items-center gap-3">
+          <div class="p-2.5 rounded-2xl bg-purple-500/20 text-purple-300 border border-purple-500/30">
+            <i data-lucide="git-compare" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="text-base sm:text-xl font-black font-display text-white">Comparador de Mazos</h3>
+            <p class="text-xs text-gray-400">Diferencias exactas carta por carta entre dos versiones</p>
+          </div>
+        </div>
+        <button onclick="closeDeckCompareModal()" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 flex items-center justify-center text-gray-400 hover:text-white transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="flex-1 overflow-y-auto px-5 sm:px-6 py-4 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-[#080e1a] p-3.5 rounded-2xl border border-white/10">
+          <label class="space-y-1">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-rose-300">Mazo A (Base)</span>
+            <select id="cmp-deck-a" onchange="renderDeckCompare()" class="w-full bg-[#0c1628] border border-white/15 rounded-xl px-3 py-2 text-xs font-bold text-white focus:border-purple-400 focus:outline-none"></select>
+          </label>
+          <label class="space-y-1">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-300">Mazo B (Comparar)</span>
+            <select id="cmp-deck-b" onchange="renderDeckCompare()" class="w-full bg-[#0c1628] border border-white/15 rounded-xl px-3 py-2 text-xs font-bold text-white focus:border-purple-400 focus:outline-none"></select>
+          </label>
+        </div>
+        <div id="cmp-body" class="space-y-4"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- MODAL: ASISTENTE INTERACTIVO DE SIDE DECK  -->
+  <!-- ========================================== -->
+  <div id="side-assistant-modal" class="fixed inset-0 z-[70] hidden bg-black/90 backdrop-blur-xl flex items-center justify-center p-3 sm:p-5">
+    <div class="absolute inset-0" onclick="closeSideAssistantModal()"></div>
+    <div class="relative z-10 w-full max-w-5xl max-h-[92vh] flex flex-col bg-gradient-to-b from-[#0b192d] to-[#060a14] rounded-3xl border border-cyan-500/40 shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-white/10 shrink-0 bg-[#08101d]/90 gap-3 flex-wrap">
+        <div class="flex items-center gap-3">
+          <div class="p-2.5 rounded-2xl bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+            <i data-lucide="arrow-left-right" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="text-base sm:text-xl font-black font-display text-white">Asistente Interactivo de Side Deck</h3>
+            <p id="side-assist-deck-name" class="text-xs text-gray-400">Elige un matchup para aplicar +IN / -OUT</p>
+          </div>
+        </div>
+        <button onclick="closeSideAssistantModal()" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 flex items-center justify-center text-gray-400 hover:text-white transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="flex-1 overflow-y-auto px-5 sm:px-6 py-4 space-y-4">
+        <div id="side-assist-matchups" class="flex items-center gap-2 flex-wrap"></div>
+        <div id="side-assist-body" class="space-y-4"></div>
+      </div>
     </div>
   </div>
 
