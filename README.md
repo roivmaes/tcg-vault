@@ -1,5 +1,5 @@
 # 🎴 DUELIST DECKBOOK
-### Yu-Gi-Oh! TCG • Colección Física (1,119 Cartas), Decks Competitivos & Guías PDF
+### Yu-Gi-Oh! TCG • Colección Física (1,137 Cartas), Decks Competitivos & Guías PDF
 
 Plataforma interactiva para la gestión de cartas físicas (con filtros de **Rareza**, **Idioma físico ES/EN/FR** y **traducción oficial Inglés ↔ Español**), análisis de mazos competitivos, simulador de manos, modo duelo y guías tácticas en PDF.
 
@@ -7,7 +7,7 @@ Plataforma interactiva para la gestión de cartas físicas (con filtros de **Rar
 
 ---
 
-## ⚔️ Mazos Activos (0 Conflictos · 127/1,119 Cartas Propias Asignadas + 6 Prestadas)
+## ⚔️ Mazos Activos (0 Conflictos · 127/1,137 Cartas Propias Asignadas + 6 Prestadas)
 
 ### 1. 🟡 Mazo LIGHTSWORN TWILIGHT (Formato Edison · Marzo/Abril 2010)
 * **Composición:** **40 Main Deck** (25 Monstruos, 11 Mágicas, 4 Trampas) + **8 Extra Deck** + **15 Side Deck** = **63 cartas** (*57 propias + 6 prestadas*).
