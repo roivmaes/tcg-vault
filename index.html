@@ -165,13 +165,16 @@
     .jewel-card {
       background: linear-gradient(155deg, rgba(245, 158, 11, 0.12) 0%, rgba(10, 16, 28, 0.96) 55%, rgba(6, 10, 18, 0.98) 100%);
       border: 1px solid rgba(251, 191, 36, 0.28);
-      transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+      transition: transform var(--ds-dur-base) var(--ds-ease), border-color var(--ds-dur-base) var(--ds-ease), box-shadow var(--ds-dur-base) var(--ds-ease);
     }
-    .jewel-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(251, 191, 36, 0.72);
-      box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.85);
+    @media (hover: hover) and (pointer: fine) {
+      .jewel-card:hover {
+        transform: translateY(-3px);
+        border-color: rgba(251, 191, 36, 0.65);
+        box-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.85);
+      }
     }
+    .jewel-card:active { transform: translateY(0) scale(.99); }
 
     /* MODAL AURA DINÁMICA POR MARCO DE CARTA */
     #card-modal-panel {
@@ -289,12 +292,15 @@
     }
     /* ===== NAVEGACIÓN DE DECKS: GALERÍA, PÍLDORAS ACTIVAS, TOASTS ===== */
     :focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
-    .deck-gallery-card { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, border-color .35s ease; }
-    .deck-gallery-card:hover { transform: translateY(-6px); box-shadow: 0 24px 44px -20px rgba(0,0,0,.85); border-color: rgba(96,165,250,.45); }
-    .deck-gallery-card .cover-img { transition: transform .9s cubic-bezier(.2,.8,.2,1), opacity .4s ease; }
-    .deck-gallery-card:hover .cover-img { transform: scale(1.08); opacity: .95; }
+    .deck-gallery-card { transition: transform var(--ds-dur-slow) var(--ds-ease), box-shadow var(--ds-dur-slow) var(--ds-ease), border-color var(--ds-dur-base) var(--ds-ease); }
+    @media (hover: hover) and (pointer: fine) {
+      .deck-gallery-card:hover { transform: translateY(-4px); box-shadow: 0 22px 42px -20px rgba(0,0,0,.85); border-color: rgba(96,165,250,.45); }
+      .deck-gallery-card:hover .cover-img { transform: scale(1.05); opacity: .92; }
+    }
+    .deck-gallery-card:active { transform: translateY(-1px) scale(.995); }
+    .deck-gallery-card .cover-img { transition: transform .65s var(--ds-ease-out), opacity var(--ds-dur-slow) var(--ds-ease); }
     .hero-cover-mask { -webkit-mask-image: linear-gradient(to left, #000 30%, transparent 100%); mask-image: linear-gradient(to left, #000 30%, transparent 100%); }
-    .qj-pill { transition: all .2s ease; }
+    .qj-pill { transition: background-color var(--ds-dur-fast) var(--ds-ease), border-color var(--ds-dur-fast) var(--ds-ease), color var(--ds-dur-fast) var(--ds-ease), transform var(--ds-dur-fast) var(--ds-ease); }
     .qj-pill.deck-pill-active { background: rgba(59,130,246,.24) !important; color: #fff !important; border-color: rgba(147,197,253,.85) !important; box-shadow: none; }
     .vault-toast { animation: toast-in .28s cubic-bezier(.2,.8,.2,1); transition: opacity .3s ease, transform .3s ease; }
     @keyframes toast-in { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
@@ -320,7 +326,11 @@
       --ds-accent: #60a5fa;
       --ds-accent-solid: #1d4ed8;
       --ds-focus: #93c5fd;
+      --ds-dur-fast: 150ms;
+      --ds-dur-base: 220ms;
+      --ds-dur-slow: 340ms;
       --ds-ease: cubic-bezier(.2, .8, .2, 1);
+      --ds-ease-out: cubic-bezier(.16, 1, .3, 1);
     }
     html { -webkit-text-size-adjust: 100%; }
     body {
@@ -427,14 +437,92 @@
       body .rounded-3xl { border-radius: 1.25rem; }
     }
 
-    /* Interacciones: transición coherente + feedback al pulsar */
-    :where(button, a[href], summary, label[for], [role="button"], select, [onclick]) {
-      transition: background-color .18s var(--ds-ease), border-color .18s var(--ds-ease), color .18s var(--ds-ease),
-                  box-shadow .18s var(--ds-ease), transform .18s var(--ds-ease), opacity .18s var(--ds-ease);
+    /* ===== TRANSICIONES LIMPIAS Y MICROINTERACCIONES (botones y tarjetas) =====
+       Solo propiedades compositadas/baratas (transform, opacity, color, border-color, background-color, box-shadow).
+       Los lifts de hover se limitan a punteros precisos para no dejar estados pegados en pantallas táctiles. */
+    :where(button, a[href], summary, label, [role="button"], select, input, textarea, [onclick]) {
+      transition: background-color var(--ds-dur-base) var(--ds-ease),
+                  border-color var(--ds-dur-base) var(--ds-ease),
+                  color var(--ds-dur-base) var(--ds-ease),
+                  box-shadow var(--ds-dur-base) var(--ds-ease),
+                  transform var(--ds-dur-fast) var(--ds-ease),
+                  opacity var(--ds-dur-fast) var(--ds-ease);
     }
-    body button:not(:disabled):active { transform: translateY(1px); }
+    :where(button, a[href]) svg {
+      transition: transform var(--ds-dur-base) var(--ds-ease), color var(--ds-dur-base) var(--ds-ease);
+    }
+    body .glass-panel,
+    body #deck-hero-card .grid > div {
+      transition: transform var(--ds-dur-base) var(--ds-ease),
+                  border-color var(--ds-dur-base) var(--ds-ease),
+                  box-shadow var(--ds-dur-base) var(--ds-ease),
+                  background-color var(--ds-dur-base) var(--ds-ease);
+    }
+
+    /* Feedback táctil inmediato al presionar (escritorio y móvil) */
+    body button:not(:disabled):active,
+    body a[class*="rounded-"]:not(.deck-gallery-card):active,
+    body label[class*="cursor-pointer"]:active {
+      transform: translateY(1px) scale(.985);
+    }
+    body .glass-panel.cursor-pointer:active {
+      transform: translateY(0) scale(.99);
+    }
+    body .mobile-bottom-nav a:active,
+    body .mobile-bottom-nav button:active {
+      transform: scale(.96);
+    }
     body button:disabled, body [aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
     body a[href]:hover { text-decoration-color: currentColor; }
+
+    /* Microinteracciones de hover solo en dispositivos con cursor preciso */
+    @media (hover: hover) and (pointer: fine) {
+      /* CTAs principales: elevación sutil + sombra limpia + deslizamiento de flecha */
+      body :is(a, button):is(.bg-cyan-500, .bg-cyan-600, .bg-cyan-400):not(:disabled):hover {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 22px -10px rgba(37, 99, 235, 0.55);
+      }
+      body :is(a, button):hover svg.lucide-arrow-right {
+        transform: translateX(3px);
+      }
+
+      /* Botones secundarios y píldoras con borde: micro-elevación sobria */
+      body :is(button, a, label)[class*="border"]:not(:disabled):not(.deck-gallery-card):not(.cmd-item):not(#btn-scroll-top):not(.bg-cyan-500):not(.bg-cyan-600):not(.bg-cyan-400):hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 16px -12px rgba(0, 0, 0, 0.8);
+      }
+
+      /* Tarjetas KPI / paneles clicables: elevación limpia y cambio sutil de borde */
+      body .glass-panel.cursor-pointer:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 16px 32px -18px rgba(0, 0, 0, 0.85);
+      }
+
+      /* Tarjetas estáticas: solo aclaran levemente el borde (sin simular clic) */
+      body .glass-panel:not(.cursor-pointer):hover,
+      body #deck-hero-card .grid > div:hover {
+        border-color: rgba(148, 163, 184, 0.28);
+      }
+
+      /* Paleta de comandos (Ctrl+K): desplazamiento lateral discreto */
+      body .cmd-item:hover,
+      body .cmd-item.is-selected {
+        transform: translateX(2px);
+      }
+
+      /* Botón flotante Volver arriba (solo cuando está visible) */
+      body #btn-scroll-top:not(.pointer-events-none):hover {
+        transform: translateY(-2px);
+      }
+      body #btn-scroll-top:not(.pointer-events-none):hover svg {
+        transform: translateY(-1.5px);
+      }
+
+      /* Inputs y selects: realce suave del borde antes del foco */
+      body :is(input, select, textarea):not(:focus):hover {
+        border-color: rgba(148, 163, 184, 0.34);
+      }
+    }
 
     /* Foco visible accesible en cualquier control (también inputs con focus:outline-none) */
     body :focus-visible { outline: 2px solid var(--ds-focus) !important; outline-offset: 2px; }
@@ -446,7 +534,7 @@
       position: fixed; left: .75rem; top: -4rem; z-index: 100;
       background: #2563eb; color: #fff; font-weight: 700; font-size: .875rem;
       padding: .625rem 1rem; border-radius: .75rem; text-decoration: none;
-      transition: top .15s var(--ds-ease);
+      transition: top var(--ds-dur-fast) var(--ds-ease);
     }
     .skip-link:focus { top: .75rem; }
 
@@ -456,11 +544,48 @@
       body .mobile-bottom-nav a, body .mobile-bottom-nav button { min-height: 2.5rem; }
     }
 
+    /* Respeto estricto a prefers-reduced-motion: sin animaciones ni desplazamientos, manteniendo color/foco */
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .deck-gallery-card, .deck-gallery-card .cover-img, .vault-toast, .qj-pill, .tcg-card, .jewel-card, .animate-coin, .animate-dice, .animate-lp { transition: none !important; animation: none !important; transform: none !important; }
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+      body .deck-gallery-card,
+      body .deck-gallery-card:hover,
+      body .deck-gallery-card:active,
+      body .deck-gallery-card .cover-img,
+      body .deck-gallery-card:hover .cover-img,
+      body .tcg-card,
+      body .tcg-card:hover,
+      body .tcg-card img,
+      body .jewel-card,
+      body .jewel-card:hover,
+      body .jewel-card:active,
+      body .jewel-card img,
+      body .glass-panel.cursor-pointer:hover,
+      body .glass-panel.cursor-pointer:active,
+      body .cmd-item:hover,
+      body .cmd-item.is-selected,
+      body button:hover,
+      body button:active,
+      body a:hover,
+      body a:active,
+      body label:hover,
+      body label:active,
+      body :is(a, button):hover svg,
+      body .group:hover .group-hover\:scale-105,
+      body .group:hover .group-hover\:rotate-180,
+      body .vault-toast,
+      body .animate-coin,
+      body .animate-dice,
+      body .animate-lp {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+      }
     }
   </style>
 </head>
@@ -568,80 +693,52 @@
   <div id="section-inventory" class="block">
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-3 w-full">
       
-      <!-- HERO PRINCIPAL (minimalista, jerarquía clara, sin ruido visual) -->
-      <div id="vault-hero" class="py-5 sm:py-8 mb-6 border-b border-white/[0.08]">
-        <div class="max-w-5xl">
-          <h1 class="text-3xl sm:text-4xl font-black font-display text-white tracking-tight max-w-3xl">
-            Tu bóveda y mazos de <span class="whitespace-nowrap">Yu-Gi-Oh!,</span> listos para jugar
+      <!-- HERO COMPACTO DE LA BÓVEDA (sin datos repetidos ni espacio desperdiciado) -->
+      <div id="vault-hero" class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-5 mb-5 border-b border-white/[0.08]">
+        <div class="min-w-0">
+          <h1 class="text-xl sm:text-2xl font-black font-display text-white tracking-tight">
+            Tu bóveda de <span class="whitespace-nowrap">Yu-Gi-Oh!</span>
           </h1>
-          <p class="text-sm sm:text-base text-gray-400 mt-3 max-w-[58ch]">
-            Consulta precios reales de TCGPlayer, organiza tu inventario físico y prueba manos iniciales antes de cada duelo.
-          </p>
-
-          <div class="mt-6 flex flex-wrap items-center gap-3">
-            <a href="#/decks" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-white text-sm font-bold border border-cyan-300/40 shadow-sm transition">
-              <span>Explorar Decks Listos</span>
-              <i data-lucide="arrow-right" class="w-4 h-4"></i>
-            </a>
-            <a href="#/builder" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 hover:text-white border border-white/10 text-sm font-semibold transition">
-              <span>Abrir Deck Builder</span>
-            </a>
-          </div>
-
-          <!-- Prueba de confianza discreta (datos reales en vivo) -->
-          <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-gray-400">
-            <span class="inline-flex items-center gap-1.5">
-              <i data-lucide="layers" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span><strong id="hero-proof-cards" class="text-gray-200 font-semibold font-stats">0</strong> cartas catalogadas</span>
-            </span>
-            <span class="inline-flex items-center gap-1.5">
-              <i data-lucide="trending-up" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span>Valoración <strong id="header-quick-total-value" class="text-gray-200 font-semibold font-stats">$0.00 USD</strong> en TCGPlayer</span>
-            </span>
-            <span class="inline-flex items-center gap-1.5">
-              <i data-lucide="swords" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span><strong id="hero-proof-decks" class="text-gray-200 font-semibold font-stats">3</strong> mazos competitivos listos</span>
-            </span>
-            <span class="inline-flex items-center gap-1.5">
+          <p class="text-xs sm:text-sm text-gray-400 mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5">
+            <span>Inventario físico valorado en TCGPlayer</span>
+            <span aria-hidden="true" class="hidden sm:inline text-gray-600">·</span>
+            <span class="inline-flex items-center gap-1 text-gray-300">
               <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span>Sincronizado con Google Sheets</span>
+              Sincronizado con Google Sheets
             </span>
-          </div>
+          </p>
         </div>
-      </div>
 
-      <!-- HERRAMIENTAS DE BÓVEDA (barra sobria y uniforme, sin ruido de colores) -->
-      <div class="flex items-center justify-between gap-2.5 flex-wrap mb-5">
-        <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-500">Herramientas de bóveda</span>
-        <div class="flex items-center gap-1.5 flex-wrap">
-          <button onclick="openDuelTracker()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Calculadora de Puntos de Vida (LP), Moneda y Dado">
+        <div class="flex items-center gap-1.5 flex-wrap lg:justify-end shrink-0">
+          <a href="#/decks" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-white text-xs font-bold border border-cyan-300/40 shadow-sm transition whitespace-nowrap">
+            <span>Ver Decks</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+          <span class="hidden sm:inline-block h-4 w-px bg-white/10 mx-1"></span>
+          <button onclick="openDuelTracker()" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-2 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Calculadora de Puntos de Vida (LP), Moneda y Dado">
             <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-gray-400"></i>
             <span>Duelo LP</span>
           </button>
-          <button onclick="openPdfGuidesModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Abrir o descargar las Guías Tácticas en PDF">
+          <button onclick="openPdfGuidesModal()" class="inline-flex items-center gap-1.5 px-2.5 py-2 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Abrir o descargar las Guías Tácticas en PDF">
             <i data-lucide="book-open" class="w-3.5 h-3.5 text-gray-400"></i>
             <span>Guías PDF</span>
           </button>
-          <button onclick="openShareModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Compartir enlace de tu bóveda o mazo actual">
+          <button onclick="openShareModal()" class="inline-flex items-center gap-1.5 px-2.5 py-2 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Compartir enlace de tu bóveda o mazo actual">
             <i data-lucide="share-2" class="w-3.5 h-3.5 text-gray-400"></i>
             <span>Compartir</span>
           </button>
-
-          <span class="hidden sm:inline-block h-4 w-px bg-white/10 mx-1"></span>
-
-          <button id="btn-sync" onclick="syncWithGoogleSheet()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition group whitespace-nowrap" title="Verificar cambios en vivo con tu Google Sheet">
+          <button id="btn-sync" onclick="syncWithGoogleSheet()" class="inline-flex items-center gap-1.5 px-2.5 py-2 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition group whitespace-nowrap" title="Verificar cambios en vivo con tu Google Sheet">
             <i data-lucide="refresh-cw" id="sync-icon" class="w-3.5 h-3.5 text-cyan-400 group-hover:rotate-180 transition-transform duration-500"></i>
             <span>Sincronizar</span>
           </button>
-          <label class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition cursor-pointer whitespace-nowrap" title="Importar colección desde un archivo CSV propio">
+          <label class="inline-flex items-center gap-1.5 px-2.5 py-2 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition cursor-pointer whitespace-nowrap" title="Importar colección desde un archivo CSV propio">
             <i data-lucide="upload" class="w-3.5 h-3.5 text-gray-400"></i>
             <span>CSV</span>
             <input type="file" id="csv-file-input" accept=".csv,.txt" class="hidden" onchange="handleCsvUpload(event)">
           </label>
-          <a href="https://docs.google.com/spreadsheets/d/1KXhGXwg2Ab5pvTjSDBGrOR9-4KYmvnEceJsUCBaY9NA/edit?gid=0#gid=0" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition whitespace-nowrap" title="Abrir Google Sheet Original">
+          <a href="https://docs.google.com/spreadsheets/d/1KXhGXwg2Ab5pvTjSDBGrOR9-4KYmvnEceJsUCBaY9NA/edit?gid=0#gid=0" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-2 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition whitespace-nowrap" title="Abrir Google Sheet Original">
             <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5 text-gray-400"></i>
-            <span class="hidden md:inline">Google Sheet</span>
-            <span class="md:hidden">Sheet</span>
+            <span>Sheet</span>
           </a>
         </div>
       </div>
@@ -2417,8 +2514,6 @@
       loadDuelState();
 
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
-      const hpDecks = document.getElementById('hero-proof-decks');
-      if (hpDecks) hpDecks.innerText = allDecks.length;
       initRouter();
 
       window.addEventListener('scroll', () => {
@@ -2500,8 +2595,6 @@
       const totalVal = allCards.reduce((acc, c) => acc + (parseFloat(c.prices?.tcgplayer) || 0), 0);
 
       document.getElementById('stat-total').innerText = total;
-      const hpCards = document.getElementById('hero-proof-cards');
-      if (hpCards) hpCards.innerText = total.toLocaleString('es-ES');
       const uSub = document.getElementById('stat-unique-sub');
       if (uSub) uSub.innerText = `${uniqueNames.size} únicas`;
       const sNew = document.getElementById('stat-new');
@@ -3339,8 +3432,6 @@
 
       buildDeckUsageMap();
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
-      const hpDecks = document.getElementById('hero-proof-decks');
-      if (hpDecks) hpDecks.innerText = allDecks.length;
 
       refreshDeckSlugs();
       activeDeckIndex = allDecks.length ? 0 : -1;
@@ -4421,8 +4512,6 @@
       renderCards();
 
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
-      const hpDecks = document.getElementById('hero-proof-decks');
-      if (hpDecks) hpDecks.innerText = allDecks.length;
       refreshDeckSlugs();
       renderDeckMenu();
       document.getElementById('builder-saved-status').innerText = "✓ Guardado con éxito";
