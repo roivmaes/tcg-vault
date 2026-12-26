@@ -7,13 +7,13 @@ Plataforma interactiva para la gestión de cartas físicas (con filtros de **Rar
 
 ---
 
-## ⚔️ Mazos Activos (100% Físicos · 0 Conflictos · 133/1,119 Cartas Asignadas)
+## ⚔️ Mazos Activos (0 Conflictos · 127/1,119 Cartas Propias Asignadas + 6 Prestadas)
 
 ### 1. 🟡 Mazo LIGHTSWORN TWILIGHT (Formato Edison · Marzo/Abril 2010)
-* **Composición:** **40 Main Deck** (27 Monstruos, 9 Mágicas, 4 Trampas) + **8 Extra Deck** + **15 Side Deck** = **63 cartas**.
-* **Estrategia:** Versión Twilight 100% legal en Edison 2010 con 8 nombres Lightsworn (`3x Lyla`, `3x Ryko`, `3x Wulf`, `Lumina`, `Celestia`, `Jain`, `Ehren`, `Garoth`), `2x Judgment Dragon`, `2x Honest`, `Card Trooper` y un motor de **8 monstruos OSCURIDAD** (`Dark Armed Dragon`, `Chaos Sorcerer`, `Kycoo the Ghost Destroyer`, `D.D. Crow`, `Necro Gardna`, `Tragoedia`, `Plaguespreader Zombie`, `Blackwing - Gale`) potenciado con `Allure of Darkness`, `3x Solar Recharge`, `Charge of the Light Brigade`, `Foolish Burial`, `Monster Reincarnation`, `Pot of Avarice`, `Book of Moon`, `Beckoning Light`, `Solemn Judgment`, `Torrential Tribute` y `Mirror Force`.
+* **Composición:** **40 Main Deck** (25 Monstruos, 11 Mágicas, 4 Trampas) + **8 Extra Deck** + **15 Side Deck** = **63 cartas** (*57 propias + 6 prestadas*).
+* **Estrategia:** Versión Twilight 100% legal en Edison 2010 con 8 nombres Lightsworn (`2x Lyla`, `2x Ryko`, `3x Wulf`, `Lumina`, `Celestia`, `Jain`, `Ehren`, `Garoth`), `2x Judgment Dragon`, `2x Honest`, `Card Trooper` y un motor de **8 monstruos OSCURIDAD** (`Dark Armed Dragon`, `Chaos Sorcerer`, `Gorz the Emissary of Darkness` *[Prestado]*, `D.D. Crow`, `Necro Gardna`, `Tragoedia`, `Plaguespreader Zombie`, `Blackwing - Gale`) potenciado con `Allure of Darkness`, `3x Solar Recharge`, `Charge of the Light Brigade`, `Foolish Burial`, `Monster Reincarnation`, `Pot of Avarice`, `Heavy Storm` *[Prestado]*, `Brain Control`, `Mystical Space Typhoon`, `Beckoning Light`, `Solemn Judgment`, `Torrential Tribute` y `Mirror Force`.
 * **Extra Deck (8):** *Ally of Justice Catastor*, *Goyo Guardian*, *Brionac, Dragon of the Ice Barrier*, *Black Rose Dragon*, *Ancient Fairy Dragon*, *Stardust Dragon*, *Colossal Fighter*, *Mist Wurm*.
-* **Side Deck (15):** *2x Cyber Dragon*, *Lightning Vortex*, *Mask of Restrict*, *Trap Dustshoot*, *Mind Crush*, *2x Dust Tornado*, *Mystical Space Typhoon*, *Twister*, *2x Bottomless Trap Hole*, *Compulsory Evacuation Device*, *Brain Control*, *Mind Control*.
+* **Side Deck (15):** *2x Cyber Dragon*, *Kycoo the Ghost Destroyer*, *Lightning Vortex*, *Twister*, *2x Bottomless Trap Hole*, *Trap Dustshoot*, *2x Dust Tornado*, *Mask of Restrict*, *2x Royal Decree* *(Prestado)*, *2x Shadow-Imprisoning Mirror* *(Prestado)*.
 
 ### 2. ❄️ Mazo ICE BARRIER / AGUA (Formato Avanzado · TCG Oct 2026)
 * **Composición:** **40 Main Deck** (25 Monstruos, 10 Mágicas, 5 Trampas) + **15 Extra Deck** + **15 Side Deck** = **70 cartas**.

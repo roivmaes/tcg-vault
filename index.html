@@ -1536,8 +1536,8 @@
 
   <!-- ARCHIVOS DE DATOS LOCALES -->
   <script src="cards_data.js?v=20261226v34"></script>
-  <script src="decks_data.js?v=20261221v32"></script>
-  <script src="deck_guides_data.js?v=20261221v32"></script>
+  <script src="decks_data.js?v=20261226v35"></script>
+  <script src="deck_guides_data.js?v=20261226v35"></script>
 
   <!-- LÓGICA DE LA APLICACIÓN -->
   <script>
@@ -3428,9 +3428,10 @@
       }
 
       container.innerHTML = cardList.map((card) => {
-        const invMatch = card.sheet_id ? card : allCards.find(c => c.name.toLowerCase() === card.name.toLowerCase());
-        const resolvedSid = card.sheet_id || (invMatch && invMatch.sheet_id) || '';
-        const locationLabel = resolvedSid ? `Sheet #${resolvedSid}` : (card.custom_location || 'En tu Colección');
+        const isBorrowed = card.owned === false || (card.custom_location || '').toLowerCase() === 'prestado' || (card.box_location || '').toLowerCase() === 'prestado';
+        const invMatch = isBorrowed ? null : (card.sheet_id ? card : allCards.find(c => c.name.toLowerCase() === card.name.toLowerCase()));
+        const resolvedSid = isBorrowed ? '' : (card.sheet_id || (invMatch && invMatch.sheet_id) || '');
+        const locationLabel = isBorrowed ? 'Prestado' : (resolvedSid ? `Sheet #${resolvedSid}` : (card.custom_location || 'En tu Colección'));
         const style = getFrameStyle(card.frameType);
         const unitPrice = parseFloat(card.prices?.tcgplayer) || 0;
         const totalCardPrice = unitPrice * (card.count || 1);
@@ -3444,7 +3445,7 @@
 
         if (deckViewDensity === 'compact') {
           return `
-            <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')" title="${escHtml(dispName)}${tipInfo ? ' — 💡 ' + escHtml(tipInfo.role) : ''}">
+            <div class="card-container group" onclick="openDeckCardModal('${safeName}', '${safeSection}')" title="${escHtml(dispName)}${isBorrowed ? ' [Prestado]' : ''}${tipInfo ? ' — 💡 ' + escHtml(tipInfo.role) : ''}">
               <div ${rarTierAttr} class="tcg-card relative bg-[#0d1424] rounded-xl overflow-hidden border ${style.border} transition-all duration-200 cursor-pointer flex flex-col h-full shadow">
                 <div class="h-1 w-full ${style.topBar}"></div>
                 <div class="relative w-full aspect-[293/427] bg-[#050811] overflow-hidden flex items-center justify-center p-1">
@@ -3454,6 +3455,7 @@
                     loading="lazy"
                     class="w-full h-full object-contain rounded transition-transform duration-200 group-hover:scale-105"
                   >
+                  ${isBorrowed ? `<span class="absolute top-1.5 left-1.5 text-[8px] font-black px-1.5 py-0.2 rounded-md bg-amber-500/90 text-black shadow z-20">Prestado</span>` : ''}
                   <span class="absolute top-1.5 right-1.5 text-[10px] font-black px-1.5 py-0.2 rounded-md bg-cyan-500 text-black shadow font-stats z-20">
                     x${card.count}
                   </span>
@@ -3469,7 +3471,11 @@
           `;
         }
 
-        const ownedBadge = `
+        const ownedBadge = isBorrowed ? `
+          <span class="bg-amber-500/30 text-amber-200 border-amber-400/50 text-[9px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-md flex items-center gap-0.5 shadow">
+            <i data-lucide="repeat" class="w-2.5 h-2.5 text-amber-300"></i> Prestado
+          </span>
+        ` : `
           <span class="bg-emerald-500/30 text-emerald-300 border-emerald-500/40 text-[9px] px-2 py-0.5 rounded-md border backdrop-blur-md flex items-center gap-0.5 shadow">
             <i data-lucide="check" class="w-2.5 h-2.5 text-emerald-400"></i> ${locationLabel}
           </span>
