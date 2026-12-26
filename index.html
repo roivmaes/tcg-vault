@@ -4589,27 +4589,680 @@
       const leftPill = document.getElementById('sim-deck-left-pill');
       if (leftPill) leftPill.innerText = `${Math.max(0, simulatedShuffled.length - simulatedDrawCursor)} en Mazo`;
 
-      // Veredicto táctico adaptado al arquetipo del mazo
-      let verdict = "⚡ Mano Equilibrada";
-      const deckId = String(activeDeck?.id || '').toLowerCase();
-      if (deckId.includes('lightsworn')) {
-        const hasMillStarter = handNames.some(n => ['solar recharge', 'charge of the light brigade', 'allure of darkness', 'lyla, lightsworn sorceress', 'ryko, lightsworn hunter', 'card trooper', 'foolish burial'].includes(n));
-        const wulfBricks = handNames.filter(n => n.includes('wulf')).length;
-        if (hasMillStarter && wulfBricks === 0) verdict = "🔥 Apertura Lightsworn Explosiva";
-        else if (hasMillStarter) verdict = "⚡ Jugable (usa Wulf de descarte)";
-        else if (lowMonsters === 0) verdict = "⚠️ Mano Lenta (sin moledor Nv.4-)";
+      const resetBtn = document.getElementById('sim-reset-used-btn');
+      if (resetBtn) resetBtn.classList.toggle('hidden', simUsedIndices.size === 0);
+
+      const analysis = analyzeSimulatedHand(simulatedHand, activeDeck, simHandSize === 6);
+      const verdictEl = document.getElementById('sim-stat-verdict');
+      if (verdictEl) verdictEl.innerText = analysis.verdict;
+      renderSimPlayAdvisor(analysis, simUsedIndices.size);
+      lucide.createIcons();
+    }
+
+    function resetSimUsedCards() {
+      simUsedIndices = new Set();
+      renderSimulatedHand();
+    }
+
+    function analyzeSimulatedHand(handCards, deck, goingSecond) {
+      const counts = {};
+      const byLow = {};
+      const lowList = [];
+      let monsters = 0, spells = 0, traps = 0, lowMonsters = 0;
+
+      handCards.forEach(c => {
+        const nm = c.name || '';
+        const low = nm.toLowerCase();
+        counts[low] = (counts[low] || 0) + 1;
+        byLow[low] = c;
+        lowList.push(low);
+        const frame = (c.frameType || '').toLowerCase();
+        const type = (c.type || '').toLowerCase();
+        if (frame === 'spell' || type.includes('spell')) spells++;
+        else if (frame === 'trap' || type.includes('trap')) traps++;
+        else {
+          monsters++;
+          if ((c.level || 4) <= 4) lowMonsters++;
+        }
+      });
+
+      const has = (name) => (counts[name.toLowerCase()] || 0) > 0;
+      const cnt = (name) => counts[name.toLowerCase()] || 0;
+      const hasAny = (arr) => arr.some(has);
+      const disp = (name) => {
+        const found = byLow[name.toLowerCase()];
+        return found ? getCardDisplayName(found) : name;
+      };
+
+      const extraSet = new Set();
+      ((deck && deck.cards) || []).forEach(c => {
+        if (c.section === 'extra') extraSet.add((c.name || '').toLowerCase());
+      });
+      const hasExtra = (arr) => arr.filter(n => extraSet.has(n.toLowerCase()));
+
+      const deckId = String(deck?.id || '').toLowerCase();
+      const steps = [];      // { title, detail, cards: [] }
+      const options = [];    // { label, detail }
+      const warnings = [];   // string
+      const chips = [];      // { label, value, cls }
+      let score = 5.0;
+      let verdict = '⚡ Mano Equilibrada';
+      let modeLabel = goingSecond ? 'Yendo 2.º (6 cartas)' : 'Yendo 1.º (5 cartas)';
+
+      if (deckId.includes('lightsworn') || deckId.includes('twilight')) {
+        const lsInHand = handCards.filter(c => {
+          const low = (c.name || '').toLowerCase();
+          const ft = (c.frameType || '').toLowerCase();
+          return ft !== 'spell' && ft !== 'trap' && low.includes('lightsworn') && low !== 'judgment dragon';
+        });
+        const darkNames = new Set([
+          'dark armed dragon', 'chaos sorcerer', 'gorz the emissary of darkness',
+          'tragoedia', 'necro gardna', 'd.d. crow', 'plaguespreader zombie',
+          'blackwing - gale the whirlwind', 'kycoo the ghost destroyer', 'sangan'
+        ]);
+        const darkInHand = handCards.filter(c => {
+          const low = (c.name || '').toLowerCase();
+          return (c.attribute || '').toUpperCase() === 'DARK' || darkNames.has(low);
+        });
+        const handDefNames = [
+          'gorz the emissary of darkness', 'tragoedia', 'necro gardna', 'honest', 'd.d. crow'
+        ];
+        const handDef = handCards.filter(c => handDefNames.includes((c.name || '').toLowerCase()));
+        const reactiveTraps = ['mirror force', 'torrential tribute', 'solemn judgment', 'beckoning light'].filter(has);
+        const wulfCnt = cnt('wulf, lightsworn beast');
+        const hasRecharge = has('solar recharge');
+        const hasCharge = has('charge of the light brigade');
+        const hasAllure = has('allure of darkness');
+        const hasFoolish = has('foolish burial');
+        const hasReinc = has('monster reincarnation');
+        const hasLyla = has('lyla, lightsworn sorceress');
+        const hasRyko = has('ryko, lightsworn hunter');
+        const hasLumina = has('lumina, lightsworn summoner');
+        const hasTrooper = has('card trooper');
+        const hasKycoo = has('kycoo the ghost destroyer');
+        const hasJain = has('jain, lightsworn paladin');
+        const hasEhren = has('ehren, lightsworn monk');
+        const hasGaroth = has('garoth, lightsworn warrior');
+        const hasAurkus = has('aurkus, lightsworn druid');
+        const hasCelestia = has('celestia, lightsworn angel');
+        const hasHeavy = has('heavy storm');
+        const hasMst = has('mystical space typhoon');
+        const hasBrain = has('brain control');
+        const hasGale = has('blackwing - gale the whirlwind');
+        const hasPlague = has('plaguespreader zombie');
+        const hasGorz = has('gorz the emissary of darkness');
+        const hasTrag = has('tragoedia');
+        const hasCrow = has('d.d. crow');
+        const hasHonest = has('honest');
+        const hasJD = has('judgment dragon');
+        const hasDAD = has('dark armed dragon');
+        const hasChaos = has('chaos sorcerer');
+        const hasDustshoot = has('trap dustshoot');
+        const hasSolemn = has('solemn judgment');
+        const hasAvarice = has('pot of avarice');
+        const hasBeckoning = has('beckoning light');
+        const hasMirror = has('mirror force');
+        const hasTorrential = has('torrential tribute');
+        const hasGardna = has('necro gardna');
+        const hasBook = has('book of moon');
+
+        // Score calculation
+        if (hasCharge) score += 2.0;
+        if (hasRecharge && (lsInHand.length > 0 || hasCharge)) score += 1.6;
+        if (hasAllure && darkInHand.length >= 2) score += 1.2;
+        if (hasFoolish) score += 1.0;
+        if (hasRyko || hasLyla || hasTrooper) score += 1.1;
+        if (hasHeavy && goingSecond) score += 0.9;
+        if (hasBrain && goingSecond) score += 0.7;
+        if (hasDustshoot && !goingSecond) score += 1.1;
+        if (handDef.length > 0) score += Math.min(1.2, handDef.length * 0.45);
+        if (hasGale) score += 0.5;
+        if (hasKycoo) score += 0.4;
+        if (wulfCnt >= 2 && !hasRecharge && !hasLumina && !hasReinc) score -= 2.2;
+        else if (wulfCnt === 1 && !hasRecharge && !hasLumina && !hasReinc) score -= 0.7;
+        if (hasRecharge && lsInHand.length === 0 && !hasCharge) score -= 1.6;
+        if (hasAllure && darkInHand.length <= 1) score -= 1.4;
+        if (hasJD && lsInHand.length === 0 && !hasCharge && !hasTrooper) score -= 1.2;
+        if (hasDAD && darkInHand.length === 1 && !hasCharge && !hasTrooper && !hasRyko) score -= 0.7;
+        if (hasGorz && reactiveTraps.length >= 2) score -= 0.6;
+        if (!hasCharge && !hasRecharge && !hasFoolish && !hasRyko && !hasLyla && !hasTrooper && !hasJain && !hasEhren && !hasKycoo) score -= 1.8;
+        score = Math.max(1.0, Math.min(10.0, Math.round(score * 10) / 10));
+
+        // 1. Sequence steps (optimal Edison ordering!)
+        if (hasCharge) {
+          const searchHint = (hasRecharge && lsInHand.length === 0)
+            ? 'busca Lyla/Ryko/Lumina para activar tu Solar Recharge inmediatamente'
+            : (hasLyla ? 'busca Ryko (o Lumina/Wulf si planeas descartar)' : 'busca Lyla, Ryko o Lumina según necesites limpiar trampas o moler');
+          steps.push({
+            title: 'Activa Charge of the Light Brigade PRIMERO',
+            detail: `Muele 3 como costo (si cae Wulf entra gratis con 2100 ATK) y ${searchHint}.`,
+            cards: [disp('Charge of the Light Brigade')]
+          });
+        }
+        if (hasFoolish) {
+          const target = hasCelestia
+            ? 'envía a Wulf para tener tributo gratis de Celestia (muele 4 y destruye 2)'
+            : (hasLyla || hasJain || hasKycoo || hasGaroth || hasEhren)
+              ? 'envía a Wulf (2100 ATK gratis) o a Plaguespreader Zombie para habilitar Sincronía'
+              : 'envía a Wulf (2100 ATK inmediato), Plaguespreader Zombie o Necro Gardna';
+          steps.push({
+            title: 'Usa Foolish Burial antes del combate',
+            detail: `Objetivo ideal: ${target}.`,
+            cards: [disp('Foolish Burial')]
+          });
+        }
+        if (hasRecharge) {
+          if (lsInHand.length > 0 || hasCharge) {
+            const bestDiscard = wulfCnt > 0
+              ? 'Wulf (es muerto en mano — ¡descártalo sí o sí!)'
+              : lsInHand.length > 1
+                ? `${getCardDisplayName(lsInHand[0])} (o una copia repetida)`
+                : (lsInHand[0] ? getCardDisplayName(lsInHand[0]) : 'el Lightsworn que busques con Charge');
+            steps.push({
+              title: 'Activa Solar Recharge para acelerar',
+              detail: `Descarta ${bestDiscard} → roba 2 y muele 2. (Si cae Wulf por la molienda, entra Especial gratis).`,
+              cards: [disp('Solar Recharge')]
+            });
+          }
+        }
+        if (hasAllure && darkInHand.length >= 2) {
+          const safeDarks = darkInHand
+            .map(c => (c.name || '').toLowerCase())
+            .filter(n => !['dark armed dragon', 'chaos sorcerer', 'gorz the emissary of darkness'].includes(n));
+          const banishHint = safeDarks.length > 0
+            ? disp(safeDarks[0])
+            : 'el DARK menos necesario (conserva JD/DAD/Gorz si puedes)';
+          steps.push({
+            title: 'Roba 2 con Allure of Darkness',
+            detail: `Destierra 1 OSCURIDAD sobrante (prioridad: ${banishHint}) para adelgazar el Deck.`,
+            cards: [disp('Allure of Darkness')]
+          });
+        }
+        if (goingSecond && (hasHeavy || hasMst)) {
+          steps.push({
+            title: 'Limpia el backrow rival antes de comprometer jefes',
+            detail: `${hasHeavy ? 'Heavy Storm barre todas las Mágicas/Trampas (ojo con Starlight Road si ves 2+ colocadas).' : ''}${hasHeavy && hasMst ? ' ' : ''}${hasMst ? 'MST elimina en cadena Oppression, Black Whirlwind, Macro Cosmos o Skill Drain.' : ''}`,
+            cards: [hasHeavy ? disp('Heavy Storm') : null, hasMst ? disp('Mystical Space Typhoon') : null].filter(Boolean)
+          });
+        }
+        if (goingSecond && hasBrain) {
+          steps.push({
+            title: 'Abre hueco o combo con Brain Control',
+            detail: 'Paga 800 LP para robar un jefe rival y úsalo en Sincronía (Gale/Plague), tributo para Celestia o ataque letal.',
+            cards: [disp('Brain Control')]
+          });
+        }
+        if (hasPlague && wulfCnt > 0) {
+          steps.push({
+            title: 'Truco PRO: Plaguespreader + Wulf',
+            detail: 'Cuando Plaguespreader esté en GY, devuelve Wulf de tu mano al tope del Deck para revivirlo y moler ese Wulf gratis al final del turno.',
+            cards: [disp('Plaguespreader Zombie'), disp('Wulf, Lightsworn Beast')]
+          });
+        }
+        // Best Normal Summon recommendation
+        let nsTitle = '', nsDetail = '', nsCards = [];
+        if (!goingSecond && hasRyko) {
+          nsTitle = 'Normal Set: Ryko boca abajo (mejor apertura T1)';
+          nsDetail = 'Frena ataques, destruye cualquier carta sin seleccionar y muele 3 para activar Judgment Dragon rápido.';
+          nsCards = [disp('Ryko, Lightsworn Hunter')];
+        } else if (hasTrooper) {
+          nsTitle = 'Normal Summon: Card Trooper (Prioridad de Ignición)';
+          nsDetail = 'En Edison declara prioridad para moler 3 como costo (1900 ATK) antes de Bottomless/Torrential; si lo destruyen robas 1.';
+          nsCards = [disp('Card Trooper')];
+        } else if (goingSecond && hasLyla) {
+          nsTitle = 'Normal Summon: Lyla (cazatrampas con Prioridad)';
+          nsDetail = 'Declara prioridad para apuntar a 1 Mágica/Trampa rival y forzar su Bottomless/Solemn/Mirror Force. Muele 3 en End Phase.';
+          nsCards = [disp('Lyla, Lightsworn Sorceress')];
+        } else if (hasKycoo) {
+          nsTitle = 'Normal Summon: Kycoo the Ghost Destroyer (1800 ATK)';
+          nsDetail = 'Apaga Vayu Turbo, Zombies, Frogs y Miracle Fusion desde el turno 1 y al hacer daño destierra 2 monstruos del GY rival.';
+          nsCards = [disp('Kycoo the Ghost Destroyer')];
+        } else if (goingSecond && hasGale) {
+          nsTitle = 'Normal/Special: Blackwing - Gale (Prioridad)';
+          nsDetail = 'Parte a la MITAD ATK/DEF de jefes como Stardust, Goyo, Kristya o Fortress antes de atacar o sincronizar.';
+          nsCards = [disp('Blackwing - Gale the Whirlwind')];
+        } else if (hasJain) {
+          nsTitle = 'Normal Summon: Jain, Lightsworn Paladin (2100 al atacar)';
+          nsDetail = 'Supera Rai-Oh/Cyber Dragon/Blackwing en batalla, aporta nombre Lightsworn y muele 2 en End Phase.';
+          nsCards = [disp('Jain, Lightsworn Paladin')];
+        } else if (hasLyla) {
+          nsTitle = 'Normal Summon: Lyla (molienda de 3 + presión)';
+          nsDetail = 'Presiona con 1700 ATK, fuerza trampas si hay colocadas y muele 3 cartas al terminar el turno.';
+          nsCards = [disp('Lyla, Lightsworn Sorceress')];
+        } else if (hasEhren) {
+          nsTitle = 'Normal Summon: Ehren, Lightsworn Monk';
+          nsDetail = 'Baraja monstruos boca abajo (Ryko, Spy, Dandylion) sin disparar Flip y muele 3 en End Phase.';
+          nsCards = [disp('Ehren, Lightsworn Monk')];
+        } else if (hasAurkus) {
+          nsTitle = 'Normal Summon: Aurkus (escudo contra targeting)';
+          nsDetail = 'Protege tus Lightsworn contra Caius, Raiza, Book of Moon, Prison y D.D. Crow rival (+ muele 2).';
+          nsCards = [disp('Aurkus, Lightsworn Druid')];
+        } else if (hasLumina) {
+          nsTitle = 'Normal Summon: Lumina (mejor con Lightsworn en GY)';
+          nsDetail = 'Si ya moliste un Lightsworn Nv. 4-, descarta Wulf/Necro/Plaguespreader para revivir Lyla/Garoth y moler 3+.';
+          nsCards = [disp('Lumina, Lightsworn Summoner')];
+        } else if (hasRyko) {
+          nsTitle = 'Normal Set: Ryko boca abajo';
+          nsDetail = 'Destrucción universal sin seleccionar + molienda de 3 cartas.';
+          nsCards = [disp('Ryko, Lightsworn Hunter')];
+        }
+        if (nsTitle) steps.push({ title: nsTitle, detail: nsDetail, cards: nsCards });
+
+        // Traps & Backrow step
+        if (hasDustshoot && !goingSecond) {
+          steps.push({
+            title: 'Coloca Trap Dustshoot (top en Turno 1)',
+            detail: 'Se activa rápido en el turno rival para ver/recortar su mano y deja tu backrow vacía lista para Gorz.',
+            cards: [disp('Trap Dustshoot')]
+          });
+        } else if (reactiveTraps.length > 0) {
+          if (hasGorz) {
+            steps.push({
+              title: 'Decisión clave: ¿Trampas colocadas o Gorz?',
+              detail: `Tienes ${disp('Gorz the Emissary of Darkness')} en mano: si colocas ${reactiveTraps.map(disp).join(' / ')}, Gorz queda apagado hasta que el campo quede vacío.`,
+              cards: [disp('Gorz the Emissary of Darkness'), ...reactiveTraps.map(disp)]
+            });
+          } else {
+            steps.push({
+              title: 'Coloca tu backrow defensivo',
+              detail: `Prepara ${reactiveTraps.filter(t => t !== 'beckoning light').map(disp).join(', ') || disp('Beckoning Light')}${hasBeckoning ? ' (activa Beckoning Light recién en End Phase rival con jefes LUZ en GY).' : '.'}`,
+              cards: reactiveTraps.map(disp)
+            });
+          }
+        }
+        if (hasBook) {
+          steps.push({
+            title: 'Book of Moon: guarda como interrupción versátil',
+            detail: 'Corta Sincronías rivales, protege a Lyla/Lumina o resetea tu propio Ryko boca abajo.',
+            cards: [disp('Book of Moon')]
+          });
+        }
+        if (handDef.length > 0) {
+          steps.push({
+            title: 'Defensa oculta lista en mano / Cementerio',
+            detail: `No muere a Heavy Storm ni MST rival: ${handDef.map(c => getCardDisplayName(c)).join(' · ')}.`,
+            cards: [...new Set(handDef.map(c => getCardDisplayName(c)))]
+          });
+        }
+
+        // Achievable Extra Deck Synchros directly from hand (strictly filtered to activeDeck Extra!)
+        const lv4s = handCards.filter(c => (c.level === 4) && (c.frameType !== 'spell' && c.frameType !== 'trap') && (c.name || '').toLowerCase() !== 'wulf, lightsworn beast' && (c.name || '').toLowerCase() !== 'judgment dragon');
+        const lv3nonT = handCards.filter(c => (c.level === 3) && !(c.type || '').toLowerCase().includes('tuner'));
+        const lv2nonT = handCards.filter(c => (c.level === 2) && !(c.type || '').toLowerCase().includes('tuner'));
+        if (hasGale && lv2nonT.length) {
+          const s5 = hasExtra(['Ally of Justice Catastor', 'Magical Android']);
+          if (s5.length) options.push({ label: 'Sincronía Nv. 5', detail: `Gale (3) + ${getCardDisplayName(lv2nonT[0])} (2) → ${s5.join(' / ')}` });
+        }
+        if (hasGale && lv3nonT.length) {
+          const s6 = hasExtra(['Goyo Guardian', 'Brionac, Dragon of the Ice Barrier', 'Flamvell Uruquizas']);
+          if (s6.length) options.push({ label: 'Sincronía Nv. 6', detail: `Gale (3) + ${getCardDisplayName(lv3nonT[0])} (3) → ${s6.join(' / ')}` });
+        }
+        if (hasGale && lv4s.length) {
+          const s7 = hasExtra(['Black Rose Dragon', 'Ancient Fairy Dragon', 'Tempest Magician']);
+          if (s7.length) options.push({ label: 'Sincronía Nv. 7', detail: `Gale (3) + ${getCardDisplayName(lv4s[0])} (4) → ${s7.join(' / ')}` });
+        }
+        if (hasGale && hasCelestia) {
+          const s8 = hasExtra(['Stardust Dragon', 'Colossal Fighter', 'Dark End Dragon', 'Red Dragon Archfiend', 'Thought Ruler Archfiend']);
+          if (s8.length) options.push({ label: 'Sincronía Nv. 8', detail: `Gale (3) + Celestia (5) → ${s8.join(' / ')}` });
+        }
+        if (hasGale && lv4s.length && lv2nonT.length) {
+          const s9 = hasExtra(['Mist Wurm']);
+          if (s9.length) options.push({ label: 'Sincronía Nv. 9', detail: `Gale (3) + ${getCardDisplayName(lv4s[0])} (4) + ${getCardDisplayName(lv2nonT[0])} (2) → Mist Wurm` });
+        }
+        if (hasPlague && lv3nonT.length) {
+          const s5 = hasExtra(['Ally of Justice Catastor', 'Magical Android']);
+          if (s5.length) options.push({ label: 'Sincronía Nv. 5', detail: `Plaguespreader (2) + ${getCardDisplayName(lv3nonT[0])} (3) → ${s5.join(' / ')}` });
+        }
+        if (hasPlague && (lv4s.length || hasFoolish || (hasRecharge && wulfCnt > 0))) {
+          const s6 = hasExtra(['Goyo Guardian', 'Brionac, Dragon of the Ice Barrier']);
+          const mat = lv4s.length ? getCardDisplayName(lv4s[0]) : 'Wulf (vía Foolish/molienda)';
+          if (s6.length) options.push({ label: 'Sincronía Nv. 6', detail: `Plaguespreader (2) + ${mat} (4) → ${s6.join(' / ')}` });
+        }
+        if (hasReinc) {
+          options.push({ label: 'Plan de Juego Medio', detail: `Monster Reincarnation lista para recuperar Judgment Dragon, DAD, Chaos Sorcerer, Gorz u Honest molidos (descarta ${wulfCnt > 0 ? 'Wulf' : (hasGardna ? 'Necro Gardna' : 'Plague/sobrante')}).` });
+        }
+        if (hasAvarice) {
+          options.push({ label: 'Reciclaje + Ajuste DARK', detail: 'Guarda Pot of Avarice para cuando tengas 5 monstruos en GY: roba 2, evita Deck-Out y clava 3 DARK para DAD.' });
+        }
+        if (hasJD) {
+          options.push({ label: 'Win Condition en Mano', detail: 'Judgment Dragon necesita 4 nombres Lightsworn distintos en GY (él NO cuenta). Al invocarlo declara Prioridad de Ignición (1000 LP).' });
+        }
+        if (hasDAD) {
+          options.push({ label: 'Win Condition Twilight', detail: 'Dark Armed Dragon exige EXACTAMENTE 3 monstruos OSCURIDAD en tu GY. Ajusta con Necro Gardna, Plaguespreader, Chaos o Pot of Avarice.' });
+        }
+
+        // Warnings & anti-synergies
+        if (wulfCnt > 0 && !hasRecharge && !hasLumina && !hasReinc && !hasPlague) {
+          warnings.push(`Tienes ${wulfCnt}× Wulf atascado en mano sin descarte (Solar Recharge / Lumina / Monster Reincarnation). No se puede Invocar Normal.`);
+        }
+        if (hasRecharge && lsInHand.length === 0 && !hasCharge) {
+          warnings.push('Solar Recharge muerta por ahora: no hay ningún monstruo Lightsworn en mano para descartar.');
+        }
+        if (hasAllure && darkInHand.length <= 1) {
+          warnings.push('Allure of Darkness sin otro OSCURIDAD en mano: si la activas y no robas un DARK, descartas toda tu mano.');
+        }
+        if (hasCelestia && lsInHand.length <= 1 && !hasFoolish && !hasCharge && !hasBrain) {
+          warnings.push('Celestia necesita tributar un Lightsworn en campo (ideal Wulf molido o Ryko ya usado).');
+        }
+        if (hasAurkus && (hasLumina || hasReinc)) {
+          warnings.push('Regla clave de Aurkus: mientras esté boca arriba, NINGÚN jugador puede seleccionar Lightsworn en campo ni GY (bloquea tu propia Lumina y Monster Reincarnation). Sincronízalo antes.');
+        }
+        if (hasGorz && reactiveTraps.length > 0) {
+          warnings.push(`Conflicto Gorz + Trampa: dejar ${reactiveTraps.map(disp).join(' / ')} colocada apaga la invocación de Gorz.`);
+        }
+        if (hasSolemn && (hasJD || hasBrain)) {
+          warnings.push('Cuidado con tus LP: Solemn Judgment (½ LP) + Judgment Dragon (1000) / Brain Control (800) te pueden dejar a tiro de OTK.');
+        }
+        if (hasTrag && !goingSecond && lowMonsters === 0 && !hasRyko) {
+          warnings.push('No tienes apertura ofensiva: aguanta con Tragoedia en mano para frenar daño y robar jefes rivales.');
+        }
+        if (hasDustshoot && goingSecond) {
+          warnings.push('Trap Dustshoot pierde valor yendo 2.º (el rival ya puede bajar a menos de 4 cartas en mano).');
+        }
+        if (hasAvarice && !hasCharge && !hasRecharge && !hasTrooper && !hasRyko && !hasLyla) {
+          warnings.push('Pot of Avarice atascada en mano inicial: aún no tienes forma rápida de llenar 5 monstruos en el Cementerio.');
+        }
+        if (hasBeckoning && !hasRecharge && !hasCharge && !hasTrooper && !hasRyko && !hasLyla) {
+          warnings.push('Beckoning Light lenta en apertura: solo brilla cuando ya moliste Judgment Dragon / Honest.');
+        }
+        if (hasCrow && !goingSecond) {
+          options.push({ label: 'Interrupción desde Mano', detail: 'Guarda D.D. Crow para cortar Treeborn Frog, Vayu, Plaguespreader, Mezuki o Miracle Fusion rival.' });
+        }
+        if (hasHonest && (lsInHand.length > 0 || hasJD)) {
+          options.push({ label: 'Seguro de Combate', detail: 'Activa Honest SIEMPRE en Damage Step (evita Book of Moon y Compulsory rival).' });
+        }
+
+        // Chips
+        chips.push({ label: 'Lightsworn', value: lsInHand.length, cls: 'text-amber-300 border-amber-500/30 bg-amber-500/10' });
+        chips.push({ label: 'DARK', value: darkInHand.length, cls: 'text-purple-300 border-purple-500/30 bg-purple-500/10' });
+        chips.push({ label: 'Def. Oculta', value: handDef.length, cls: 'text-cyan-300 border-cyan-500/30 bg-cyan-500/10' });
+        chips.push({ label: 'Backrow Hate', value: ['heavy storm', 'mystical space typhoon', 'lyla, lightsworn sorceress', 'ryko, lightsworn hunter'].filter(has).length, cls: 'text-emerald-300 border-emerald-500/30 bg-emerald-500/10' });
+
+        if (score >= 8.5) verdict = `🔥 ${score}/10 · Explosiva`;
+        else if (score >= 6.8) verdict = `⚡ ${score}/10 · Sólida`;
+        else if (score >= 4.8) verdict = `🛡️ ${score}/10 · Jugable / Lenta`;
+        else verdict = `⚠️ ${score}/10 · Ladrillo`;
+
       } else if (deckId.includes('ice_barrier')) {
-        const hasStarter = handNames.some(n => ['ice doll', 'revealer of the ice barrier', 'medallion of the ice barrier', 'deep sea diva', 'swap frog'].includes(n));
-        if (hasStarter) verdict = "❄️ Motor AGUA / Sincronía Listo";
-        else if (lowMonsters === 0) verdict = "⚠️ Mano Pesada (niveles altos)";
+        const starters = ['medallion of the ice barrier', 'revealer of the ice barrier', 'ice doll', 'deep sea diva', 'swap frog'];
+        const extenders = ['speaker for the ice barriers', 'silent angler', 'aqua spirit', 'freezing chains of the ice barrier', 'ice doll mirror', 'twin pillars of ice', 'foolish burial', 'monster reborn'];
+        const handtraps = ['ash blossom & joyous spring', 'effect veiler', 'nibiru, the primal being', 'droll & lock bird', 'infinite impermanence'];
+        const bricks = ['general raiho of the ice barrier', 'medium of the ice barrier', 'general wayne of the ice barrier'];
+
+        const stIn = handCards.filter(c => starters.includes((c.name || '').toLowerCase()));
+        const exIn = handCards.filter(c => extenders.includes((c.name || '').toLowerCase()));
+        const htIn = handCards.filter(c => handtraps.includes((c.name || '').toLowerCase()) || (c.name || '').toLowerCase() === 'forbidden droplet');
+        const brIn = handCards.filter(c => bricks.includes((c.name || '').toLowerCase()));
+        const hasDaruma = has('destructive daruma karma cannon');
+        const hasDroplet = has('forbidden droplet');
+        const hasImperm = has('infinite impermanence');
+        const hasMedallion = has('medallion of the ice barrier');
+        const hasRevealer = has('revealer of the ice barrier');
+        const hasIceDoll = has('ice doll');
+        const hasMirror = has('ice doll mirror');
+        const hasDiva = has('deep sea diva');
+        const hasSwap = has('swap frog');
+        const hasSpeaker = has('speaker for the ice barriers');
+        const hasAngler = has('silent angler');
+        const hasAqua = has('aqua spirit');
+        const hasFoolish = has('foolish burial');
+        const hasChains = has('freezing chains of the ice barrier');
+        const hasReborn = has('monster reborn');
+        const hasPillars = has('twin pillars of ice');
+        const hasHexa = has('hexa spirit of the ice barrier');
+
+        if (stIn.length >= 2) score += 2.6;
+        else if (stIn.length === 1) score += 1.6;
+        else score -= 1.8;
+        if (exIn.length >= 1) score += Math.min(1.4, exIn.length * 0.7);
+        if (htIn.length >= 1) score += Math.min(1.5, htIn.length * 0.55);
+        if (hasDaruma && !goingSecond) score += 0.6;
+        if (hasDroplet && goingSecond) score += 0.8;
+        if (brIn.length >= 2 && !hasRevealer && !hasDroplet) score -= 1.8;
+        else if (brIn.length >= 1 && !hasRevealer && !hasDroplet) score -= 0.6;
+        score = Math.max(1.0, Math.min(10.0, Math.round(score * 10) / 10));
+
+        if (hasMedallion) {
+          const searchTarget = !hasRevealer ? 'Revealer of the Ice Barrier (o Ice Doll / Hexa)' : 'Speaker for the Ice Barriers (extender) o Hexa Spirit';
+          steps.push({
+            title: 'Activa Medallion of the Ice Barrier PRIMERO',
+            detail: `Sirve para probar Ash Blossom rival. Busca: ${searchTarget}.`,
+            cards: [disp('Medallion of the Ice Barrier')]
+          });
+        }
+        if (hasFoolish) {
+          steps.push({
+            title: 'Envía con Foolish Burial',
+            detail: 'Envía Hexa Spirit (o General Wayne/Raiho) para habilitar Freezing Chains, Monster Reborn o Twin Pillars of Ice.',
+            cards: [disp('Foolish Burial')]
+          });
+        }
+        if (hasRevealer) {
+          steps.push({
+            title: 'Starter Principal: Revealer of the Ice Barrier',
+            detail: `Descarta ${brIn.length ? getCardDisplayName(brIn[0]) + ' (ladrillo ideal!)' : '1 carta sobrante'} → Invoca Hexa Spirit del Deck → envía Wayne/Speaker/Zuijin al GY y escala a Lancea / Gymir Aegirine / Chengying / Trishula Zero.`,
+            cards: [disp('Revealer of the Ice Barrier')]
+          });
+        }
+        if (hasIceDoll) {
+          steps.push({
+            title: 'Motor Ice Doll → Ice Doll Mirror',
+            detail: 'Descarta 1 AGUA para buscar Ice Doll Mirror (o usa la que ya tienes) y extender con un monstruo AGUA extra. (Bloquea SS a AGUA el resto del turno).',
+            cards: [disp('Ice Doll'), hasMirror ? disp('Ice Doll Mirror') : null].filter(Boolean)
+          });
+        }
+        if (hasDiva) {
+          const dOut = hasExtra(['Coral Dragon', 'Brionac, Dragon of the Ice Barrier', 'Dewloren, Tiger King of the Ice Barrier', 'Toadally Awesome', 'Lancea, Ancestral Dragon of the Ice Mountain']);
+          steps.push({
+            title: 'Deep Sea Diva → Cuerpo + Cantante desde Deck',
+            detail: `Invoca Hexa Spirit / Cryomancer / Defender del Deck → abre ${dOut.length ? dOut.slice(0, 4).join(', ') : 'Sincronías AGUA y Lock'}.`,
+            cards: [disp('Deep Sea Diva')]
+          });
+        }
+        if (hasSwap) {
+          steps.push({
+            title: 'Swap Frog (envía AGUA + prepara Toadally)',
+            detail: `Descarta ${brIn.length ? getCardDisplayName(brIn[0]) : '1 AGUA sobrante'} para preparar tu Cementerio y extender hacia Toadally Awesome / Coral Dragon.`,
+            cards: [disp('Swap Frog')]
+          });
+        }
+        if (hasSpeaker) {
+          steps.push({
+            title: 'Extiende con Speaker for the Ice Barriers',
+            detail: 'Invócalo Especial ANTES de usar Silent Angler; en Cementerio se destierra para dejar una Ficha de Sincronía.',
+            cards: [disp('Speaker for the Ice Barriers')]
+          });
+        }
+        if (hasAqua) {
+          steps.push({
+            title: 'Extiende con Aqua Spirit',
+            detail: 'Destierra 1 AGUA del Cementerio para un cuerpo Nv. 4 gratis que completa tu Sincronía.',
+            cards: [disp('Aqua Spirit')]
+          });
+        }
+        if (hasAngler) {
+          steps.push({
+            title: 'Invoca Silent Angler AL FINAL de tus SS de mano',
+            detail: 'Entra Especial gratis si controlas AGUA, pero por el resto del turno NO puedes Invocar Especial desde la mano.',
+            cards: [disp('Silent Angler')]
+          });
+        }
+        if (hasChains || hasReborn || hasPillars) {
+          steps.push({
+            title: 'Revive / Extender desde Cementerio',
+            detail: `Usa ${[hasChains ? disp('Freezing Chains of the Ice Barrier') : null, hasReborn ? disp('Monster Reborn') : null, hasPillars ? disp('Twin Pillars of Ice') : null].filter(Boolean).join(' / ')} después de enviar objetivos con Revealer/Hexa, Foolish o Swap Frog.`,
+            cards: [hasChains ? disp('Freezing Chains of the Ice Barrier') : null, hasReborn ? disp('Monster Reborn') : null, hasPillars ? disp('Twin Pillars of Ice') : null].filter(Boolean)
+          });
+        }
+        if (htIn.length > 0 || hasDaruma) {
+          steps.push({
+            title: goingSecond ? 'Interrupciones y Rompe-campos (Yendo 2.º)' : 'Deja tu capa de interrupciones lista',
+            detail: `${htIn.length ? htIn.map(c => getCardDisplayName(c)).join(' · ') : ''}${hasDaruma ? (htIn.length ? ' · ' : '') + 'Coloca Destructive Daruma Karma Cannon (frena combos Link/Xyz/Sincro).' : ''}`,
+            cards: [...new Set([...htIn.map(c => getCardDisplayName(c)), hasDaruma ? disp('Destructive Daruma Karma Cannon') : null].filter(Boolean))]
+          });
+        }
+
+        // Extra Deck payoff suggestions
+        if (hasRevealer || (hasHexa && (hasSpeaker || hasAqua || hasAngler)) || (hasMedallion && hasSpeaker)) {
+          const boss = hasExtra(['Lancea, Ancestral Dragon of the Ice Mountain', 'Icejade Gymir Aegirine', 'Swordsoul Supreme Sovereign - Chengying', 'Trishula, Zero Dragon of the Ice Barrier']);
+          if (boss.length) options.push({ label: 'Campo Final AGUA', detail: `Objetivo ideal: ${boss.slice(0, 3).join(' + ')}. (Lancea invoca Raiho/Wayne/Spellbreaker en turno rival).` });
+        }
+        if (hasDiva && (hasAngler || hasSpeaker || hasAqua)) {
+          const wb = hasExtra(['Worldsea Dragon Zealantis', 'Coral Dragon', 'Brionac, Dragon of the Ice Barrier']);
+          if (wb.length) options.push({ label: 'Línea OTK / Rebote', detail: `Coral Dragon / Brionac → ${wb.includes('Worldsea Dragon Zealantis') ? 'Worldsea Dragon Zealantis (resetea y limpia mesa rival bajo lock AGUA).' : wb.join(' / ')}` });
+        }
+        if (hasDroplet) {
+          options.push({ label: 'Uso Óptimo de Droplet', detail: goingSecond ? `Envía ${brIn.length ? getCardDisplayName(brIn[0]) : 'cartas usadas / excedentes'} para negar monstruos rival sin respuesta.` : 'Colócala boca abajo como interrupción rápida en turno rival.' });
+        }
+        if (hasImperm && !goingSecond) {
+          options.push({ label: 'Columna de Impermanence', detail: 'Coloca Infinite Impermanence en la misma columna de una Mágica clave rival para negar también esa columna ese turno.' });
+        }
+
+        // Warnings
+        if (hasAngler && (hasSpeaker || hasAqua || hasIceDoll)) {
+          warnings.push('¡Cuidado con el orden! Silent Angler bloquea Invocaciones Especiales desde la mano por el resto del turno. Úsalo SIEMPRE al final.');
+        }
+        if (hasIceDoll || hasRevealer || hasMirror) {
+          warnings.push('Lock AGUA activo: tras usar Ice Doll / Revealer / Ice Doll Mirror solo podrás Invocar Especial monstruos AGUA (no podrás bajar S:P Little Knight, Accesscode ni TY-PHON ese turno).');
+        }
+        if (brIn.length > 0 && !hasRevealer && !hasDroplet) {
+          warnings.push(`Niveles altos en mano sin Revealer/Droplet: ${brIn.map(c => getCardDisplayName(c)).join(', ')}. Intenta invocarlos desde Deck/GY o usarlos de descarte.`);
+        }
+        if ((hasChains || hasReborn || hasPillars) && !hasFoolish && !hasRevealer && !hasSwap && !hasDiva) {
+          warnings.push('Tienes cartas de resurrección en mano pero ningún iniciador directo para llenar el Cementerio.');
+        }
+        if (stIn.length === 0) {
+          warnings.push('Mano sin starter directo (Medallion / Revealer / Ice Doll / Diva / Swap Frog): juega defensivo con tus handtraps/trampas hasta robar motor.');
+        }
+
+        chips.push({ label: 'Starters', value: stIn.length, cls: 'text-sky-300 border-sky-500/30 bg-sky-500/10' });
+        chips.push({ label: 'Extenders', value: exIn.length, cls: 'text-cyan-300 border-cyan-500/30 bg-cyan-500/10' });
+        chips.push({ label: 'Interrup.', value: htIn.length + (hasDaruma ? 1 : 0), cls: 'text-emerald-300 border-emerald-500/30 bg-emerald-500/10' });
+        chips.push({ label: 'Bricks', value: brIn.length, cls: 'text-rose-300 border-rose-500/30 bg-rose-500/10' });
+
+        if (score >= 8.5) verdict = `❄️ ${score}/10 · Combo Completo`;
+        else if (score >= 6.8) verdict = `💧 ${score}/10 · Sólida`;
+        else if (score >= 4.8) verdict = `🛡️ ${score}/10 · Control / Lenta`;
+        else verdict = `⚠️ ${score}/10 · Ladrillo`;
+
       } else {
-        if (monsters === 0) verdict = "⚠️ Sin Monstruos (Ladrillo)";
-        else if (monsters >= 4) verdict = "⚠️ Demasiados Monstruos";
-        else if (spells >= 2 && lowMonsters >= 1) verdict = "🔥 Excelente Combo";
+        // Generic analyzer for any custom deck
+        const highMonsters = monsters - lowMonsters;
+        score += (lowMonsters >= 1 ? 1.5 : -2.0) + (spells >= 1 ? 1.0 : -0.5) + (traps >= 1 ? 0.6 : 0) - (highMonsters >= 3 ? 1.5 : 0);
+        score = Math.max(1.0, Math.min(10.0, Math.round(score * 10) / 10));
+
+        if (spells > 0) {
+          const spellCards = handCards.filter(c => (c.frameType || '').toLowerCase() === 'spell' || (c.type || '').toLowerCase().includes('spell'));
+          steps.push({ title: 'Activa tus Mágicas de consistencia primero', detail: `Evalúa jugar antes de tu Normal Summon: ${spellCards.slice(0, 3).map(c => getCardDisplayName(c)).join(', ')}.`, cards: [...new Set(spellCards.slice(0, 3).map(c => getCardDisplayName(c)))] });
+        }
+        if (lowMonsters > 0) {
+          const lows = handCards.filter(c => (c.frameType || '').toLowerCase() !== 'spell' && (c.frameType || '').toLowerCase() !== 'trap' && (c.level || 4) <= 4);
+          steps.push({ title: 'Normal Summon Nv. 1–4 disponible', detail: `Puedes abrir con: ${lows.slice(0, 3).map(c => getCardDisplayName(c)).join(' / ')}.`, cards: [...new Set(lows.slice(0, 3).map(c => getCardDisplayName(c)))] });
+        }
+        if (traps > 0) {
+          const trs = handCards.filter(c => (c.frameType || '').toLowerCase() === 'trap' || (c.type || '').toLowerCase().includes('trap'));
+          steps.push({ title: 'Coloca tus Trampas para frenar al rival', detail: `Prepara tu backrow con ${trs.map(c => getCardDisplayName(c)).join(', ')}.`, cards: [...new Set(trs.map(c => getCardDisplayName(c)))] });
+        }
+        if (monsters === 0) warnings.push('No robaste monstruos: mano muy vulnerable a ataques directos.');
+        if (highMonsters >= 3) warnings.push(`Tienes ${highMonsters} monstruos de Nivel 5+ en mano: riesgo de atasco.`);
+
+        chips.push({ label: 'Nv. 1–4', value: lowMonsters, cls: 'text-amber-300 border-amber-500/30 bg-amber-500/10' });
+        chips.push({ label: 'Nv. 5+', value: highMonsters, cls: 'text-rose-300 border-rose-500/30 bg-rose-500/10' });
+        chips.push({ label: 'Mágicas', value: spells, cls: 'text-emerald-300 border-emerald-500/30 bg-emerald-500/10' });
+        chips.push({ label: 'Trampas', value: traps, cls: 'text-pink-300 border-pink-500/30 bg-pink-500/10' });
+
+        if (score >= 8.0) verdict = `🔥 ${score}/10 · Excelente Combo`;
+        else if (score >= 6.0) verdict = `⚡ ${score}/10 · Jugable`;
+        else if (score >= 4.5) verdict = `🛡️ ${score}/10 · Regular`;
+        else verdict = `⚠️ ${score}/10 · Ladrillo`;
       }
 
-      document.getElementById('sim-stat-verdict').innerText = verdict;
-      lucide.createIcons();
+      if (steps.length === 0) {
+        steps.push({ title: 'Mano sin jugada clara de apertura', detail: 'Evalúa colocar una carta defensiva, robar del tope (+1) o probar una nueva mano para medir consistencia.', cards: [] });
+      }
+
+      return { score, verdict, modeLabel, steps, options, warnings, chips };
+    }
+
+    function renderSimPlayAdvisor(analysis, usedCount) {
+      const box = document.getElementById('sim-play-advisor');
+      if (!box) return;
+
+      const scoreCls = analysis.score >= 8.0
+        ? 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40'
+        : analysis.score >= 6.0
+          ? 'bg-cyan-500/20 text-cyan-200 border-cyan-400/40'
+          : analysis.score >= 4.5
+            ? 'bg-amber-500/20 text-amber-200 border-amber-400/40'
+            : 'bg-rose-500/20 text-rose-200 border-rose-400/40';
+
+      const chipsHtml = analysis.chips.map(ch =>
+        `<span class="px-2 py-0.5 rounded-lg border text-[10px] font-bold font-mono ${ch.cls}">${escHtml(ch.label)}: <strong>${ch.value}</strong></span>`
+      ).join('');
+
+      const stepsHtml = analysis.steps.map((st, idx) => {
+        const cardTags = (st.cards || []).slice(0, 4).map(cn =>
+          `<span class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 text-[9px] text-cyan-200 font-semibold">${escHtml(cn)}</span>`
+        ).join('');
+        return `
+          <div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-[#050a14] border border-white/[0.07]">
+            <span class="w-5 h-5 shrink-0 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-200 text-[10px] font-black flex items-center justify-center mt-0.5">${idx + 1}</span>
+            <div class="min-w-0 flex-1 space-y-1">
+              <div class="text-xs font-bold text-gray-100 leading-snug">${escHtml(st.title)}</div>
+              <p class="text-[11px] text-gray-400 leading-relaxed">${escHtml(st.detail)}</p>
+              ${cardTags ? `<div class="flex flex-wrap gap-1 pt-0.5">${cardTags}</div>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const optionsHtml = analysis.options.length ? `
+        <div class="space-y-1.5">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-purple-300 flex items-center gap-1.5">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Opciones / Extra Deck con esta Mano
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+            ${analysis.options.map(op => `
+              <div class="p-2 rounded-xl bg-purple-950/25 border border-purple-400/20 text-[11px]">
+                <span class="font-bold text-purple-200">${escHtml(op.label)}:</span>
+                <span class="text-gray-300"> ${escHtml(op.detail)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      const warningsHtml = analysis.warnings.length ? `
+        <div class="space-y-1.5">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-rose-300 flex items-center gap-1.5">
+            <i data-lucide="alert-triangle" class="w-3.5 h-3.5"></i> Advertencias y Conflictos en Mano
+          </div>
+          <div class="space-y-1">
+            ${analysis.warnings.map(w => `
+              <div class="px-2.5 py-1.5 rounded-xl bg-rose-950/30 border border-rose-500/25 text-[11px] text-rose-100 leading-snug">
+                • ${escHtml(w)}
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      box.innerHTML = `
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <div class="flex items-center gap-2">
+            <i data-lucide="lightbulb" class="w-4 h-4 text-amber-400"></i>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-200">Jugadas y Opciones Recomendadas</span>
+            <span class="text-[10px] font-mono text-gray-400">· ${escHtml(analysis.modeLabel)}${usedCount ? ` (${usedCount} jugada${usedCount > 1 ? 's' : ''})` : ''}</span>
+          </div>
+          <div class="flex items-center gap-1.5 flex-wrap">
+            ${chipsHtml}
+            <span class="px-2.5 py-0.5 rounded-full border text-[10px] font-black font-stats ${scoreCls}">${analysis.score}/10</span>
+          </div>
+        </div>
+        <div class="space-y-1.5">${stepsHtml}</div>
+        ${optionsHtml}
+        ${warningsHtml}
+      `;
     }
 
     // ==========================================
@@ -5133,7 +5786,10 @@
             <span class="text-xs uppercase font-bold tracking-widest text-cyan-400">
               Cartas en Mano (<span id="sim-hand-count-pill">5</span>) · <span id="sim-deck-left-pill" class="text-gray-400 font-mono">35 en Mazo</span>
             </span>
-            <span class="text-[11px] text-gray-400">Clic en la imagen para leer efecto · Clic en «Jugar» para simular tu combo</span>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-[11px] text-gray-400">Clic en la imagen para leer efecto · Clic en «Jugar» para simular tu combo</span>
+              <button id="sim-reset-used-btn" onclick="resetSimUsedCards()" class="hidden text-[10px] px-2 py-0.5 rounded-lg bg-white/5 hover:bg-cyan-500/20 text-cyan-200 border border-cyan-500/30 font-bold transition">Reiniciar jugadas</button>
+            </div>
           </div>
 
           <!-- Cuadrícula flexible adaptativa: miniatura de cartas en mano -->
@@ -5160,6 +5816,11 @@
             <span class="text-gray-400 block text-[10px] uppercase font-bold">⚖️ Análisis T1</span>
             <span id="sim-stat-verdict" class="font-black text-cyan-300 font-stats text-sm sm:text-base">Calculando...</span>
           </div>
+        </div>
+
+        <!-- Asesor Táctico en Vivo: Jugadas y Opciones según tu Mano -->
+        <div id="sim-play-advisor" class="bg-[#08101f]/95 rounded-2xl border border-amber-500/25 p-4 space-y-3">
+          <!-- Inyectado dinámicamente por renderSimPlayAdvisor() -->
         </div>
 
         <!-- Calculadora de Probabilidad Hipergeométrica en Vivo -->
