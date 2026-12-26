@@ -568,105 +568,140 @@
   <div id="section-inventory" class="block">
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-3 w-full">
       
-      <!-- BARRA CONTEXTUAL DE LA BÓVEDA (acciones movidas del header) -->
-      <div class="flex items-center justify-between gap-3 flex-wrap mb-5 px-4 py-2.5 rounded-2xl bg-[#09121f]/80 border border-white/[0.07] shadow-lg">
-        <div class="flex items-center gap-2.5 min-w-0">
-          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse shrink-0"></span>
-          <span class="text-xs font-bold uppercase tracking-wider text-gray-300 whitespace-nowrap">Tu Bóveda</span>
-          <span class="hidden sm:inline text-white/15">•</span>
-          <span id="header-quick-total-value" class="hidden sm:inline font-bold font-stats text-cyan-300 text-sm whitespace-nowrap">$0.00 USD</span>
-          <span class="hidden xl:inline text-[11px] text-gray-500 whitespace-nowrap">· Sincronizada con Google Sheets</span>
-        </div>
+      <!-- HERO PRINCIPAL (minimalista, jerarquía clara, sin ruido visual) -->
+      <div id="vault-hero" class="py-5 sm:py-8 mb-6 border-b border-white/[0.08]">
+        <div class="max-w-5xl">
+          <h1 class="text-3xl sm:text-4xl font-black font-display text-white tracking-tight max-w-3xl">
+            Tu bóveda y mazos de <span class="whitespace-nowrap">Yu-Gi-Oh!,</span> listos para jugar
+          </h1>
+          <p class="text-sm sm:text-base text-gray-400 mt-3 max-w-[58ch]">
+            Consulta precios reales de TCGPlayer, organiza tu inventario físico y prueba manos iniciales antes de cada duelo.
+          </p>
 
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="#/decks" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-white text-sm font-bold border border-cyan-300/40 shadow-sm transition">
+              <span>Explorar Decks Listos</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#/builder" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 hover:text-white border border-white/10 text-sm font-semibold transition">
+              <span>Abrir Deck Builder</span>
+            </a>
+          </div>
+
+          <!-- Prueba de confianza discreta (datos reales en vivo) -->
+          <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-gray-400">
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="layers" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span><strong id="hero-proof-cards" class="text-gray-200 font-semibold font-stats">0</strong> cartas catalogadas</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="trending-up" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span>Valoración <strong id="header-quick-total-value" class="text-gray-200 font-semibold font-stats">$0.00 USD</strong> en TCGPlayer</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="swords" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span><strong id="hero-proof-decks" class="text-gray-200 font-semibold font-stats">3</strong> mazos competitivos listos</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span>Sincronizado con Google Sheets</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- HERRAMIENTAS DE BÓVEDA (barra sobria y uniforme, sin ruido de colores) -->
+      <div class="flex items-center justify-between gap-2.5 flex-wrap mb-5">
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-500">Herramientas de bóveda</span>
         <div class="flex items-center gap-1.5 flex-wrap">
-          <button onclick="openDuelTracker()" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[11px] font-bold rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/35 transition whitespace-nowrap" title="Calculadora de Puntos de Vida (LP), Moneda y Dado">
-            <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-300"></i>
+          <button onclick="openDuelTracker()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Calculadora de Puntos de Vida (LP), Moneda y Dado">
+            <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-gray-400"></i>
             <span>Duelo LP</span>
           </button>
-          <button onclick="openPdfGuidesModal()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[11px] font-bold rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 border border-emerald-400/35 transition whitespace-nowrap" title="Abrir o descargar las Guías Tácticas en PDF">
-            <i data-lucide="book-open" class="w-3.5 h-3.5 text-emerald-300"></i>
+          <button onclick="openPdfGuidesModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Abrir o descargar las Guías Tácticas en PDF">
+            <i data-lucide="book-open" class="w-3.5 h-3.5 text-gray-400"></i>
             <span>Guías PDF</span>
           </button>
-          <button onclick="openShareModal()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[11px] font-semibold rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-cyan-500/30 transition whitespace-nowrap" title="Compartir enlace de tu bóveda o mazo actual">
-            <i data-lucide="share-2" class="w-3.5 h-3.5"></i>
+          <button onclick="openShareModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] transition whitespace-nowrap" title="Compartir enlace de tu bóveda o mazo actual">
+            <i data-lucide="share-2" class="w-3.5 h-3.5 text-gray-400"></i>
             <span>Compartir</span>
           </button>
 
-          <span class="hidden sm:inline-block h-5 w-px bg-white/10 mx-1"></span>
+          <span class="hidden sm:inline-block h-4 w-px bg-white/10 mx-1"></span>
 
-          <button id="btn-sync" onclick="syncWithGoogleSheet()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[11px] font-semibold rounded-xl bg-[#0c1829] hover:bg-[#122238] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/40 transition group whitespace-nowrap" title="Verificar cambios en vivo con tu Google Sheet">
-            <i data-lucide="refresh-cw" id="sync-icon" class="w-3.5 h-3.5 text-cyan-300 group-hover:rotate-180 transition-transform duration-500"></i>
+          <button id="btn-sync" onclick="syncWithGoogleSheet()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition group whitespace-nowrap" title="Verificar cambios en vivo con tu Google Sheet">
+            <i data-lucide="refresh-cw" id="sync-icon" class="w-3.5 h-3.5 text-cyan-400 group-hover:rotate-180 transition-transform duration-500"></i>
             <span>Sincronizar</span>
           </button>
-          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[11px] font-semibold rounded-xl bg-[#0c1829] hover:bg-[#122238] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/40 transition cursor-pointer whitespace-nowrap" title="Importar colección desde un archivo CSV propio">
-            <i data-lucide="upload" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <label class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition cursor-pointer whitespace-nowrap" title="Importar colección desde un archivo CSV propio">
+            <i data-lucide="upload" class="w-3.5 h-3.5 text-gray-400"></i>
             <span>CSV</span>
             <input type="file" id="csv-file-input" accept=".csv,.txt" class="hidden" onchange="handleCsvUpload(event)">
           </label>
-          <a href="https://docs.google.com/spreadsheets/d/1KXhGXwg2Ab5pvTjSDBGrOR9-4KYmvnEceJsUCBaY9NA/edit?gid=0#gid=0" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[11px] font-semibold rounded-xl bg-cyan-950/40 text-cyan-200 border border-cyan-800/60 hover:bg-cyan-900/50 transition whitespace-nowrap" title="Abrir Google Sheet Original">
-            <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i>
+          <a href="https://docs.google.com/spreadsheets/d/1KXhGXwg2Ab5pvTjSDBGrOR9-4KYmvnEceJsUCBaY9NA/edit?gid=0#gid=0" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-gray-300 hover:text-white border border-white/[0.09] hover:border-cyan-400/40 transition whitespace-nowrap" title="Abrir Google Sheet Original">
+            <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5 text-gray-400"></i>
             <span class="hidden md:inline">Google Sheet</span>
             <span class="md:hidden">Sheet</span>
           </a>
         </div>
       </div>
 
-      <!-- HERO CARDS DE ESTADÍSTICAS (NEO-CYAN EDITION) -->
+      <!-- KPI CARDS DE LA BÓVEDA (superficies limpias y coherentes) -->
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 mb-5">
         
-        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 shadow-xl hover:border-cyan-400/35 transition group cursor-pointer" onclick="setCategoryFilter('all')" title="Mostrar todas las cartas">
-          <div class="p-3 rounded-xl bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 group-hover:scale-110 transition-transform">
-            <i data-lucide="sparkles" class="w-5 h-5 text-cyan-300"></i>
+        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 hover:border-cyan-400/40 transition cursor-pointer" onclick="setCategoryFilter('all')" title="Mostrar todas las cartas">
+          <div class="p-2.5 rounded-xl bg-white/[0.04] text-cyan-400 border border-white/[0.08]">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
           </div>
           <div class="min-w-0">
             <div class="text-[10px] text-gray-400 uppercase font-bold tracking-wider">Total Cartas</div>
             <div class="flex items-baseline gap-1.5">
               <div id="stat-total" class="text-2xl font-black font-stats text-white">0</div>
-              <span id="stat-unique-sub" class="text-[10px] font-mono text-cyan-300/80">0 únicas</span>
+              <span id="stat-unique-sub" class="text-[10px] font-mono text-gray-400">0 únicas</span>
             </div>
           </div>
         </div>
 
-        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 shadow-xl hover:border-amber-400/40 transition group cursor-pointer" onclick="setCategoryFilter('new')" title="Filtrar Adquisiciones Nuevas">
-          <div class="p-3 rounded-xl bg-amber-500/10 text-amber-300 border border-amber-500/25 group-hover:scale-110 transition-transform">
-            <i data-lucide="zap" class="w-5 h-5 text-amber-300"></i>
+        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 hover:border-cyan-400/40 transition cursor-pointer" onclick="setCategoryFilter('new')" title="Filtrar Adquisiciones Nuevas">
+          <div class="p-2.5 rounded-xl bg-white/[0.04] text-amber-300 border border-white/[0.08]">
+            <i data-lucide="zap" class="w-5 h-5"></i>
           </div>
           <div>
-            <div class="text-[10px] text-amber-300/90 uppercase font-bold tracking-wider">Adq. Nuevas</div>
+            <div class="text-[10px] text-gray-400 uppercase font-bold tracking-wider">Adq. Nuevas</div>
             <div id="stat-new" class="text-2xl font-black font-stats text-white">0</div>
           </div>
         </div>
 
-        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 shadow-xl hover:border-white/25 transition group cursor-pointer" onclick="setCategoryFilter('boxes')" title="Filtrar Decks, Cajas y Sueltas">
-          <div class="p-3 rounded-xl bg-white/[0.04] text-gray-300 border border-white/10 group-hover:scale-110 transition-transform">
-            <i data-lucide="package" class="w-5 h-5 text-blue-300"></i>
+        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 hover:border-cyan-400/40 transition cursor-pointer" onclick="setCategoryFilter('boxes')" title="Filtrar Decks, Cajas y Sueltas">
+          <div class="p-2.5 rounded-xl bg-white/[0.04] text-gray-300 border border-white/[0.08]">
+            <i data-lucide="package" class="w-5 h-5"></i>
           </div>
           <div class="min-w-0">
             <div class="text-[10px] text-gray-400 uppercase font-bold tracking-wider">Cajas / Sueltas</div>
             <div class="flex items-baseline gap-1.5">
               <div id="stat-decks" class="text-2xl font-black font-stats text-white">0</div>
-              <span class="text-[10px] font-mono text-gray-400">/ <span id="stat-sueltas" class="text-purple-300">0</span></span>
+              <span class="text-[10px] font-mono text-gray-400">/ <span id="stat-sueltas" class="text-gray-300">0</span></span>
             </div>
           </div>
         </div>
 
-        <div class="rounded-2xl p-4 flex items-center gap-3.5 shadow-xl bg-gradient-to-br from-[#092540] via-[#0a1526] to-[#0c0c10] border border-cyan-400/40 shadow-glow-cyan hover:border-cyan-300 transition group">
-          <div class="p-3 rounded-xl bg-cyan-400/20 text-cyan-300 border border-cyan-400/40 group-hover:scale-110 transition-transform">
+        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 border-cyan-400/35 hover:border-cyan-400/60 transition">
+          <div class="p-2.5 rounded-xl bg-cyan-500/15 text-cyan-300 border border-cyan-400/30">
             <i data-lucide="dollar-sign" class="w-5 h-5"></i>
           </div>
           <div>
-            <div class="text-[10px] text-cyan-200 uppercase font-bold tracking-wider">Valor Bóveda</div>
+            <div class="text-[10px] text-cyan-300 uppercase font-bold tracking-wider">Valor Bóveda</div>
             <div id="stat-total-value" class="text-2xl font-black font-stats text-white">$0.00</div>
           </div>
         </div>
 
-        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 shadow-xl hover:border-white/20 transition col-span-2 sm:col-span-1 group">
-          <div class="p-3 rounded-xl bg-white/[0.04] text-gray-300 border border-white/10 group-hover:scale-110 transition-transform">
-            <i data-lucide="coins" class="w-5 h-5 text-cyan-300"></i>
+        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 hover:border-white/20 transition col-span-2 sm:col-span-1">
+          <div class="p-2.5 rounded-xl bg-white/[0.04] text-gray-300 border border-white/[0.08]">
+            <i data-lucide="coins" class="w-5 h-5"></i>
           </div>
           <div>
             <div class="text-[10px] text-gray-400 uppercase font-bold tracking-wider">Valor Filtrado</div>
-            <div id="stat-filtered-value" class="text-2xl font-black font-stats text-cyan-200">$0.00</div>
+            <div id="stat-filtered-value" class="text-2xl font-black font-stats text-white">$0.00</div>
           </div>
         </div>
 
@@ -961,106 +996,110 @@
         <div id="deck-selector-buttons" class="flex items-center gap-2 flex-nowrap"></div>
       </div>
 
-      <!-- HERO BANNER DEL DECK SELECCIONADO (CRIMSON CARBON) -->
-      <div id="deck-hero-card" class="bg-gradient-to-r from-[#0d1d36] via-[#091426] to-[#09090d] border border-cyan-400/30 rounded-3xl p-7 shadow-2xl relative overflow-hidden">
-        <div class="absolute -right-16 -top-16 w-80 h-80 bg-cyan-600/10 rounded-full blur-3xl pointer-events-none"></div>
-        <img id="deck-hero-cover" src="" alt="" aria-hidden="true" class="hero-cover-mask hidden absolute right-0 top-0 h-full w-2/3 sm:w-1/2 object-cover opacity-30 pointer-events-none select-none">
+      <!-- HERO DEL DECK SELECCIONADO (limpio, sin resplandores ni saturación) -->
+      <div id="deck-hero-card" class="bg-[#0d1424] border border-white/10 rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+        <img id="deck-hero-cover" src="" alt="" aria-hidden="true" class="hero-cover-mask hidden absolute right-0 top-0 h-full w-2/3 sm:w-1/2 object-cover opacity-[0.12] pointer-events-none select-none">
 
-        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative z-10">
-          <div class="space-y-3">
-            <div class="flex items-center gap-2.5 flex-wrap">
-              <span id="deck-format-badge" class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-cyan-400/20 text-cyan-200 border border-cyan-400/40">
-                Formato Edison (2010)
-              </span>
-              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-gray-200 border border-white/15 flex items-center gap-1.5">
-                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-cyan-300"></i>
-                <span id="deck-completion-pill">43/43 Completo</span>
-              </span>
-              <span class="px-3 py-1 rounded-full text-xs font-bold bg-cyan-950/60 text-cyan-200 border border-cyan-400/40 flex items-center gap-1.5 shadow">
-                <i data-lucide="dollar-sign" class="w-3.5 h-3.5"></i>
-                <span id="deck-cost-pill">Costo Total: $0.00 USD</span>
-              </span>
+        <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 relative z-10">
+          <div class="space-y-3 min-w-0 flex-1">
+            <div class="text-xs font-bold uppercase tracking-wider text-cyan-400">
+              <span id="deck-format-badge">Formato Edison (2010)</span>
             </div>
 
-            <h2 id="deck-title" class="text-3xl sm:text-4xl font-black font-display text-white tracking-wide">
+            <h2 id="deck-title" class="text-3xl sm:text-4xl font-black font-display text-white tracking-tight">
               Nombre del Deck
             </h2>
 
-            <p id="deck-desc" class="text-xs sm:text-sm text-gray-300 max-w-3xl leading-relaxed">
-              Descripción del deck...
-            </p>
+            <div class="space-y-1.5">
+              <p id="deck-desc" class="text-sm text-gray-300 max-w-[62ch] leading-relaxed line-clamp-2">
+                Descripción del deck...
+              </p>
+              <button type="button" id="deck-desc-toggle" onclick="toggleDeckDesc()" class="hidden text-xs font-semibold text-cyan-400 hover:text-cyan-300 transition">
+                Ver resumen completo
+              </button>
+            </div>
+
+            <!-- Estado y métricas discretas del mazo -->
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-1.5 pt-1 text-xs text-gray-400">
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-cyan-400"></i>
+                <span id="deck-completion-pill" class="text-gray-200 font-medium">43/43 Completo</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="dollar-sign" class="w-3.5 h-3.5 text-cyan-400"></i>
+                <span id="deck-cost-pill" class="text-gray-200 font-medium">Costo Total: $0.00 USD</span>
+              </span>
+            </div>
 
             <div class="max-w-md space-y-1.5 pt-1">
-              <div id="deck-comp-bar" class="flex h-2 rounded-full overflow-hidden bg-black/50 border border-white/10"></div>
-              <div id="deck-comp-legend" class="flex flex-wrap gap-x-3 gap-y-0.5 text-[10px] font-mono text-gray-400"></div>
+              <div id="deck-comp-bar" class="flex h-1.5 rounded-full overflow-hidden bg-black/50 border border-white/10"></div>
+              <div id="deck-comp-legend" class="flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] font-mono text-gray-400"></div>
             </div>
           </div>
 
-          <div class="w-full lg:w-[290px] flex flex-col gap-2 shrink-0">
-            <button onclick="openHandSimulator()" class="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition shadow-lg shadow-black/30 group">
-              <i data-lucide="dices" class="w-4 h-4 text-cyan-100 group-hover:rotate-180 transition-transform duration-500"></i>
+          <div class="w-full lg:w-[276px] flex flex-col gap-2 shrink-0">
+            <button onclick="openHandSimulator()" class="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-white text-sm font-bold border border-cyan-300/40 shadow-sm transition group">
+              <i data-lucide="dices" class="w-4 h-4 text-white group-hover:rotate-180 transition-transform duration-500"></i>
               <span>Simulador de Mano PRO</span>
             </button>
-            <div class="grid grid-cols-2 gap-2">
-              <button onclick="openPdfGuidesModal()" class="flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 border border-emerald-400/40 text-[11px] font-bold transition">
-                <i data-lucide="book-open" class="w-3.5 h-3.5 text-emerald-300"></i>
+            <div class="grid grid-cols-2 gap-1.5">
+              <button onclick="openPdfGuidesModal()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 hover:text-white border border-white/10 text-xs font-semibold transition">
+                <i data-lucide="book-open" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>Guías PDF</span>
               </button>
-              <button onclick="openDuelTracker()" class="flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-[11px] font-bold transition">
-                <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-300"></i>
+              <button onclick="openDuelTracker()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 hover:text-white border border-white/10 text-xs font-semibold transition">
+                <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>Duelo LP</span>
               </button>
-            </div>
-            <div class="grid grid-cols-2 gap-2">
-              <button onclick="copyDeckList()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-200 hover:text-white border border-white/10 text-[11px] font-semibold transition">
-                <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-300"></i>
-                <span>Copiar Lista</span>
+              <button onclick="copyDeckList()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-xs font-medium transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5 text-gray-400"></i>
+                <span>Copiar</span>
               </button>
-              <button onclick="downloadYDK()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-200 hover:text-white border border-white/10 text-[11px] font-semibold transition">
-                <i data-lucide="download" class="w-3.5 h-3.5 text-cyan-300"></i>
+              <button onclick="downloadYDK()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-xs font-medium transition">
+                <i data-lucide="download" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>.YDK</span>
               </button>
-              <button onclick="copyDeckLink()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-200 hover:text-white border border-white/10 text-[11px] font-semibold transition" title="Copia el enlace directo a este mazo">
-                <i data-lucide="link-2" class="w-3.5 h-3.5 text-cyan-300"></i>
+              <button onclick="copyDeckLink()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-xs font-medium transition" title="Copia el enlace directo a este mazo">
+                <i data-lucide="link-2" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>Enlace</span>
               </button>
-              <button onclick="editDeckInBuilder()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-cyan-950/70 hover:bg-cyan-900 text-cyan-200 border border-cyan-700/50 text-[11px] font-semibold transition">
-                <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
+              <button onclick="editDeckInBuilder()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-xs font-medium transition">
+                <i data-lucide="edit-3" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>Builder</span>
               </button>
             </div>
-            <button id="hero-btn-delete-deck" onclick="deleteCurrentActiveDeck()" class="hidden w-full items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-red-950/50 hover:bg-red-900/70 text-red-300 border border-red-800/40 text-[11px] font-semibold transition" title="Eliminar este mazo">
+            <button id="hero-btn-delete-deck" onclick="deleteCurrentActiveDeck()" class="hidden w-full items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-transparent hover:bg-red-950/50 text-red-300/90 hover:text-red-200 border border-white/[0.08] hover:border-red-500/40 text-xs font-medium transition" title="Eliminar este mazo">
               <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
               <span>Eliminar Mazo</span>
             </button>
           </div>
         </div>
 
-        <!-- ESTADÍSTICAS DEL DECK -->
-        <div class="grid grid-cols-2 sm:grid-cols-6 gap-3.5 mt-7 pt-7 border-t border-white/[0.08]">
-          <div class="bg-[#09090d]/90 p-3.5 rounded-2xl border border-white/10 text-center">
-            <div class="text-[10px] uppercase font-bold text-gray-400">Mazo Principal</div>
-            <div id="deck-stat-main" class="text-2xl font-black font-stats text-white">40 <span class="text-xs font-normal text-gray-500">cartas</span></div>
+        <!-- ESTADÍSTICAS DEL DECK (tarjetas uniformes y limpias) -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mt-7 pt-6 border-t border-white/[0.08] relative z-10">
+          <div class="bg-[#0a101d] p-3.5 rounded-2xl border border-white/[0.08] text-center">
+            <div class="text-[11px] uppercase font-bold text-gray-400">Mazo Principal</div>
+            <div id="deck-stat-main" class="text-2xl font-black font-stats text-white mt-0.5">40 <span class="text-xs font-normal text-gray-400">cartas</span></div>
           </div>
-          <div class="bg-[#09090d]/90 p-3.5 rounded-2xl border border-amber-500/30 text-center">
-            <div class="text-[10px] uppercase font-bold text-amber-400">🟡 Monstruos</div>
-            <div id="deck-stat-monsters" class="text-2xl font-black font-stats text-amber-300">0</div>
+          <div class="bg-[#0a101d] p-3.5 rounded-2xl border border-white/[0.08] text-center">
+            <div class="text-[11px] uppercase font-bold text-gray-400 flex items-center justify-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-400"></span>Monstruos</div>
+            <div id="deck-stat-monsters" class="text-2xl font-black font-stats text-white mt-0.5">0</div>
           </div>
-          <div class="bg-[#09090d]/90 p-3.5 rounded-2xl border border-emerald-500/30 text-center">
-            <div class="text-[10px] uppercase font-bold text-emerald-400">🟢 Mágicas</div>
-            <div id="deck-stat-spells" class="text-2xl font-black font-stats text-emerald-300">0</div>
+          <div class="bg-[#0a101d] p-3.5 rounded-2xl border border-white/[0.08] text-center">
+            <div class="text-[11px] uppercase font-bold text-gray-400 flex items-center justify-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Mágicas</div>
+            <div id="deck-stat-spells" class="text-2xl font-black font-stats text-white mt-0.5">0</div>
           </div>
-          <div class="bg-[#09090d]/90 p-3.5 rounded-2xl border border-pink-500/30 text-center">
-            <div class="text-[10px] uppercase font-bold text-pink-400">🟣 Trampas</div>
-            <div id="deck-stat-traps" class="text-2xl font-black font-stats text-pink-300">0</div>
+          <div class="bg-[#0a101d] p-3.5 rounded-2xl border border-white/[0.08] text-center">
+            <div class="text-[11px] uppercase font-bold text-gray-400 flex items-center justify-center gap-1.5"><span class="w-2 h-2 rounded-full bg-pink-400"></span>Trampas</div>
+            <div id="deck-stat-traps" class="text-2xl font-black font-stats text-white mt-0.5">0</div>
           </div>
-          <div class="bg-[#09090d]/90 p-3.5 rounded-2xl border border-purple-500/30 text-center">
-            <div class="text-[10px] uppercase font-bold text-purple-400">⬛ Extra Deck</div>
-            <div id="deck-stat-extra" class="text-2xl font-black font-stats text-purple-300">0</div>
+          <div class="bg-[#0a101d] p-3.5 rounded-2xl border border-white/[0.08] text-center">
+            <div class="text-[11px] uppercase font-bold text-gray-400 flex items-center justify-center gap-1.5"><span class="w-2 h-2 rounded-full bg-purple-400"></span>Extra Deck</div>
+            <div id="deck-stat-extra" class="text-2xl font-black font-stats text-white mt-0.5">0</div>
           </div>
-          <div class="bg-gradient-to-br from-[#092540] to-[#09090d] p-3.5 rounded-2xl border border-cyan-400/50 text-center col-span-2 sm:col-span-1 shadow-md">
-            <div class="text-[10px] uppercase font-bold text-cyan-200">💰 Costo Deck</div>
-            <div id="deck-stat-cost-val" class="text-2xl font-black font-stats text-white">$0.00</div>
+          <div class="bg-[#0a101d] p-3.5 rounded-2xl border border-cyan-400/35 text-center">
+            <div class="text-[11px] uppercase font-bold text-cyan-300">Costo Deck</div>
+            <div id="deck-stat-cost-val" class="text-2xl font-black font-stats text-white mt-0.5">$0.00</div>
           </div>
         </div>
 
@@ -2378,6 +2417,8 @@
       loadDuelState();
 
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
+      const hpDecks = document.getElementById('hero-proof-decks');
+      if (hpDecks) hpDecks.innerText = allDecks.length;
       initRouter();
 
       window.addEventListener('scroll', () => {
@@ -2459,6 +2500,8 @@
       const totalVal = allCards.reduce((acc, c) => acc + (parseFloat(c.prices?.tcgplayer) || 0), 0);
 
       document.getElementById('stat-total').innerText = total;
+      const hpCards = document.getElementById('hero-proof-cards');
+      if (hpCards) hpCards.innerText = total.toLocaleString('es-ES');
       const uSub = document.getElementById('stat-unique-sub');
       if (uSub) uSub.innerText = `${uniqueNames.size} únicas`;
       const sNew = document.getElementById('stat-new');
@@ -3296,6 +3339,8 @@
 
       buildDeckUsageMap();
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
+      const hpDecks = document.getElementById('hero-proof-decks');
+      if (hpDecks) hpDecks.innerText = allDecks.length;
 
       refreshDeckSlugs();
       activeDeckIndex = allDecks.length ? 0 : -1;
@@ -3413,11 +3458,27 @@
       renderDeckView();
     }
 
+    function toggleDeckDesc() {
+      const el = document.getElementById('deck-desc');
+      const btn = document.getElementById('deck-desc-toggle');
+      if (!el || !btn) return;
+      const collapsed = el.classList.toggle('line-clamp-2');
+      btn.innerText = collapsed ? 'Ver resumen completo' : 'Mostrar menos';
+    }
+
     function renderDeckView() {
       if (!activeDeck) return;
 
       document.getElementById('deck-title').innerText = activeDeck.name;
-      document.getElementById('deck-desc').innerText = activeDeck.description;
+      const descEl = document.getElementById('deck-desc');
+      descEl.innerText = activeDeck.description || '';
+      descEl.classList.add('line-clamp-2');
+      const descToggle = document.getElementById('deck-desc-toggle');
+      if (descToggle) {
+        const isLong = (activeDeck.description || '').length > 150;
+        descToggle.classList.toggle('hidden', !isLong);
+        descToggle.innerText = 'Ver resumen completo';
+      }
       document.getElementById('deck-format-badge').innerText = activeDeck.format;
 
       const delBtn = document.getElementById('hero-btn-delete-deck');
@@ -4360,6 +4421,8 @@
       renderCards();
 
       document.getElementById('header-deck-count-badge').innerText = allDecks.length;
+      const hpDecks = document.getElementById('hero-proof-decks');
+      if (hpDecks) hpDecks.innerText = allDecks.length;
       refreshDeckSlugs();
       renderDeckMenu();
       document.getElementById('builder-saved-status').innerText = "✓ Guardado con éxito";
