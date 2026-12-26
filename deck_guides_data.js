@@ -1077,43 +1077,44 @@ var TCG_DECK_GUIDES = {
     }
   },
   "lightsworn_emptyjaras_ewc26": {
-    "tagline": "Variante meta emptyjaras (2.º lugar EWC26 · 40+15+15): 29 Monstruos / 9 Mágicas / 2 Trampas · 15 Lightsworn + 9 DARK · 51 propias + 4 prestadas + 15 faltantes.",
+    "tagline": "Adaptación de emptyjaras (2.º EWC26 · 40+9+15 · 0 Faltantes): 58 propias + 6 prestadas · Main 39/40 idéntico (+ Gale) · 15 Lightsworn + 9 DARK.",
     "golden_rule": {
-      "title": "Cómo probarla hoy con $0 mientras completas las 15 faltantes",
-      "body": "En Main Deck ya tienes 39/40 cartas: usa tu Blackwing - Gale the Whirlwind en el hueco del 2.º D.D. Crow faltante. En Side Deck (9/15), cubre temporalmente las 6 faltantes con tus 2x Shadow-Imprisoning Mirror (Prestadas), 2x Dust Tornado, 1x Twister y 2.ª Bottomless Trap Hole. Tu compra #1 de mayor impacto es Chimeratech Fortress Dragon para activar tus 2x Cyber Dragon."
+      "title": "0 Faltantes · 100 % Jugable Hoy (Sin Tocar Ice Barrier)",
+      "body": "Esta adaptación replica la estructura exacta de emptyjaras (29 Monstruos / 9 Mágicas / 2 Trampas) usando exclusivamente tus cartas físicas y tus 6 prestadas (Gorz, Heavy Storm, 2x Royal Decree, 2x Shadow-Imprisoning Mirror). El Extra tiene 9 Sincronías 100% legales e invocables en Edison (incluye 2x Mist Wurm), dejando 6 espacios libres para no meter cartas ilegales ni imposibles de invocar."
     },
     "phases": [
       {
         "title": "Fase 1 · Turnos 1–2 (Mills Limpios de 29 Monstruos)",
         "points": [
-          "Con 15 Lightsworn (9 nombres únicos) y 29 Monstruos en total, tus 3x Solar Recharge y Charge casi nunca fallan y llegas rapidísimo a 4 nombres para Judgment Dragon.",
-          "Usa Trap Dustshoot yendo 1.º para desarmar la mano rival y dejar tu backrow vacía lista para Gorz.",
-          "Kycoo + 2x D.D. Crow frenan Vayu, Zombies, Frog Monarch y Diva Hero desde el Duelo 1."
+          "Con 15 Lightsworn (9 nombres únicos) y 29 Monstruos, tus 3x Solar Recharge y Charge casi nunca se traban y juntas 4 nombres para Judgment Dragon rapidísimo.",
+          "Usa Trap Dustshoot yendo 1.º para ver y recortar la mano rival, dejando tu campo vacío listo para Gorz.",
+          "Kycoo + D.D. Crow frenan Vayu, Zombies, Frog Monarch y Diva Hero desde el Duelo 1."
         ]
       },
       {
-        "title": "Fase 2 · Turnos 3–4 (Control con Aurkus y 9 DARK)",
+        "title": "Fase 2 · Turnos 3–4 (Aurkus + Gale + 9 DARK)",
         "points": [
-          "Baja Aurkus para proteger tus Lightsworn de Caius, Raiza, Book of Moon, Dimensional Prison y D.D. Crow rival (recuerda que también bloquea Lumina y Monster Reincarnation sobre Lightsworn en GY).",
-          "Usa 2x Monster Reincarnation y Pot of Avarice para recuperar jefes molidos y clavar exactamente 3 OSCURIDAD para Dark Armed Dragon."
+          "Baja Aurkus para proteger tus Lightsworn de Caius, Raiza, Book of Moon, Dimensional Prison y D.D. Crow rival (recuerda sincronizar/tributarlo antes de usar Lumina o Monster Reincarnation sobre Lightsworn en GY).",
+          "Blackwing - Gale resuelve jefes enormes (Kristya, Stardust, Goyo, Fortress) y abre tus 9 Sincronías junto con Plaguespreader Zombie.",
+          "2x Monster Reincarnation + Pot of Avarice recuperan jefes molidos y ajustan exactamente 3 OSCURIDAD para DAD."
         ]
       },
       {
-        "title": "Fase 3 · Remate OTK (Heavy Storm + JD / DAD)",
+        "title": "Fase 3 · Remate OTK (Heavy Storm + JD / DAD / 2x Mist Wurm)",
         "points": [
-          "Limpia el backrow con Heavy Storm, 3x Lyla o 3x Ryko y cierra con 2x Judgment Dragon, DAD, Gorz o tus 14 Sincronías (incluyendo Armory Arm, Thought Ruler y Dark End Dragon)."
+          "Limpia el backrow con Heavy Storm, 3x Lyla o 3x Ryko y remata con 2x Judgment Dragon, DAD, Gorz, Colossal Fighter o doble Mist Wurm."
         ]
       }
     ],
     "combos": [
       {
-        "name": "1. Main Anti-GY + 9 DARK: Allure + Kycoo / 2x Crow → DAD",
+        "name": "1. Main Anti-GY + 9 DARK: Allure + Kycoo / Crow / Gale → DAD",
         "req": "Allure of Darkness + cualquiera de los 9 DARK del Main",
         "steps": [
-          "Activa Allure y destierra el DARK que menos necesites (conserva DAD, Chaos Sorcerer y Gorz).",
-          "Interrumpe Cementerio rival con D.D. Crow (desde mano) y Kycoo (en campo) mientras calibras tus 3 DARK en GY para Dark Armed Dragon."
+          "Activa Allure y destierra el DARK menos necesario (conserva DAD, Chaos Sorcerer y Gorz).",
+          "Corta Cementerio rival con D.D. Crow y Kycoo mientras calibras 3 DARK exactos en tu GY para Dark Armed Dragon."
         ],
-        "result": "Ventaja de cartas + bloqueo total al Cementerio rival + DAD explosivo."
+        "result": "Ventaja de cartas + bloqueo al Cementerio rival + DAD explosivo."
       },
       {
         "name": "2. Rescate con 2x Monster Reincarnation + Wulf",
@@ -1125,75 +1126,45 @@ var TCG_DECK_GUIDES = {
         "result": "Transformas un brick en tu mejor condición de victoria."
       },
       {
-        "name": "3. Lock con Aurkus (9.º nombre) + Ryko / Lyla",
-        "req": "Aurkus, Lightsworn Druid en campo",
+        "name": "3. Doble Limpieza: Gale + Nv. 4 + Ryko → Mist Wurm (x2)",
+        "req": "Blackwing - Gale (3) + Nv. 4 (Lyla/Wulf/Jain/Kycoo) + Ryko (2) o Plaguespreader (2) + Nv. 4 + Nv. 3",
         "steps": [
-          "Mientras Aurkus esté boca arriba, ningún jugador puede seleccionar monstruos Lightsworn (campo ni GY).",
-          "Cuando necesites reciclar con Lumina o Monster Reincarnation, usa a Aurkus como material de Sincronía o tributo para Celestia primero."
+          "Rebota hasta 3 cartas rivales a la mano con Mist Wurm para abrir camino directo al OTK.",
+          "Como llevas 2 copias físicas (#784 y #951), puedes repetir la jugada en el juego largo."
         ],
-        "result": "Inmunidad a Caius, Raiza, Book of Moon, Dimensional Prison y D.D. Crow."
+        "result": "Limpieza masiva sin destruir (ignora Stardust Dragon y Colossal Fighter)."
       }
     ],
     "mistakes": [
       {
-        "bad": "Intentar usar Lumina o Monster Reincarnation sobre un Lightsworn con Aurkus boca arriba",
-        "fix": "Recuerda que Aurkus impide seleccionar Lightsworn a AMBOS jugadores (campo y GY). Sincroniza o tributa a Aurkus antes de activar Lumina/Reincarnation."
+        "bad": "Intentar usar Lumina o Monster Reincarnation sobre Lightsworn con Aurkus boca arriba",
+        "fix": "Aurkus bloquea selección de Lightsworn a AMBOS jugadores (campo y GY). Sincroniza o tributa a Aurkus primero."
       },
       {
-        "bad": "Meter 2x Cyber Dragon desde Side sin Chimeratech Fortress Dragon en el Extra",
-        "fix": "Consigue Chimeratech Fortress Dragon (#1 prioridad) para convertir tus Cyber Dragon en limpieza total de mesas Machina Gadget."
+        "bad": "Meter Shadow-Imprisoning Mirror junto con Royal Decree o sin sacar DARK conflictivos",
+        "fix": "Si metes SIM contra Blackwing/Vayu/Zombies, saca Gale/Plaguespreader/DAD (o Chaos) y evita combinarla con Royal Decree."
       },
       {
-        "bad": "Dejar trampas puestas innecesariamente teniendo a Gorz en mano",
-        "fix": "Trap Dustshoot y Mirror Force son tus únicas 2 trampas; activa Dustshoot pronto para mantener tu backrow limpia."
+        "bad": "Dejar Mirror Force colocada cuando quieres aprovechar a Gorz",
+        "fix": "Solo tienes 2 trampas en Main: usa Trap Dustshoot pronto para mantener tu backrow libre para Gorz."
       }
     ],
     "side_guide": [
       {
-        "matchup": "Blackwing / Vayu Turbo",
+        "matchup": "Blackwing / Vayu Turbo / Zombies",
         "in": [
-          "2x Consecrated Light",
-          "1x D.D. Crow (3.ª)",
-          "1x Soul Release",
-          "1x Torrential Tribute"
+          "2x Shadow-Imprisoning Mirror (Prestado)",
+          "2x Bottomless Trap Hole",
+          "1x Torrential Tribute",
+          "1x Book of Moon"
         ],
         "out": [
           "1x Aurkus",
           "1x Ehren",
-          "1x Jain",
-          "1x Heavy Storm o Pot of Avarice",
-          "1x Mirror Force"
-        ]
-      },
-      {
-        "matchup": "Machina Gadget",
-        "in": [
-          "2x Cyber Dragon (+ Chimeratech Fortress!)",
-          "1x Lightning Vortex",
-          "1x Bottomless Trap Hole",
-          "1x Mystical Space Typhoon"
-        ],
-        "out": [
-          "1x Kycoo",
-          "2x D.D. Crow",
-          "1x Trap Dustshoot (si vas 2.º)",
-          "1x Ehren"
-        ]
-      },
-      {
-        "matchup": "Frog Monarch / Tributo",
-        "in": [
-          "1x Mask of Restrict",
-          "2x Cyber Dragon",
-          "1x D.D. Crow (3.ª)",
-          "1x Soul Release"
-        ],
-        "out": [
-          "1x Celestia (choca con Mask!)",
-          "1x Ehren",
-          "1x Mirror Force",
-          "1x Lightning Vortex",
-          "1x Wulf"
+          "1x Dark Armed Dragon o Chaos Sorcerer",
+          "1x Blackwing - Gale",
+          "1x Plaguespreader Zombie",
+          "1x Trap Dustshoot (si vas 2.º)"
         ]
       },
       {
@@ -1201,14 +1172,51 @@ var TCG_DECK_GUIDES = {
         "in": [
           "2x Royal Decree (Prestado)",
           "1x Mystical Space Typhoon",
-          "1x Lightning Vortex",
-          "1x Bottomless Trap Hole (o 2x si no metes Decree)"
+          "1x Brain Control",
+          "1x Book of Moon",
+          "1x Lightning Vortex"
         ],
         "out": [
           "1x Mirror Force (choca con Decree)",
           "1x Trap Dustshoot (si vas 2.º)",
           "1x Wulf",
-          "1x Pot of Avarice"
+          "1x Ehren",
+          "1x Pot of Avarice",
+          "1x Kycoo (vs Hero sin Miracle aún / o 1x Jain)"
+        ]
+      },
+      {
+        "matchup": "Frog Monarch / Tributo (Caius, Raiza, LaDD)",
+        "in": [
+          "1x Mask of Restrict",
+          "2x Cyber Dragon",
+          "2x Bottomless Trap Hole",
+          "1x Brain Control"
+        ],
+        "out": [
+          "1x Celestia (choca con Mask!)",
+          "1x Ehren",
+          "1x Mirror Force",
+          "1x Wulf",
+          "1x Jain",
+          "1x Ryko (si no hay Backrow)"
+        ]
+      },
+      {
+        "matchup": "Machina Gadget / Floodgates (Macro, Oppression, Skill Drain)",
+        "in": [
+          "2x Cyber Dragon",
+          "1x Lightning Vortex",
+          "1x Mystical Space Typhoon",
+          "1x Dust Tornado",
+          "1x Brain Control"
+        ],
+        "out": [
+          "1x Kycoo",
+          "1x D.D. Crow",
+          "1x Trap Dustshoot (si vas 2.º)",
+          "1x Ehren",
+          "1x Aurkus"
         ]
       }
     ],
@@ -1351,12 +1359,12 @@ var TCG_DECK_GUIDES = {
       "cyber dragon": {
         "role": "Side · Presión/Máquina",
         "what": "Si solo tu rival controla monstruos, se Invoca Especial gratis de la mano (2100 ATK, Nv. 5).",
-        "tip": "Excelente yendo 2.º contra Máquinas/Gadgets, para tributar por Celestia o hacer Black Rose con Plaguespreader."
+        "tip": "2x en Side contra Machina Gadget y Frog Monarch. Compra futura #1: Chimeratech Fortress Dragon para desbloquear su poder total."
       },
       "d.d. crow": {
-        "role": "Main x2 + Side x1 · Anti-GY",
+        "role": "Main · Anti-GY / DARK",
         "what": "Efecto Rápido: descártalo para desterrar 1 carta del Cementerio rival.",
-        "tip": "Corta Treeborn Frog, Vayu, Plaguespreader, Mezuki o el objetivo de Lumina/Miracle Fusion y alimenta OSCURIDAD para Allure/DAD/Chaos. (Tienes 1x propia; faltan 2x para completar el playset)."
+        "tip": "Corta Treeborn Frog, Vayu, Plaguespreader, Mezuki o el objetivo de Miracle Fusion y alimenta OSCURIDAD para Allure/DAD/Chaos."
       },
       "pot of avarice": {
         "role": "Main · Reciclaje y Ajuste DARK",
@@ -1374,9 +1382,9 @@ var TCG_DECK_GUIDES = {
         "tip": "Sale con Gale (3) + Celestia/Cyber Dragon (5) o Plaguespreader (2) + Nv.4 + Ryko (2). Blinda tu mesa contra Mirror Force, Torrential, Black Rose y Judgment Dragon rival."
       },
       "mist wurm": {
-        "role": "Extra · Sincronía 9",
-        "what": "1 Cantante + 2+ no-Cantantes (2500/1500). Al ser Invocado por Sincronía: devuelve hasta 3 cartas que controle el rival a su mano.",
-        "tip": "Invócalo con Plaguespreader (2) + Nv.4 + Nv.3 o Gale (3) + Nv.4 + Ryko (2) para vaciar toda la mesa rival sin activar efectos de destrucción ni Starlight Road."
+        "role": "Extra Nv. 9 x2 (Propias!)",
+        "what": "1 Cantante + 2+ no-Cantantes. Al ser Invocado por Sincronía devuelve hasta 3 cartas rivales a la mano.",
+        "tip": "Llevas tus 2 copias físicas (#784 + #951). Invocable con Plaguespreader (2) + Nv. 4 + Nv. 3 o Gale (3) + Nv. 4 + Ryko (2)."
       },
       "kycoo the ghost destroyer": {
         "role": "Main · Anti-GY (9.º DARK)",
@@ -1423,65 +1431,35 @@ var TCG_DECK_GUIDES = {
         "what": "Ningún jugador puede seleccionar monstruos 'Lightsworn' (en campo ni Cementerio) con efectos de cartas. Muele 2 en tu End Phase.",
         "tip": "Protege tus Lightsworn contra Caius, Raiza, Book of Moon, Dimensional Prison y D.D. Crow rival. Ojo: mientras esté boca arriba, tampoco puedes seleccionar tus propios Lightsworn en GY con Lumina o Monster Reincarnation."
       },
-      "chimeratech fortress dragon": {
-        "role": "Extra · FALTANTE (#1 Prioridad)",
-        "what": "Fusión de Contacto usando Cyber Dragon + cualquier monstruo Máquina en cualquier lado del campo.",
-        "tip": "Prioridad #1 de compra: convierte tus 2x Cyber Dragon del Side en limpieza instantánea de campos de Machina Gadget."
+      "blackwing - gale the whirlwind": {
+        "role": "Cantante Nv. 3 (Limitada a 1)",
+        "what": "Cantante Nv. 3 OSCURIDAD (1300/400). Una vez por turno reduce a la MITAD de forma permanente el ATK y DEF de 1 monstruo boca arriba rival (en Edison puedes declararlo con Prioridad al Invocar!).",
+        "tip": "Resuelve jefes gigantes (Stardust, Goyo, Machina Fortress, Kristya, Judgment Dragon) y abre tus 8 Sincronías del Extra Deck (Nv. 5–9, incluido Colossal Fighter)."
       },
-      "consecrated light": {
-        "role": "Side x2 · FALTANTE",
-        "what": "Ningún jugador puede Invocar ni declarar ataque con monstruos OSCURIDAD. Indestructible en batalla con OSCURIDAD.",
-        "tip": "Mejor que Shadow-Imprisoning Mirror contra Blackwing/Vayu porque NO niega tus propios efectos OSCURIDAD ni tus Trampas."
+      "ancient fairy dragon": {
+        "role": "Extra Nv. 7 (Adaptación)",
+        "what": "1 Cantante + 1+ no-Cantantes. Puede invocar Especial 1 monstruo Nv. 4- de mano (sin Battle Phase) y destruir Magias de Campo (+1000 LP).",
+        "tip": "Muro de 3000 DEF y salida limpia contra Necrovalley o Geartown."
       },
-      "royal oppression": {
-        "role": "Side x2 · FALTANTE",
-        "what": "Paga 800 LP para negar una Invocación Especial o un efecto que Invoca Especial.",
-        "tip": "Entra contra Vayu Turbo, Quickdraw, Frog y Mirror cuando llevas ventaja en mesa."
+      "brain control": {
+        "role": "Side · Robo Letal (bajo Decree!)",
+        "what": "Paga 800 LP; toma el control de 1 monstruo rival boca arriba hasta la End Phase.",
+        "tip": "Reemplaza a Soul Release y funciona bajo Royal Decree! Roba jefes rivales para Sincronizar, tributar por Celestia o cerrar el duelo."
       },
-      "soul release": {
-        "role": "Side · FALTANTE",
-        "what": "Destierra hasta 5 cartas de cualquier Cementerio.",
-        "tip": "Borra de golpe Vayu, Zombies, Frog, Diva Hero o Lightsworn rival y puede ajustar tu propio GY a 3 DARK para DAD."
+      "book of moon": {
+        "role": "Side · Control Versátil (bajo Decree!)",
+        "what": "Magia de Juego Rápido: voltea 1 monstruo boca arriba a Defensa boca abajo.",
+        "tip": "Reemplaza al 3.er D.D. Crow y funciona bajo Royal Decree! Corta Sincronías, salva a Lyla/Lumina, apaga Thunder King/Stardust y resetea a Ryko."
       },
-      "blackwing armor master": {
-        "role": "Extra (Opcional si usas Gale)",
-        "what": "Invocable si sustituyes el 2.º D.D. Crow faltante por tu Blackwing - Gale.",
-        "tip": "Indestructible en batalla y 0 daño de combate."
+      "dust tornado": {
+        "role": "Side · Anti-Backrow Edison",
+        "what": "Trampa Normal: destruye 1 Mágica/Trampa rival y luego puedes colocar 1 Mágica/Trampa de tu mano.",
+        "tip": "Destruye Royal Oppression, Macro Cosmos, Dimensional Fissure, Skill Drain, Light-Imprisoning Mirror y Black Whirlwind."
       },
-      "armory arm": {
-        "role": "Extra Nv. 4 · FALTANTE",
-        "what": "Equipa +1000 ATK y hace daño burn igual al ATK del monstruo destruido en batalla.",
-        "tip": "Cierra OTKs con Judgment Dragon, Wulf o Colossal Fighter + Honest."
-      },
-      "magical android": {
-        "role": "Extra Nv. 5 · FALTANTE",
-        "what": "Gana +600 LP en cada End Phase por cada Psíquico que controles.",
-        "tip": "Recupera LP gastados con Judgment Dragon."
-      },
-      "flamvell uruquizas": {
-        "role": "Extra Nv. 6 · FALTANTE",
-        "what": "Daño de penetración y gana +300 ATK cada vez que hace daño de batalla.",
-        "tip": "Perfora Ryko, Spy y tokens de Scapegoat/Dandylion."
-      },
-      "tempest magician": {
-        "role": "Extra Nv. 7 · FALTANTE",
-        "what": "Descarta cartas para poner Contadores Mágicos e infligir 500 burn por cada uno.",
-        "tip": "Remate inesperado tras limpiar mesa."
-      },
-      "dark end dragon": {
-        "role": "Extra Nv. 8 · FALTANTE",
-        "what": "Reduce 500 ATK/DEF para enviar 1 monstruo rival al Cementerio sin destruir.",
-        "tip": "Solución limpia contra Stardust, Colossal Fighter, Goyo y Kristya."
-      },
-      "red dragon archfiend": {
-        "role": "Extra Nv. 8 · FALTANTE",
-        "what": "Al atacar un monstruo en Defensa, destruye todos los monstruos en Defensa rivales.",
-        "tip": "Barre muros de Scapegoat, Dandylion, Spirit Reaper y Ryko."
-      },
-      "thought ruler archfiend": {
-        "role": "Extra Nv. 8 · FALTANTE",
-        "what": "Gana LP al destruir en batalla y paga 1000 LP para negar Mágicas/Trampas que seleccionen Psíquicos.",
-        "tip": "Protege contra Book of Moon, Compulsory y Brain Control."
+      "shadow-imprisoning mirror": {
+        "role": "Side x2 · Prestado (Anti-DARK)",
+        "what": "Trampa Continua: niega los efectos activados de todos los monstruos OSCURIDAD en el campo y en el Cementerio.",
+        "tip": "Reemplaza a 2x Consecrated Light vs Blackwing/Vayu/Zombies. Ojo: niega tus propios DARK en campo/GY (DAD, Chaos, Plaguespreader, Necro, Gale, Kycoo y la Ficha de Gorz); D.D. Crow y el summon de Gorz/Tragoedia sí funcionan."
       }
     }
   }
