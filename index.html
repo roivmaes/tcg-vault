@@ -426,7 +426,7 @@
       body > header nav[aria-label="Navegación principal"] { display: none; }
       body nav.mobile-bottom-nav { display: block !important; }
       body { padding-bottom: 6rem !important; }
-      body #btn-scroll-top { bottom: 5.5rem; }
+      body #btn-scroll-top { bottom: 4.75rem; right: .75rem; }
     }
 
     /* Gráfico "Niveles Exactos": con etiquetas de 11px la columna necesita más alto para no solaparse con el título */
@@ -744,7 +744,7 @@
       </div>
 
       <!-- KPI CARDS DE LA BÓVEDA (superficies limpias y coherentes) -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 mb-5">
+      <div id="vault-kpi-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 mb-5">
         
         <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 hover:border-cyan-400/40 transition cursor-pointer" onclick="setCategoryFilter('all')" title="Mostrar todas las cartas">
           <div class="p-2.5 rounded-xl bg-white/[0.04] text-cyan-400 border border-white/[0.08]">
@@ -792,12 +792,12 @@
           </div>
         </div>
 
-        <div class="glass-panel rounded-2xl p-4 flex items-center gap-3.5 hover:border-white/20 transition col-span-2 sm:col-span-1">
-          <div class="p-2.5 rounded-xl bg-white/[0.04] text-gray-300 border border-white/[0.08]">
+        <div id="kpi-filtered-card" class="hidden glass-panel rounded-2xl p-4 flex items-center gap-3.5 border-cyan-400/30 hover:border-cyan-400/50 transition col-span-2 lg:col-span-1">
+          <div class="p-2.5 rounded-xl bg-cyan-500/10 text-cyan-300 border border-cyan-400/25">
             <i data-lucide="coins" class="w-5 h-5"></i>
           </div>
           <div>
-            <div class="text-[10px] text-gray-400 uppercase font-bold tracking-wider">Valor Filtrado</div>
+            <div class="text-[10px] text-cyan-300 uppercase font-bold tracking-wider">Valor Filtrado</div>
             <div id="stat-filtered-value" class="text-2xl font-black font-stats text-white">$0.00</div>
           </div>
         </div>
@@ -853,9 +853,9 @@
             </button>
           </div>
 
-          <div class="flex items-center gap-2.5 w-full lg:w-auto justify-between lg:justify-end flex-wrap sm:flex-nowrap">
+          <div class="flex items-center gap-2.5 w-full xl:w-auto justify-between xl:justify-end flex-wrap">
             <!-- Pestañas de Categoría y Estado en Mazos -->
-            <div class="flex items-center p-1 bg-[#091322] rounded-2xl border border-white/10 overflow-x-auto shadow-inner gap-0.5">
+            <div class="flex items-center flex-wrap sm:flex-nowrap p-1 bg-[#091322] rounded-2xl border border-white/10 overflow-x-auto max-w-full shadow-inner gap-0.5">
               <button onclick="setCategoryFilter('all')" data-cat="all" class="cat-pill active-cat px-3 py-2 text-xs font-bold rounded-xl text-white bg-cyan-600 transition-all whitespace-nowrap shadow-md shadow-black/30">
                 Todas
               </button>
@@ -898,10 +898,10 @@
         </div>
 
         <!-- Fila 2: Filtros desplegables con diseño dark glass -->
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 pt-3.5 border-t border-white/[0.08]">
+        <div class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-6 gap-3 pt-3.5 border-t border-white/[0.08]">
           <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Tipo de Carta</label>
-            <select id="filter-type" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
+            <select id="filter-type" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-2.5 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="all">Todos los tipos</option>
               <option value="monster">Monstruos (Todos)</option>
               <option value="normal">Monstruos Normales</option>
@@ -917,7 +917,7 @@
 
           <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Atributo</label>
-            <select id="filter-attribute" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
+            <select id="filter-attribute" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-2.5 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="all">Cualquier atributo</option>
               <option value="LIGHT">☀️ Luz (LIGHT)</option>
               <option value="DARK">🌑 Oscuridad (DARK)</option>
@@ -931,7 +931,7 @@
 
           <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Rareza Física</label>
-            <select id="filter-rarity" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
+            <select id="filter-rarity" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-2.5 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="all">Todas las rarezas</option>
               <option value="has_rarity">💎 Con rareza registrada</option>
               <option value="unassigned">📝 Sin registrar aún</option>
@@ -948,7 +948,7 @@
 
           <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Idioma Carta</label>
-            <select id="filter-card-lang" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
+            <select id="filter-card-lang" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-2.5 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="all">Todos los idiomas</option>
               <option value="es">🇪🇸 Español</option>
               <option value="en">🇺🇸 Inglés</option>
@@ -959,7 +959,7 @@
 
           <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Rango de Precio</label>
-            <select id="filter-price-range" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
+            <select id="filter-price-range" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-2.5 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="all">Todos los precios</option>
               <option value="budget">Económicas (&lt; $0.20 USD)</option>
               <option value="mid">Intermedias ($0.20 - $1.00 USD)</option>
@@ -969,7 +969,7 @@
 
           <div>
             <label class="block text-[11px] font-bold text-gray-400 mb-1.5 uppercase tracking-wider">Ordenar por</label>
-            <select id="sort-by" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
+            <select id="sort-by" onchange="applyFilters()" class="w-full bg-[#091322] border border-white/10 rounded-xl py-2 px-2.5 text-xs text-gray-200 focus:border-cyan-400 focus:outline-none transition">
               <option value="price_desc">💰 Mayor Costo ($$ → $)</option>
               <option value="price_asc">💰 Menor Costo ($ → $$)</option>
               <option value="rarity_desc">💎 Mayor Rareza</option>
@@ -1272,38 +1272,38 @@
       </section>
 
       <!-- BARRA DE NAVEGACIÓN RÁPIDA, BUSCADOR Y DENSIDAD DEL MAZO -->
-      <div id="deck-quick-toolbar" class="glass-panel rounded-2xl p-3.5 shadow-xl flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3 md:sticky md:top-[4.5rem] z-30 border border-cyan-500/20">
+      <div id="deck-quick-toolbar" class="glass-panel rounded-2xl p-3 shadow-xl flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-2.5 md:sticky md:top-[4.5rem] z-30 border border-cyan-500/20">
         
-        <!-- Quick-Jump Pills -->
-        <div class="flex items-center gap-1.5 overflow-x-auto pb-1 lg:pb-0">
-          <button id="qj-guide-btn" onclick="jumpToDeckGuide()" class="hidden flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-xs font-bold whitespace-nowrap transition">
+        <!-- Quick-Jump Pills (todas visibles sin recortes) -->
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <button id="qj-guide-btn" onclick="jumpToDeckGuide()" class="hidden flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/40 text-[11px] font-bold whitespace-nowrap transition">
             <span>🧭 Pistas</span>
           </button>
-          <a data-sec="deck-sec-monsters" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-monsters')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold whitespace-nowrap transition">
+          <a data-sec="deck-sec-monsters" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-monsters')" class="qj-pill flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 text-[11px] font-bold whitespace-nowrap transition">
             <span>🟡 Monstruos</span>
             <span id="qj-monsters-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
           </a>
-          <a data-sec="deck-sec-spells" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-spells')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-bold whitespace-nowrap transition">
+          <a data-sec="deck-sec-spells" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-spells')" class="qj-pill flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[11px] font-bold whitespace-nowrap transition">
             <span>🟢 Mágicas</span>
             <span id="qj-spells-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
           </a>
-          <a data-sec="deck-sec-traps" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-traps')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-pink-500/10 hover:bg-pink-500/20 text-pink-300 border border-pink-500/30 text-xs font-bold whitespace-nowrap transition">
+          <a data-sec="deck-sec-traps" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-traps')" class="qj-pill flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-pink-500/10 hover:bg-pink-500/20 text-pink-300 border border-pink-500/30 text-[11px] font-bold whitespace-nowrap transition">
             <span>🟣 Trampas</span>
             <span id="qj-traps-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
           </a>
-          <a data-sec="deck-sec-extra" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-extra')" class="qj-pill flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-500/10 hover:bg-purple-500/20 text-purple-300 border border-purple-500/30 text-xs font-bold whitespace-nowrap transition">
-            <span>⬛ Extra Deck</span>
+          <a data-sec="deck-sec-extra" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-extra')" class="qj-pill flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-purple-500/10 hover:bg-purple-500/20 text-purple-300 border border-purple-500/30 text-[11px] font-bold whitespace-nowrap transition">
+            <span>⬛ Extra</span>
             <span id="qj-extra-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
           </a>
-          <a id="qj-side-btn" data-sec="deck-sec-side" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-side')" class="qj-pill hidden flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 text-xs font-bold whitespace-nowrap transition">
-            <span>🟦 Side Deck</span>
+          <a id="qj-side-btn" data-sec="deck-sec-side" href="#/decks" onclick="return onDeckPillClick(event, 'deck-sec-side')" class="qj-pill hidden flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 text-[11px] font-bold whitespace-nowrap transition">
+            <span>🟦 Side</span>
             <span id="qj-side-count" class="px-1.5 py-0.2 rounded-md bg-black/50 text-[10px] font-mono">0</span>
           </a>
         </div>
 
         <!-- Buscador Interno + Densidad de Vista -->
-        <div class="flex items-center gap-2.5 flex-1 lg:flex-initial justify-between lg:justify-end">
-          <div class="relative flex-1 lg:w-64">
+        <div class="flex items-center gap-2 flex-1 xl:flex-initial justify-between xl:justify-end">
+          <div class="relative flex-1 xl:w-56 2xl:w-64">
             <i data-lucide="search" class="w-3.5 h-3.5 text-cyan-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
             <input
               type="text"
@@ -1442,8 +1442,8 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full space-y-7">
       
       <!-- HERRAMIENTAS DEL BUILDER -->
-      <div class="glass-panel rounded-3xl p-6 shadow-2xl flex flex-col lg:flex-row lg:items-center justify-between gap-5">
-        <div class="flex-1 space-y-2.5">
+      <div class="glass-panel rounded-3xl p-5 sm:p-6 shadow-2xl flex flex-col xl:flex-row xl:items-center justify-between gap-4">
+        <div class="flex-1 min-w-0 space-y-2.5">
           <div class="flex items-center gap-2.5">
             <span class="text-xs font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
               <i data-lucide="wrench" class="w-4 h-4"></i>
@@ -1470,20 +1470,20 @@
           </div>
         </div>
 
-        <div class="flex items-center gap-2.5 flex-wrap shrink-0">
-          <button onclick="saveBuilderDeck()" class="flex items-center gap-2 px-5 py-3 rounded-2xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition shadow-lg shadow-black/30">
+        <div class="flex items-center gap-2 flex-wrap">
+          <button onclick="saveBuilderDeck()" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-white text-xs font-bold border border-cyan-300/40 transition shadow-sm">
             <i data-lucide="save" class="w-4 h-4"></i>
             <span>Guardar Mazo</span>
           </button>
-          <button onclick="exportBuilderYDK()" class="flex items-center gap-2 px-4 py-3 rounded-2xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-200 border border-white/10 text-xs font-semibold transition">
+          <button onclick="exportBuilderYDK()" class="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 border border-white/10 text-xs font-semibold transition">
             <i data-lucide="download" class="w-4 h-4 text-cyan-300"></i>
             <span>Exportar .YDK</span>
           </button>
-          <button onclick="copyBuilderDeckList()" class="flex items-center gap-2 px-4 py-3 rounded-2xl bg-[#0f1a2e] hover:bg-[#172744] text-gray-200 border border-white/10 text-xs font-semibold transition">
+          <button onclick="copyBuilderDeckList()" class="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 border border-white/10 text-xs font-semibold transition">
             <i data-lucide="copy" class="w-4 h-4"></i>
             <span>Copiar</span>
           </button>
-          <button onclick="clearBuilderDeck()" class="flex items-center gap-1.5 px-3.5 py-3 rounded-2xl bg-red-950/40 hover:bg-red-900/60 text-red-300 border border-red-800/40 text-xs font-semibold transition" title="Limpiar todo el mazo">
+          <button onclick="clearBuilderDeck()" class="flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-red-950/40 hover:bg-red-900/60 text-red-300 border border-red-800/40 text-xs font-semibold transition" title="Limpiar todo el mazo">
             <i data-lucide="trash-2" class="w-4 h-4"></i>
             <span class="hidden sm:inline">Vaciar</span>
           </button>
@@ -1491,7 +1491,7 @@
       </div>
 
       <!-- MÉTRICAS EN VIVO -->
-      <div class="grid grid-cols-2 sm:grid-cols-6 gap-3.5">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5">
         <div id="b-stat-box-main" class="glass-panel p-3.5 rounded-2xl border border-cyan-400/40 text-center">
           <div class="text-[10px] uppercase font-bold text-gray-400">Main Deck</div>
           <div class="text-2xl font-black font-stats text-white">
@@ -1801,8 +1801,8 @@
   <div id="toast-root" aria-live="polite" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-[85] flex flex-col items-center gap-2 pointer-events-none"></div>
 
   <!-- BOTÓN FLOTANTE VOLVER ARRIBA -->
-  <button id="btn-scroll-top" onclick="scrollToTop()" class="fixed bottom-20 md:bottom-6 right-4 md:right-6 z-40 w-11 h-11 rounded-2xl bg-[#0c1a30]/90 hover:bg-cyan-600 text-cyan-300 hover:text-white border border-cyan-500/40 shadow-2xl shadow-black/30 backdrop-blur-xl flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none translate-y-3" title="Volver arriba">
-    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  <button id="btn-scroll-top" onclick="scrollToTop()" aria-label="Volver arriba" class="fixed bottom-[4.75rem] lg:bottom-6 right-3 md:right-5 z-40 w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#0c1a30]/80 hover:bg-cyan-600 text-cyan-300 hover:text-white border border-cyan-500/35 shadow-lg shadow-black/30 backdrop-blur-md flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none translate-y-3" title="Volver arriba">
+    <i data-lucide="arrow-up" class="w-4 h-4"></i>
   </button>
 
   <!-- BARRA DE NAVEGACIÓN INFERIOR MÓVIL (IPHONE 16 / ONE-THUMB UX) -->
@@ -2803,6 +2803,14 @@
 
       const filteredVal = rawMatches.reduce((acc, c) => acc + (parseFloat(c.prices?.tcgplayer) || 0), 0);
       document.getElementById('stat-filtered-value').innerText = `$${filteredVal.toFixed(2)}`;
+      const hasActiveFilter = (currentCategory !== 'all') || query.length > 0 || typeFilter !== 'all' || attrFilter !== 'all' || rarityFilter !== 'all' || cardLangFilter !== 'all' || priceRange !== 'all';
+      const kpiFilteredCard = document.getElementById('kpi-filtered-card');
+      const kpiGrid = document.getElementById('vault-kpi-grid');
+      if (kpiFilteredCard) kpiFilteredCard.classList.toggle('hidden', !hasActiveFilter);
+      if (kpiGrid) {
+        kpiGrid.classList.toggle('lg:grid-cols-5', hasActiveFilter);
+        kpiGrid.classList.toggle('lg:grid-cols-4', !hasActiveFilter);
+      }
 
       if (groupDuplicates) {
         const groupedMap = new Map();
