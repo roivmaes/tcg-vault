@@ -1,5 +1,5 @@
 # 🎴 DUELIST DECKBOOK
-### Yu-Gi-Oh! TCG • Colección Física (1,137 Cartas), Decks Competitivos & Guías PDF
+### Yu-Gi-Oh! TCG • Colección Física (1,150 Cartas), Decks Competitivos & Guías PDF
 
 Plataforma interactiva para la gestión de cartas físicas (con filtros de **Rareza**, **Idioma físico ES/EN/FR** y **traducción oficial Inglés ↔ Español**), análisis de mazos competitivos, simulador de manos, modo duelo y guías tácticas en PDF.
 
@@ -7,7 +7,7 @@ Plataforma interactiva para la gestión de cartas físicas (con filtros de **Rar
 
 ---
 
-## ⚔️ Mazos Activos (0 Conflictos · 127/1,137 Cartas Propias Asignadas + 6 Prestadas)
+## ⚔️ Mazos Activos (0 Conflictos · 127/1,150 Cartas Propias Asignadas + 6 Prestadas)
 
 ### 1. 🟡 Mazo LIGHTSWORN TWILIGHT (Formato Edison · Marzo/Abril 2010)
 * **Composición:** **40 Main Deck** (25 Monstruos, 11 Mágicas, 4 Trampas) + **8 Extra Deck** + **15 Side Deck** = **63 cartas** (*57 propias + 6 prestadas*).
@@ -17,7 +17,7 @@ Plataforma interactiva para la gestión de cartas físicas (con filtros de **Rar
 
 ### 2. ❄️ Mazo ICE BARRIER / AGUA (Formato Avanzado · TCG Oct 2026)
 * **Composición:** **40 Main Deck** (25 Monstruos, 10 Mágicas, 5 Trampas) + **15 Extra Deck** + **15 Side Deck** = **70 cartas**.
-* **Estrategia:** 100% legal TCG Avanzado combinando un motor AGUA limpio (`2x Revealer`, `Speaker`, `Hexa Spirit`, `General Wayne`, `General Raiho`, `Medium`, `Zuijin`, `Cryomancer`, `Defender`, `3x Ice Doll`, `2x Deep Sea Diva`, `Swap Frog`, `Silent Angler`, `Aqua Spirit`, `3x Medallion`, `Freezing Chains`, `Ice Doll Mirror`, `Twin Pillars of Ice`, `Foolish Burial`, `Monster Reborn`) con 12 interrupciones de Main (`3x Ash Blossom`, `2x Effect Veiler`, `Nibiru`, `Droll & Lock Bird`, `2x Forbidden Droplet`, `3x Infinite Impermanence`, `2x Destructive Daruma Karma Cannon`).
+* **Estrategia:** 100% legal TCG Avanzado combinando un motor AGUA limpio (`3x Revealer`, `Speaker`, `Hexa Spirit`, `General Wayne`, `General Raiho`, `Medium`, `Zuijin`, `Cryomancer`, `Defender`, `3x Ice Doll`, `2x Deep Sea Diva`, `Swap Frog`, `Silent Angler`, `3x Medallion`, `Freezing Chains`, `Ice Doll Mirror`, `Twin Pillars of Ice`, `Foolish Burial`, `Monster Reborn`) con 12 interrupciones de Main (`3x Ash Blossom`, `2x Effect Veiler`, `Nibiru`, `Droll & Lock Bird`, `2x Forbidden Droplet`, `3x Infinite Impermanence`, `2x Destructive Daruma Karma Cannon`).
 * **Extra Deck (15):** *Lancea, Ancestral Dragon of the Ice Mountain*, *Icejade Gymir Aegirine*, *Swordsoul Supreme Sovereign - Chengying*, *Trishula, Zero Dragon of the Ice Barrier*, *Ravenous Crocodragon Archethys*, *Gungnir, Dragon of the Ice Barrier*, *Brionac, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, *Coral Dragon*, *Toadally Awesome*, *Worldsea Dragon Zealantis*, *Eria the Water Charmer, Gentle*, *S:P Little Knight*, *Accesscode Talker*, *Super Starslayer TY-PHON - Sky Crisis*.
 * **Side Deck (15):** *Harpie's Feather Duster*, *2x Lightning Storm*, *Twin Twisters*, *Dark Ruler No More*, *Raigeki*, *Book of Eclipse*, *2x Book of Moon*, *Dogoran, the Mad Flame Kaiju*, *Effect Veiler* (3.ª), *Nibiru* (2.ª), *Torrential Tribute*, *Solemn Warning*, *Spellbreaker of the Ice Barrier*.
 

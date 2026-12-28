@@ -3848,13 +3848,13 @@ var TCG_DECKS_DATA = [
       "spells": 10,
       "traps": 5,
       "owned_count": 70,
-      "total_cost": 21.55
+      "total_cost": 21.43
     },
     "cards": [
       {
         "name": "Revealer of the Ice Barrier",
         "name_es": "Develador de la Barrera de Hielo",
-        "count": 2,
+        "count": 3,
         "section": "monsters",
         "owned": true,
         "sheet_id": "905",
@@ -4344,44 +4344,6 @@ var TCG_DECKS_DATA = [
           "cardmarket": "0.07"
         },
         "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Silent%20Angler"
-      },
-      {
-        "name": "Aqua Spirit",
-        "name_es": "Espíritu de Aqua",
-        "count": 1,
-        "section": "monsters",
-        "owned": true,
-        "sheet_id": "588",
-        "sheet_category": "Adquisición Nueva",
-        "box_location": "Adquisición Nueva",
-        "rarity": "",
-        "set_code": "",
-        "set_name": "",
-        "card_language": "",
-        "note": "Extensor Nv. 4 — Destierra 1 AGUA del GY y dispara a Chengying",
-        "type": "Effect Monster",
-        "humanReadableCardType": "Effect Monster",
-        "frameType": "effect",
-        "desc": "This card cannot be Normal Summoned or Set. This card can only be Special Summoned by removing from play 1 WATER monster in your Graveyard. During each of your opponent's Standby Phases, you can change the battle position of 1 of your opponent's face-up Monster Cards. Once changed, the monster must remain in this position for the rest of the turn.",
-        "desc_es": "No puede ser Invocado de Modo Normal/Colocado. Debe ser primero Invocado de Modo Especial (desde tu mano) desterrando 1 monstruo de AGUA en tu Cementerio. Una vez por turno, durante la Standby Phase de tu adversario: puedes seleccionar 1 monstruo boca arriba que controle tu adversario; cambia la posición de batalla de ese objetivo y, si lo haces, por el resto de este turno éste no puede cambiar su posición de batalla.",
-        "race": "Aqua",
-        "archetype": "",
-        "atk": 1600,
-        "def": 1200,
-        "level": 4,
-        "attribute": "WATER",
-        "scale": null,
-        "linkval": null,
-        "image_url": "https://images.ygoprodeck.com/images/cards/40916023.jpg",
-        "image_url_small": "https://images.ygoprodeck.com/images/cards_small/40916023.jpg",
-        "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/40916023.jpg",
-        "prices": {
-          "tcgplayer": "0.24",
-          "tcgplayer_base": "0.24",
-          "set_price": "",
-          "cardmarket": "0.10"
-        },
-        "ygoprodeck_url": "https://ygoprodeck.com/card/?search=Aqua%20Spirit"
       },
       {
         "name": "Ash Blossom & Joyous Spring",

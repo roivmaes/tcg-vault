@@ -541,7 +541,7 @@ var TCG_DECK_GUIDES = {
       {
         "title": "Fase 1 · Turno 1 (Tablero de Hierro + Hand Traps)",
         "points": [
-          "Tienes 11 starters directos (3x Medallion, 2x Revealer, 3x Ice Doll, 2x Deep Sea Diva, 1x Swap Frog) más Foolish Burial y Monster Reborn para extender.",
+          "Tienes 12 starters directos (3x Medallion, 3x Revealer, 3x Ice Doll, 2x Deep Sea Diva, 1x Swap Frog) más Foolish Burial y Monster Reborn para extender.",
           "Tu meta Turno 1 es terminar en Lancea, Ancestral Dragon of the Ice Mountain (3300 ATK) junto a Icejade Gymir Aegirine, Chengying o Toadally Awesome, respaldados por 3x Infinite Impermanence, 2x Destructive Daruma Karma Cannon y tus Hand Traps en mano.",
           "Al primer Special Summon rival, Lancea baja del Deck o mano a General Raiho (obliga a descartar por cada efecto de monstruo); al segundo, baja a Medium (máx. 1 M/T por turno)."
         ]
@@ -551,7 +551,7 @@ var TCG_DECK_GUIDES = {
         "points": [
           "Yendo 2.º, frena al rival con Ash/Veiler/Nibiru/Droll/Imperm y rompe su mesa con 2x Forbidden Droplet (enviando Ice Doll, Zuijin, Speaker o Revealer al GY para doble valor), Brionac, Gungnir o Super Starslayer TY-PHON.",
           "Si el rival elimina a Lancea, su efecto flotante Invoca por Sincronía gratis a Trishula, Zero Dragon (destierra 3 sin seleccionar), Gungnir o Brionac.",
-          "Usa Dewloren para reciclar Freezing Chains, Twin Pillars of Ice para generar 2 Fichas Aqua Nv. 1 + Normal extra de AGUA, y dispara a Chengying al desterrar a Speaker, Revealer, Aqua Spirit o S:P."
+          "Usa Dewloren para reciclar Freezing Chains, Twin Pillars of Ice para generar 2 Fichas Aqua Nv. 1 + Normal extra de AGUA, y dispara a Chengying al desterrar a Speaker, Revealer, Twin Pillars o S:P."
         ]
       },
       {
@@ -569,7 +569,7 @@ var TCG_DECK_GUIDES = {
         "steps": [
           "Invoca a Revealer (Nv. 4), descarta 1 carta (incluso una Hand Trap repetida o Zuijin/Speaker) → Invoca del Deck a Hexa Spirit (Nv. 1).",
           "Hexa Spirit envía a Zuijin (si no lo descartaste) o Cryomancer (Nv. 2) al GY para volverse Nivel 2 → Revealer (4) + Hexa Spirit (2) = Coral Dragon (Cantante Nv. 6).",
-          "Revive a Zuijin (o suma Speaker/Silent Angler/Aqua Spirit Nv. 4) → Coral Dragon (6) + Nv. 4 = Lancea, Ancestral Dragon (Nv. 10) + robas 1 carta por Coral Dragon.",
+          "Revive a Zuijin (o suma Speaker/Silent Angler Nv. 4) → Coral Dragon (6) + Nv. 4 = Lancea, Ancestral Dragon (Nv. 10) + robas 1 carta por Coral Dragon.",
           "En turno rival, Lancea baja gratis del Deck/mano a General Raiho (1.º) y Medium (2.º). Si eliminan a Lancea, cae Trishula Zero y destierra 3 cartas rivales."
         ],
         "result": "Lancea (3300 ATK) + robo extra + doble floodgate en turno rival + flotante de Trishula Zero."
@@ -621,7 +621,7 @@ var TCG_DECK_GUIDES = {
         "fix": "Revealer e Ice Doll te bloquean a Invocaciones Especiales de AGUA el resto del turno. Si planeas usar S:P, Accesscode o TY-PHON, hazlo en turnos sin ese lock (o antes de activar Revealer/Ice Doll); con el lock activo juega Zealantis, Eria, Toadally y tus Sincronías AGUA."
       },
       {
-        "bad": "Bajar a Silent Angler antes que a Speaker, Ice Doll, Swap Frog, General Wayne o Aqua Spirit",
+        "bad": "Bajar a Silent Angler antes que a Speaker, Ice Doll, Swap Frog o General Wayne",
         "fix": "Silent Angler te impide hacer más Invocaciones Especiales desde la mano el resto del turno: bájalo SIEMPRE como tu último extensor desde mano."
       },
       {
@@ -654,7 +654,7 @@ var TCG_DECK_GUIDES = {
           "1x Nibiru, the Primal Being (si el rival no hace 5+ invocaciones)",
           "1x General Wayne of the Ice Barrier (si el rival no deja monstruo)",
           "1x Forbidden Droplet (o 1x Droll & Lock Bird si no buscan mucho)",
-          "1x Aqua Spirit o 1x Silent Angler (si metes Spellbreaker)"
+          "1x Silent Angler (si metes Spellbreaker)"
         ]
       },
       {
@@ -689,7 +689,7 @@ var TCG_DECK_GUIDES = {
     ],
     "card_tips": {
       "revealer of the ice barrier": {
-        "role": "Starter #1 (x2)",
+        "role": "Starter #1 (x3)",
         "what": "Nv. 4 (1700/1000). Si controlas otro Ice Barrier, el rival no puede Invocar por Tributo. Descarta 1 carta cualquiera para Invocar Especial 1 Cantante Ice Barrier del Deck (solo AGUA el resto del turno). En GY puede desterrarse para pagar 1 descarte de efecto Ice Barrier.",
         "tip": "Su descarte acepta CUALQUIER carta (incluso Hand Traps repetidas, Zuijin o Speaker). Trae a Hexa Spirit, Cryomancer o Defender para armar Lancea al instante."
       },
@@ -752,11 +752,6 @@ var TCG_DECK_GUIDES = {
         "role": "Extensor Nv. 4",
         "what": "Nv. 4 Pez (800/1400). Si controlas un AGUA baja Especial desde mano, pero no puedes Invocar Especial desde mano el resto del turno.",
         "tip": "Bájalo SIEMPRE al final de tu secuencia desde mano para completar Coral Dragon, Lancea, Gymir o Chengying."
-      },
-      "aqua spirit": {
-        "role": "Extensor Nv. 4 / Trigger Chengying",
-        "what": "Nv. 4 Aqua (1600/1200). Baja Especial desterrando 1 AGUA de tu GY. En la Standby Phase rival cambia la posición de batalla de 1 monstruo rival.",
-        "tip": "Cuerpo Nv. 4 gratis que además destierra un AGUA del GY para disparar automáticamente el destierro sin seleccionar de Chengying."
       },
       "ash blossom & joyous spring": {
         "role": "Hand Trap Universal x3",
@@ -836,7 +831,7 @@ var TCG_DECK_GUIDES = {
       "swordsoul supreme sovereign - chengying": {
         "role": "Extra · Sincronía 10 AGUA",
         "what": "1 Cantante + 1+ no-Cantantes (3000/3000). +100 ATK por carta desterrada (-100 al rival). Se protege desterrando 1 de tu GY. Cuando cualquier carta es desterrada (1/turno): destierra 1 del campo y 1 del GY rival sin seleccionar.",
-        "tip": "Dispara con Speaker/Revealer en GY, Aqua Spirit, Twin Pillars, S:P Little Knight y Worldsea Dragon Zealantis."
+        "tip": "Dispara con Speaker/Revealer en GY, Twin Pillars, S:P Little Knight y Worldsea Dragon Zealantis."
       },
       "trishula, zero dragon of the ice barrier": {
         "role": "Extra · Sincronía 11",
@@ -955,7 +950,7 @@ var TCG_DECK_GUIDES = {
       }
     },
     "deck_badges": [
-      "11 Starters Directos",
+      "12 Starters Directos",
       "12 Interrupciones Main",
       "9 Sincros · 4 Enlaces · 2 Xyz",
       "Combo Lock AGUA + Zealantis",
@@ -988,7 +983,7 @@ var TCG_DECK_GUIDES = {
         "badge": "RESCATE",
         "steps": [
           "Robaste General Raiho o Medium en mano inicial: ¡NO son ladrillos! Lancea los invoca directo desde tu mano, Deck o GY cuando el rival Invoca Especial (y si sobra alguno, Revealer lo descarta feliz).",
-          "Te niegan Revealer con Ash/Veiler/Imperm: extiende con Speaker (baja gratis si controlas Ice Barrier), Silent Angler (siempre al final!), Aqua Spirit, Freezing Chains, Monster Reborn o Twin Pillars of Ice para igual terminar en Sincronía o Eria → Zealantis.",
+          "Te niegan Revealer con Ash/Veiler/Imperm: extiende con Speaker (baja gratis si controlas Ice Barrier), Silent Angler (siempre al final!), Freezing Chains, Monster Reborn o Twin Pillars of Ice para igual terminar en Sincronía o Eria → Zealantis.",
           "Abriste mano pura de Hand Traps sin starter: aguanta el turno con Imperm/Daruma/Ash/Veiler/Nibiru y, si el rival bajó 2+ monstruos del Extra Deck, cae directo Super Starslayer TY-PHON sobre tu monstruo de mayor ATK para congelar jefes de 3000+ y rebotar una amenaza."
         ]
       }
@@ -1011,7 +1006,7 @@ var TCG_DECK_GUIDES = {
         [
           "Coral Dragon (Cantante 6)",
           "AGUA",
-          "Revealer/Speaker/Angler/Aqua (4) + Hexa/Cryomancer (2) · Diva (2) + Nv. 4",
+          "Revealer/Speaker/Angler (4) + Hexa/Cryomancer (2) · Diva (2) + Nv. 4",
           "Rompe 1 carta descartando y roba +1 al subir a Nv. 9/10/11 (1x físico)."
         ],
         [
@@ -1035,7 +1030,7 @@ var TCG_DECK_GUIDES = {
         [
           "Lancea, Ancestral Dragon (10)",
           "AGUA",
-          "Coral Dragon (6) + Nv. 4 (Speaker/Revealer/Angler/Aqua) · Hexa(2)+Wayne(5)+3",
+          "Coral Dragon (6) + Nv. 4 (Speaker/Revealer/Angler) · Hexa(2)+Wayne(5)+3",
           "Jefe #1 (3300 ATK): baja Raiho y Medium en turno rival + flota en Trishula Zero."
         ],
         [
@@ -1048,7 +1043,7 @@ var TCG_DECK_GUIDES = {
           "Chengying (Nv. 10)",
           "AGUA",
           "Coral Dragon (6) + Nv. 4 · Diva (2) + Nv. 4 + Nv. 4",
-          "Destierro sin seleccionar de campo + GY rival al desterrar Speaker/Revealer/Aqua Spirit/S:P."
+          "Destierro sin seleccionar de campo + GY rival al desterrar Speaker/Revealer/Twin Pillars/S:P."
         ],
         [
           "Trishula, Zero Dragon (11)",
