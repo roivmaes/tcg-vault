@@ -1,32 +1,32 @@
 var TCG_DECK_GUIDES = {
   "lightsworn_edison_2010": {
-    "tagline": "Lightsworn Twilight Edison 2010 (40+8+15 · 57 propias + 6 prestadas): 2x Judgment Dragon, DAD, Chaos Sorcerer, Gorz (Prestado), Heavy Storm (Prestado), Brain Control, MST y Side con Kycoo, 2x Royal Decree y 2x Shadow-Imprisoning Mirror.",
+    "tagline": "Lightsworn Twilight Edison 2010 Universal (40+9+15 · 60 propias + 4 prestadas): 3x Lyla, 3x Ryko, Burial from a Different Dimension, 2x JD, DAD, Chaos Sorcerer, Gorz/Heavy (Prestadas), 2x Mist Wurm y Side Universal (2.º Crow, Kycoo, 3x Dust Tornado, 2x Book, Mind Crush).",
     "golden_rule": {
       "title": "Regla #1 de Edison: Prioridad de Efecto de Ignición al Invocar",
-      "body": "En Abril 2010, al Invocar con éxito un monstruo puedes declarar prioridad para activar su efecto de Ignición ANTES de que el rival responda con Bottomless Trap Hole o Torrential Tribute. Si invocas a Judgment Dragon y pagas 1000 LP (Cadena 1), aunque encadenen Bottomless (Cadena 2), el campo entero igual se destruye. Lo mismo aplica a Card Trooper (muele 3 como costo) y Blackwing - Gale the Whirlwind (parte a la mitad el ATK rival antes de Bottomless)."
+      "body": "En Abril 2010, al Invocar con éxito un monstruo puedes declarar prioridad para activar su efecto de Ignición ANTES de que el rival responda con Bottomless Trap Hole o Torrential Tribute. Si invocas a Judgment Dragon y pagas 1000 LP (Cadena 1), aunque encadenen Bottomless (Cadena 2), el campo entero igual se destruye. Lo mismo aplica a Lyla (contra Dimensional Fissure o backrow), Card Trooper (muele 3 como costo) y Blackwing - Gale the Whirlwind (parte a la mitad el ATK rival antes de Bottomless)."
     },
     "phases": [
       {
-        "title": "Fase 1 · Turnos 1–2 (Aceleración Twilight y Molienda)",
+        "title": "Fase 1 · Turnos 1–2 (Aceleración Twilight Limpia y Molienda)",
         "points": [
-          "Activa Charge of the Light Brigade, Solar Recharge (descartando Wulf x3 atascado) y Allure of Darkness (8 monstruos OSCURIDAD en Main) para acelerar tu mano y llenar el Cementerio.",
-          "Con 3x Wulf, 2x Lyla, 2x Ryko y Card Trooper acumulas rapidísimo 4 nombres Lightsworn (8 disponibles) mientras sacas atacantes gratuitos de 2100 ATK.",
-          "Guarda a Gorz the Emissary of Darkness y Tragoedia como seguro de vida en mano (evita colocar trampas innecesarias si quieres bajar a Gorz) y usa D.D. Crow para cortar Vayu, Frogs o Zombies."
+          "Activa Charge of the Light Brigade, Solar Recharge (descartando Wulf atascado o Lightsworn repetido) y Allure of Darkness (8 monstruos OSCURIDAD en Main) para acelerar tu mano y llenar el Cementerio.",
+          "Con 3x Lyla, 3x Ryko, 2x Wulf (cero sobre-bricks) y Card Trooper juntas rapidísimo 4 nombres Lightsworn (7 disponibles) mientras presionas backrow y amenazas desde el turno 1.",
+          "Guarda a Gorz the Emissary of Darkness y Tragoedia como seguro de vida en mano (evita colocar trampas innecesarias si quieres bajar a Gorz) y usa D.D. Crow para cortar Blue-Eyes/REDMD, HERO (Miracle Fusion/Malicious), Vayu, Frogs o Zombies."
         ]
       },
       {
-        "title": "Fase 2 · Turnos 3–4 (Limpieza de Backrow y 8 Sincronías)",
+        "title": "Fase 2 · Turnos 3–4 (Limpieza de Backrow, Burial y 9 Sincronías)",
         "points": [
-          "Limpia trampas rivales con Heavy Storm, Mystical Space Typhoon, 2x Lyla y 2x Ryko ANTES de bajar tus jefes grandes.",
-          "Usa Brain Control para robar un monstruo clave rival y convertirlo en Sincronía (con Plaguespreader Nv. 2 o Blackwing - Gale Nv. 3), tributo de Celestia o ataque letal.",
-          "Ajusta tu Cementerio con Necro Gardna, Plaguespreader Zombie, Allure, Pot of Avarice y Chaos Sorcerer para clavar exactamente 3 OSCURIDAD y bajar a Dark Armed Dragon."
+          "Limpia trampas y floodgates (Dimensional Fissure, Future Fusion, Black Whirlwind, Oppression) con Heavy Storm, Mystical Space Typhoon, 3x Lyla y 3x Ryko ANTES de bajar tus jefes grandes.",
+          "Usa Burial from a Different Dimension para devolver hasta 3 monstruos desterrados al Cementerio: recicla Plaguespreader Zombie + Necro Gardna, clava exactamente 3 OSCURIDAD para Dark Armed Dragon y revierte Dimensional Fissure o D.D. Crow rival.",
+          "Usa Brain Control para robar un monstruo clave rival y convertirlo en Sincronía (con Plaguespreader Nv. 2 o Blackwing - Gale Nv. 3), tributo de Celestia o ataque letal."
         ]
       },
       {
-        "title": "Fase 3 · Remate OTK (Judgment Dragon + Colossal Fighter)",
+        "title": "Fase 3 · Remate OTK (Judgment Dragon + DAD + 2x Mist Wurm)",
         "points": [
-          "Al juntar 4 nombres Lightsworn distintos en GY (recuerda: Judgment Dragon NO cuenta como nombre), limpia con Heavy Storm / MST y baja a Judgment Dragon (3000 ATK), respaldado por Solemn Judgment contra Starlight Road.",
-          "Colossal Fighter (2800+ ATK con Garoth/Jain/Ehren en GY) presiona sin miedo a batallas: si muere en combate se revive a sí mismo o a otro Guerrero gratis.",
+          "Al juntar 4 nombres Lightsworn distintos en GY (recuerda: Judgment Dragon NO cuenta como nombre), limpia con Heavy Storm / MST / Lyla y baja a Judgment Dragon (3000 ATK), respaldado por Solemn Judgment contra Starlight Road.",
+          "Colossal Fighter (2800+ ATK con Jain/Ehren/Necro Gardna en GY) presiona sin miedo a batallas, y tus 2x Mist Wurm barren hasta 3 cartas rivales a la mano sin disparar Starlight Road.",
           "Judgment Dragon + Beckoning Light (recuperando el 2.º JD + Honest en End Phase rival) cierra el duelo en un solo turno."
         ]
       }
@@ -43,22 +43,22 @@ var TCG_DECK_GUIDES = {
         "result": "Limpieza total de tablero + 6000 a 8000+ de daño directo en 1 turno."
       },
       {
-        "name": "2. Motor Lumina + Garoth (Molienda + Robo)",
-        "req": "Lumina en mano + Garoth en GY + 1 descarte",
+        "name": "2. Burial from a Different Dimension (Reciclaje + Calibración DAD/JD)",
+        "req": "Burial from a Different Dimension + monstruos desterrados (Plaguespreader, Necro Gardna, Allure, Chaos, Fissure o Crow rival)",
         "steps": [
-          "Invoca Normal a Lumina, descarta 1 carta (ideal Wulf atascado, Necro Gardna o Plaguespreader) y revive a Garoth.",
-          "En End Phase resuelve primero a Lumina (muele 3) → inmediatamente dispara Garoth (muele 2 más y robas 1 por cada Lightsworn entre esas 2)."
+          "Devuelve hasta 3 monstruos desterrados de vuelta a tu Cementerio en Velocidad de Mágica Rápida (incluso en turno rival para volver a usar Necro Gardna).",
+          "Úsalo para: (a) reutilizar Plaguespreader Zombie + Necro Gardna, (b) ajustar exactamente 3 OSCURIDAD para bajar Dark Armed Dragon o recargarlo, o (c) recuperar Lightsworns desterrados por Dimensional Fissure y habilitar Judgment Dragon al instante."
         ],
-        "result": "5 cartas molidas, hasta +2 robos y alto chance de sacar Wulf gratis."
+        "result": "Segunda vida a tus mejores cartas del GY + anti-destierro universal."
       },
       {
-        "name": "3. Blackwing - Gale + Cualquier Lightsworn → 8 Sincronías (Incl. Colossal Fighter)",
-        "req": "Blackwing - Gale the Whirlwind + (Lyla/Wulf/Kycoo/Ryko/Celestia)",
+        "name": "3. Blackwing - Gale + Cualquier Lightsworn → 9 Sincronías (Incl. 2x Mist Wurm)",
+        "req": "Blackwing - Gale the Whirlwind + (Lyla/Wulf/Jain/Ehren/Ryko/Celestia)",
         "steps": [
-          "Invoca a Gale (Nv. 3) y declara Prioridad para partir a la MITAD de forma permanente el ATK/DEF del jefe rival (Stardust, Goyo, Machina Fortress, Kristya).",
-          "Combina Gale (3) + Nv. 4 = Black Rose / Ancient Fairy (7); Gale (3) + Nv. 3 = Goyo / Brionac (6); Gale (3) + Celestia/Cyber Dragon (5) = Stardust Dragon o Colossal Fighter (8); Gale (3) + Nv. 4 + Ryko (2) = Mist Wurm (9)."
+          "Invoca a Gale (Nv. 3) y declara Prioridad para partir a la MITAD de forma permanente el ATK/DEF del jefe rival (Blue-Eyes 3000 → 1500, REDMD, Stardust, Goyo, Machina Fortress, Kristya).",
+          "Combina Gale (3) + Nv. 4 = Black Rose / Ancient Fairy (7); Gale (3) + Nv. 3 = Goyo / Brionac (6); Gale (3) + Celestia/Cyber Dragon (5) = Stardust Dragon o Colossal Fighter (8); Gale (3) + Nv. 4 + Ryko (2) = Mist Wurm (9, tienes 2 copias físicas)."
         ],
-        "result": "Resuelves cualquier jefe enemigo y accedes a tus 8 Sincronías Edison."
+        "result": "Resuelves cualquier jefe enemigo y accedes a tus 9 Sincronías Edison."
       },
       {
         "name": "4. Truco Plaguespreader + Wulf al Tope (¡Cero Ladrillos!)",
@@ -73,25 +73,29 @@ var TCG_DECK_GUIDES = {
         "name": "5. Motor Twilight 8-DARK: Allure of Darkness + Gorz → DAD y Chaos Sorcerer",
         "req": "Allure of Darkness + 1 de tus 8 OSCURIDAD (Gorz, D.D. Crow, Necro Gardna, Tragoedia, Gale, Plaguespreader, Chaos, DAD)",
         "steps": [
-          "Activa Allure of Darkness para robar 2 y desterrar un OSCURIDAD sobrante (evita desterrar a DAD, Gorz o Chaos Sorcerer salvo emergencia).",
+          "Activa Allure of Darkness para robar 2 y desterrar un OSCURIDAD sobrante (luego puedes recuperarlo al GY con Burial from a Different Dimension si hace falta).",
           "Deja el campo vacío cuando convenga para castigar ataques directos con Gorz (2700 ATK + Ficha) o Tragoedia y frenar OTKs rivales.",
-          "Cuando tengas exactamente 3 OSCURIDAD en tu GY, baja a Dark Armed Dragon (2800 ATK) para limpiar hasta 3 cartas; si te pasas de 3, recorta con Chaos Sorcerer, Necro Gardna o Pot of Avarice."
+          "Cuando tengas exactamente 3 OSCURIDAD en tu GY, baja a Dark Armed Dragon (2800 ATK) para limpiar hasta 3 cartas; si te pasas o te faltan DARK, ajusta con Chaos Sorcerer, Necro Gardna, Plaguespreader o Burial."
         ],
         "result": "Robo explosivo + defensa desde mano (Gorz/Tragoedia) + doble jefe Twilight (DAD + Judgment Dragon)."
       }
     ],
     "mistakes": [
       {
+        "bad": "Pensar que Ryko no sirve contra Dimensional Fissure",
+        "fix": "En Edison, Ryko destruye la carta elegida ANTES de enviar 3 del Deck al GY. Si volteas a Ryko y destruyes Dimensional Fissure, las 3 cartas molidas SÍ caen al Cementerio."
+      },
+      {
+        "bad": "Dejar resolver Future Fusion (Blue-Eyes / HERO) sin encadenar MST o Dust Tornado",
+        "fix": "En Edison 2010 Future Fusion es Mágica Continua y envía los materiales al resolver su activación: si encadenas MST o Dust Tornado al activarla, se destruye antes de resolver y NO envía ningún dragón ni HERO al GY."
+      },
+      {
+        "bad": "Usar Bottomless Trap Hole contra Elemental HERO Absolute Zero",
+        "fix": "Absolute Zero limpia todos tus monstruos al dejar el campo incluso si lo destierras con Bottomless. Contra HERO frena la jugada antes con Kycoo (bloquea Miracle Fusion), D.D. Crow al material o Solemn Judgment."
+      },
+      {
         "bad": "Bajar a Judgment Dragon a ciegas contra 2+ colocadas sin Solemn Judgment",
-        "fix": "Fuerza primero esas trampas con Lyla, Ryko, MST, Dust Tornado o Celestia para evitar Starlight Road o Solemn Judgment rival."
-      },
-      {
-        "bad": "Perder el conteo de OSCURIDAD en GY y dejar a Dark Armed Dragon atascado en mano",
-        "fix": "Cuenta tus DARK antes de moler; recuerda que puedes ajustar el GY desterrando Necro Gardna, reviviendo Plaguespreader o usando Chaos Sorcerer y Pot of Avarice."
-      },
-      {
-        "bad": "Meter Mask of Restrict desde el Side sin sacar a Celestia, Lightsworn Angel",
-        "fix": "Mask of Restrict impide tributar a AMBOS jugadores: al meterla contra Frog Monarch / Caius / Raiza, saca siempre a Celestia (y recuerda que Stardust Dragon y Card Trooper/Ryko siguen funcionando, pero Stardust tampoco puede tributarse mientras Mask esté activa)."
+        "fix": "Fuerza primero esas trampas con 3x Lyla, 3x Ryko, MST, Dust Tornado o Celestia para evitar Starlight Road o Solemn Judgment rival."
       },
       {
         "bad": "Descartar a Wulf con Solar Recharge esperando invocarlo",
@@ -99,74 +103,96 @@ var TCG_DECK_GUIDES = {
       },
       {
         "bad": "Activar Honest antes del Damage Step o Necro Gardna tarde",
-        "fix": "Activa Honest en Cálculo de Daño (evita Book of Moon rival) y destierra a Necro Gardna al declarar ataque o iniciar Battle Phase."
-      },
-      {
-        "bad": "Perder por Deck-Out al final de la partida",
-        "fix": "Cuenta las cartas restantes en tu Mazo antes de invocar a Celestia (4) o 2x JD (8 en End Phase). Usa Pot of Avarice para reciclar 5 monstruos y evitar Deck-Out."
+        "fix": "Activa Honest en Cálculo de Daño (evita Book of Moon rival) y destierra a Necro Gardna al declarar ataque o iniciar Battle Phase (recuerda que Burial te permite volver a usar Necro Gardna)."
       }
     ],
     "side_guide": [
       {
-        "matchup": "Frog Monarch / Tributo (Caius, Raiza, LaDD)",
+        "matchup": "Gladiator Beast / Backrow / Dimensional Fissure / Stun",
         "in": [
-          "Mask of Restrict",
-          "Kycoo the Ghost Destroyer",
-          "2x Cyber Dragon",
+          "3x Dust Tornado",
+          "2x Book of Moon",
           "2x Bottomless Trap Hole",
           "Trap Dustshoot (si vas 1.º)"
         ],
         "out": [
-          "Celestia, Lightsworn Angel (choca con Mask of Restrict!)",
-          "Ehren, Lightsworn Monk",
+          "1x D.D. Crow (si no abusan de Darius)",
+          "1x Tragoedia",
+          "1x Monster Reincarnation",
+          "1x Beckoning Light",
           "1x Wulf, Lightsworn Beast",
-          "1x Mirror Force",
-          "1x Torrential Tribute"
+          "1x Jain, Lightsworn Paladin (o Ehren si no colocan)"
         ]
       },
       {
-        "matchup": "Trampas / Floodgates (Diva Hero, Gladiator Beast, Light-Imprisoning Mirror, Oppression, Macro, Skill Drain)",
+        "matchup": "Blue-Eyes / Dragon Turbo (REDMD · Future Fusion · White Stone)",
         "in": [
-          "2x Royal Decree (Prestado)",
-          "2x Dust Tornado",
-          "Twister",
-          "Trap Dustshoot (si vas 1.º)"
+          "1x D.D. Crow (2.ª copia)",
+          "1x Kycoo the Ghost Destroyer",
+          "3x Dust Tornado (encadena a Future Fusion!)",
+          "2x Bottomless Trap Hole",
+          "2x Book of Moon (voltea 3000 ATK para Ehren)",
+          "1x Mind Crush (nombra Blue-Eyes tras White Stone)"
         ],
         "out": [
-          "1x Mirror Force (choca con Royal Decree)",
-          "1x Torrential Tribute (choca con Royal Decree)",
-          "1x Beckoning Light (choca con Royal Decree)",
           "1x Wulf, Lightsworn Beast",
-          "1x D.D. Crow"
+          "1x Jain, Lightsworn Paladin",
+          "1x Celestia, Lightsworn Angel",
+          "1x Mirror Force (o Torrential si juegan Stardust/Prime)",
+          "1x Tragoedia",
+          "1x Monster Reincarnation"
+        ]
+      },
+      {
+        "matchup": "HERO Turbo / Diva HERO / Absolute Zero (Upstart Goblin · Miracle Fusion)",
+        "in": [
+          "1x D.D. Crow (2.ª copia — corta Miracle Fusion/Malicious)",
+          "1x Kycoo the Ghost Destroyer (bloquea Miracle Fusion!)",
+          "2x Dust Tornado (corta Future Fusion / Skill Drain / Oppression)",
+          "1x Trap Dustshoot (brutal vs Upstart Goblin)",
+          "1x Mind Crush (castiga Stratos / E-Call)",
+          "2x Book of Moon"
+        ],
+        "out": [
+          "1x Wulf, Lightsworn Beast",
+          "1x Ehren, Lightsworn Monk",
+          "1x Jain, Lightsworn Paladin",
+          "1x Tragoedia",
+          "1x Torrential Tribute (cuidado con Absolute Zero)",
+          "1x Beckoning Light"
         ]
       },
       {
         "matchup": "Blackwing / Vayu Turbo / Zombies (Mazos OSCURIDAD)",
         "in": [
           "2x Shadow-Imprisoning Mirror (Prestado)",
-          "Kycoo the Ghost Destroyer",
+          "1x D.D. Crow (2.ª copia — corta Vayu/Blizzard/Mezuki)",
+          "1x Kycoo the Ghost Destroyer",
           "2x Bottomless Trap Hole",
-          "Trap Dustshoot (si vas 1.º)"
+          "2x Dust Tornado (rompe Black Whirlwind/Oppression)",
+          "2x Book of Moon (frena Kalut/Synchros)"
         ],
         "out": [
-          "1x Dark Armed Dragon (o Chaos Sorcerer si dejas Mirror activo)",
-          "1x Blackwing - Gale the Whirlwind",
-          "1x Plaguespreader Zombie",
+          "1x Dark Armed Dragon (si metes SIM)",
+          "1x Blackwing - Gale the Whirlwind (si metes SIM)",
+          "1x Plaguespreader Zombie (si metes SIM)",
           "1x Wulf, Lightsworn Beast",
+          "1x Ehren, Lightsworn Monk",
           "1x Brain Control"
         ]
       },
       {
-        "matchup": "Máquinas / Machina / Campos Pesados / Beatdown",
+        "matchup": "Machina Gadgets / Frog Monarch",
         "in": [
           "2x Cyber Dragon",
-          "Lightning Vortex",
           "2x Bottomless Trap Hole",
-          "2x Dust Tornado"
+          "2x Book of Moon (o 1x D.D. Crow + 1x Kycoo vs Frogs)",
+          "1x Mind Crush (vs Gadgets)",
+          "2x Dust Tornado (vs backrow Machina)"
         ],
         "out": [
-          "Ehren, Lightsworn Monk",
-          "1x D.D. Crow",
+          "1x Ehren, Lightsworn Monk",
+          "1x D.D. Crow (solo vs Machina; vs Frogs sube a 2x!)",
           "1x Wulf, Lightsworn Beast",
           "1x Monster Reincarnation",
           "1x Beckoning Light"
@@ -177,87 +203,82 @@ var TCG_DECK_GUIDES = {
       "judgment dragon": {
         "role": "Jefe / Rematador",
         "what": "No puede Invocarse Normal. Se Invoca Especial desde la mano si tienes 4 o más monstruos 'Lightsworn' con nombres distintos en tu Cementerio. Puedes pagar 1000 LP para destruir todas las demás cartas en el campo (NO es una vez por turno). En tu End Phase muele 4 cartas del tope.",
-        "tip": "Limpia trampas antes con Lyla/Ryko/MST. En Edison puedes usar Prioridad de Ignición al bajarlo para pagar 1000 LP antes de que resuelva Bottomless o Torrential."
+        "tip": "Limpia trampas antes con 3x Lyla/3x Ryko/MST. En Edison usa Prioridad de Ignición al bajarlo para pagar 1000 LP antes de que resuelva Bottomless o Torrential."
       },
       "lyla, lightsworn sorceress": {
-        "role": "Limpieza Backrow",
+        "role": "Limpieza Backrow x3",
         "what": "Seleccionas 1 Mágica/Trampa rival: Lyla pasa de Ataque boca arriba a Defensa boca arriba (sin poder cambiar su posición hasta el final de tu próximo turno) y destruye ese objetivo. Muele 3 en End Phase.",
-        "tip": "Tu mejor abridora contra trampas colocadas. Si encadenan Book of Moon o Bottomless y Lyla deja el campo o queda boca abajo, no destruye, pero ya forzaste su mejor trampa."
+        "tip": "A 3 copias máximas es tu mejor respuesta en Main contra Dimensional Fissure, Future Fusion, Black Whirlwind, Royal Oppression y trampas colocadas (usa Prioridad de Ignición al bajar)."
       },
       "ryko, lightsworn hunter": {
-        "role": "Limpieza Universal",
-        "what": "FLIP: Destruye 1 carta en el campo (NO selecciona) y envía las 3 cartas del tope de tu Mazo al Cementerio de forma simultánea.",
-        "tip": "Colócalo boca abajo en Turno 1 para frenar al rival, quitar cualquier amenaza (incluso monstruos que no pueden ser seleccionados o cartas colocadas) y acelerar 3 al GY."
+        "role": "Limpieza Universal x3",
+        "what": "FLIP: Destruye 1 carta en el campo (NO selecciona) y envía las 3 cartas del tope de tu Mazo al Cementerio.",
+        "tip": "A 3 copias máximas frena dragones de 3000 ATK y rompe Dimensional Fissure ANTES de moler las 3 cartas (así caen al GY). Ideal abrir colocándolo boca abajo en Turno 1."
       },
       "honest": {
-        "role": "Handtrap de Combate",
+        "role": "Handtrap de Combate x2",
         "what": "En tu Main Phase puedes devolverlo del campo a tu mano. En el Damage Step, cuando un monstruo LUZ tuyo batalla, envíalo de la mano al GY para que tu monstruo gane ATK igual al del monstruo rival hasta el final del turno.",
-        "tip": "Actívalo siempre en el Damage Step para que el rival no pueda responder con Book of Moon o Compulsory. Con 2 copias + Beckoning Light es letal."
+        "tip": "Actívalo siempre en Cálculo de Daño para que el rival no pueda responder con Book of Moon o Compulsory. Gana en batalla a Blue-Eyes (3000), REDMD y cualquier jefe."
       },
       "lumina, lightsworn summoner": {
-        "role": "Motor de Enjambre",
+        "role": "Motor de Enjambre (Limitada a 1)",
         "what": "Una vez por turno: descarta 1 carta para Invocar Especial 1 monstruo 'Lightsworn' de Nivel 4 o menor desde tu GY. Muele 3 en End Phase.",
-        "tip": "Limitada a 1 en Edison, ¡cuídala! Descarta un Wulf atascado en mano, Necro Gardna o Plaguespreader, y revive a Garoth (para robar) o a Lyla (para romper backrow)."
+        "tip": "Limitada a 1 en Edison, ¡cuídala! Descarta un Wulf atascado, Necro Gardna o Plaguespreader, y revive a Lyla (para romper backrow/Fissure), Jain o Ehren."
       },
       "celestia, lightsworn angel": {
         "role": "Tributo Explosivo",
         "what": "Al Invocarla por Tributo sacrificando un monstruo 'Lightsworn': puedes moler 4 cartas del tope y seleccionar hasta 2 cartas del rival para destruirlas.",
-        "tip": "Brilla al tributar a Wulf (bajado con Foolish o molienda) o a un Ryko ya volteado. Acelera 4 nombres al Cementerio de golpe."
+        "tip": "Brilla al tributar a Wulf (bajado con Foolish o molienda) o a un Ryko ya volteado. Limpia 2 amenazas y acelera 4 cartas al Cementerio de golpe."
       },
       "wulf, lightsworn beast": {
-        "role": "Atacante Gratis x3",
+        "role": "Atacante Gratis x2",
         "what": "No puede Invocarse Normal/Colocado (2100 ATK). Si es enviado directamente desde tu Mazo al Cementerio (por molienda o Foolish Burial), se Invoca Especial automáticamente.",
-        "tip": "A 3 copias máximas dispara moliendas explosivas y tributo gratis para Celestia. Si robas alguno en mano, descártalo con Solar Recharge, Lumina, Monster Reincarnation o Lightning Vortex (Side), o devuélvelo al tope con Plaguespreader Zombie."
+        "tip": "A 2 copias logras el punto óptimo sin atascarte en mano. Si robas alguno, descártalo con Solar Recharge, Lumina o Monster Reincarnation, o devuélvelo al tope con Plaguespreader Zombie."
       },
       "ehren, lightsworn monk": {
         "role": "Anti-Defensa",
         "what": "Si ataca un monstruo en Posición de Defensa, antes del cálculo de daño baraja ese monstruo al Mazo (sin voltearlo ni disparar efectos Flip). Muele 3 en End Phase.",
-        "tip": "Buscable con Charge of the Light Brigade. Destroza muros boca abajo de Edison como Ryko, Gravekeeper's Spy, Dandylion o Marshmallon."
+        "tip": "Buscable con Charge of the Light Brigade. Destroza muros boca abajo (Ryko, Spy, Dandylion) y hace combo letal con Book of Moon (Side) para barajar Blue-Eyes o Stardust al Deck."
       },
       "jain, lightsworn paladin": {
         "role": "Atacante 2100",
         "what": "Si ataca a un monstruo rival, gana +300 ATK (llega a 2100) solo durante el Damage Step. Muele 2 en End Phase.",
-        "tip": "Buscable con Charge of the Light Brigade. Tu mejor atacante Nv. 4 de Invocación Normal para pasar por encima de Thunder King Rai-Oh, Cyber Dragon o Gadget/Blackwing."
-      },
-      "garoth, lightsworn warrior": {
-        "role": "Motor de Robo",
-        "what": "Cada vez que cartas son enviadas del Mazo al GY por efecto de OTRO 'Lightsworn' que controles: muele 2 cartas más y roba 1 carta por cada 'Lightsworn' enviado por este efecto.",
-        "tip": "En End Phase resuelve primero a Lyla/Lumina/Jain para disparar a Garoth tras cada uno. Buscable con Charge of the Light Brigade."
+        "tip": "Buscable con Charge of the Light Brigade. Tu mejor atacante Nv. 4 de Invocación Normal para pasar por encima de Thunder King Rai-Oh, Cyber Dragon, Shura o Gladiator Beast."
       },
       "card trooper": {
-        "role": "Moledor / Robo",
+        "role": "Moledor / Robo (Limitada a 1)",
         "what": "Una vez por turno: envía 1, 2 o 3 cartas del tope como costo para ganar +500 ATK por cada una (hasta 1900). Si es destruido en tu control y enviado al GY, roba 1 carta.",
         "tip": "Usa Prioridad de Ignición al invocarlo para moler 3 al instante. Si el rival lo destruye en batalla o con Torrential, te reemplaza robando 1."
       },
       "necro gardna": {
-        "role": "Escudo en GY",
+        "role": "Escudo en GY (Limitada a 1)",
         "what": "Durante el turno rival (Efecto Rápido): destiérralo desde tu Cementerio para negar el próximo ataque de un monstruo rival ese turno.",
-        "tip": "En Edison debes desterrarlo ANTES del Damage Step (al iniciar Battle Phase o al declarar ataque). Excelente descarte para Lumina o Monster Reincarnation."
+        "tip": "En Edison destiérralo ANTES del Damage Step. Con Burial from a Different Dimension ahora puedes devolverlo al Cementerio y reutilizarlo para frenar otro ataque letal."
       },
       "tragoedia": {
-        "role": "Handtrap Defensiva",
+        "role": "Handtrap Defensiva (Limitada a 1)",
         "what": "Al recibir daño de batalla, puedes Invocarlo Especial de la mano. Gana 600 ATK/DEF por cada carta en tu mano. Puede enviar 1 monstruo de tu mano al GY para robar 1 monstruo rival del mismo Nivel, o copiar el Nivel de 1 monstruo en tu GY.",
-        "tip": "Frena OTKs y roba jefes rivales descartando Nv. 4 (Lyla/Wulf) o Nv. 8 (JD). Copia Nv. 4 en GY para hacer Sincronía Nv. 6 con Plaguespreader."
+        "tip": "Frena OTKs y roba jefes rivales descartando Nv. 4 (Lyla/Wulf) o Nv. 8 (JD contra Blue-Eyes/Stardust!). Copia Nv. 4 en GY para hacer Sincronía Nv. 6 con Plaguespreader."
       },
       "dark armed dragon": {
         "role": "Jefe Twilight (Limitada a 1)",
         "what": "No puede Invocarse Normal/Colocarse. Se Invoca Especial desde la mano si tienes EXACTAMENTE 3 monstruos OSCURIDAD en tu Cementerio. Destierra 1 OSCURIDAD de tu GY para seleccionar y destruir 1 carta en el campo (NO es una vez por turno).",
-        "tip": "Con 8 OSCURIDAD en Main (DAD, Chaos Sorcerer, Gorz, D.D. Crow, Necro Gardna, Tragoedia, Plaguespreader, Gale) más Allure y Pot of Avarice para ajustar el número exacto, destroza mesas enteras."
+        "tip": "Con 8 OSCURIDAD en Main más Allure y Burial from a Different Dimension para ajustar o recargar los 3 DARK exactos, destroza mesas enteras."
       },
       "chaos sorcerer": {
         "role": "Chaos / Destierro (Limitada a 1)",
         "what": "No puede Invocarse Normal. Se Invoca Especial desde la mano desterrando 1 monstruo LUZ y 1 OSCURIDAD de tu Cementerio. Una vez por turno destierra 1 monstruo boca arriba en el campo (no puede atacar el turno que usa este efecto).",
-        "tip": "Con 8 OSCURIDAD en Main sale de forma súper consistente. Ignora efectos de destrucción como Stardust Dragon o Colossal Fighter y ayuda a ajustar los 3 DARK exactos para Dark Armed Dragon."
+        "tip": "Con 8 OSCURIDAD en Main sale súper consistente. Destierra dragones gigantes, Stardust Dragon o Colossal Fighter ignorando destrucción, y ajusta los 3 DARK de DAD."
       },
       "plaguespreader zombie": {
-        "role": "Cantante Nv. 2",
+        "role": "Cantante Nv. 2 (Limitada a 1)",
         "what": "Si está en tu GY: coloca 1 carta de tu mano en el tope del Mazo para Invocarlo Especial (se destierra al dejar el campo).",
-        "tip": "Junto a Blackwing - Gale (Nv. 3), abre tus 8 Sincronías (Catastor 5, Goyo/Brionac 6, Black Rose/Ancient Fairy 7, Stardust/Colossal 8, Mist Wurm 9). Truco clave: pon un Wulf de la mano en el tope y muélelo."
+        "tip": "Junto a Blackwing - Gale (Nv. 3), abre tus 9 Sincronías (incl. 2x Mist Wurm). Recíclalo del destierro con Burial from a Different Dimension para hacer una segunda Sincronía."
       },
       "solar recharge": {
         "role": "Acelerador x3",
         "what": "Descarta 1 monstruo 'Lightsworn'; roba 2 cartas y luego muele las 2 cartas del tope de tu Mazo.",
-        "tip": "La mejor magia de robo del mazo. Ideal descartar a Wulf atrapado en mano o copias repetidas."
+        "tip": "La mejor magia de robo del mazo. Ideal descartar a Wulf atrapado en mano o copias repetidas de Lyla/Ryko."
       },
       "monster reincarnation": {
         "role": "Recuperación Twilight",
@@ -265,19 +286,24 @@ var TCG_DECK_GUIDES = {
         "tip": "Recupera a Judgment Dragon, Dark Armed Dragon, Chaos Sorcerer, Honest o Lumina que cayeron por molienda, descartando un Wulf atascado, Necro Gardna o Plaguespreader."
       },
       "charge of the light brigade": {
-        "role": "Buscador Maestro",
+        "role": "Buscador Maestro (Limitada a 1)",
         "what": "Envía las 3 cartas del tope de tu Mazo al GY como costo y añade 1 'Lightsworn' de Nivel 4 o menor de tu Mazo a la mano.",
         "tip": "Limitada a 1. Como moler 3 es costo, si cae Wulf se invoca igual aunque te la nieguen. Busca a Lumina, Lyla o Ryko según necesites."
       },
       "foolish burial": {
-        "role": "Entierro Preciso",
+        "role": "Entierro Preciso (Limitada a 1)",
         "what": "Envía 1 monstruo cualquiera de tu Mazo al Cementerio.",
         "tip": "Envía a Wulf (2100 ATK inmediato), Plaguespreader Zombie (Sincronía) o Necro Gardna (protección)."
       },
+      "burial from a different dimension": {
+        "role": "Main · Reciclaje / Anti-Destierro (Limitada a 1)",
+        "what": "Magia de Juego Rápido: selecciona hasta 3 monstruos desterrados y devuélvelos a sus Cementerios.",
+        "tip": "Pieza clave de Twilight: recicla Plaguespreader + Necro Gardna, clava exactamente 3 DARK para DAD (o le recarga munición) y revierte Dimensional Fissure o D.D. Crow rival para habilitar Judgment Dragon."
+      },
       "mystical space typhoon": {
-        "role": "Main · Destrucción Rápida",
-        "what": "Magia de Juego Rápido (Limitada a 1): selecciona 1 Mágica o Trampa en el campo y destrúyela.",
-        "tip": "En Main Deck te da respuesta inmediata contra Royal Oppression, Macro Cosmos, Skill Drain, Black Whirlwind o trampas antes de bajar Judgment Dragon."
+        "role": "Main · Destrucción Rápida (Limitada a 1)",
+        "what": "Magia de Juego Rápido: selecciona 1 Mágica o Trampa en el campo y destrúyela.",
+        "tip": "Encadénala a Future Fusion (evita que mande dragones/HERO al GY) o destruye Dimensional Fissure, Black Whirlwind, Royal Oppression y trampas antes de bajar Judgment Dragon."
       },
       "beckoning light": {
         "role": "Remate OTK",
@@ -287,77 +313,77 @@ var TCG_DECK_GUIDES = {
       "bottomless trap hole": {
         "role": "Side · Trampa de Invocación x2",
         "what": "Cuando el rival Invoca monstruo(s) con 1500+ ATK: destrúyelos y destiérralos.",
-        "tip": "Ambas copias van en el Side (estilo Twilight): entran en Game 2/3 contra Blackwing, Machina, Gladiator Beast y Sincros pesados."
+        "tip": "Entra en Game 2/3 contra Blue-Eyes/REDMD, Gladiator Beast, Blackwing, Machina y Monarchs (ojo: evita usarla sobre Elemental HERO Absolute Zero porque igual limpia tus monstruos)."
       },
       "torrential tribute": {
-        "role": "Limpieza Masiva",
+        "role": "Limpieza Masiva (Limitada a 1)",
         "what": "Cuando cualquier monstruo es Invocado: destruye todos los monstruos en el campo.",
         "tip": "Úsala cuando el rival sobre-extienda su mesa o para disparar el robo de Card Trooper."
       },
       "mirror force": {
-        "role": "Castigo de Batalla",
+        "role": "Castigo de Batalla (Limitada a 1)",
         "what": "Cuando un monstruo rival declara ataque: destruye todos los monstruos en Posición de Ataque que controle el rival.",
         "tip": "Protege tus puntos de vida y castiga ataques agresivos antes de tu turno de remate."
       },
       "ally of justice catastor": {
-        "role": "Sincronía Nv. 5",
+        "role": "Extra · Sincronía Nv. 5",
         "what": "1 Cantante + 1+ no-Cantantes. Al inicio del Damage Step, si batalla contra un monstruo que NO sea OSCURIDAD, lo destruye sin cálculo de daño.",
-        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Necro Gardna) o Gale (3) + Ryko (2). Borra Stardust Dragon, Goyo Guardian o Machina Fortress."
+        "tip": "Hazlo con Plaguespreader (2) + Nv. 3 (Lumina/Card Trooper/Necro Gardna) o Gale (3) + Ryko (2). Mata Blue-Eyes (LUZ), Stardust Dragon, Goyo Guardian o Machina Fortress al instante."
       },
       "goyo guardian": {
-        "role": "Sincronía Nv. 6",
+        "role": "Extra · Sincronía Nv. 6",
         "what": "2800 ATK. Cuando destruye un monstruo rival en batalla y lo envía al GY, lo Invoca Especial a tu campo en Defensa (en Edison 2010 usa su texto original: 1 Cantante genérico + 1+ no-Cantantes).",
         "tip": "Hazlo con Plaguespreader (2) + Nv. 4 o Gale (3) + Nv. 3. Crea ventaja masiva robando atacantes rivales."
       },
       "brionac, dragon of the ice barrier": {
-        "role": "Sincronía Nv. 6",
+        "role": "Extra · Sincronía Nv. 6",
         "what": "1 Cantante + 1+ no-Cantantes. Descarta cualquier cantidad de cartas para devolver la misma cantidad de cartas rivales a la mano.",
-        "tip": "Limpia monstruos indestructibles, Stardust Dragon o cartas colocadas descartando Necro Gardna/Plaguespreader."
+        "tip": "Limpia monstruos indestructibles, dragones gigantes, Stardust Dragon o cartas colocadas descartando Wulf/Necro Gardna/Plaguespreader."
       },
       "black rose dragon": {
-        "role": "Sincronía Nv. 7",
+        "role": "Extra · Sincronía Nv. 7",
         "what": "1 Cantante + 1+ no-Cantantes. Al ser Invocado por Sincronía, puedes destruir TODAS las cartas en el campo.",
-        "tip": "Hazlo con Plaguespreader + Celestia/Cyber Dragon (5) o Plaguespreader + Ryko (2) + Nv. 3 para reiniciar la mesa."
+        "tip": "Hazlo con Gale (3) + Nv. 4 o Plaguespreader (2) + Celestia/Cyber Dragon (5) para reiniciar la mesa entera."
       },
       "cyber dragon": {
-        "role": "Side · Presión/Máquina",
+        "role": "Side · Presión/Máquina x2",
         "what": "Si solo tu rival controla monstruos, se Invoca Especial gratis de la mano (2100 ATK, Nv. 5).",
-        "tip": "Excelente yendo 2.º contra Máquinas/Gadgets, para tributar por Celestia o hacer Black Rose con Plaguespreader."
+        "tip": "Imprescindible yendo 2.º contra Machina Gadgets, para tributar por Celestia o hacer Black Rose/Stardust/Colossal con tus Cantantes."
       },
       "d.d. crow": {
-        "role": "Main · Anti-Cementerio / DARK",
+        "role": "Main + 2.ª en Side · Anti-Cementerio / DARK",
         "what": "Efecto Rápido: descártalo de la mano para desterrar 1 carta del Cementerio rival.",
-        "tip": "En Twilight va en el Main: corta en seco a Treeborn Frog, Vayu, Plaguespreader, Mezuki o el objetivo de Lumina/Call, y además suma un monstruo OSCURIDAD en tu GY para DAD y Chaos Sorcerer."
-      },
-      "pot of avarice": {
-        "role": "Main · Reciclaje y Ajuste DARK",
-        "what": "Selecciona 5 monstruos en tu GY, barájalos al Mazo y roba 2 cartas.",
-        "tip": "Evita perder por Deck-Out, recicla tus Sincronías/Honest y además te permite bajar el conteo de OSCURIDAD exactamente a 3 para invocar a Dark Armed Dragon."
+        "tip": "1x en Main + 2.ª copia (#1138 ES) en Side: encadena a REDMD/Swing/Birthright/Wyvern (Blue-Eyes), Miracle Fusion/Malicious (HERO), Vayu/Blizzard (Blackwing), Darius (GB) y Treeborn Frog."
       },
       "brain control": {
         "role": "Main · Robo Letal (Limitada a 1)",
         "what": "Paga 800 LP; toma el control de 1 monstruo rival boca arriba hasta la End Phase.",
-        "tip": "En Main te permite robar un jefe rival para hacer Sincronía con Plaguespreader/Gale, tributarlo por Celestia o cerrar el duelo atacando."
+        "tip": "En Main gana partidas sola contra cualquier deck: roba un jefe rival para hacer Sincronía con Plaguespreader/Gale, tributarlo por Celestia o cerrar el duelo atacando."
       },
-      "twister": {
-        "role": "Side · Anti-Floodgate",
-        "what": "Magia de Juego Rápido: paga 500 LP y selecciona 1 Mágica o Trampa boca arriba en el campo para destruirla.",
-        "tip": "No bloquea tus propias trampas ni gasta Normal Summon. Destruye al instante Light-Imprisoning Mirror, Royal Oppression, Skill Drain, Black Whirlwind, Dimensional Fissure o Macro Cosmos."
+      "book of moon": {
+        "role": "Side · Comodín Universal x2",
+        "what": "Magia de Juego Rápido: selecciona 1 monstruo boca arriba en el campo y ponlo en Posición de Defensa boca abajo.",
+        "tip": "Entra desde el Side contra casi todo: frena los tags de Gladiator Beast, corta Synchros/Kalut de Blackwing, voltea dragones de 3000 ATK para que Ehren los baraje y reutiliza tu propio Ryko."
+      },
+      "mind crush": {
+        "role": "Side · Anti-Búsqueda",
+        "what": "Trampa Normal: declara 1 nombre de carta; si el rival la tiene en mano, descarta TODAS las copias de esa carta (si no, tú descartas 1 al azar).",
+        "tip": "Castiga directo a White Stone of Legend (declara Blue-Eyes White Dragon!), Stratos/E-Call (HERO), Black Whirlwind (Blackwing), Gadgets y hace combo letal con Trap Dustshoot."
       },
       "blackwing - gale the whirlwind": {
         "role": "Cantante Nv. 3 (Limitada a 1)",
         "what": "Cantante Nv. 3 OSCURIDAD (1300/400). Una vez por turno reduce a la MITAD de forma permanente el ATK y DEF de 1 monstruo boca arriba rival (en Edison puedes declararlo con Prioridad al Invocar!).",
-        "tip": "Resuelve jefes gigantes (Stardust, Goyo, Machina Fortress, Kristya, Judgment Dragon) y abre tus 8 Sincronías del Extra Deck (Nv. 5–9, incluido Colossal Fighter)."
+        "tip": "Resuelve jefes gigantes (Blue-Eyes, REDMD, Stardust, Goyo, Machina Fortress, Kristya) y abre tus 9 Sincronías del Extra Deck (Nv. 5–9)."
       },
       "solemn judgment": {
         "role": "Ultra Rare · Contraefecto (Limitada a 1)",
         "what": "Paga la mitad de tus LP: niega la activación de cualquier Mágica/Trampa o una Invocación Normal/Especial y destrúyela.",
-        "tip": "Siempre es pagable incluso tras usar Judgment Dragon: frena Starlight Road, Royal Oppression, Macro Cosmos, Dimensional Fissure, Heavy Storm o Bottomless."
+        "tip": "Siempre es pagable incluso tras usar Judgment Dragon: frena Future Fusion, Dimensional Fissure, Starlight Road, Royal Oppression, Heavy Storm o Absolute Zero."
       },
       "trap dustshoot": {
         "role": "Side Yendo 1.º · Ultra Rare (Limitada a 1)",
         "what": "Cuando el rival tiene 4 o más cartas en mano: mira TODA su mano y baraja 1 monstruo de su mano de vuelta al Deck.",
-        "tip": "Entra en Game 2/3 siempre que sepas que vas 1.º: quitas su mejor jugada en Turno 1, ves toda su mano y hace combo brutal con Mind Crush."
+        "tip": "Entra en Game 2/3 siempre que vayas 1.º (brutal contra HERO con Upstart Goblin): quitas su mejor jugada en Turno 1, ves toda su mano y habilitas Mind Crush perfecto."
       },
       "ancient fairy dragon": {
         "role": "Extra · Sincronía 7 (Ultra Rare)",
@@ -370,39 +396,29 @@ var TCG_DECK_GUIDES = {
         "tip": "Sale con Gale (3) + Celestia/Cyber Dragon (5) o Plaguespreader (2) + Nv.4 + Ryko (2). Blinda tu mesa contra Mirror Force, Torrential, Black Rose y Judgment Dragon rival."
       },
       "mist wurm": {
-        "role": "Extra · Sincronía 9",
+        "role": "Extra · Sincronía 9 x2 (#784 EN + #951 ES)",
         "what": "1 Cantante + 2+ no-Cantantes (2500/1500). Al ser Invocado por Sincronía: devuelve hasta 3 cartas que controle el rival a su mano.",
-        "tip": "Invócalo con Plaguespreader (2) + Nv.4 + Nv.3 o Gale (3) + Nv.4 + Ryko (2) para vaciar toda la mesa rival sin activar efectos de destrucción ni Starlight Road."
+        "tip": "Con 2 copias físicas puedes invocarlo con Plaguespreader (2) + Nv.4 + Nv.3 o Gale (3) + Nv.4 + Ryko (2) para limpiar toda la mesa rival sin activar efectos de destrucción ni Starlight Road."
       },
       "dust tornado": {
-        "role": "Side · Anti-Floodgate x2",
+        "role": "Side · Anti-Backrow / Future Fusion x3",
         "what": "Destruye 1 Mágica o Trampa rival, y luego puedes Colocar 1 Mágica o Trampa de tu mano.",
-        "tip": "LA carta #1 de Side Deck en Edison: entra contra Royal Oppression, Macro Cosmos, Dimensional Fissure, Skill Drain, Black Whirlwind y mazos llenos de trampas."
+        "tip": "A 3 copias máximas en Side: encadena a Future Fusion (Blue-Eyes/HERO) para que NO envíe materiales al GY, o rompe Dimensional Fissure, Black Whirlwind, Oppression y Skill Drain."
       },
       "kycoo the ghost destroyer": {
-        "role": "Side · Anti-GY (FR · 1800 ATK)",
+        "role": "Side · Anti-GY / Anti-Miracle Fusion (FR · 1800 ATK)",
         "what": "Cuando hace daño de batalla al rival, destierra hasta 2 monstruos de su Cementerio. Mientras está en campo, el rival NO puede desterrar cartas de ningún Cementerio.",
-        "tip": "Entra desde el Side contra Vayu Turbo, Zombies, Frog Monarch, Chaos y Mirror para apagar DAD, Chaos Sorcerer, Necro Gardna y Miracle Fusion."
+        "tip": "Entra desde el Side contra HERO (apaga Miracle Fusion y Malicious mientras esté en campo!), Blue-Eyes (destierra dragones del GY), Vayu Turbo, Zombies y Chaos."
       },
       "allure of darkness": {
         "role": "Main · Acelerador DARK (FR · Limitada a 1)",
         "what": "Magia Normal: roba 2 cartas y luego destierra 1 monstruo OSCURIDAD de tu mano (si no tienes ninguno, envía toda tu mano al Cementerio).",
-        "tip": "Limitada a 1 en Edison. Con 8 OSCURIDAD en Main (Kycoo, D.D. Crow, Necro Gardna, Tragoedia, Gale, Plaguespreader, Chaos, DAD) te da velocidad brutal para encontrar Solar Recharge, Charge o Judgment Dragon."
+        "tip": "Limitada a 1 en Edison. Con 8 OSCURIDAD en Main te da velocidad brutal para encontrar Solar Recharge, Charge o Judgment Dragon (y Burial puede devolver al GY el DARK desterrado)."
       },
       "colossal fighter": {
         "role": "Extra · Sincronía 8 Guerrero (FR)",
         "what": "1 Cantante + 1+ no-Cantantes (2800/1000, OSCURIDAD Guerrero). Gana +100 ATK por cada Guerrero en ambos Cementerios. Al ser destruido en batalla y enviado al GY: selecciona 1 Guerrero en cualquier GY e Invócalo Especial.",
-        "tip": "Staple #1 de Edison: con Garoth, Jain y Ehren en tu GY supera fácil 3000+ ATK y revive infinitamente en batalla (¡además cuenta como OSCURIDAD si cae al GY!). Bájalo con Gale (3) + Celestia/Cyber Dragon (5) o Plaguespreader (2) + Nv.4 + Ryko (2)."
-      },
-      "lightning vortex": {
-        "role": "Side · Rompecampos Masivo (FR)",
-        "what": "Magia Normal: descarta 1 carta; destruye todos los monstruos boca arriba que controle el rival.",
-        "tip": "Mejora masiva sobre Fissure: limpia campos completos de Blackwing, Machina o Gladiator Beast mientras conviertes un Wulf atascado, Necro Gardna o Plaguespreader en descarte útil."
-      },
-      "mask of restrict": {
-        "role": "Side · Anti-Monarch (FR)",
-        "what": "Trampa Continua: ningún jugador puede Sacrificar (Tributar) cartas.",
-        "tip": "Bala de plata en Edison contra Frog Monarch, Caius, Raiza, Light and Darkness Dragon y Enemy Controller. Al meterla, recuerda sacar a Celestia (y ten en cuenta que Stardust tampoco puede tributarse mientras esté boca arriba)."
+        "tip": "Staple #1 de Edison: con Jain, Ehren y Necro Gardna en GY supera fácil 3000+ ATK y revive infinitamente en batalla (¡además cuenta como OSCURIDAD si cae al GY!)."
       },
       "gorz the emissary of darkness": {
         "role": "Main · Handtrap Jefe (Prestado)",
@@ -414,11 +430,6 @@ var TCG_DECK_GUIDES = {
         "what": "Magia Normal (Limitada a 1): destruye TODAS las Cartas Mágicas y de Trampa en el campo.",
         "tip": "Carta definitoria de Edison. Úsala antes de bajar Judgment Dragon, DAD o lanzar tu turno de OTK — ten cuidado con Starlight Road si el rival tiene 2+ colocadas."
       },
-      "royal decree": {
-        "role": "Side · Anti-Trampas x2 (Prestado)",
-        "what": "Trampa Continua: niega los efectos de todas las demás Cartas de Trampa en el campo.",
-        "tip": "Destroza Diva Hero Beat, Gladiator Beast y mazos Stun. Al meter las 2 copias desde el Side, saca tus trampas reactivas (Mirror Force, Torrential, Beckoning Light) para que no se estorben."
-      },
       "shadow-imprisoning mirror": {
         "role": "Side · Anti-OSCURIDAD x2 (Prestado)",
         "what": "Trampa Continua: niega los efectos activados de todos los monstruos de OSCURIDAD en el campo y en el Cementerio.",
@@ -426,11 +437,11 @@ var TCG_DECK_GUIDES = {
       }
     },
     "deck_badges": [
-      "8 Nombres Lightsworn (12 en Main)",
-      "8 Monstruos OSCURIDAD (incl. Gorz)",
+      "7 Nombres Lightsworn (3x Lyla · 3x Ryko)",
+      "8 Monstruos OSCURIDAD + Burial",
       "2 Cantantes (Nv. 2 y 3)",
-      "8 Sincronías Edison",
-      "57 Propias + 6 Prestadas"
+      "9 Sincronías (2x Mist Wurm)",
+      "60 Propias + 4 Prestadas"
     ],
     "opening_playbook": [
       {
@@ -438,43 +449,43 @@ var TCG_DECK_GUIDES = {
         "title": "Si Vas 1.º (Construye Cementerio y Cuida a Gorz)",
         "badge": "TURNO 1",
         "steps": [
-          "Activa SIEMPRE tus aceleradores primero: Charge of the Light Brigade → Solar Recharge (descarta Wulf repetido) → Allure of Darkness (con 2+ DARK o un DARK prescindible como Crow/Necro).",
-          "Normal Summon ideal: Coloca Ryko boca abajo (mejor apertura segura), baja Card Trooper (Prioridad para moler 3), o baja Jain / Lyla para presionar.",
+          "Activa SIEMPRE tus aceleradores primero: Charge of the Light Brigade → Solar Recharge (descarta Wulf repetido o Lyla/Ryko extra) → Allure of Darkness (con 2+ DARK o un DARK prescindible).",
+          "Normal Summon ideal: Coloca uno de tus 3x Ryko boca abajo (mejor apertura segura), baja Card Trooper (Prioridad para moler 3), o baja Jain / Lyla para presionar.",
           "Si tienes a Gorz o Tragoedia en mano, evita llenar el backrow innecesariamente; coloca solo Solemn Judgment / Mirror Force cuando realmente frenen el combo rival."
         ]
       },
       {
         "mode": "going_second",
-        "title": "Si Vas 2.º (Heavy Storm / MST / Brain Control → Jefe)",
+        "title": "Si Vas 2.º (Heavy Storm / MST / 3x Lyla / Brain Control → Jefe)",
         "badge": "TURNO 2",
         "steps": [
-          "Limpia o fuerza trampas primero con Heavy Storm (Prestado), Mystical Space Typhoon, Lyla (Prioridad de Ignición) o Ryko / Celestia (tributando Wulf).",
-          "Usa Brain Control para robar el jefe o muro rival (sincroniza con Gale/Plaguespreader o tributa por Celestia) y Gale para partir a la MITAD el ATK/DEF de jefes como Stardust, Goyo, Fortress o Kristya.",
-          "Con la mesa limpia o cubierto por Solemn Judgment, baja a Judgment Dragon (Prioridad 1000 LP) o Dark Armed Dragon (3 DARK exactos)."
+          "Limpia o fuerza backrow y floodgates (Dimensional Fissure, Future Fusion, Black Whirlwind) con Heavy Storm (Prestado), Mystical Space Typhoon, 3x Lyla (Prioridad de Ignición) o 3x Ryko / Celestia.",
+          "Usa Brain Control para robar el jefe o muro rival (sincroniza con Gale/Plaguespreader o tributa por Celestia) y Gale para partir a la MITAD el ATK/DEF de jefes como Blue-Eyes, REDMD, Stardust, Goyo o Kristya.",
+          "Con la mesa limpia o cubierto por Solemn Judgment, baja a Judgment Dragon (Prioridad 1000 LP) o Dark Armed Dragon (3 DARK exactos, ajustables con Burial)."
         ]
       },
       {
         "mode": "recovery",
-        "title": "Plan de Rescate (Si Robas Ladrillos o 4+ DARK)",
+        "title": "Plan de Rescate (Vs. Dimensional Fissure, Ladrillos o 4+ DARK)",
         "badge": "RESCATE",
         "steps": [
-          "Robaste Wulf en mano: descártalo con Solar Recharge, Lumina, Monster Reincarnation o Lightning Vortex (Side), o devuélvelo al tope del Deck con Plaguespreader Zombie para molerlo gratis.",
-          "Te pasaste de 3 OSCURIDAD en GY teniendo DAD en mano: recorta exactamente a 3 desterrando Necro Gardna, invocando Chaos Sorcerer, reviviendo Plaguespreader o barajando DARK sobrantes con Pot of Avarice.",
-          "Se molieron tus Judgment Dragon: usa Monster Reincarnation o coloca Beckoning Light para recuperarlos junto a Honest en la End Phase rival."
+          "Te bajaron Dimensional Fissure: destrúyela con 3x Lyla, 3x Ryko (destruye Fissure ANTES de moler las 3 cartas), MST, Heavy Storm o 3x Dust Tornado (Side), y luego usa Burial from a Different Dimension para devolver 3 monstruos desterrados al GY y bajar JD/DAD.",
+          "Te pasaste o te faltan 3 OSCURIDAD en GY teniendo DAD en mano: ajusta exactamente a 3 desterrando Necro Gardna, invocando Chaos Sorcerer, reviviendo Plaguespreader o devolviendo DARK desterrados con Burial from a Different Dimension.",
+          "Robaste Wulf en mano o se molieron tus JD: descarta Wulf con Solar Recharge/Lumina/Reincarnation (o ponlo al tope con Plaguespreader) y recupera JD + Honest con Monster Reincarnation o Beckoning Light en End Phase rival."
         ]
       }
     ],
     "reference_section": {
-      "title": "Tabla Maestra en Mesa: Tus 8 Sincronías + Conteo Rápido Twilight (V1 Actual)",
-      "callout_title": "Checklist Mental Antes de Bajar Jefes (Edison 2010 · V1)",
+      "title": "Tabla Maestra en Mesa: Tus 9 Sincronías + Conteo Rápido Twilight (Universal)",
+      "callout_title": "Checklist Mental Antes de Bajar Jefes (Edison 2010 · Universal)",
       "callout_items": [
-        "8 Nombres Lightsworn (12 cartas en Main; necesitas 4 distintos para JD; JD NO cuenta): 2x Lyla · 2x Ryko · 3x Wulf · Lumina · Celestia · Jain · Ehren · Garoth.",
-        "8 Monstruos OSCURIDAD (para Allure, Chaos y los 3 exactos de DAD): DAD · Chaos Sorcerer · Gorz (Prestado) · D.D. Crow · Necro Gardna · Tragoedia · Plaguespreader · Gale.",
-        "6 Prestadas en esta versión: Gorz, Heavy Storm (Main) + 2x Royal Decree, 2x Shadow-Imprisoning Mirror (Side). Ojo: si metes SIM contra Blackwing/Vayu/Zombies, apaga tus DARK en campo/GY (y la Ficha de Gorz).",
-        "Guerreros en Main (+100 ATK c/u a Colossal Fighter y revivibles en batalla): Garoth · Jain · Ehren (+ Necro Gardna = 4 Guerreros)."
+        "7 Nombres Lightsworn (12 cartas en Main; necesitas 4 distintos para JD; JD NO cuenta): 3x Lyla · 3x Ryko · 2x Wulf · Lumina · Celestia · Jain · Ehren.",
+        "8 Monstruos OSCURIDAD (para Allure, Chaos y los 3 exactos de DAD): DAD · Chaos Sorcerer · Gorz (Prestado) · D.D. Crow (+ 2.º Side) · Necro Gardna · Tragoedia · Plaguespreader · Gale.",
+        "Solo 4 Prestadas en esta versión: Gorz, Heavy Storm (Main) + 2x Shadow-Imprisoning Mirror (Side). Ojo: si metes SIM contra Blackwing/Vayu/Zombies, apaga tus DARK en campo/GY (y la Ficha de Gorz).",
+        "Guerreros en Main (+100 ATK c/u a Colossal Fighter y revivibles en batalla): Jain · Ehren · Necro Gardna (3 Guerreros propios + los del rival)."
       ],
       "headers": [
-        "Sincronía (Extra)",
+        "Sincronía (Extra · 9)",
         "Nivel",
         "Recetas con tus Cartas",
         "Cuándo Invocarla"
@@ -484,12 +495,12 @@ var TCG_DECK_GUIDES = {
           "Ally of Justice Catastor",
           "Nv. 5",
           "Plaguespreader (2) + Lumina/Trooper/Gardna (3) · Gale (3) + Ryko (2)",
-          "Mata cualquier no-OSCURIDAD sin cálculo de daño (Stardust, Kristya, Fortress)."
+          "Mata cualquier no-OSCURIDAD sin cálculo de daño (Blue-Eyes, Stardust, Kristya, Fortress)."
         ],
         [
           "Goyo Guardian",
           "Nv. 6",
-          "Plaguespreader (2) + Lyla/Wulf/Jain/Garoth/Ehren (4) · Gale (3) + Nv. 3",
+          "Plaguespreader (2) + Lyla/Wulf/Jain/Ehren (4) · Gale (3) + Nv. 3",
           "2800 ATK que roba monstruos rivales en Defensa; enorme ventaja de mesa."
         ],
         [
@@ -523,10 +534,10 @@ var TCG_DECK_GUIDES = {
           "Guerrero OSCURIDAD 2800+ ATK: revive en loop infinito en batalla."
         ],
         [
-          "Mist Wurm",
+          "Mist Wurm (x2)",
           "Nv. 9",
           "Plaguespreader (2) + Nv. 4 + Nv. 3 · Gale (3) + Nv. 4 + Ryko (2)",
-          "Devuelve hasta 3 cartas rivales a la mano sin disparar Starlight Road."
+          "2 copias físicas (#784 EN + #951 ES): devuelve hasta 3 cartas rivales sin disparar Starlight Road."
         ]
       ]
     }
