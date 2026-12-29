@@ -420,9 +420,9 @@
     body .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: clamp(1.5rem, 1.25rem + 1.1vw, 2.25rem); }
     body .space-y-7 > :not([hidden]) ~ :not([hidden]) { margin-top: clamp(1.75rem, 1.4rem + 1.6vw, 3rem); }
     body main.py-6 { padding-block: clamp(1.5rem, 1rem + 2vw, 3rem); }
-    /* Tablet / laptop pequeño (768–1099px): el header no cabe con 3 pestañas + búsqueda + idioma.
-       Se mantiene el header de 3 zonas sin pestañas y se usa la barra inferior (solo CSS). */
-    @media (min-width: 768px) and (max-width: 1099px) {
+    /* Tablet / laptop pequeño (768–1199px): mantiene el header holgado (Logo + Duelo LP + Buscar + ES/EN)
+       y muestra las 3 vistas en la barra inferior fija. Desde 1200px caben las 3 pestañas + Duelo LP. */
+    @media (min-width: 768px) and (max-width: 1199px) {
       body > header nav[aria-label="Navegación principal"] { display: none; }
       body nav.mobile-bottom-nav { display: block !important; }
       body { padding-bottom: 6rem !important; }
@@ -669,8 +669,13 @@
           </a>
         </nav>
 
-        <!-- ACCIONES GLOBALES ESENCIALES (SOLO BUSCAR + IDIOMA) -->
+        <!-- ACCIONES GLOBALES ESENCIALES (DUELO LP + BUSCAR + IDIOMA) -->
         <div class="flex items-center gap-2 shrink-0">
+          <button id="header-duel-lp-btn" onclick="openDuelTracker()" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 lg:px-3 py-2 text-xs font-bold rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 hover:text-white border border-amber-400/45 transition shadow-sm whitespace-nowrap" title="Abrir pantalla de Duelo LP (Atajo: tecla L)">
+            <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-300"></i>
+            <span>Duelo LP</span>
+          </button>
+
           <button onclick="openCommandPalette()" class="flex items-center gap-2 px-2.5 lg:px-3.5 py-2 text-xs font-semibold rounded-xl bg-[#0a1424] hover:bg-[#132440] text-gray-200 hover:text-white border border-white/10 hover:border-cyan-400/50 transition shadow-sm whitespace-nowrap" title="Búsqueda rápida y comandos (Ctrl+K)">
             <i data-lucide="search" class="w-3.5 h-3.5 text-cyan-400"></i>
             <span class="hidden lg:inline text-gray-300">Buscar</span>
@@ -1093,6 +1098,43 @@
         <div id="deck-selector-buttons" class="flex items-center gap-2 flex-nowrap"></div>
       </div>
 
+      <!-- BARRA FIJA DE ACCESO RÁPIDO EN MESA: TODO / MAIN / EXTRA / SIDE DECK / GUÍA + DUELO LP -->
+      <div id="deck-zone-tabs" class="sticky top-[4.25rem] z-30 glass-panel rounded-2xl p-2 sm:p-2.5 border border-cyan-400/30 shadow-xl flex items-center justify-between gap-2 flex-wrap">
+        <div class="flex items-center gap-1 sm:gap-1.5 overflow-x-auto max-w-full" role="tablist" aria-label="Vistas del mazo">
+          <button type="button" role="tab" data-zone="all" onclick="setDeckZoneView('all')" class="deck-zone-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cyan-500 text-white border border-cyan-300/40 whitespace-nowrap transition">
+            Todo
+          </button>
+          <button type="button" role="tab" data-zone="main" onclick="setDeckZoneView('main')" class="deck-zone-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-white/[0.04] hover:bg-white/[0.09] text-gray-200 border border-white/10 whitespace-nowrap transition">
+            <span>Main</span>
+            <span id="dzt-main-cnt" class="text-[10px] font-mono px-1.5 py-0.2 rounded-md bg-black/40 text-gray-300">40</span>
+          </button>
+          <button type="button" role="tab" data-zone="extra" onclick="setDeckZoneView('extra')" class="deck-zone-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-white/[0.04] hover:bg-white/[0.09] text-gray-200 border border-white/10 whitespace-nowrap transition">
+            <span>Extra</span>
+            <span id="dzt-extra-cnt" class="text-[10px] font-mono px-1.5 py-0.2 rounded-md bg-black/40 text-purple-300">0</span>
+          </button>
+          <button type="button" role="tab" id="dzt-side-tab" data-zone="side" onclick="setDeckZoneView('side')" class="deck-zone-btn hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/45 whitespace-nowrap transition" title="Ver solo el Side Deck al instante (Atajo: tecla S)">
+            <i data-lucide="arrow-left-right" class="w-3.5 h-3.5 text-cyan-300"></i>
+            <span>Side Deck</span>
+            <span id="dzt-side-cnt" class="text-[10px] font-mono px-1.5 py-0.2 rounded-md bg-black/40 text-cyan-200">0</span>
+          </button>
+          <button type="button" role="tab" id="dzt-guide-tab" data-zone="guide" onclick="setDeckZoneView('guide')" class="deck-zone-btn hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-white/[0.04] hover:bg-white/[0.09] text-amber-200 border border-amber-400/30 whitespace-nowrap transition">
+            <i data-lucide="compass" class="w-3.5 h-3.5 text-amber-300"></i>
+            <span>Guía</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" id="dzt-side-plan-btn" onclick="openSideAssistantModal(0)" class="hidden inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-xs font-bold whitespace-nowrap transition" title="Abrir Asistente Interactivo de Side Deck (+ Entra / − Sale)">
+            <i data-lucide="git-compare" class="w-3.5 h-3.5 text-cyan-300"></i>
+            <span>Plan Side</span>
+          </button>
+          <button type="button" onclick="openDuelTracker()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-400/45 text-xs font-bold whitespace-nowrap transition" title="Abrir Calculadora de Duelo LP (Atajo: tecla L)">
+            <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-300"></i>
+            <span>Duelo LP</span>
+          </button>
+        </div>
+      </div>
+
       <!-- HERO DEL DECK SELECCIONADO (limpio, sin resplandores ni saturación) -->
       <div id="deck-hero-card" class="bg-[#0d1424] border border-white/10 rounded-3xl p-6 sm:p-8 relative overflow-hidden">
         <img id="deck-hero-cover" src="" alt="" aria-hidden="true" class="hero-cover-mask hidden absolute right-0 top-0 h-full w-2/3 sm:w-1/2 object-cover opacity-[0.12] pointer-events-none select-none">
@@ -1140,29 +1182,35 @@
               <span>Simulador de Mano PRO</span>
             </button>
             <div class="grid grid-cols-2 gap-1.5">
+              <button id="hero-btn-side-jump" onclick="setDeckZoneView('side')" class="hidden flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 hover:text-white border border-cyan-400/40 text-xs font-bold transition">
+                <i data-lucide="arrow-left-right" class="w-3.5 h-3.5 text-cyan-300"></i>
+                <span>Side (<span id="hero-side-count">0</span>)</span>
+              </button>
+              <button onclick="openDuelTracker()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 hover:text-white border border-amber-400/40 text-xs font-bold transition">
+                <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-300"></i>
+                <span>Duelo LP</span>
+              </button>
               <button onclick="openPdfGuidesModal()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 hover:text-white border border-white/10 text-xs font-semibold transition">
                 <i data-lucide="book-open" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>Guías PDF</span>
               </button>
-              <button onclick="openDuelTracker()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 hover:text-white border border-white/10 text-xs font-semibold transition">
-                <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-gray-400"></i>
-                <span>Duelo LP</span>
+              <button onclick="editDeckInBuilder()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-200 hover:text-white border border-white/10 text-xs font-semibold transition">
+                <i data-lucide="edit-3" class="w-3.5 h-3.5 text-gray-400"></i>
+                <span>Builder</span>
               </button>
-              <button onclick="copyDeckList()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-xs font-medium transition">
+            </div>
+            <div class="grid grid-cols-3 gap-1.5">
+              <button onclick="copyDeckList()" class="flex items-center justify-center gap-1 px-2 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-[11px] font-medium transition">
                 <i data-lucide="copy" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>Copiar</span>
               </button>
-              <button onclick="downloadYDK()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-xs font-medium transition">
+              <button onclick="downloadYDK()" class="flex items-center justify-center gap-1 px-2 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-[11px] font-medium transition">
                 <i data-lucide="download" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>.YDK</span>
               </button>
-              <button onclick="copyDeckLink()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-xs font-medium transition" title="Copia el enlace directo a este mazo">
+              <button onclick="copyDeckLink()" class="flex items-center justify-center gap-1 px-2 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-[11px] font-medium transition" title="Copia el enlace directo a este mazo">
                 <i data-lucide="link-2" class="w-3.5 h-3.5 text-gray-400"></i>
                 <span>Enlace</span>
-              </button>
-              <button onclick="editDeckInBuilder()" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/[0.08] text-xs font-medium transition">
-                <i data-lucide="edit-3" class="w-3.5 h-3.5 text-gray-400"></i>
-                <span>Builder</span>
               </button>
             </div>
             <button id="hero-btn-delete-deck" onclick="deleteCurrentActiveDeck()" class="hidden w-full items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-transparent hover:bg-red-950/50 text-red-300/90 hover:text-red-200 border border-white/[0.08] hover:border-red-500/40 text-xs font-medium transition" title="Eliminar este mazo">
@@ -1272,7 +1320,7 @@
       </section>
 
       <!-- BARRA DE NAVEGACIÓN RÁPIDA, BUSCADOR Y DENSIDAD DEL MAZO -->
-      <div id="deck-quick-toolbar" class="glass-panel rounded-2xl p-3 shadow-xl flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-2.5 md:sticky md:top-[4.5rem] z-30 border border-cyan-500/20">
+      <div id="deck-quick-toolbar" class="glass-panel rounded-2xl p-3 shadow-xl flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-2.5 border border-cyan-500/20">
         
         <!-- Quick-Jump Pills (todas visibles sin recortes) -->
         <div class="flex items-center gap-1.5 flex-wrap">
@@ -1410,24 +1458,37 @@
         <div id="deck-extra-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
       </section>
 
-      <section id="deck-sec-side" class="hidden space-y-4 pt-5 scroll-mt-36">
-        <div class="flex items-center justify-between border-b border-cyan-500/30 pb-2.5">
+      <section id="deck-sec-side" class="hidden space-y-4 pt-2 scroll-mt-36">
+        <div class="flex items-center justify-between gap-3 flex-wrap border-b border-cyan-500/30 pb-3">
           <div class="flex items-center gap-2.5">
-            <span class="w-3.5 h-3.5 rounded-full bg-cyan-400 shadow-glow-cyan"></span>
+            <span class="w-3.5 h-3.5 rounded-full bg-cyan-400"></span>
             <h3 class="text-xl font-bold font-display text-cyan-300">Side Deck</h3>
             <button onclick="copySectionLink('side')" class="p-1.5 rounded-lg text-gray-500 hover:text-cyan-300 hover:bg-white/5 transition" title="Copiar enlace a esta sección" aria-label="Copiar enlace a esta sección">
               <i data-lucide="link-2" class="w-3.5 h-3.5"></i>
             </button>
             <span id="deck-side-count-pill" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">0 Cartas</span>
           </div>
-          <span class="text-xs text-gray-400 hidden sm:inline">Cartas de intercambio táctico entre duelos</span>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button type="button" id="side-sec-assist-btn" onclick="openSideAssistantModal(0)" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-white text-xs font-bold border border-cyan-300/40 transition">
+              <i data-lucide="git-compare" class="w-3.5 h-3.5"></i>
+              <span>Guía de Side (+ / −)</span>
+            </button>
+            <button type="button" id="side-sec-sim-btn" onclick="openPostSideSimulator(0)" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.10] text-cyan-200 border border-cyan-400/35 text-xs font-semibold transition">
+              <i data-lucide="dices" class="w-3.5 h-3.5 text-cyan-300"></i>
+              <span>Probar Post-Side</span>
+            </button>
+            <button type="button" id="side-sec-back-all-btn" onclick="setDeckZoneView('all')" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-gray-300 hover:text-white border border-white/10 text-xs font-semibold transition">
+              <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
+              <span>Ver Todo el Mazo</span>
+            </button>
+          </div>
         </div>
         <div id="deck-side-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"></div>
       </section>
 
       <!-- NAVEGACIÓN ENTRE MAZOS -->
       <div id="deck-pager" class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-white/[0.06]"></div>
-      <p class="text-[10px] text-gray-500 text-center font-mono">Atajos: <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">Ctrl+K</kbd> búsqueda rápida · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">[</kbd> <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">]</kbd> cambiar de mazo · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">/</kbd> buscar en mazo · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">1</kbd>–<kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">5</kbd> saltar a sección</p>
+      <p class="text-[10px] text-gray-500 text-center font-mono">Atajos: <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">Ctrl+K</kbd> búsqueda rápida · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">[</kbd> <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">]</kbd> cambiar de mazo · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">/</kbd> buscar en mazo · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">S</kbd> Side Deck · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">L</kbd> Duelo LP · <kbd class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10">0</kbd> ver todo</p>
 
       </div><!-- /deck-detail -->
 
@@ -1885,8 +1946,8 @@
         <i data-lucide="hammer" class="w-4 h-4"></i>
         <span class="text-[10px] font-bold">Builder</span>
       </a>
-      <button onclick="openDuelTracker()" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl border border-transparent text-amber-300 hover:bg-amber-500/10 transition">
-        <i data-lucide="shield-alert" class="w-4 h-4"></i>
+      <button onclick="openDuelTracker()" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl bg-amber-500/10 border border-amber-400/35 text-amber-200 hover:bg-amber-500/20 transition">
+        <i data-lucide="shield-alert" class="w-4 h-4 text-amber-300"></i>
         <span class="text-[10px] font-bold">Duelo LP</span>
       </button>
       <button onclick="openCommandPalette()" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl border border-transparent text-cyan-300 hover:bg-cyan-500/10 transition">
@@ -2350,11 +2411,19 @@
         if (allDecks[idx] !== activeDeck) {
           const searchInput = document.getElementById('deck-internal-search');
           if (searchInput) searchInput.value = '';
+          deckZoneView = 'all';
         }
         activeDeckIndex = idx;
         activeDeck = allDecks[idx];
         r.deckSlug = getDeckSlug(activeDeck);
         if (r.section && !DECK_SECTION_MAP[r.section]) r.section = '';
+        if (r.section === 'side' && (activeDeck.stats?.side_total || 0) > 0) {
+          deckZoneView = 'side';
+        } else if (r.section === 'extra') {
+          deckZoneView = 'extra';
+        } else if (!r.section) {
+          deckZoneView = 'all';
+        }
       } else {
         r.section = '';
       }
@@ -2368,7 +2437,7 @@
       updateDocumentTitle();
       renderDeckMenu();
 
-      if (!r.section) {
+      if (!r.section || r.section === 'side' || r.section === 'extra') {
         window.scrollTo({ top: 0, behavior: changed ? 'auto' : 'smooth' });
       } else {
         requestAnimationFrame(() => scrollToDeckSection(DECK_SECTION_MAP[r.section].id, { updateUrl: false, behavior: changed ? 'auto' : 'smooth' }));
@@ -2466,22 +2535,36 @@
       const t = e.target;
       const tag = (t && t.tagName) || '';
       if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (t && t.isContentEditable)) return;
-      if (routeState.tab !== 'decks' || !routeState.deckSlug) return;
-      const modalOpen = ['full-image-modal', 'share-modal', 'card-modal', 'hand-simulator-modal', 'command-palette-modal', 'duel-tracker-modal', 'deck-compare-modal', 'side-assistant-modal'].some(id => {
+      const modalOpen = ['full-image-modal', 'share-modal', 'card-modal', 'hand-simulator-modal', 'command-palette-modal', 'duel-tracker-modal', 'deck-compare-modal', 'side-assistant-modal', 'builder-import-modal', 'pdf-guides-modal'].some(id => {
         const m = document.getElementById(id);
         return m && !m.classList.contains('hidden');
       });
       if (modalOpen) return;
+      if (e.key === 'l' || e.key === 'L') {
+        e.preventDefault();
+        openDuelTracker();
+        return;
+      }
+      if (routeState.tab !== 'decks' || !routeState.deckSlug) return;
       const n = allDecks.length;
       if ((e.key === '[' || e.key === ']') && n > 1) {
         selectDeck((activeDeckIndex + (e.key === ']' ? 1 : -1) + n) % n);
+      } else if (e.key === 's' || e.key === 'S') {
+        if (activeDeck && (activeDeck.stats?.side_total || 0) > 0) {
+          e.preventDefault();
+          setDeckZoneView('side');
+        }
+      } else if (e.key === '0') {
+        e.preventDefault();
+        setDeckZoneView('all');
       } else if (e.key === '/') {
         e.preventDefault();
         const s = document.getElementById('deck-internal-search');
         if (s) s.focus();
       } else if (/^[1-5]$/.test(e.key)) {
         const key = DECK_SECTION_KEYS[parseInt(e.key, 10) - 1];
-        scrollToDeckSection(DECK_SECTION_MAP[key].id);
+        if (key === 'side') setDeckZoneView('side');
+        else { setDeckZoneView('all', { skipScroll: true }); scrollToDeckSection(DECK_SECTION_MAP[key].id); }
       }
     }
 
@@ -3345,6 +3428,7 @@
                 <a href="${href}" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition shadow-lg shadow-black/30">
                   <span>Abrir mazo</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                 </a>
+                ${c.side ? `<a href="${deckHref(deck, 'side')}" class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-2xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-xs font-bold transition whitespace-nowrap" title="Ir directo al Side Deck de ${name}"><i data-lucide="arrow-left-right" class="w-3.5 h-3.5"></i><span>Side (${c.side})</span></a>` : ''}
                 <button onclick="copyDeckLinkByIndex(${idx})" class="p-2.5 rounded-xl bg-[#0f1a2e] hover:bg-[#172744] text-cyan-300 border border-white/10 hover:border-cyan-400/40 transition" title="Copiar enlace directo" aria-label="Copiar enlace directo a ${name}">
                   <i data-lucide="link-2" class="w-4 h-4"></i>
                 </button>
@@ -3628,6 +3712,130 @@
       renderDeckView();
     }
 
+    let deckZoneView = 'all';
+
+    function setDeckZoneView(mode, opts = {}) {
+      deckZoneView = mode || 'all';
+      if (activeDeck) {
+        renderDeckView();
+        if (!opts.skipScroll) {
+          const tabs = document.getElementById('deck-zone-tabs');
+          if (tabs) {
+            const top = Math.max(0, tabs.getBoundingClientRect().top + window.scrollY - 76);
+            window.scrollTo({ top: mode === 'all' ? 0 : top, behavior: 'smooth' });
+          }
+        }
+      }
+    }
+
+    function applyDeckZoneView(info) {
+      if (!activeDeck) return;
+      const guideObj = activeDeck ? deckGuidesMap[activeDeck.id] : null;
+      const hasGuide = Boolean(guideObj);
+      const hasSideGuide = Boolean(guideObj && guideObj.side_guide && guideObj.side_guide.length);
+      const sideTotal = info.sideCount || 0;
+
+      if (deckZoneView === 'side' && sideTotal === 0) deckZoneView = 'all';
+      if (deckZoneView === 'guide' && !hasGuide) deckZoneView = 'all';
+
+      // Update badges and button visibility
+      const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.innerText = v; };
+      setTxt('dzt-main-cnt', info.mainCount);
+      setTxt('dzt-extra-cnt', info.extraCount);
+      setTxt('dzt-side-cnt', sideTotal);
+      setTxt('hero-side-count', sideTotal);
+
+      const sideTab = document.getElementById('dzt-side-tab');
+      if (sideTab) sideTab.classList.toggle('hidden', sideTotal === 0);
+      const guideTab = document.getElementById('dzt-guide-tab');
+      if (guideTab) guideTab.classList.toggle('hidden', !hasGuide);
+      const sidePlanBtn = document.getElementById('dzt-side-plan-btn');
+      if (sidePlanBtn) sidePlanBtn.classList.toggle('hidden', !hasSideGuide);
+      const heroSideBtn = document.getElementById('hero-btn-side-jump');
+      if (heroSideBtn) heroSideBtn.classList.toggle('hidden', sideTotal === 0);
+
+      // Update Side section inline action buttons
+      const sideAssistBtn = document.getElementById('side-sec-assist-btn');
+      if (sideAssistBtn) sideAssistBtn.classList.toggle('hidden', !hasSideGuide);
+      const sideSimBtn = document.getElementById('side-sec-sim-btn');
+      if (sideSimBtn) sideSimBtn.classList.toggle('hidden', !hasSideGuide);
+      const sideBackAllBtn = document.getElementById('side-sec-back-all-btn');
+      if (sideBackAllBtn) sideBackAllBtn.classList.toggle('hidden', deckZoneView !== 'side');
+
+      // Style active tab
+      document.querySelectorAll('#deck-zone-tabs .deck-zone-btn').forEach(btn => {
+        const z = btn.dataset.zone;
+        const active = z === deckZoneView;
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        if (active) {
+          btn.className = 'deck-zone-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-cyan-500 text-white border border-cyan-300/40 whitespace-nowrap transition shadow-sm';
+        } else if (z === 'side') {
+          btn.className = 'deck-zone-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/45 whitespace-nowrap transition';
+        } else if (z === 'guide') {
+          btn.className = 'deck-zone-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-white/[0.04] hover:bg-white/[0.09] text-amber-200 border border-amber-400/30 whitespace-nowrap transition';
+        } else {
+          btn.className = 'deck-zone-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-white/[0.04] hover:bg-white/[0.09] text-gray-200 border border-white/10 whitespace-nowrap transition';
+        }
+        if (z === 'side' && sideTotal === 0) btn.classList.add('hidden');
+        if (z === 'guide' && !hasGuide) btn.classList.add('hidden');
+      });
+
+      // Toggle visibility of hero, guide, toolbar, and card sections according to active zone
+      const heroEl = document.getElementById('deck-hero-card');
+      const guideEl = document.getElementById('deck-tactical-guide');
+      const toolbarEl = document.getElementById('deck-quick-toolbar');
+      const qfEl = document.getElementById('deck-quick-filters');
+      const mEl = document.getElementById('deck-sec-monsters');
+      const sEl = document.getElementById('deck-sec-spells');
+      const tEl = document.getElementById('deck-sec-traps');
+      const eEl = document.getElementById('deck-sec-extra');
+      const sdEl = document.getElementById('deck-sec-side');
+
+      if (heroEl) heroEl.classList.toggle('hidden', deckZoneView !== 'all');
+      if (toolbarEl) toolbarEl.classList.toggle('hidden', deckZoneView === 'guide' || deckZoneView === 'side');
+      if (qfEl) qfEl.classList.toggle('hidden', deckZoneView === 'guide' || deckZoneView === 'side');
+
+      if (deckZoneView === 'main') {
+        if (eEl) eEl.classList.add('hidden');
+        if (sdEl) sdEl.classList.add('hidden');
+      } else if (deckZoneView === 'extra') {
+        if (mEl) mEl.classList.add('hidden');
+        if (sEl) sEl.classList.add('hidden');
+        if (tEl) tEl.classList.add('hidden');
+        if (sdEl) sdEl.classList.add('hidden');
+        if (eEl) eEl.classList.toggle('hidden', !info.hasExtra);
+      } else if (deckZoneView === 'side') {
+        if (mEl) mEl.classList.add('hidden');
+        if (sEl) sEl.classList.add('hidden');
+        if (tEl) tEl.classList.add('hidden');
+        if (eEl) eEl.classList.add('hidden');
+        if (sdEl) sdEl.classList.toggle('hidden', !info.hasSide);
+      } else if (deckZoneView === 'guide') {
+        if (mEl) mEl.classList.add('hidden');
+        if (sEl) sEl.classList.add('hidden');
+        if (tEl) tEl.classList.add('hidden');
+        if (eEl) eEl.classList.add('hidden');
+        if (sdEl) sdEl.classList.add('hidden');
+        if (guideEl && hasGuide) {
+          guideEl.classList.remove('hidden');
+          const gb = document.getElementById('deck-guide-body');
+          if (gb) gb.classList.remove('hidden');
+        }
+      }
+      if (guideEl && (deckZoneView === 'main' || deckZoneView === 'extra' || deckZoneView === 'side')) {
+        guideEl.classList.add('hidden');
+      }
+    }
+
+    function openSideFromDuelTracker() {
+      closeDuelTracker();
+      const targetDeck = (activeDeck && (activeDeck.stats?.side_total || 0) > 0)
+        ? activeDeck
+        : allDecks.find(d => (d.stats?.side_total || 0) > 0);
+      if (!targetDeck) return;
+      location.hash = deckHref(targetDeck, 'side');
+    }
+
     function toggleDeckDesc() {
       const el = document.getElementById('deck-desc');
       const btn = document.getElementById('deck-desc-toggle');
@@ -3864,6 +4072,17 @@
       toggleSec('deck-sec-extra', extra);
       toggleSec('deck-sec-side', side);
 
+      applyDeckZoneView({
+        mainCount: sumCount(monstersAll) + sumCount(spellsAll) + sumCount(trapsAll),
+        extraCount: sumCount(extraAll),
+        sideCount: sumCount(sideAll),
+        hasMonsters: monsters.length > 0,
+        hasSpells: spells.length > 0,
+        hasTraps: traps.length > 0,
+        hasExtra: extra.length > 0,
+        hasSide: side.length > 0
+      });
+
       const totalMatched = monsters.length + spells.length + traps.length + extra.length + side.length;
       const emptyBanner = document.getElementById('deck-search-empty');
       if (emptyBanner) emptyBanner.classList.toggle('hidden', totalMatched > 0 || (!query && deckQuickFilter === 'all'));
@@ -3927,7 +4146,7 @@
         if (qjBtn) qjBtn.classList.add('hidden');
         return;
       }
-      sec.classList.remove('hidden');
+      sec.classList.toggle('hidden', deckZoneView === 'main' || deckZoneView === 'extra' || deckZoneView === 'side');
       if (qjBtn) qjBtn.classList.remove('hidden');
 
       const tagEl = document.getElementById('guide-tagline');
@@ -7180,6 +7399,11 @@
 
     function openDuelTracker() {
       renderDuelTracker();
+      const sideBtn = document.getElementById('duel-goto-side-btn');
+      if (sideBtn) {
+        const hasAnySide = allDecks.some(d => (d.stats?.side_total || 0) > 0);
+        sideBtn.classList.toggle('hidden', !hasAnySide);
+      }
       const m = document.getElementById('duel-tracker-modal');
       if (m) m.classList.remove('hidden');
       document.body.style.overflow = 'hidden';
@@ -7699,6 +7923,7 @@
           </div>
         </div>
         <div class="flex items-center gap-2">
+          <button id="duel-goto-side-btn" onclick="openSideFromDuelTracker()" class="hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-xs font-bold transition" title="Cerrar Duelo LP e ir directo al Side Deck del mazo activo"><i data-lucide="arrow-left-right" class="w-3.5 h-3.5"></i><span>Side Deck</span></button>
           <button onclick="duelAdvanceTurn()" class="px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-400/35 text-xs font-bold transition">+ Turno</button>
           <button onclick="duelUndo()" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 text-gray-300 border border-white/10 text-xs font-bold transition flex items-center gap-1" title="Deshacer último cambio de LP">
             <i data-lucide="undo-2" class="w-3.5 h-3.5"></i><span class="hidden sm:inline">Deshacer</span>
