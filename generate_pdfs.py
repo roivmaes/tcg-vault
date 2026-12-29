@@ -24,11 +24,10 @@ CHROME_CANDIDATES = [
     "/usr/bin/chromium-browser",
 ]
 
-DECK_ORDER = ["lightsworn_edison_2010", "lightsworn_emptyjaras_ewc26", "ice_barrier_water"]
+DECK_ORDER = ["lightsworn_edison_2010", "ice_barrier_water"]
 
 ACCENTS = {
-    "lightsworn_edison_2010": ("#b45309", "#f59e0b", "#fffbeb", "#fde68a", "Twilight V1 · Luz & Cementerio"),
-    "lightsworn_emptyjaras_ewc26": ("#5b21b6", "#7c3aed", "#f5f3ff", "#ddd6fe", "Twilight V2 · EWC26 Adaptado (0 Faltantes)"),
+    "lightsworn_edison_2010": ("#b45309", "#f59e0b", "#fffbeb", "#fde68a", "Twilight Edison · Luz & Cementerio"),
     "ice_barrier_water": ("#0369a1", "#0ea5e9", "#f0f9ff", "#bae6fd", "Sincronía & Control AGUA"),
 }
 
@@ -127,7 +126,7 @@ def render_deck_html(deck, guide, mobile=False):
         ("Extra / Side", f"{stats.get('extra_total', 0)} / {stats.get('side_total', 0)}"),
         ("Valor Est.", f"${stats.get('total_cost', 0):.2f}"),
     ]
-    if deck_id in ("lightsworn_edison_2010", "lightsworn_emptyjaras_ewc26"):
+    if deck_id == "lightsworn_edison_2010":
         kpi_items.insert(3, ("Nombres LS", count_unique_lightsworn(deck)))
 
     kpi_html = "".join(
@@ -1095,7 +1094,7 @@ def build_html(decks, guides, mobile=False):
   <section class="cover">
     <div class="cover-kicker">Duelist Deckbook Pro · Manual Táctico Actualizado (Dic 2026)</div>
     <h1 class="cover-title">Guía Maestra de Juego</h1>
-    <p class="cover-sub">Guía completa de tus <strong>2 versiones de Lightsworn Twilight Edison</strong> (V1 Actual <code>40+8+15</code> y V2 EWC26 Adaptada <code>40+9+15 · 0 Faltantes</code>) más tu mazo <strong>Ice Barrier / AGUA</strong> (<code>40+15+15</code>) — con apertura T1/T2, plan de rescate, tablas de Sincronías, combos, matriz de Side Deck y enciclopedia carta por carta con etiquetas <code>PRESTADO</code>, idioma físico y rareza.</p>
+    <p class="cover-sub">Guía completa de tus <strong>2 mazos activos</strong>: <strong>Lightsworn Twilight Edison</strong> (<code>40+9+15</code>) y <strong>Ice Barrier / AGUA</strong> (<code>40+15+15</code>) — con apertura T1/T2, plan de rescate, tablas de Sincronías, combos, matriz de Side Deck y enciclopedia carta por carta con etiquetas <code>PRESTADO</code>, idioma físico y rareza.</p>
     {cover_cards}
     <div class="cover-guide-box">
       <strong>Cómo usar este manual en mesa:</strong> Antes de cada ronda revisa las secciones <strong>1 (Apertura T1/T2)</strong> y <strong>2 (Tabla Maestra de Sincronías / Lock AGUA)</strong>; entre Duelo 1 y Duelo 2 consulta la <strong>Sección 6 (Side Deck)</strong>; y usa la <strong>Sección 8</strong> para confirmar efectos exactos en Español de tus cartas en Inglés o Francés (<code>FR</code>).

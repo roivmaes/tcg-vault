@@ -21,10 +21,6 @@ Plataforma interactiva para la gestión de cartas físicas (con filtros de **Rar
 * **Extra Deck (15):** *Lancea, Ancestral Dragon of the Ice Mountain*, *Icejade Gymir Aegirine*, *Swordsoul Supreme Sovereign - Chengying*, *Trishula, Zero Dragon of the Ice Barrier*, *Ravenous Crocodragon Archethys*, *Gungnir, Dragon of the Ice Barrier*, *Brionac, Dragon of the Ice Barrier*, *Dewloren, Tiger King of the Ice Barrier*, *Coral Dragon*, *Toadally Awesome*, *Worldsea Dragon Zealantis*, *Eria the Water Charmer, Gentle*, *S:P Little Knight*, *Accesscode Talker*, *Super Starslayer TY-PHON - Sky Crisis*.
 * **Side Deck (15):** *Harpie's Feather Duster*, *2x Lightning Storm*, *Twin Twisters*, *Dark Ruler No More*, *Raigeki*, *Book of Eclipse*, *2x Book of Moon*, *Dogoran, the Mad Flame Kaiju*, *Effect Veiler* (3.ª), *Nibiru* (2.ª), *Torrential Tribute*, *Solemn Warning*, *Spellbreaker of the Ice Barrier*.
 
-### 3. 🟣 Variante de Referencia: TWILIGHT EWC26 (`emptyjaras` Adaptado · 0 Faltantes)
-* **Composición:** **40 Main Deck** (29 Monstruos, 9 Mágicas, 2 Trampas) + **9 Extra Deck** *(incluye `2x Mist Wurm`)* + **15 Side Deck** = **64 cartas** (*variante visual en la web; no modifica las asignaciones de `Hoja 1`*).
-* **Estado frente a tu colección (sin tocar Ice Barrier):** **58 propias + 6 prestadas** (`Gorz`, `Heavy Storm`, `2x Royal Decree`, `2x Shadow-Imprisoning Mirror`) · **0 faltantes** (Main **39/40** idéntico a `emptyjaras` + `Blackwing - Gale`).
-
 ---
 
 ## 📖 Guías Tácticas en PDF
