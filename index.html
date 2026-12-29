@@ -2,10 +2,17 @@
 <html lang="es" class="dark">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Duelist Deckbook: gestiona tu colección de Yu-Gi-Oh! TCG, explora mazos listos, simula manos iniciales y construye tu deck.">
   <meta name="theme-color" content="#0a0f1a">
   <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Deckbook">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon.svg">
   <title>DUELIST DECKBOOK - Yu-Gi-Oh! TCG</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -585,6 +592,354 @@
         animation: none !important;
         transition: none !important;
         transform: none !important;
+      }
+    }
+
+    /* =====================================================================
+       MOBILE APP SHELL · Experiencia tipo app nativa (iOS / Android)
+       - Aislado a móvil (max-width: 767px) + utilidades táctiles globales
+       - Safe areas (notch / Dynamic Island / barra de inicio iOS)
+       - Modales como Bottom Sheets deslizables con tirador visual
+       - Barra superior compacta translúcida + Tab Bar estilo iOS
+       - Scroll horizontal con snap y sin barras de desplazamiento visibles
+       ===================================================================== */
+    html, body {
+      overscroll-behavior-y: none;
+    }
+    body, button, a, input, select, textarea, label, [role="tab"], [role="button"] {
+      -webkit-tap-highlight-color: transparent;
+    }
+    body button, body a, body nav, body [role="tab"], body header {
+      touch-action: manipulation;
+    }
+    body nav, body header, body button, body [role="tab"], body .qj-pill, body .deck-zone-btn {
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    /* Transición suave entre vistas principales */
+    @keyframes app-view-enter {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    #section-inventory:not(.hidden),
+    #section-decks:not(.hidden),
+    #section-builder:not(.hidden) {
+      animation: app-view-enter var(--ds-dur-base) var(--ds-ease-out);
+    }
+
+    /* Animación de Bottom Sheet para modales en móvil */
+    @keyframes sheet-up {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 767px) {
+      /* Safe areas + padding inferior para tab bar + home indicator */
+      body {
+        padding-bottom: calc(5.25rem + env(safe-area-inset-bottom)) !important;
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
+      }
+
+      /* Ocultar elementos propios de página web */
+      body > footer {
+        display: none !important;
+      }
+      body kbd {
+        display: none !important;
+      }
+
+      /* App bar superior compacta y translúcida estilo iOS */
+      body > header {
+        padding-top: env(safe-area-inset-top);
+        background: rgba(6, 10, 20, 0.82) !important;
+        backdrop-filter: blur(22px) saturate(170%) !important;
+        -webkit-backdrop-filter: blur(22px) saturate(170%) !important;
+        border-bottom: 1px solid rgba(148, 163, 184, 0.14) !important;
+        box-shadow: none !important;
+      }
+      body > header .header-light-bar {
+        display: none !important;
+      }
+      body > header > div {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+      }
+      body > header > div > div {
+        height: 3.25rem !important;
+        gap: 0.5rem !important;
+      }
+      body > header .w-9.h-9 {
+        width: 2rem !important;
+        height: 2rem !important;
+        border-radius: 0.625rem !important;
+      }
+
+      /* Contenedor principal más edge-to-edge */
+      body main {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+        padding-top: 0.875rem !important;
+        padding-bottom: 1.5rem !important;
+      }
+
+      /* Radios ligeramente más contenidos estilo app */
+      body .rounded-3xl { border-radius: 1.125rem !important; }
+      body .rounded-2xl { border-radius: 0.875rem !important; }
+
+      /* Grids de cartas más compactos en móvil (2 columnas limpias) */
+      body #cards-grid,
+      body #deck-monsters-grid,
+      body #deck-spells-grid,
+      body #deck-traps-grid,
+      body #deck-extra-grid,
+      body #deck-side-grid,
+      body #b-monsters-cards,
+      body #b-spells-cards,
+      body #b-traps-cards,
+      body #b-extra-cards,
+      body #b-catalog-grid {
+        gap: 0.625rem !important;
+      }
+
+      /* Scroll horizontal limpio (chips, selector de mazos, tabs de zona) */
+      body #deck-selector-buttons,
+      body #deck-zone-tabs [role="tablist"],
+      body .overflow-x-auto {
+        scrollbar-width: none !important;
+        -ms-overflow-style: none !important;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x proximity;
+      }
+      body #deck-selector-buttons::-webkit-scrollbar,
+      body #deck-zone-tabs [role="tablist"]::-webkit-scrollbar,
+      body .overflow-x-auto::-webkit-scrollbar {
+        display: none !important;
+        width: 0 !important;
+        height: 0 !important;
+      }
+      body #deck-selector-buttons > *,
+      body #deck-zone-tabs [role="tablist"] > button {
+        scroll-snap-align: start;
+      }
+
+      /* Segmented control sticky justo bajo el app bar de 52px */
+      body #deck-zone-tabs {
+        top: calc(3.25rem + env(safe-area-inset-top) + 0.375rem) !important;
+        padding: 0.375rem !important;
+        gap: 0.375rem !important;
+        border-radius: 1rem !important;
+        background: rgba(8, 13, 24, 0.96) !important;
+        backdrop-filter: blur(20px) saturate(160%) !important;
+        -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
+        border-color: rgba(148, 163, 184, 0.2) !important;
+        box-shadow: 0 8px 24px -14px rgba(0, 0, 0, 0.9) !important;
+      }
+      body #deck-zone-tabs [role="tablist"] {
+        background: rgba(15, 23, 42, 0.72);
+        padding: 0.2rem;
+        border-radius: 0.75rem;
+        gap: 0.2rem !important;
+        width: 100%;
+      }
+      body #deck-zone-tabs .deck-zone-btn {
+        min-height: 2.25rem !important;
+        padding: 0.375rem 0.7rem !important;
+        border-radius: 0.575rem !important;
+        font-size: 0.75rem !important;
+      }
+
+      /* Barra inferior nativa estilo iOS Tab Bar */
+      body nav.mobile-bottom-nav {
+        background: rgba(7, 11, 20, 0.86) !important;
+        backdrop-filter: blur(24px) saturate(180%) !important;
+        -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+        border-top: 1px solid rgba(148, 163, 184, 0.14) !important;
+        box-shadow: none !important;
+        padding-top: 0.375rem !important;
+        padding-left: max(0.375rem, env(safe-area-inset-left)) !important;
+        padding-right: max(0.375rem, env(safe-area-inset-right)) !important;
+        padding-bottom: max(0.5rem, env(safe-area-inset-bottom)) !important;
+      }
+      body nav.mobile-bottom-nav a,
+      body nav.mobile-bottom-nav button {
+        min-height: 3.125rem !important;
+        padding: 0.375rem 0.125rem !important;
+        border-radius: 0.875rem !important;
+        gap: 0.2rem !important;
+      }
+      body nav.mobile-bottom-nav svg {
+        width: 1.15rem !important;
+        height: 1.15rem !important;
+      }
+      body nav.mobile-bottom-nav span {
+        font-size: 0.625rem !important;
+        line-height: 1.1 !important;
+        letter-spacing: 0.01em;
+      }
+      body nav.mobile-bottom-nav .mob-nav-active {
+        background: rgba(59, 130, 246, 0.18) !important;
+        border-color: rgba(96, 165, 250, 0.38) !important;
+        color: #dbeafe !important;
+      }
+
+      /* Toasts y botón Volver arriba sobre el tab bar + safe area */
+      body #toast-root {
+        bottom: calc(4.75rem + env(safe-area-inset-bottom)) !important;
+        width: calc(100% - 1.5rem);
+        max-width: 24rem;
+      }
+      body #btn-scroll-top {
+        bottom: calc(4.75rem + env(safe-area-inset-bottom)) !important;
+        right: max(0.75rem, env(safe-area-inset-right)) !important;
+        border-radius: 9999px !important;
+      }
+
+      /* Modales como Bottom Sheets nativos */
+      body #card-modal,
+      body #hand-simulator-modal,
+      body #deck-compare-modal,
+      body #side-assistant-modal,
+      body #duel-tracker-modal,
+      body #share-modal,
+      body #builder-import-modal,
+      body #pdf-guides-modal {
+        align-items: flex-end !important;
+        justify-content: center !important;
+        padding: 0 !important;
+      }
+
+      body #card-modal-panel,
+      body #hand-simulator-modal > div,
+      body #deck-compare-modal > div.relative,
+      body #side-assistant-modal > div.relative,
+      body #duel-tracker-modal > div.relative,
+      body #share-modal > div.relative,
+      body #builder-import-modal > div.relative,
+      body #pdf-guides-modal > div.relative {
+        width: 100% !important;
+        max-width: 100% !important;
+        max-height: 92dvh !important;
+        border-radius: 1.5rem 1.5rem 0 0 !important;
+        border-bottom: 0 !important;
+        border-left: 0 !important;
+        border-right: 0 !important;
+        padding-bottom: max(0.75rem, env(safe-area-inset-bottom)) !important;
+        animation: sheet-up 240ms var(--ds-ease-out);
+        overscroll-behavior: contain;
+        box-shadow: 0 -20px 50px -15px rgba(0, 0, 0, 0.9) !important;
+      }
+
+      body #duel-tracker-modal > div.relative,
+      body #hand-simulator-modal > div {
+        max-height: 94dvh !important;
+      }
+
+      /* Tirador visual (grab handle) superior en los Bottom Sheets */
+      body #card-modal-panel::before,
+      body #hand-simulator-modal > div::before,
+      body #deck-compare-modal > div.relative::before,
+      body #side-assistant-modal > div.relative::before,
+      body #duel-tracker-modal > div.relative::before,
+      body #share-modal > div.relative::before,
+      body #builder-import-modal > div.relative::before,
+      body #pdf-guides-modal > div.relative::before {
+        content: "";
+        display: block;
+        width: 2.5rem;
+        height: 0.25rem;
+        border-radius: 9999px;
+        background: rgba(148, 163, 184, 0.42);
+        margin: 0.625rem auto 0.125rem;
+        flex-shrink: 0;
+        pointer-events: none;
+      }
+
+      /* #card-modal-panel: scroll único en bottom sheet para no recortar la carta ni "Ver HD" */
+      body #card-modal-panel {
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
+      }
+      body #card-modal-panel > div.md\:w-1\/2 {
+        flex-shrink: 0 !important;
+        padding: 0.875rem 1rem 0.75rem !important;
+      }
+      body #card-modal-panel .flip-card-wrapper.card-container {
+        width: 12.5rem !important;
+        max-width: 58vw !important;
+        max-height: none !important;
+      }
+      body #card-modal-panel > button[title*="Cerrar"] {
+        top: 1.5rem !important;
+        right: 0.875rem !important;
+      }
+      body #card-modal-panel > button[title*="Carta anterior"],
+      body #card-modal-panel > button[title*="Carta siguiente"] {
+        top: 9.75rem !important;
+      }
+
+      /* #duel-tracker-modal: botones de cabecera en una sola línea limpia */
+      body #duel-tracker-modal > div.relative > div:first-child {
+        padding: 0.75rem 1rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:first-child > div:last-child {
+        flex-wrap: wrap !important;
+        gap: 0.375rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:first-child button {
+        white-space: nowrap !important;
+        padding: 0.375rem 0.625rem !important;
+        font-size: 0.7rem !important;
+        min-height: 2rem !important;
+      }
+
+      /* Contener scroll dentro de los paneles de modal */
+      body #card-modal-panel > *,
+      body #hand-simulator-modal .overflow-y-auto,
+      body #deck-compare-modal .overflow-y-auto,
+      body #side-assistant-modal .overflow-y-auto,
+      body #duel-tracker-modal .overflow-y-auto,
+      body #command-palette-modal .overflow-y-auto {
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      /* Paleta de comandos arriba (para no quedar tapada por el teclado virtual) */
+      body #command-palette-modal {
+        padding-top: calc(env(safe-area-inset-top) + 0.75rem) !important;
+        padding-left: 0.625rem !important;
+        padding-right: 0.625rem !important;
+      }
+      body #command-palette-modal > div.relative {
+        max-height: 82dvh !important;
+        border-radius: 1.25rem !important;
+      }
+
+      /* Evitar zoom automático de iOS en inputs (<16px) */
+      body input[type="text"],
+      body input[type="search"],
+      body input[type="number"],
+      body select,
+      body textarea {
+        font-size: 16px !important;
+      }
+    }
+
+    /* En prefers-reduced-motion desactivar también transiciones de vista y sheets */
+    @media (prefers-reduced-motion: reduce) {
+      #section-inventory:not(.hidden),
+      #section-decks:not(.hidden),
+      #section-builder:not(.hidden),
+      body #card-modal-panel,
+      body #hand-simulator-modal > div,
+      body #deck-compare-modal > div.relative,
+      body #side-assistant-modal > div.relative,
+      body #duel-tracker-modal > div.relative,
+      body #share-modal > div.relative,
+      body #builder-import-modal > div.relative,
+      body #pdf-guides-modal > div.relative {
+        animation: none !important;
       }
     }
   </style>

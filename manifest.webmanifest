@@ -1,0 +1,20 @@
+{
+  "name": "Duelist Deckbook PRO",
+  "short_name": "Deckbook",
+  "description": "Gestiona tu colección de Yu-Gi-Oh! TCG, mazos listos, Side Deck, simulador de manos y contador de Duelo LP.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0f1a",
+  "theme_color": "#0a0f1a",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
