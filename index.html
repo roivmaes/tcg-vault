@@ -1046,6 +1046,114 @@
       border-color: rgba(203, 213, 225, 0.34) !important;
       color: #e2e8f0 !important;
     }
+
+    /* =====================================================================
+       DUELO LP · MODO HORIZONTAL / LANDSCAPE (Mesa en iPhone 844×390)
+       - Pantalla completa sin bordes, respetando notch / Dynamic Island
+       - TÚ y RIVAL lado a lado compactos para caber sin scroll
+       - Oculta el grab-handle de bottom sheet en modo horizontal
+       ===================================================================== */
+    @media (orientation: landscape) and (max-height: 560px) {
+      body #duel-tracker-modal {
+        padding: 0 !important;
+        align-items: stretch !important;
+        justify-content: stretch !important;
+      }
+      body #duel-tracker-modal > div.relative {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 100dvh !important;
+        max-height: 100dvh !important;
+        border-radius: 0 !important;
+        border: 0 !important;
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
+        padding-bottom: env(safe-area-inset-bottom);
+        animation: none !important;
+      }
+      body #duel-tracker-modal > div.relative::before {
+        display: none !important;
+      }
+      /* Header compacto en una sola fila */
+      body #duel-tracker-modal > div.relative > div:first-child {
+        padding: 0.4rem 0.875rem !important;
+        flex-wrap: nowrap !important;
+        gap: 0.5rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:first-child h3 {
+        font-size: 0.875rem !important;
+        line-height: 1.1 !important;
+      }
+      body #duel-tracker-modal > div.relative > div:first-child p {
+        font-size: 0.65rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:first-child > div:first-child > div:first-child {
+        padding: 0.375rem !important;
+        border-radius: 0.625rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:first-child button {
+        padding: 0.3rem 0.55rem !important;
+        font-size: 0.68rem !important;
+        min-height: 1.875rem !important;
+        white-space: nowrap !important;
+      }
+      /* Cuerpo compacto: TÚ | RIVAL lado a lado */
+      body #duel-tracker-modal > div.relative > div:last-child {
+        padding: 0.625rem 0.875rem !important;
+        gap: 0.625rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:last-child > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 0.625rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:last-child > div:first-child {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.625rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:last-child > div:first-child > div {
+        padding: 0.625rem 0.75rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:last-child > div:first-child > div > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 0.375rem !important;
+      }
+      body #duel-lp-p1,
+      body #duel-lp-p2 {
+        font-size: 2.35rem !important;
+        line-height: 1 !important;
+        padding-top: 0.1rem !important;
+        padding-bottom: 0.1rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:last-child > div:first-child button {
+        padding-top: 0.32rem !important;
+        padding-bottom: 0.32rem !important;
+        font-size: 0.7rem !important;
+      }
+      body #duel-custom-p1,
+      body #duel-custom-p2 {
+        padding-top: 0.25rem !important;
+        padding-bottom: 0.25rem !important;
+        font-size: 0.8rem !important;
+      }
+      /* Moneda + Dado + Historial en fila inferior compacta */
+      body #duel-tracker-modal > div.relative > div:last-child > div:nth-child(2) {
+        grid-template-columns: auto 1fr !important;
+        gap: 0.625rem !important;
+      }
+      body #duel-tracker-modal > div.relative > div:last-child > div:nth-child(2) > div {
+        padding: 0.5rem 0.75rem !important;
+      }
+      body #duel-coin-visual,
+      body #duel-dice-visual {
+        width: 2.75rem !important;
+        height: 2.75rem !important;
+        font-size: 0.65rem !important;
+      }
+      body #duel-dice-visual {
+        font-size: 1.15rem !important;
+      }
+      body #duel-history-log {
+        max-height: 3.5rem !important;
+      }
+    }
   </style>
 </head>
 <body class="text-gray-100 min-h-screen flex flex-col font-sans selection:bg-cyan-300 selection:text-black pb-24 md:pb-0">
