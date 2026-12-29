@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Duelist Deckbook: gestiona tu colección de Yu-Gi-Oh! TCG, explora mazos listos, simula manos iniciales y construye tu deck.">
-  <meta name="theme-color" content="#081426">
+  <meta name="theme-color" content="#090e17">
   <meta name="color-scheme" content="dark">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
@@ -36,22 +36,22 @@
           colors: {
             /* Acento azul minimalista: se remapea la escala "cyan" para que todas las clases existentes adopten el nuevo acento.
                500/600 con texto blanco >= 4.5:1 (AA); 300/400 para texto sobre fondo oscuro (>= 7:1). */
-            /* Paleta oficial inspirada en Yu-Gi-Oh! NEURON: azul marino profundo (#081426/#0D1F3C) + cian ciber (#00A8E8/#00E5FF) */
+            /* Paleta Kaiba Corp / Blue-Eyes: grafito-marino sobrio (#090E17/#111B2B) + azul hielo (#38BDF8/#0EA5E9) + plata (#CBD5E1) */
             cyan: {
-              50: '#e6f9ff', 100: '#b8f0ff', 200: '#80e5ff', 300: '#38d8ff', 400: '#00c4f5',
-              500: '#0088cc', 600: '#0077b6', 700: '#005f92', 800: '#004870', 900: '#0d2645', 950: '#081426',
+              50: '#f0f9ff', 100: '#e0f2fe', 200: '#bae6fd', 300: '#7dd3fc', 400: '#38bdf8',
+              500: '#0ea5e9', 600: '#0284c7', 700: '#0369a1', 800: '#075985', 900: '#0c4a6e', 950: '#090e17',
             },
             cyber: {
-              50: '#e6fcff',
-              100: '#b3f5ff',
-              200: '#80efff',
-              300: '#33e8ff',
-              400: '#00e5ff',
-              500: '#00a8e8',
-              600: '#0088cc',
-              700: '#006da3',
-              800: '#00527a',
-              900: '#0d1f3c',
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#111b2b',
             },
             neuron: {
               navy: '#081426',
@@ -83,8 +83,8 @@
             }
           },
           boxShadow: {
-            'glow-cyan': '0 4px 16px -4px rgba(0, 168, 232, 0.42)',
-            'glow-blue': '0 4px 16px -4px rgba(0, 229, 255, 0.30)',
+            'glow-cyan': '0 4px 14px -4px rgba(14, 165, 233, 0.32)',
+            'glow-blue': '0 4px 14px -4px rgba(56, 189, 248, 0.24)',
           }
         }
       }
@@ -94,8 +94,8 @@
   <style>
     /* ATMÓSFERA MINIMALISTA (FONDO PLANO, SIN REJILLA NI RESPLANDORES) */
     body {
-      background-color: #081426;
-      background-image: linear-gradient(180deg, #0d1f3c 0%, #081426 38%, #06101f 100%);
+      background-color: #090e17;
+      background-image: linear-gradient(180deg, #111b2b 0%, #090e17 42%, #070b12 100%);
       background-attachment: fixed;
     }
 
@@ -255,9 +255,9 @@
       padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
     }
     .mob-nav-active {
-      color: #b8f0ff !important;
-      background: rgba(0, 168, 232, 0.20);
-      border-color: rgba(0, 229, 255, 0.52) !important;
+      color: #e0f2fe !important;
+      background: rgba(14, 165, 233, 0.18);
+      border-color: rgba(56, 189, 248, 0.45) !important;
     }
 
     /* FLIP 3D */
@@ -281,24 +281,24 @@
 
     /* LÍNEA DE LUZ BRILLANTE EN EL HEADER - CIAN & AZUL ELÉCTRICO */
     .header-light-bar {
-      background: linear-gradient(90deg, transparent 0%, rgba(0, 229, 255, 0.72) 50%, transparent 100%);
+      background: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.52) 50%, transparent 100%);
       box-shadow: none;
     }
 
     /* INDICADOR DE PESTAÑA ACTIVA */
     .nav-tab-active {
-      background: rgba(0, 168, 232, 0.20);
-      color: #b8f0ff;
-      border-color: rgba(0, 229, 255, 0.58);
+      background: rgba(14, 165, 233, 0.16);
+      color: #e0f2fe;
+      border-color: rgba(56, 189, 248, 0.48);
       box-shadow: none;
     }
 
     /* EFECTO CRISTAL GLASSMORPHISM - DEEP CYBER BLUE */
     .glass-panel {
-      background: rgba(13, 31, 60, 0.78);
+      background: rgba(17, 27, 43, 0.80);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(0, 168, 232, 0.22);
+      border: 1px solid rgba(203, 213, 225, 0.14);
       box-shadow: 0 10px 28px -20px rgba(0, 0, 0, 0.85);
     }
 
@@ -308,14 +308,14 @@
       height: 7px;
     }
     ::-webkit-scrollbar-track {
-      background: #081426;
+      background: #090e17;
     }
     ::-webkit-scrollbar-thumb {
-      background: #1a2c47;
+      background: #243247;
       border-radius: 4px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #00a8e8;
+      background: #38bdf8;
     }
     /* ===== NAVEGACIÓN DE DECKS: GALERÍA, PÍLDORAS ACTIVAS, TOASTS ===== */
     :focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
@@ -341,22 +341,22 @@
        - Mobile-first: objetivos táctiles >= 40px en controles de navegación
        ===================================================================== */
     :root {
-      /* Yu-Gi-Oh! NEURON palette tokens */
-      --ds-bg: #081426;
-      --ds-bg-alt: #0d1f3c;
-      --ds-surface: #112038;
-      --ds-surface-2: #1a2332;
-      --ds-border: rgba(0, 168, 232, 0.22);
-      --ds-border-strong: rgba(0, 229, 255, 0.42);
-      --ds-text: #ffffff;
-      --ds-text-2: #cfd8dc;
-      --ds-text-3: #b0bec5;
-      --ds-text-4: #90a4ae;
-      --ds-text-5: #78909c;
-      --ds-accent: #00a8e8;
-      --ds-accent-bright: #00e5ff;
-      --ds-accent-solid: #0077b6;
-      --ds-focus: #00e5ff;
+      /* Kaiba Corp / Blue-Eyes palette tokens */
+      --ds-bg: #090e17;
+      --ds-bg-alt: #111b2b;
+      --ds-surface: #111b2b;
+      --ds-surface-2: #18253a;
+      --ds-border: rgba(203, 213, 225, 0.14);
+      --ds-border-strong: rgba(56, 189, 248, 0.36);
+      --ds-text: #f8fafc;
+      --ds-text-2: #cbd5e1;
+      --ds-text-3: #a8b7ca;
+      --ds-text-4: #8fa1b8;
+      --ds-text-5: #788da8;
+      --ds-accent: #38bdf8;
+      --ds-accent-bright: #7dd3fc;
+      --ds-accent-solid: #0284c7;
+      --ds-focus: #38bdf8;
       --neuron-orange: #ff6d00;
       --neuron-orange-light: #ff8f00;
       --neuron-red: #d50000;
@@ -976,74 +976,75 @@
     }
 
     /* =====================================================================
-       YU-GI-OH! NEURON ACCENTS (Header, Bottom Nav, Side Deck, Duelo LP)
-       - Side Deck: Naranja vibrante (#FF6D00 / #FF8F00)
-       - Resta LP / Borrar: Rojo carmesí (#D50000 / #E53935)
-       - Suma LP / OK: Verde esmeralda (#00C853 / #2E7D32)
-       - Avisos / Turno / 8000 LP: Dorado (#FFD600)
+       KAIBA CORP / BLUE-EYES ACCENTS (Header, Bottom Nav, Side Deck, Duelo LP)
+       - Base sobria: #090E17 / #111B2B con borde plateado
+       - Acento principal: Azul hielo #38BDF8 / #0EA5E9
+       - Side Deck: Ámbar #F59E0B
+       - Resta LP: Carmesí #EF4444 | Suma LP: Esmeralda #10B981
        ===================================================================== */
     body > header {
-      background: rgba(8, 20, 38, 0.90) !important;
-      border-bottom-color: rgba(0, 168, 232, 0.28) !important;
+      background: rgba(9, 14, 23, 0.88) !important;
+      border-bottom-color: rgba(203, 213, 225, 0.14) !important;
     }
     body nav.mobile-bottom-nav {
-      background: rgba(13, 25, 44, 0.92) !important;
-      border-top-color: rgba(0, 168, 232, 0.26) !important;
+      background: rgba(11, 17, 29, 0.90) !important;
+      border-top-color: rgba(203, 213, 225, 0.14) !important;
     }
     body #duel-tracker-modal > div.relative {
-      background: linear-gradient(180deg, #0d1f3c 0%, #081426 100%) !important;
-      border-color: rgba(0, 168, 232, 0.45) !important;
+      background: linear-gradient(180deg, #111b2b 0%, #090e17 100%) !important;
+      border-color: rgba(56, 189, 248, 0.34) !important;
     }
     body #duel-tracker-modal > div.relative > div:first-child {
-      background: rgba(8, 20, 38, 0.96) !important;
-      border-bottom-color: rgba(0, 168, 232, 0.24) !important;
+      background: rgba(9, 14, 23, 0.96) !important;
+      border-bottom-color: rgba(203, 213, 225, 0.14) !important;
     }
     body #duel-lp-p1, body #duel-lp-p2 {
-      color: #ffffff !important;
+      color: #f8fafc !important;
+      text-shadow: 0 2px 18px rgba(56, 189, 248, 0.18);
     }
     body #duel-turn-num {
-      color: #ffd600 !important;
+      color: #fbbf24 !important;
     }
-    /* Botones de Side Deck estilo NEURON (naranja vibrante) */
+    /* Botones de Side Deck en Ámbar Kaiba Corp */
     body .neuron-side-btn {
-      background: rgba(255, 109, 0, 0.16) !important;
-      color: #ffb74d !important;
-      border-color: rgba(255, 143, 0, 0.55) !important;
+      background: rgba(245, 158, 11, 0.14) !important;
+      color: #fcd34d !important;
+      border-color: rgba(245, 158, 11, 0.45) !important;
     }
     body .neuron-side-btn svg {
-      color: #ffab40 !important;
+      color: #fbbf24 !important;
     }
     body .neuron-side-btn:hover {
-      background: rgba(255, 109, 0, 0.28) !important;
+      background: rgba(245, 158, 11, 0.24) !important;
       color: #ffffff !important;
     }
     body .neuron-side-btn-active {
-      background: #ff6d00 !important;
+      background: #d97706 !important;
       color: #ffffff !important;
-      border-color: #ffab40 !important;
-      box-shadow: 0 4px 14px -4px rgba(255, 109, 0, 0.65) !important;
+      border-color: #fbbf24 !important;
+      box-shadow: 0 4px 14px -4px rgba(245, 158, 11, 0.48) !important;
     }
     body .neuron-side-btn-active svg {
       color: #ffffff !important;
     }
-    /* Botones de resta/suma de LP en Duelo LP con tonos NEURON */
+    /* Botones de resta/suma de LP limpios */
     body #duel-tracker-modal button.bg-red-600\/80 {
-      background: #d50000 !important;
+      background: #dc2626 !important;
     }
     body #duel-tracker-modal button.bg-red-600\/80:hover {
-      background: #e53935 !important;
+      background: #ef4444 !important;
     }
     body #duel-tracker-modal button.bg-emerald-600\/80 {
-      background: #2e7d32 !important;
+      background: #059669 !important;
     }
     body #duel-tracker-modal button.bg-emerald-600\/80:hover {
-      background: #00c853 !important;
-      color: #041b0c !important;
+      background: #10b981 !important;
+      color: #022c22 !important;
     }
     body #duel-tracker-modal button[title*="8000"] {
-      background: rgba(255, 214, 0, 0.16) !important;
-      border-color: rgba(255, 214, 0, 0.5) !important;
-      color: #ffe57f !important;
+      background: rgba(203, 213, 225, 0.12) !important;
+      border-color: rgba(203, 213, 225, 0.34) !important;
+      color: #e2e8f0 !important;
     }
   </style>
 </head>
